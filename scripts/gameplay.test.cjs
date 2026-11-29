@@ -11,7 +11,7 @@ test('legacy gameplay use-case paths redirect cleanly to features/game-streams/'
 
   for (const html of [zh, en]) {
     assert.match(html, /<meta name="robots" content="noindex">/);
-    assert.match(html, /rel="canonical" href="https:\/\/zhouxiaoka\.github\.io\/autoclip_intro\/features\/game-streams\/"/);
+    assert.match(html, /rel="canonical" href="https:\/\/autoclip\.tv\/features\/game-streams\/"/);
   }
   assert.match(zh, /url=\.\.\/\.\.\/features\/game-streams\//);
   assert.match(en, /url=\.\.\/\.\.\/\.\.\/features\/game-streams\/\?lang=en/);

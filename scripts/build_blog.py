@@ -947,7 +947,7 @@ def sync_sitemap(entries):
     path = ROOT / 'sitemap.xml'
     text = path.read_text()
     text = re.sub(
-        r'\n[ \t]*<url>\s*<loc>https://zhouxiaoka\.github\.io/autoclip_intro/(?:en/)?(?:blog|research)/[^<]*</loc>\s*<lastmod>[^<]*</lastmod>\s*</url>',
+        r'\n[ \t]*<url>\s*<loc>https://autoclip\.tv/(?:en/)?(?:blog|research)/[^<]*</loc>\s*<lastmod>[^<]*</lastmod>\s*</url>',
         '',
         text,
     )
