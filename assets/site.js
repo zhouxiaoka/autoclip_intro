@@ -48,4 +48,19 @@ if(home){const b=document.createElement('button');b.className='btn btn-secondary
 const mobile=document.createElement('button');mobile.className='site-menu';mobile.type='button';mobile.textContent='☰';mobile.setAttribute('aria-label','Menu');mobile.setAttribute('aria-expanded','false');document.querySelector('.nav-right')?.append(mobile);mobile.onclick=()=>{const open=document.querySelector('.nav').classList.toggle('menu-open');mobile.setAttribute('aria-expanded',open);};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.nav-group').forEach(d=>d.open=false);document.querySelector('.nav')?.classList.remove('menu-open');mobile.setAttribute('aria-expanded','false');}});document.addEventListener('click',e=>{if(e.target.closest('.nav-group a')){document.querySelectorAll('.nav-group').forEach(d=>d.open=false);document.querySelector('.nav')?.classList.remove('menu-open');mobile.setAttribute('aria-expanded','false');}if(!e.target.closest('.nav'))document.querySelectorAll('.nav-group').forEach(d=>d.open=false);});
 refresh();new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.addEventListener('visibilitychange',()=>{if(document.hidden)video?.pause();});
+(function initDocSearch(){
+ const navRight=document.querySelector('.nav-right');
+ if(!navRight||document.getElementById('docsearch'))return;
+ const slot=document.createElement('div');slot.id='docsearch';slot.className='nav-docsearch';
+ navRight.prepend(slot);
+ if(!document.querySelector('link[data-docsearch-css]')){
+  const css=document.createElement('link');css.rel='stylesheet';css.dataset.docsearchCss='1';
+  css.href='https://cdn.jsdelivr.net/npm/@docsearch/css@5/dist/style.css';
+  document.head.append(css);
+ }
+ const mount=()=>{if(typeof window.docsearch==='function'){window.docsearch({container:'#docsearch',appId:'R1ICT774WM',apiKey:'89d2748e3295b37a518acd46304335e3',indices:['AutoClip']});}};
+ if(typeof window.docsearch==='function'){mount();return;}
+ const js=document.createElement('script');js.src='https://cdn.jsdelivr.net/npm/@docsearch/js@5/dist/umd/docsearch.js';js.async=true;js.onload=mount;
+ document.head.append(js);
+})();
 })();
