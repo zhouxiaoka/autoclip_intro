@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>v1.6.4 AI 风格克隆 · 克隆一次，永远复用 | AutoClip</title>
+<meta name="description" content="AutoClip v1.6.4 AI 风格克隆：拖入任意爆款短视频参考，约 60 秒自动拆解排版、配色、动效与 3D 景深，打包为可分享的 .zip 模板包。支持用当前视频实时预览与品牌色记忆（Brand Kit）。">
+<meta property="og:title" content="v1.6.4 AI 风格克隆 · 克隆一次，永远复用 | AutoClip">
+<meta property="og:description" content="拖入任意爆款短视频参考，约 60 秒自动拆解排版、配色、动效与 3D 景深，变成你的本机永久模板。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhouxiaoka.github.io/autoclip_intro/features/style-cloner/">
+<link rel="canonical" href="https://zhouxiaoka.github.io/autoclip_intro/features/style-cloner/">
+<meta property="og:image" content="https://zhouxiaoka.github.io/autoclip_intro/features/style-cloner/assets/style-cloner-bar.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="v1.6.4 AI 风格克隆 | AutoClip">
+<meta name="twitter:description" content="Clone once, Clip forever — drop any viral Short/Reel into AutoClip and turn its typography, palette, motion &amp; 3D depth into your own reusable local template pack.">
+<meta name="twitter:image" content="https://zhouxiaoka.github.io/autoclip_intro/features/style-cloner/assets/style-cloner-bar.webp">
+<meta name="theme-color" content="#F6F5F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#19181A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../../logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../assets/home.css?v=2026-11-23-launch">
+<link rel="stylesheet" href="style-cloner.css">
+</head>
+<body class="v2 sc-page">
+<div class="page-sheet">
+
+<header class="nav">
+  <div class="container nav-in">
+    <a class="brand serif" href="../../" aria-label="AutoClip"><img src="../../logo.svg" alt="">AutoClip</a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="../../" data-copy="nav.home">首页</a>
+      <a href="#workflow" data-copy="nav.workflow">三步克隆</a>
+      <a href="#variables" data-copy="nav.variables">品牌变量</a>
+      <a href="#golden" data-copy="nav.golden">实测案例</a>
+      <a href="../../templates/" data-copy="nav.templates">模板库 (36)</a>
+    </nav>
+    <div class="nav-right">
+      <a class="gh" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+        <span>GitHub</span>
+      </a>
+      <div class="lang">
+        <select id="language" aria-label="Language / 语言">
+          <option value="zh" lang="zh-CN">简体中文</option>
+          <option value="en" lang="en">English</option>
+        </select>
+      </div>
+      <a class="btn btn-primary btn-sm" href="../../#download" data-copy="nav.cta">免费下载</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero hero-split">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="badge-row">
+        <span class="badge badge-spark"><i></i><span data-copy="hero.badge">AI 风格克隆</span></span>
+        <span class="badge badge-ver" data-copy="hero.ver">v1.6.4 · 36 款视觉模板</span>
+      </div>
+      <h1 data-copy-html="hero.h1">克隆一次，<br>永远复用。</h1>
+      <p class="lede" data-copy="hero.lede">刷到喜欢的爆款短视频风格？拖进 AutoClip，约 60 秒自动拆解排版、配色、动效与 3D 景深，变成你的本机永久模板。用自己的视频实时预览，存好品牌色，从此每条切片都是你的专属视觉风格。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="../../#download" data-copy="hero.cta.primary">下载桌面版</a>
+        <a class="btn btn-secondary" href="../../templates/" data-copy="hero.cta.secondary">浏览 36 款模板库 →</a>
+      </div>
+      <div class="hero-alt">
+        <span class="mono" data-copy="hero.note">本机渲染 · 支持 .zip 导入与分享 · 开源 MIT · 免费</span>
+      </div>
+    </div>
+
+    <div class="sc-hero-frame">
+      <img src="assets/style-cloner-bar.webp" width="1024" height="640" alt="AutoClip v1.6.4 风格选择栏：36 款模板、品牌色与字号变量调节、✦ 克隆风格与 .zip 导入">
+      <div class="sc-hero-caption">
+        <span data-copy="hero.cap">36 款视觉模板 · 品牌色 / 字号 / 3D 景深实时微调</span>
+        <span class="mono">v1.6.4</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white" id="workflow">
+  <div class="container">
+    <span class="eyebrow" data-copy="wf.eyebrow">三步克隆</span>
+    <h2 data-copy="wf.h2">把任何爆款参考，变成自己的可复用模板。</h2>
+    <p class="lede" data-copy="wf.lede">不需要懂 CSS，也不用写剪辑脚本。拖一段你喜欢的参考视频，剩下的排版、动画与打包交给 AutoClip。</p>
+
+    <div class="sc-grid-3">
+      <article class="sc-card">
+        <span class="sc-step-num">01</span>
+        <h3 data-copy="wf.1.h">拖入参考视频</h3>
+        <p data-copy="wf.1.p">支持 5–60 秒 MP4 / MOV 参考片段。AutoClip 自动抽帧识别字体风格、主副配色、布局层次与动效节奏，约 60 秒生成本机模板。</p>
+      </article>
+      <article class="sc-card">
+        <span class="sc-step-num">02</span>
+        <h3 data-copy="wf.2.h">用当前视频实时预览</h3>
+        <p data-copy="wf.2.p">勾选「用当前视频预览」，把克隆出来的包装直接套在你正在剪的片子上看效果；不满意一句话微调，满意后再保存。</p>
+      </article>
+      <article class="sc-card">
+        <span class="sc-step-num">03</span>
+        <h3 data-copy="wf.3.h">导出 .zip，一键分享复用</h3>
+        <p data-copy="wf.3.p">保存后立刻进入首页风格栏，支持一键卸载或导出 `.zip` 模板包。发给团队成员或创作者朋友，对方拖入即可复用同款视觉规范。</p>
+      </article>
+    </div>
+
+    <div class="sc-shots-2">
+      <figure class="sc-shot">
+        <img src="assets/style-cloner-empty.webp" width="1024" height="720" loading="lazy" alt="首页直接可见 ✦ 克隆风格与导入模板包入口">
+        <figcaption data-copy="wf.cap1">首页开箱即见「✦ 克隆风格」与「导入模板包」，无需先导入视频即可管理自己的模板库。</figcaption>
+      </figure>
+      <figure class="sc-shot">
+        <img src="assets/style-cloner-modal.webp" width="1024" height="640" loading="lazy" alt="AI 风格克隆弹窗：拖入参考视频并勾选使用当前视频预览">
+        <figcaption data-copy="wf.cap2">AI 风格克隆弹窗：拖入参考片段，支持勾选当前素材预览、多轮微调与一键入库。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="variables">
+  <div class="container">
+    <span class="eyebrow" data-copy="var.eyebrow">品牌变量与动效引擎</span>
+    <h2 data-copy="var.h2">14 款旗舰变量模板，一套品牌色打通全频道。</h2>
+    <p class="lede" data-copy="var.lede">内置 5 款 + 热更新 31 款共 36 款视觉模板，其中 14 款旗舰支持强调色、字号倍率与 3D 景深开关实时调节。</p>
+
+    <div class="sc-grid-3">
+      <article class="sc-card">
+        <span class="sc-step-num">BRAND KIT</span>
+        <h3 data-copy="var.1.h">品牌色记忆（Brand Kit）</h3>
+        <p data-copy="var.1.p">调好强调色与字号倍率后点「存为品牌色」；下次切换到任意旗舰模板，一键「套用品牌色」，让整个频道保持统一辨识度。</p>
+      </article>
+      <article class="sc-card">
+        <span class="sc-step-num">3D DEPTH</span>
+        <h3 data-copy="var.2.h">5 款本机 ONNX 3D 人像景深</h3>
+        <p data-copy="var.2.p">巨幕标题自动穿插在说话人身后，本机离线抠像渲染，不上传原片、不卡顿，且支持一键开关景深层。</p>
+      </article>
+      <article class="sc-card">
+        <span class="sc-step-num">GSAP MOTION</span>
+        <h3 data-copy="var.3.h">帧级确定性动效引擎</h3>
+        <p data-copy="var.3.p">全新上线「重锤动效」与「流光卡片」旗舰模板，基于确定性帧级时间轴逐帧渲染，弹跳、落锤与扫光丝滑稳定。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white" id="golden">
+  <div class="container">
+    <span class="eyebrow" data-copy="gold.eyebrow">全明星实测成片</span>
+    <h2 data-copy="gold.h2">6 位顶级创作者，10 条完整成片实测。</h2>
+    <p class="lede" data-copy="gold.lede">覆盖 Veritasium、Cleo Abram、Alex Hormozi、TED (Geoffrey Hinton)、MKBHD 与 Diary of a CEO——全部经由 AutoClip 本机裁切、人物居中取景与视觉模板直接渲染，开箱即可发布。</p>
+
+    <div class="sc-wall-wrap">
+      <img src="assets/golden-10-wall.webp" width="1600" height="2370" loading="lazy" alt="AutoClip v1.6.4 10 条全明星多领域实测成片三帧质检展示墙">
+      <div class="sc-wall-foot">
+        <p data-copy="gold.foot">每条成片均为 15–44 秒完整结构，覆盖科普、AI 访谈、商业方法论、科技评测与深度播客六大领域。</p>
+        <a class="btn btn-secondary btn-sm" href="../../templates/" data-copy="gold.cta">在线预览全部 36 款模板 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cta">
+  <div class="container">
+    <div class="sc-cta-box">
+      <div>
+        <span class="eyebrow" data-copy="cta.eyebrow">立即开始</span>
+        <h2 data-copy="cta.h2">把你最喜欢的爆款风格，装进本机模板库。</h2>
+        <p class="lede" data-copy="cta.lede">macOS 与 Windows 免费开源，安装包自带 Python 与 FFmpeg，下载即用。</p>
+      </div>
+      <div class="sc-cta-actions">
+        <a class="btn btn-primary" href="../../#download" data-copy="cta.primary">免费下载 AutoClip</a>
+        <a class="btn btn-secondary" href="../../templates/" data-copy="cta.secondary">浏览模板库 (36)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding: 28px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.875rem; color: var(--ac-sub);">
+      <span>AutoClip · MIT Open Source</span>
+      <span>
+        <a href="../../" data-copy="ft.home">首页</a> ·
+        <a href="../../templates/" data-copy="ft.templates">模板库</a> ·
+        <a href="../game-streams/" data-copy="ft.streams">游戏直播切片</a> ·
+        <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">GitHub</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var COPY = {
+    zh: {
+      title: 'v1.6.4 AI 风格克隆 · 克隆一次，永远复用 | AutoClip',
+      'nav.home': '首页',
+      'nav.workflow': '三步克隆',
+      'nav.variables': '品牌变量',
+      'nav.golden': '实测案例',
+      'nav.templates': '模板库 (36)',
+      'nav.cta': '免费下载',
+      'hero.badge': 'AI 风格克隆',
+      'hero.ver': 'v1.6.4 · 36 款视觉模板',
+      'hero.h1': '克隆一次，<br>永远复用。',
+      'hero.lede': '刷到喜欢的爆款短视频风格？拖进 AutoClip，约 60 秒自动拆解排版、配色、动效与 3D 景深，变成你的本机永久模板。用自己的视频实时预览，存好品牌色，从此每条切片都是你的专属视觉风格。',
+      'hero.cta.primary': '下载桌面版',
+      'hero.cta.secondary': '浏览 36 款模板库 →',
+      'hero.note': '本机渲染 · 支持 .zip 导入与分享 · 开源 MIT · 免费',
+      'hero.cap': '36 款视觉模板 · 品牌色 / 字号 / 3D 景深实时微调',
+      'wf.eyebrow': '三步克隆',
+      'wf.h2': '把任何爆款参考，变成自己的可复用模板。',
+      'wf.lede': '不需要懂 CSS，也不用写剪辑脚本。拖一段你喜欢的参考视频，剩下的排版、动画与打包交给 AutoClip。',
+      'wf.1.h': '拖入参考视频',
+      'wf.1.p': '支持 5–60 秒 MP4 / MOV 参考片段。AutoClip 自动抽帧识别字体风格、主副配色、布局层次与动效节奏，约 60 秒生成本机模板。',
+      'wf.2.h': '用当前视频实时预览',
+      'wf.2.p': '勾选「用当前视频预览」，把克隆出来的包装直接套在你正在剪的片子上看效果；不满意一句话微调，满意后再保存。',
+      'wf.3.h': '导出 .zip，一键分享复用',
+      'wf.3.p': '保存后立刻进入首页风格栏，支持一键卸载或导出 .zip 模板包。发给团队成员或创作者朋友，对方拖入即可复用同款视觉规范。',
+      'wf.cap1': '首页开箱即见「✦ 克隆风格」与「导入模板包」，无需先导入视频即可管理自己的模板库。',
+      'wf.cap2': 'AI 风格克隆弹窗：拖入参考片段，支持勾选当前素材预览、多轮微调与一键入库。',
+      'var.eyebrow': '品牌变量与动效引擎',
+      'var.h2': '14 款旗舰变量模板，一套品牌色打通全频道。',
+      'var.lede': '内置 5 款 + 热更新 31 款共 36 款视觉模板，其中 14 款旗舰支持强调色、字号倍率与 3D 景深开关实时调节。',
+      'var.1.h': '品牌色记忆（Brand Kit）',
+      'var.1.p': '调好强调色与字号倍率后点「存为品牌色」；下次切换到任意旗舰模板，一键「套用品牌色」，让整个频道保持统一辨识度。',
+      'var.2.h': '5 款本机 ONNX 3D 人像景深',
+      'var.2.p': '巨幕标题自动穿插在说话人身后，本机离线抠像渲染，不上传原片、不卡顿，且支持一键开关景深层。',
+      'var.3.h': '帧级确定性动效引擎',
+      'var.3.p': '全新上线「重锤动效」与「流光卡片」旗舰模板，基于确定性帧级时间轴逐帧渲染，弹跳、落锤与扫光丝滑稳定。',
+      'gold.eyebrow': '全明星实测成片',
+      'gold.h2': '6 位顶级创作者，10 条完整成片实测。',
+      'gold.lede': '覆盖 Veritasium、Cleo Abram、Alex Hormozi、TED (Geoffrey Hinton)、MKBHD 与 Diary of a CEO——全部经由 AutoClip 本机裁切、人物居中取景与视觉模板直接渲染，开箱即可发布。',
+      'gold.foot': '每条成片均为 15–44 秒完整结构，覆盖科普、AI 访谈、商业方法论、科技评测与深度播客六大领域。',
+      'gold.cta': '在线预览全部 36 款模板 →',
+      'cta.eyebrow': '立即开始',
+      'cta.h2': '把你最喜欢的爆款风格，装进本机模板库。',
+      'cta.lede': 'macOS 与 Windows 免费开源，安装包自带 Python 与 FFmpeg，下载即用。',
+      'cta.primary': '免费下载 AutoClip',
+      'cta.secondary': '浏览模板库 (36)',
+      'ft.home': '首页',
+      'ft.templates': '模板库',
+      'ft.streams': '游戏直播切片'
+    },
+    en: {
+      title: 'v1.6.4 AI Style Cloner · Clone once, Clip forever | AutoClip',
+      'nav.home': 'Home',
+      'nav.workflow': 'How it works',
+      'nav.variables': 'Brand Kit',
+      'nav.golden': 'Golden Cases',
+      'nav.templates': 'Templates (36)',
+      'nav.cta': 'Download Free',
+      'hero.badge': 'AI Style Cloner',
+      'hero.ver': 'v1.6.4 · 36 Visual Templates',
+      'hero.h1': 'Clone once,<br>Clip forever.',
+      'hero.lede': 'Spot a viral Short or Reel style you love? Drop it into AutoClip. In ~60 seconds, AutoClip reverse-engineers its typography, palette, motion, and 3D depth into a reusable local template pack — preview on your own footage and save your Brand Kit.',
+      'hero.cta.primary': 'Download Desktop App',
+      'hero.cta.secondary': 'Browse 36 Templates →',
+      'hero.note': '100% local rendering · Shareable .zip packs · MIT Open Source · Free',
+      'hero.cap': '36 templates · Live Brand Color / Scale / 3D Depth controls',
+      'wf.eyebrow': '3-step workflow',
+      'wf.h2': 'Turn any viral reference into your own reusable template.',
+      'wf.lede': 'No CSS, no motion scripts, no rebuilding from scratch. Drop a short reference clip and let AutoClip package the look for every future edit.',
+      'wf.1.h': 'Drop a reference clip',
+      'wf.1.p': 'Drop any 5–60s MP4 / MOV reference clip. AutoClip samples keyframes, extracts font hierarchy, accent palette, motion rhythm, and depth layers in ~60s.',
+      'wf.2.h': 'Preview on your own footage',
+      'wf.2.p': 'Toggle "Preview on current video" to see the cloned layout directly on your real footage. Refine with one sentence until it looks right.',
+      'wf.3.h': 'Export & share as a .zip pack',
+      'wf.3.p': 'Once saved, it appears immediately in your style bar. Export a portable .zip pack to share with teammates or other creators for one-click import.',
+      'wf.cap1': 'Home empty state exposes ✦ Clone Style and Import .zip Pack right out of the box.',
+      'wf.cap2': 'AI Style Cloner modal: drop a reference clip, preview on your own footage, refine, and save locally.',
+      'var.eyebrow': 'Brand Kit & Motion Engine',
+      'var.h2': '14 flagship variable templates. One brand look across every clip.',
+      'var.lede': '5 built-in + 31 hot-updatable templates (36 total). 14 flagships support live accent color, font scale, and 3D depth toggles.',
+      'var.1.h': 'Brand Kit memory',
+      'var.1.p': 'Dial in your accent color and font scale once and click Save as Brand Kit. Switch to any flagship template later and apply your brand identity in one click.',
+      'var.2.h': '5 local ONNX 3D depth templates',
+      'var.2.p': 'Giant kinetic headlines pass cleanly behind the speaker using offline local matting — zero uploads, smooth CPU rendering, and an instant on/off toggle.',
+      'var.3.h': 'Deterministic GSAP motion engine',
+      'var.3.p': 'New flagship templates Kinetic Slam Pro and Cinema Card Motion run on a frame-exact deterministic timeline for crisp bounces, slams, and light sweeps.',
+      'gold.eyebrow': 'Golden Shorts Showcase',
+      'gold.h2': '6 top creators. 10 publish-ready Shorts.',
+      'gold.lede': 'Spanning Veritasium, Cleo Abram, Alex Hormozi, TED (Geoffrey Hinton), MKBHD, and Diary of a CEO — cut, face-centered, and packaged locally with AutoClip.',
+      'gold.foot': '10 complete 15–44s Shorts verified across 3-frame QC, covering science, AI interviews, business, tech reviews, and podcasts.',
+      'gold.cta': 'Preview all 36 templates →',
+      'cta.eyebrow': 'Get Started',
+      'cta.h2': 'Bring your favorite viral style into your local studio.',
+      'cta.lede': 'Free & open-source for macOS and Windows. Bundled with Python and FFmpeg — ready out of the box.',
+      'cta.primary': 'Download AutoClip Free',
+      'cta.secondary': 'Browse 36 Templates',
+      'ft.home': 'Home',
+      'ft.templates': 'Templates',
+      'ft.streams': 'Live Replays'
+    }
+  };
+
+  function detectLang() {
+    var params = new URLSearchParams(location.search);
+    var q = params.get('lang');
+    if (q === 'en' || q === 'zh') return q;
+    var saved = localStorage.getItem('autoclip.lang');
+    if (saved === 'en' || saved === 'zh') return saved;
+    var nav = (navigator.language || 'zh').toLowerCase();
+    return nav.startsWith('zh') ? 'zh' : 'en';
+  }
+
+  function applyLang(lang) {
+    var dict = COPY[lang] || COPY.zh;
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.title = dict.title;
+    document.querySelectorAll('[data-copy]').forEach(function (el) {
+      var k = el.getAttribute('data-copy');
+      if (dict[k]) el.textContent = dict[k];
+    });
+    document.querySelectorAll('[data-copy-html]').forEach(function (el) {
+      var k = el.getAttribute('data-copy-html');
+      if (dict[k]) el.innerHTML = dict[k];
+    });
+    var sel = document.getElementById('language');
+    if (sel) sel.value = lang;
+  }
+
+  var initial = detectLang();
+  applyLang(initial);
+
+  var sel = document.getElementById('language');
+  if (sel) {
+    sel.addEventListener('change', function (e) {
+      var lang = e.target.value;
+      localStorage.setItem('autoclip.lang', lang);
+      var url = new URL(location.href);
+      url.searchParams.set('lang', lang);
+      history.replaceState(null, '', url);
+      applyLang(lang);
+    });
+  }
+})();
+</script>
+</body>
+</html>

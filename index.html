@@ -145,6 +145,7 @@
       <a href="guides/first-clips/" data-i18n="nav.quickstart">快速上手</a>
       <a href="templates/" data-i18n="nav.templates">模板广场</a>
       <a href="#clips" data-i18n="nav.clips">案例</a>
+      <a href="features/style-cloner/" data-i18n="nav.stylecloner">AI 风格克隆</a>
       <a href="features/game-streams/" data-i18n="nav.gamestreams">游戏直播切片</a>
       <a class="nav-blog" href="blog/" data-i18n="nav.blog">博客</a>
     </nav>
@@ -275,6 +276,25 @@
         <ul class="one-list"><li data-i18n="one.c.1">贴链接，选平台</li><li data-i18n="one.c.2">按一次</li><li data-i18n="one.c.3">拿到成片、封面、标题、简介和话题</li></ul>
         <p data-i18n="one.c.p">剪辑和渲染在本机，云端服务按你选择的模型计费。</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="style-cloner">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:clamp(24px,4vw,48px);align-items:center;">
+      <div>
+        <span class="eyebrow" data-i18n="sc.eyebrow">v1.6.4 · AI 风格克隆</span>
+        <h2 data-i18n="sc.h2">克隆一次，永远复用。</h2>
+        <p class="lede" data-i18n="sc.lede">拖入任意爆款短视频参考，约 60 秒自动拆解排版、配色、动效与 3D 景深，变成你的本机永久模板。内置 36 款视觉模板与品牌色记忆，支持用当前视频实时预览与 .zip 一键分享。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+          <a class="btn btn-primary" href="features/style-cloner/" data-i18n="sc.cta">了解 AI 风格克隆 →</a>
+          <a class="btn btn-secondary" href="templates/" data-i18n="sc.templates">浏览 36 款模板库</a>
+        </div>
+      </div>
+      <a href="features/style-cloner/" style="display:block;border-radius:16px;overflow:hidden;border:1px solid var(--ac-line);background:var(--ac-card);box-shadow:0 20px 50px -28px rgba(20,19,21,.28);">
+        <img src="features/style-cloner/assets/style-cloner-bar.webp" width="1024" height="640" loading="lazy" alt="AutoClip v1.6.4 AI 风格克隆与 36 款品牌变量模板" style="display:block;width:100%;height:auto;">
+      </a>
     </div>
   </div>
 </section>
@@ -464,7 +484,7 @@
       <div class="fcol"><h3 data-f="h.product">产品</h3><a href="#how" data-f="oneclick">一键出片</a><a href="cases/" data-f="cases">案例库</a><a href="#numbers" data-f="numbers">速度与成本</a><a href="#download" data-f="download">下载</a><a href="https://github.com/zhouxiaoka/autoclip/releases" target="_blank" rel="noopener" data-f="releases">版本发布</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CHANGELOG.md" target="_blank" rel="noopener" data-f="changelog">更新日志</a></div>
       </div>
       <nav class="footer-links" aria-label="页脚">
-      <div class="fcol"><h3 data-f="h.uses">使用场景</h3><a href="use-cases/podcast/" data-f="podcast">访谈播客</a><a href="use-cases/course/" data-f="course">课程讲解</a><a href="features/game-streams/" data-f="gamestreams">游戏直播切片 · 1.6</a><a href="features/publish/" data-f="publish">发布到各平台</a><a href="features/auto-cover/" data-f="cover">自动封面</a></div>
+      <div class="fcol"><h3 data-f="h.uses">使用场景</h3><a href="use-cases/podcast/" data-f="podcast">访谈播客</a><a href="use-cases/course/" data-f="course">课程讲解</a><a href="features/style-cloner/" data-f="stylecloner">AI 风格克隆 · 1.6.4</a><a href="features/game-streams/" data-f="gamestreams">游戏直播切片 · 1.6</a><a href="features/publish/" data-f="publish">发布到各平台</a><a href="features/auto-cover/" data-f="cover">自动封面</a></div>
       <div class="fcol"><h3 data-f="h.res">资源</h3><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/USER_INSTALLATION_GUIDE.md" target="_blank" rel="noopener" data-f="install">安装与首次出片</a><a href="guides/first-clips/" data-f="first">首次出片教程</a><a href="guides/podcast-to-shorts/" data-f="shortsGuide">播客剪成 Shorts</a><a href="guides/local-vs-cloud/" data-f="choice">本地与云端怎么选</a><a href="blog/" data-f="blog">博客</a><a href="guides/publish/" data-f="guide">发布教程</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/MULTI_LLM_PROVIDER_GUIDE.md" target="_blank" rel="noopener" data-f="models">模型配置</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/FAQ.md" target="_blank" rel="noopener" data-f="faq">常见问题</a><a href="llms.txt" data-f="llms">给 AI 的说明</a><a href="analytics/" data-f="privacy">隐私政策</a></div>
       <div class="fcol"><h3 data-f="h.dev">开发者</h3><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-f="github">GitHub</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-f="cli">CLI / MCP</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/DOCKER.md" target="_blank" rel="noopener" data-f="docker">Docker 部署</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener" data-f="skill">Agent skill</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-f="contrib">贡献指南</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-f="license">MIT 许可</a></div>
       <div class="fcol"><h3 data-f="h.comm">社区</h3><a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-f="discuss">讨论区</a><a href="https://github.com/zhouxiaoka/autoclip/discussions/new?category=show-and-tell" target="_blank" rel="noopener" data-f="submit">投稿成片</a><a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-f="issue">反馈问题</a><a href="https://github.com/zhouxiaoka/autoclip/issues/96" target="_blank" rel="noopener" data-f="known">已知问题</a><a href="mailto:christine_zhouye@163.com" data-f="contact">联系合作</a></div>
@@ -501,7 +521,13 @@
       'nav.quickstart':'快速上手',
       'nav.templates':'模板广场',
       'nav.clips':'案例',
+      'nav.stylecloner':'AI 风格克隆',
       'nav.gamestreams':'游戏直播切片',
+      'sc.eyebrow':'v1.6.4 · AI 风格克隆',
+      'sc.h2':'克隆一次，永远复用。',
+      'sc.lede':'拖入任意爆款短视频参考，约 60 秒自动拆解排版、配色、动效与 3D 景深，变成你的本机永久模板。内置 36 款视觉模板与品牌色记忆，支持用当前视频实时预览与 .zip 一键分享。',
+      'sc.cta':'了解 AI 风格克隆 →',
+      'sc.templates':'浏览 36 款模板库',
       'nav.numbers':'速度与成本',
       'nav.developers':'开发者',
       'nav.faq':'常见问题',
@@ -657,7 +683,13 @@
       'nav.quickstart':'Quickstart',
       'nav.templates':'Templates',
       'nav.clips':'Cases',
+      'nav.stylecloner':'AI Style Cloner',
       'nav.gamestreams':'Game streams',
+      'sc.eyebrow':'v1.6.4 · AI Style Cloner',
+      'sc.h2':'Clone once, Clip forever.',
+      'sc.lede':'Drop any viral Short or Reel reference into AutoClip and extract its typography, palette, motion, and 3D depth into a reusable local template in ~60s. Ships with 36 templates, Brand Kit memory, own-video preview, and shareable .zip packs.',
+      'sc.cta':'Explore AI Style Cloner →',
+      'sc.templates':'Browse 36 Templates',
       'nav.numbers':'Speed & cost',
       'nav.developers':'Developers',
       'nav.faq':'FAQ',
