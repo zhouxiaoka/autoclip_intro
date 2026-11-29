@@ -15,10 +15,43 @@ const C={
   first:'First clips',shortsGuide:'Podcast to Shorts',choice:'Local vs cloud',blog:'Blog',install:'Install & first clip',guide:'Publish guide',models:'Model setup',faq:'FAQ',llms:'For AI systems',privacy:'Privacy',
   github:'GitHub',cli:'CLI / MCP',docker:'Docker',skill:'Agent skill',contrib:'Contributing',license:'MIT License',
   discuss:'Discussions',submit:'Share your clips',issue:'Report a bug',known:'Known issues',contact:'Contact',copy:'© 2025–2026 AutoClip · MIT License'}};
+const DOCS_LABEL={zh:'文档',en:'Docs',ja:'ドキュメント',ko:'문서',es:'Documentación',pt:'Documentação',ru:'Документация',fr:'Documentation'};
+function syncDocsAndSearch(lang){
+ const docsUrl=`https://docs.autoclip.tv/${lang==='zh'?'cn':lang}/introduction`;
+ const label=DOCS_LABEL[lang]||'Docs';
+ const nav=document.querySelector('.nav-links');
+ if(nav){
+  let a=nav.querySelector('a[data-docs-link]');
+  if(!a){a=document.createElement('a');a.dataset.docsLink='1';a.target='_blank';a.rel='noopener';nav.append(a);}
+  a.href=docsUrl;a.textContent=label;
+ }
+ const resCol=document.querySelector('.site-footer [data-f="h.res"]')?.parentElement;
+ if(resCol){
+  let fa=resCol.querySelector('a[data-docs-link]');
+  if(!fa){fa=document.createElement('a');fa.dataset.docsLink='1';fa.target='_blank';fa.rel='noopener';resCol.querySelector('h3')?.after(fa);}
+  fa.href=docsUrl;fa.textContent=label;
+ }
+ const navRight=document.querySelector('.nav-right');
+ if(navRight&&!document.getElementById('docsearch')){
+  const slot=document.createElement('div');slot.id='docsearch';slot.className='nav-docsearch';
+  navRight.prepend(slot);
+  if(!document.querySelector('link[data-docsearch-css]')){
+   const css=document.createElement('link');css.rel='stylesheet';css.dataset.docsearchCss='1';
+   css.href='https://cdn.jsdelivr.net/npm/@docsearch/css@5/dist/style.css';
+   document.head.append(css);
+  }
+  const mount=()=>{if(window.docsearch&&!slot.dataset.mounted){slot.dataset.mounted='1';window.docsearch({container:'#docsearch',appId:'R1ICT774WM',indexName:'AutoClip',apiKey:'89d2748e3295b37a518acd46304335e3'});}};
+  if(window.docsearch){mount();}else if(!document.querySelector('script[data-docsearch-js]')){
+   const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@docsearch/js@5';s.async=true;s.dataset.docsearchJs='1';s.onload=mount;
+   document.head.append(s);
+  }
+ }
+}
 function apply(){
  const lang=(document.documentElement.lang||'en').split('-')[0],d=C[lang]||C.en;
  document.querySelectorAll('.site-footer [data-f]').forEach(el=>{const v=d[el.dataset.f];if(v!=null)el.textContent=v;});
  document.querySelectorAll('.site-footer a[href]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.href);if(u.origin!==location.origin||u.hash&&u.pathname===location.pathname)return;u.searchParams.set('lang',lang);a.href=window.AutoClipLocale?window.AutoClipLocale.localized(u,lang).href:u.href;});
+ syncDocsAndSearch(lang);
 }
 apply();new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
