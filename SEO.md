@@ -1,6 +1,6 @@
 # 官网 SEO 与 GEO
 
-更新：2026-10-02。官网：https://zhouxiaoka.github.io/autoclip_intro/；英文：https://zhouxiaoka.github.io/autoclip_intro/en/。
+更新：2026-10-02。官网：https://autoclip.tv/；英文：https://autoclip.tv/en/。
 
 AutoClip（zhouxiaoka/autoclip）当前定位：开源 AI 视频剪辑桌面工具，一个链接、一键出片，交付视频、封面和发布文案。剪辑与渲染在本机，分析模型自选。当前产品事实和费用范围以 README、隐私说明、案例记录为依据。
 

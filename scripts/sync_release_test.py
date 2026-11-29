@@ -255,7 +255,7 @@ class FactsStayTrue(unittest.TestCase):
         self.assertNotIn("Seven tools", html)
         self.assertNotIn("8GB以上", retired)
         self.assertNotIn("B站自动上传", retired)
-        self.assertIn("https://zhouxiaoka.github.io/autoclip_intro/", retired)
+        self.assertIn("https://autoclip.tv/", retired)
         full = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
         self.assertIn("Privacy & Security → Open Anyway", full)
         self.assertNotIn("云端模型只收字幕文本", full)

@@ -27,19 +27,19 @@ const pages = [
 
 test('sitemap lists public pages with a current lastmod', () => {
   for (const page of pages) {
-    assert.match(sitemap, new RegExp(`https://zhouxiaoka.github.io/autoclip_intro${page === '/' ? '/' : page}`))
+    assert.match(sitemap, new RegExp(`https://autoclip.tv${page === '/' ? '/' : page}`))
   }
   const synced = ['/', '/en/', '/guides/publish/', '/llms.txt', '/llms-full.txt']
   for (const page of synced) {
-    const loc = `https://zhouxiaoka.github.io/autoclip_intro${page === '/' ? '/' : page}`
+    const loc = `https://autoclip.tv${page === '/' ? '/' : page}`
     assert.match(sitemap, new RegExp(`<loc>${loc}</loc>\\s*<lastmod>${releaseDay}</lastmod>`))
   }
-  assert.match(sitemap, /<loc>https:\/\/zhouxiaoka\.github\.io\/autoclip_intro\/cases\/<\/loc>\s*<lastmod>2026-10-02<\/lastmod>/)
+  assert.match(sitemap, /<loc>https:\/\/autoclip\.tv\/cases\/<\/loc>\s*<lastmod>2026-10-02<\/lastmod>/)
   assert.doesNotMatch(sitemap, /2026-09-22/)
 })
 
 test('robots points crawlers at the sitemap and llms files', () => {
-  assert.match(robots, /Sitemap: https:\/\/zhouxiaoka\.github\.io\/autoclip_intro\/sitemap\.xml/)
+  assert.match(robots, /Sitemap: https:\/\/autoclip\.tv\/sitemap\.xml/)
   assert.match(robots, /llms\.txt/)
   assert.match(robots, /llms-full\.txt/)
 })

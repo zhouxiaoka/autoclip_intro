@@ -29,7 +29,7 @@ import urllib.request
 from pathlib import Path
 
 REPO = "zhouxiaoka/autoclip"
-SITE = "https://zhouxiaoka.github.io/autoclip_intro/"
+SITE = "https://autoclip.tv/"
 VERSION = r"\d+\.\d+\.\d+"
 MAC_ASSET = re.compile(rf"^AutoClip\.Desktop_(?P<ver>{VERSION})_aarch64\.dmg$")
 WIN_ASSET = re.compile(rf"^AutoClip\.Desktop_(?P<ver>{VERSION})_x64-setup\.exe$")

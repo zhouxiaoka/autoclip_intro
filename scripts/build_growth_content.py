@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://zhouxiaoka.github.io/autoclip_intro/'
+SITE = 'https://autoclip.tv/'
 MEDIA = 'https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev/cases/'
 
 

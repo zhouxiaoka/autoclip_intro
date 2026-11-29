@@ -21,9 +21,9 @@ class SearchPages(unittest.TestCase):
             self.assertRegex(text,r'<html lang="en"[^>]*data-static-language="en"')
             self.assertRegex(body,r'<h1[^>]*>[^<]*\S')
             self.assertNotRegex(body,r'<(?:h1|h3|p)[^>]*data-copy[^>]*>\s*</')
-            self.assertIn('rel="canonical" href="https://zhouxiaoka.github.io/autoclip_intro/en/'+path+'"',text)
+            self.assertIn('rel="canonical" href="https://autoclip.tv/en/'+path+'"',text)
             self.assertEqual(re.findall(r'hreflang="([^"]+)"',text),['zh-CN','en','x-default'])
-            self.assertIn('hreflang="zh-CN" href="https://zhouxiaoka.github.io/autoclip_intro/'+path+'"',text)
+            self.assertIn('hreflang="zh-CN" href="https://autoclip.tv/'+path+'"',text)
             if not path:self.assertIn('Cloud transcription, image generation and publishing-service fees are excluded.',body)
 
     def test_case_video_schema_matches_playable_output_and_sitemap_has_all_articles(self):
@@ -33,7 +33,7 @@ class SearchPages(unittest.TestCase):
         for path,item in entries.items():
             for language in ['zh','en']:
                 prefix='en/' if language=='en' else ''
-                url='https://zhouxiaoka.github.io/autoclip_intro/'+prefix+path
+                url='https://autoclip.tv/'+prefix+path
                 self.assertIn(url,urls)
                 text=(ROOT/(prefix+path+'index.html')).read_text()
                 graph=json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>',text)[1])['@graph']
@@ -91,7 +91,7 @@ class SearchPages(unittest.TestCase):
             self.assertIn(f'<meta property="og:image:alt" content="{alt_escaped}">', text)
             self.assertIn(f'<meta name="twitter:image:alt" content="{alt_escaped}">', text)
         for p in (ROOT/'en').rglob('index.html'):
-            self.assertNotIn('https://zhouxiaoka.github.io/autoclip_intro/img/og.png', p.read_text(), str(p))
+            self.assertNotIn('https://autoclip.tv/img/og.png', p.read_text(), str(p))
 
 
 if __name__=='__main__':unittest.main()

@@ -1,6 +1,6 @@
 # AutoClip — product brief for search and answer engines
 
-Updated: 2026-11-28. Official site: https://zhouxiaoka.github.io/autoclip_intro/
+Updated: 2026-11-28. Official site: https://autoclip.tv/
 Source: https://github.com/zhouxiaoka/autoclip
 Latest release: https://github.com/zhouxiaoka/autoclip/releases/latest
 
@@ -72,7 +72,7 @@ Good fit: creators, teachers, and developers who have long interviews, podcasts,
 Poor fit: people who want a fully hosted browser tool, Intel Mac users, or anyone who needs Apple-notarized / Microsoft-signed installers today.
 
 Download: https://github.com/zhouxiaoka/autoclip/releases/latest
-Cases: https://zhouxiaoka.github.io/autoclip_intro/cases/
+Cases: https://autoclip.tv/cases/
 
 ## 中文摘要
 
@@ -80,18 +80,18 @@ AutoClip 是开源免费的本地一键出片工具，不是按月订阅的云�
 
 ## Guides and case evidence
 
-The English website has a separate static URL at https://zhouxiaoka.github.io/autoclip_intro/en/.
+The English website has a separate static URL at https://autoclip.tv/en/.
 
-First-run guide: https://zhouxiaoka.github.io/autoclip_intro/en/guides/first-clips/
-Podcast-to-Shorts guide: https://zhouxiaoka.github.io/autoclip_intro/en/guides/podcast-to-shorts/
-Local vs hosted workflow: https://zhouxiaoka.github.io/autoclip_intro/en/guides/local-vs-cloud/
-Blog: https://zhouxiaoka.github.io/autoclip_intro/en/blog/
-Research note, what drives views: https://zhouxiaoka.github.io/autoclip_intro/en/blog/what-drives-views/
-Jensen × Dwarkesh recorded case: https://zhouxiaoka.github.io/autoclip_intro/en/cases/jensen-dwarkesh/
-TIM × Luo Yonghao recorded case: https://zhouxiaoka.github.io/autoclip_intro/en/cases/tim-luoyonghao/
+First-run guide: https://autoclip.tv/en/guides/first-clips/
+Podcast-to-Shorts guide: https://autoclip.tv/en/guides/podcast-to-shorts/
+Local vs hosted workflow: https://autoclip.tv/en/guides/local-vs-cloud/
+Blog: https://autoclip.tv/en/blog/
+Research note, what drives views: https://autoclip.tv/en/blog/what-drives-views/
+Jensen × Dwarkesh recorded case: https://autoclip.tv/en/cases/jensen-dwarkesh/
+TIM × Luo Yonghao recorded case: https://autoclip.tv/en/cases/tim-luoyonghao/
 
 The two recorded interviews use different input lengths, languages and subtitle conditions. They are not a controlled performance comparison. Generated clips must be reviewed for context, subtitles, framing and source rights. Installer clicks do not measure installation or successful production.
 
 ## Original first-run case (2026-10-02)
 Official AutoClip 1.5.0 produced three Shorts from an original 127.3-second lesson with a supplied SRT. Production start to finish: 62.4 seconds; installation, source creation, first model download, pre-start queueing, review and publishing excluded. No independently measured API bill. Two output descriptions need correction before posting. This short graphics lesson does not benchmark transcription or long podcasts.
-https://zhouxiaoka.github.io/autoclip_intro/en/cases/autoclip-first-run/
+https://autoclip.tv/en/cases/autoclip-first-run/

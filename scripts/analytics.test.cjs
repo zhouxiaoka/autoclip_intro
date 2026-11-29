@@ -5,8 +5,8 @@ const path = require('node:path');
 const vm = require('node:vm');
 const source = fs.readFileSync(path.join(__dirname, '../assets/analytics.js'), 'utf8');
 function boot(options = {}) {
-  const url = new URL(options.url || 'https://zhouxiaoka.github.io/autoclip_intro/');
-  const root = options.root || new URL('/autoclip_intro/', url.origin).href;
+  const url = new URL(options.url || 'https://autoclip.tv/');
+  const root = options.root || new URL(url.origin === 'https://autoclip.tv' ? '/' : '/autoclip_intro/', url.origin).href;
   const memory = options.memory || new Map();
   if (options.consent) memory.set('autoclip.website.analytics.consent', options.consent);
   const requests = [], listeners = {}, windowListeners = {}, observers = [];
@@ -61,7 +61,7 @@ test('no requests or visitor identifier before consent; allow once; revoke clear
 test('stored consent sends one page view, reuses browser ID, duplicate script is harmless', () => {
   const b = boot({consent:'yes'});
   vm.runInNewContext(source,b.context);
-  const next = boot({memory:b.memory, url:'https://zhouxiaoka.github.io/autoclip_intro/use-cases/podcast/'});
+  const next = boot({memory:b.memory, url:'https://autoclip.tv/use-cases/podcast/'});
   assert.equal(b.requests.length,1);
   assert.equal(next.requests[0].payload.distinct_id,b.requests[0].payload.distinct_id);
   assert.equal(next.requests[0].payload.properties.page,'/use-cases/podcast/');
@@ -70,26 +70,26 @@ test('DNT, GPC, local previews, unrelated pages and invalid configuration send n
   for (const options of [
     {navigator:{doNotTrack:'1'}}, {navigator:{globalPrivacyControl:true}},
     {url:'http://localhost:8770/'}, {url:'https://example.com/autoclip_intro/'},
-    {url:'https://zhouxiaoka.github.io/other/'}, {url:'https://zhouxiaoka.github.io/autoclip_intro/private/'},
+    {url:'https://zhouxiaoka.github.io/other/'}, {url:'https://autoclip.tv/private/'},
     {config:{key:'phx_personal',host:'https://us.i.posthog.com'}},
     {config:{key:'phc_test',host:'https://attacker.example'}},
   ]) { const b=boot({...options,consent:'yes'}); b.api.setConsent(true); assert.equal(b.requests.length,0); }
 });
 test('only allowlisted metadata is transmitted; URLs, queries and referrer paths stay private', () => {
-  const b=boot({consent:'yes',url:'https://zhouxiaoka.github.io/autoclip_intro/?email=secret&token=secret&utm_source=github&utm_medium=readme&utm_campaign=launch&utm_term=secret#secret',referrer:'https://private.internal/customer/secret'});
+  const b=boot({consent:'yes',url:'https://autoclip.tv/?email=secret&token=secret&utm_source=github&utm_medium=readme&utm_campaign=launch&utm_term=secret#secret',referrer:'https://private.internal/customer/secret'});
   const r=b.requests[0], p=r.payload.properties;
   assert.equal(p.utm_source,'github'); assert.equal(p.utm_campaign,'launch'); assert.equal(p.referrer_source,'other');
   assert.equal(p.surface,'website'); assert.equal(p.$process_person_profile,false); assert.equal(p.$geoip_disable,true);
   assert.equal(r.body.includes('secret'),false); assert.equal(r.body.includes('private.internal'),false);
   assert.equal(r.referrerPolicy,'no-referrer'); assert.equal(r.credentials,'omit'); assert.equal(r.keepalive,true);
-  const bad=boot({consent:'yes',url:'https://zhouxiaoka.github.io/autoclip_intro/?utm_source=person%40mail.com'});
+  const bad=boot({consent:'yes',url:'https://autoclip.tv/?utm_source=person%40mail.com'});
   assert.equal(bad.requests[0].payload.properties.utm_source,undefined);
 });
 test('actual downloads, anchor intent, release browsing and sponsor attribution are separate', () => {
   const b=boot({consent:'yes'});
   b.click('https://github.com/zhouxiaoka/autoclip/releases/download/v1/app.dmg',{},'.hero');
   b.click('https://github.com/zhouxiaoka/autoclip/releases/download/v1/app.exe',{},'#download','auxclick',1);
-  b.click('/autoclip_intro/#download');
+  b.click('/#download');
   b.click('https://github.com/zhouxiaoka/autoclip/releases/latest');
   b.click('https://sponsor.example/signup?secret=123',{sponsorId:'partner-a'});
   b.click('https://github.com/zhouxiaoka/autoclip-malicious');
@@ -100,37 +100,37 @@ test('actual downloads, anchor intent, release browsing and sponsor attribution 
 });
 test('AI sources use fixed categories and do not admit arbitrary domains or email addresses', () => {
   for (const [host, category] of [['chatgpt.com','chatgpt'],['www.perplexity.ai','perplexity'],['claude.ai','claude'],['gemini.google.com','gemini'],['copilot.microsoft.com','copilot']]) {
-    const b=boot({consent:'yes',url:'https://zhouxiaoka.github.io/autoclip_intro/?utm_source='+host,referrer:'https://'+host+'/private-conversation?secret=yes'});
+    const b=boot({consent:'yes',url:'https://autoclip.tv/?utm_source='+host,referrer:'https://'+host+'/private-conversation?secret=yes'});
     const p=b.requests[0].payload.properties;
     assert.equal(p.utm_source,category); assert.equal(p.referrer_source,category);
     assert.equal(b.requests[0].body.includes('private-conversation'),false);
     assert.equal(b.requests[0].body.includes('secret'),false);
   }
   for (const value of ['person@mail.com','private.example','chatgpt.com.evil.example']) {
-    const b=boot({consent:'yes',url:'https://zhouxiaoka.github.io/autoclip_intro/?utm_source='+value});
+    const b=boot({consent:'yes',url:'https://autoclip.tv/?utm_source='+value});
     assert.equal(b.requests[0].payload.properties.utm_source,undefined);
   }
 });
 test('English and case pages have stable page categories and count English download intent', () => {
   for (const p of ['en/','en/use-cases/podcast/','cases/jensen-dwarkesh/','en/guides/first-clips/']) {
-    const b=boot({consent:'yes',url:'https://zhouxiaoka.github.io/autoclip_intro/'+p});
+    const b=boot({consent:'yes',url:'https://autoclip.tv/'+p});
     assert.equal(b.requests.length,1);
     assert.equal(b.requests[0].payload.properties.page,'/'+p.replace(/^en\//,''));
-    b.click('https://zhouxiaoka.github.io/autoclip_intro/en/#download');
+    b.click('https://autoclip.tv/en/#download');
     assert.equal(b.events().at(-1),'website_download_intent');
   }
-  const unknown=boot({consent:'yes',url:'https://zhouxiaoka.github.io/autoclip_intro/en/private/'});
+  const unknown=boot({consent:'yes',url:'https://autoclip.tv/en/private/'});
   assert.equal(unknown.requests.length,0);
 });
 test('playback counts actual playing once per clip, completion separately, and no unrelated media', () => {
-  const b=boot({consent:'yes'}), video={tagName:'VIDEO',currentSrc:'https://zhouxiaoka.github.io/autoclip_intro/assets/showcase/clip-9.mp4'};
+  const b=boot({consent:'yes'}), video={tagName:'VIDEO',currentSrc:'https://autoclip.tv/assets/showcase/clip-9.mp4'};
   b.listeners.playing({type:'playing',target:video}); b.listeners.playing({type:'playing',target:video});
   b.listeners.ended({type:'ended',target:video});
   video.currentSrc='https://another.example/clip-9.mp4'; b.listeners.playing({type:'playing',target:video});
   assert.deepEqual(b.events(),['website_pageview','website_demo_play','website_demo_complete']);
 });
 test('case library counts full clips in the player but not the muted wall loops', () => {
-  const b=boot({consent:'yes'}), base='https://zhouxiaoka.github.io/autoclip_intro/cases/altman-yc/';
+  const b=boot({consent:'yes'}), base='https://autoclip.tv/cases/altman-yc/';
   b.listeners.playing({type:'playing',target:{tagName:'VIDEO',currentSrc:base+'01-loop.mp4'}});
   const player={tagName:'VIDEO',currentSrc:base+'01.mp4'};
   b.listeners.playing({type:'playing',target:player}); b.listeners.ended({type:'ended',target:player});
@@ -164,7 +164,7 @@ test('first-visit allow closes the banner; managing preferences keeps the choice
   assert.ok(b.context.document.body.children.includes(panel));
   assert.equal(b.footer.children.length, 0);
   const [allow, preferences] = panel.children[1].children;
-  assert.equal(preferences.href, 'https://zhouxiaoka.github.io/autoclip_intro/analytics/?lang=zh');
+  assert.equal(preferences.href, 'https://autoclip.tv/analytics/?lang=zh');
   assert.equal(b.memory.size, 0);
   assert.equal(b.requests.length, 0);
   allow.click();
@@ -179,7 +179,7 @@ test('first-visit allow closes the banner; managing preferences keeps the choice
 });
 test('privacy page keeps controls available for changing saved consent and respects browser blocking', () => {
   for (const suffix of ['', 'index.html?lang=en']) {
-    const b = boot({url: 'https://zhouxiaoka.github.io/autoclip_intro/analytics/' + suffix, consent: 'yes'});
+    const b = boot({url: 'https://autoclip.tv/analytics/' + suffix, consent: 'yes'});
     const panel = b.nodes.get('site-analytics-preferences');
     assert.equal(panel.className, 'analytics-settings');
     assert.ok(b.settings.children.includes(panel));
@@ -191,7 +191,7 @@ test('privacy page keeps controls available for changing saved consent and respe
     assert.equal(b.memory.get('autoclip.website.analytics.consent'), 'yes');
     assert.equal(b.requests.length, 0);
   }
-  const blocked = boot({url: 'https://zhouxiaoka.github.io/autoclip_intro/analytics/', navigator: {globalPrivacyControl: true}});
+  const blocked = boot({url: 'https://autoclip.tv/analytics/', navigator: {globalPrivacyControl: true}});
   const panel = blocked.nodes.get('site-analytics-preferences');
   assert.equal(panel.children[0].children[2].textContent, '浏览器已要求不跟踪');
   assert.equal(panel.children.length, 1);

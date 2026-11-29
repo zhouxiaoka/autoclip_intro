@@ -1,6 +1,6 @@
 # autoclip_intro
 
-[AutoClip](https://github.com/zhouxiaoka/autoclip) 的官网仓库，通过 GitHub Pages 发布在 <https://zhouxiaoka.github.io/autoclip_intro/>。
+[AutoClip](https://github.com/zhouxiaoka/autoclip) 的官网仓库，通过 GitHub Pages 发布在 <https://autoclip.tv/>。
 
 产品代码、issue、下载包都在主仓库 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)；这里只放官网。
 

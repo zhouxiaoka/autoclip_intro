@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://zhouxiaoka.github.io/autoclip_intro/'
+SITE = 'https://autoclip.tv/'
 CONTENT = ROOT / 'content/blog'
 FIGURE_ROOT = 'blog'
 _ctx = {'slug': ''}

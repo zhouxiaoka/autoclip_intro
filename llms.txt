@@ -8,31 +8,31 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 
 ## Guides and recorded cases
 
-- [English website](https://zhouxiaoka.github.io/autoclip_intro/en/)
-- [First clips](https://zhouxiaoka.github.io/autoclip_intro/en/guides/first-clips/)
-- [Podcast to Shorts](https://zhouxiaoka.github.io/autoclip_intro/en/guides/podcast-to-shorts/)
-- [Local vs cloud](https://zhouxiaoka.github.io/autoclip_intro/en/guides/local-vs-cloud/)
-- [Blog](https://zhouxiaoka.github.io/autoclip_intro/en/blog/)
-- [Research: what drives views](https://zhouxiaoka.github.io/autoclip_intro/en/blog/what-drives-views/)
-- [Jensen × Dwarkesh, creator captions](https://zhouxiaoka.github.io/autoclip_intro/en/cases/jensen-dwarkesh/)
-- [TIM × Luo Yonghao, local transcription](https://zhouxiaoka.github.io/autoclip_intro/en/cases/tim-luoyonghao/)
+- [English website](https://autoclip.tv/en/)
+- [First clips](https://autoclip.tv/en/guides/first-clips/)
+- [Podcast to Shorts](https://autoclip.tv/en/guides/podcast-to-shorts/)
+- [Local vs cloud](https://autoclip.tv/en/guides/local-vs-cloud/)
+- [Blog](https://autoclip.tv/en/blog/)
+- [Research: what drives views](https://autoclip.tv/en/blog/what-drives-views/)
+- [Jensen × Dwarkesh, creator captions](https://autoclip.tv/en/cases/jensen-dwarkesh/)
+- [TIM × Luo Yonghao, local transcription](https://autoclip.tv/en/cases/tim-luoyonghao/)
 
 ## Docs
 
-- [Website](https://zhouxiaoka.github.io/autoclip_intro/): product page, FAQ, download
-- [Case library](https://zhouxiaoka.github.io/autoclip_intro/cases/): real untouched outputs
-- [Interviews & podcasts](https://zhouxiaoka.github.io/autoclip_intro/use-cases/podcast/)
-- [Courses](https://zhouxiaoka.github.io/autoclip_intro/use-cases/course/)
-- [Game stream clipping (v1.6.0 preview)](https://zhouxiaoka.github.io/autoclip_intro/features/game-streams/)
-- [Publish guide](https://zhouxiaoka.github.io/autoclip_intro/guides/publish/)
+- [Website](https://autoclip.tv/): product page, FAQ, download
+- [Case library](https://autoclip.tv/cases/): real untouched outputs
+- [Interviews & podcasts](https://autoclip.tv/use-cases/podcast/)
+- [Courses](https://autoclip.tv/use-cases/course/)
+- [Game stream clipping (v1.6.0 preview)](https://autoclip.tv/features/game-streams/)
+- [Publish guide](https://autoclip.tv/guides/publish/)
 - [GitHub repository](https://github.com/zhouxiaoka/autoclip): source, issues, latest release
 - [CLI / MCP](https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md)
-- [Full machine-readable brief](https://zhouxiaoka.github.io/autoclip_intro/llms-full.txt)
+- [Full machine-readable brief](https://autoclip.tv/llms-full.txt)
 
 ## 中文
 
 AutoClip 是开源免费的桌面工具：贴一个链接，选好平台，一键出片。剪辑和渲染在你的电脑上。1.6.3 同时提供 Windows / macOS 桌面版、CLI 和 MCP。云端模型用你自己的 Key；本地模型没有模型费用。每条成片带封面、标题、简介、话题和 ZIP 发布包。
 
-- [Original first-run case](https://zhouxiaoka.github.io/autoclip_intro/en/cases/autoclip-first-run/): official 1.5.0, supplied SRT, three Shorts and manual review findings.
-- [博客](https://zhouxiaoka.github.io/autoclip_intro/blog/)
-- [研究：选对瞬间，而不是堆特效](https://zhouxiaoka.github.io/autoclip_intro/blog/what-drives-views/)
+- [Original first-run case](https://autoclip.tv/en/cases/autoclip-first-run/): official 1.5.0, supplied SRT, three Shorts and manual review findings.
+- [博客](https://autoclip.tv/blog/)
+- [研究：选对瞬间，而不是堆特效](https://autoclip.tv/blog/what-drives-views/)

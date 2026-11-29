@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://zhouxiaoka.github.io/autoclip_intro/'
+SITE = 'https://autoclip.tv/'
 SOCIAL_TITLE_EN = 'AutoClip – Open-source, local-first AI video clipping'
 SOCIAL_DESC_EN = 'Turn long videos & livestream replays into ready-to-post clips locally. Free & MIT open-source for macOS and Windows.'
 SOCIAL_IMAGE_EN = SITE + 'img/og-en.png'

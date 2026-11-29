@@ -14,7 +14,7 @@
   let visitor;
   let pageSent = false;
   const blocked = () => navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1';
-  const production = location.origin === 'https://zhouxiaoka.github.io' && location.pathname.startsWith('/autoclip_intro/');
+  const production = location.origin === 'https://autoclip.tv' || (location.origin === 'https://zhouxiaoka.github.io' && location.pathname.startsWith('/autoclip_intro/'));
   const configured = /^phc_[A-Za-z0-9]+$/.test(config.key || '') && /^https:\/\/(us|eu)\.i\.posthog\.com$/.test(config.host || '');
   const enabled = () => production && configured && consent === 'yes' && !blocked();
   const language = () => { const l = document.documentElement.lang.split('-')[0]; return languages.includes(l) ? l : 'en'; };

@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Product facts for answer engines (ChatGPT, Claude, Perplexity, Gemini, …)
-# https://zhouxiaoka.github.io/autoclip_intro/llms.txt
-# https://zhouxiaoka.github.io/autoclip_intro/llms-full.txt
+# https://autoclip.tv/llms.txt
+# https://autoclip.tv/llms-full.txt
 
-Sitemap: https://zhouxiaoka.github.io/autoclip_intro/sitemap.xml
+Sitemap: https://autoclip.tv/sitemap.xml
