@@ -44,12 +44,15 @@ function syncDocsAndSearch(lang){
   navRight.prepend(slot);
   if(!document.querySelector('link[data-docsearch-css]')){
    const css=document.createElement('link');css.rel='stylesheet';css.dataset.docsearchCss='1';
-   css.href='https://cdn.jsdelivr.net/npm/@docsearch/css@5/dist/style.css';
+   css.href='https://cdn.jsdelivr.net/npm/@docsearch/css@3';
    document.head.append(css);
   }
-  const mount=()=>{if(window.docsearch&&!slot.dataset.mounted){slot.dataset.mounted='1';window.docsearch({container:'#docsearch',appId:'R1ICT774WM',indexName:'AutoClip',apiKey:'89d2748e3295b37a518acd46304335e3'});}};
+  const mount=()=>{
+   const fn=typeof window.docsearch==='function'?window.docsearch:window.docsearch&&window.docsearch.default;
+   if(fn&&!slot.dataset.mounted){slot.dataset.mounted='1';fn({container:'#docsearch',appId:'R1ICT774WM',indexName:'AutoClip',apiKey:'89d2748e3295b37a518acd46304335e3'});}
+  };
   if(window.docsearch){mount();}else if(!document.querySelector('script[data-docsearch-js]')){
-   const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@docsearch/js@5';s.async=true;s.dataset.docsearchJs='1';s.onload=mount;
+   const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@docsearch/js@3';s.async=true;s.dataset.docsearchJs='1';s.onload=mount;
    document.head.append(s);
   }
  }
