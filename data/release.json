@@ -1,31 +1,31 @@
 {
   "source": "github-release",
   "repository": "zhouxiaoka/autoclip",
-  "tag": "v1.6.4",
-  "version": "1.6.4",
+  "tag": "v1.6.5",
+  "version": "1.6.5",
   "draft": false,
   "prerelease": false,
-  "published_at": "2026-11-29T14:39:21Z",
-  "html_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.4",
+  "published_at": "2026-12-01T01:20:49Z",
+  "html_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.5",
   "download_page": "https://github.com/zhouxiaoka/autoclip/releases/latest",
   "assets": {
     "mac": {
-      "name": "AutoClip.Desktop_1.6.4_aarch64.dmg",
-      "bytes": 353945516,
-      "size_mb": 338,
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.4/AutoClip.Desktop_1.6.4_aarch64.dmg"
+      "name": "AutoClip.Desktop_1.6.5_aarch64.dmg",
+      "bytes": 341028250,
+      "size_mb": 325,
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.5/AutoClip.Desktop_1.6.5_aarch64.dmg"
     },
     "win": {
-      "name": "AutoClip.Desktop_1.6.4_x64-setup.exe",
-      "bytes": 214777486,
+      "name": "AutoClip.Desktop_1.6.5_x64-setup.exe",
+      "bytes": 214809759,
       "size_mb": 205,
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.4/AutoClip.Desktop_1.6.4_x64-setup.exe"
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.5/AutoClip.Desktop_1.6.5_x64-setup.exe"
     },
     "cli": {
-      "name": "autoclip-1.6.4-cli-mcp.zip",
-      "bytes": 27417704,
+      "name": "autoclip-1.6.5-cli-mcp.zip",
+      "bytes": 27427834,
       "size_mb": 26,
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.4/autoclip-1.6.4-cli-mcp.zip"
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.5/autoclip-1.6.5-cli-mcp.zip"
     }
   }
 }
