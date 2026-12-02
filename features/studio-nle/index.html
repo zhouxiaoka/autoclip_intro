@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Studio 精剪工作台 · Hook Studio 黄金前 3 秒 · 剪映/PR/达芬奇无损工程导出 | AutoClip</title>
-<meta name="description" content="AutoClip v1.6.6：三栏桌面精剪工作台、Hook Studio 黄金前 3 秒（3 角度大字 + 0:00 高光原声前置）、原生无损导出剪映/CapCut 草稿及 Premiere/达芬奇/Final Cut Pro/EDL 工程，支持 Sign in with ChatGPT 免 Key 登录与 MCP Agent 一句话出片。">
-<meta property="og:title" content="Studio 精剪工作台 · Hook Studio · 原生 NLE 无损工程导出 | AutoClip">
-<meta property="og:description" content="AI 干完 80% 粗活，最后 20% 掌控权永远在你手里——三栏精剪、黄金前 3 秒 Hook、一键直写剪映/CapCut 或导出 Premiere/达芬奇/FCPX。">
+<title>Studio 精剪 · 黄金前 3 秒 · NLE 无损导出 | AutoClip</title>
+<meta name="description" content="AutoClip：AI 粗剪，随时精修。三栏桌面精剪台、Hook Studio 黄金前 3 秒，一键无损导出剪映/CapCut、Premiere、达芬奇与 Final Cut Pro。">
+<meta property="og:title" content="Studio 精剪 · 黄金前 3 秒 · NLE 无损导出 | AutoClip">
+<meta property="og:description" content="AI 粗剪，随时精修——三栏精剪台、黄金前 3 秒、无损直通剪映/PR/达芬奇/FCPX。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://autoclip.tv/features/studio-nle/">
 <link rel="canonical" href="https://autoclip.tv/features/studio-nle/">
 <meta property="og:image" content="https://autoclip.tv/features/studio-nle/assets/hook-studio-musk-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Studio Workbench, Hook Studio & Native NLE Export | AutoClip">
-<meta name="twitter:description" content="AI cuts 80%, you direct the final 20% — 3-pane timeline, First 3 Seconds Hook Studio, and lossless CapCut / Jianying / Premiere / Resolve / FCPX export.">
+<meta name="twitter:description" content="AI rough-cuts. You polish. 3-pane timeline, First 3 Seconds hooks, and lossless CapCut / Premiere / Resolve / FCP export.">
 <meta name="twitter:image" content="https://autoclip.tv/features/studio-nle/assets/hook-studio-musk-en.jpg">
 <meta name="theme-color" content="#F6F5F3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#19181A" media="(prefers-color-scheme: dark)">
@@ -30,15 +30,13 @@
 .sn-media-frame{border-radius:16px;overflow:hidden;border:1px solid var(--ac-line);background:var(--ac-card);box-shadow:0 24px 60px -30px rgba(20,19,21,.28);}
 .sn-media-frame img,.sn-media-frame video{display:block;width:100%;height:auto;}
 .sn-media-cap{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;font-size:13px;color:var(--ac-sub);border-top:1px solid var(--ac-line);background:var(--ac-card);}
-.sn-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:24px;margin-top:28px;}
-.sn-grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px;margin-top:24px;}
-.sn-card{padding:22px;border-radius:14px;border:1px solid var(--ac-line);background:var(--ac-card);}
-.sn-card h3{margin:0 0 8px;font-size:18px;color:var(--ac-ink);}
-.sn-card p{margin:0;font-size:14px;line-height:1.65;color:var(--ac-sub);}
-.sn-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:500;background:rgba(22,163,74,.12);color:#15803d;margin-bottom:10px;}
-@media (prefers-color-scheme:dark){.sn-badge{color:#4ade80;background:rgba(34,197,94,.16);}}
+.sn-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:24px;margin-top:24px;}
+.sn-grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin-top:24px;}
+.sn-card{padding:20px;border-radius:14px;border:1px solid var(--ac-line);background:var(--ac-card);}
+.sn-card h3{margin:0 0 6px;font-size:16px;color:var(--ac-ink);}
+.sn-card p{margin:0;font-size:13.5px;line-height:1.55;color:var(--ac-sub);}
 .sn-table{width:100%;border-collapse:collapse;margin-top:24px;font-size:14px;border:1px solid var(--ac-line);border-radius:12px;overflow:hidden;background:var(--ac-card);}
-.sn-table th,.sn-table td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--ac-line);}
+.sn-table th,.sn-table td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--ac-line);}
 .sn-table th{font-weight:600;color:var(--ac-ink);background:var(--ac-line-2,rgba(127,127,127,.06));}
 .sn-table td{color:var(--ac-sub);}
 .sn-table tr:last-child td{border-bottom:none;}
@@ -52,9 +50,9 @@
     <a class="brand serif" href="../../" aria-label="AutoClip"><img src="../../logo.svg" alt="">AutoClip</a>
     <nav class="nav-links" aria-label="主导航">
       <a href="../../" data-copy="nav.home">首页</a>
-      <a href="#workbench" data-copy="nav.wb">三栏精剪台</a>
+      <a href="#workbench" data-copy="nav.wb">精剪台</a>
       <a href="#hooks" data-copy="nav.hooks">黄金前 3 秒</a>
-      <a href="#nle" data-copy="nav.nle">NLE 无损导出</a>
+      <a href="#nle" data-copy="nav.nle">NLE 导出</a>
       <a href="#access" data-copy="nav.access">免 Key &amp; MCP</a>
     </nav>
     <div class="nav-right">
@@ -79,24 +77,24 @@
   <div class="container hero-grid">
     <div class="hero-copy">
       <div class="badge-row">
-        <span class="badge badge-spark"><i></i><span data-copy="hero.badge">Studio 工作台 &amp; NLE 导出</span></span>
-        <span class="badge badge-ver" data-copy="hero.ver">v1.6.6 · 拒绝黑盒锁死</span>
+        <span class="badge badge-spark"><i></i><span data-copy="hero.badge">Studio &amp; NLE</span></span>
+        <span class="badge badge-ver" data-copy="hero.ver">v1.6.6</span>
       </div>
-      <h1 data-copy-html="hero.h1">AI 干完 80% 粗活，<br>最后 20% 掌控权归你。</h1>
-      <p class="lede" data-copy="hero.lede">AutoClip 先帮你自动挑高光、对字幕、追人像与克隆爆款风格；想更挑剔时，随时进入三栏桌面精剪台微调切点、用 Hook Studio 打磨黄金前 3 秒，或一键无损直写剪映 / CapCut 草稿及 Premiere / 达芬奇 / Final Cut Pro 工程。</p>
+      <h1 data-copy-html="hero.h1">AI 粗剪，<br>随时精修。</h1>
+      <p class="lede" data-copy="hero.lede">先由 AI 一键出片；需要精调时，在三栏时间轴微调，或无损直通剪映、PR、达芬奇与 FCPX。</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="../../#download" data-copy="hero.cta.primary">免费下载桌面版</a>
-        <a class="btn btn-secondary" href="https://docs.autoclip.tv/cn/workflows/studio-workbench" target="_blank" rel="noopener" data-copy="hero.cta.secondary">阅读完整指南 →</a>
+        <a class="btn btn-primary" href="../../#download" data-copy="hero.cta.primary">免费下载</a>
+        <a class="btn btn-secondary" href="https://docs.autoclip.tv/cn/workflows/studio-workbench" target="_blank" rel="noopener" data-copy="hero.cta.secondary">查看文档 →</a>
       </div>
       <div class="hero-alt">
-        <span class="mono" data-copy="hero.note">支持 ChatGPT 订阅免 Key 登录 · Ollama 100% 离线 · MIT 开源免费</span>
+        <span class="mono" data-copy="hero.note">ChatGPT 免 Key · Ollama 离线 · MIT 开源</span>
       </div>
     </div>
 
     <div class="sn-media-frame">
       <video controls playsinline poster="../../assets/video/autoclip-v1.6-tour-poster.jpg" src="../../assets/video/autoclip-v1.6-tour.mp4"></video>
       <div class="sn-media-cap">
-        <span data-copy="hero.cap">42 秒实机全景演示：精剪台 · 黄金前 3 秒 · NLE 无损导出 · MCP</span>
+        <span data-copy="hero.cap">实机全景演示</span>
         <span class="mono">1080p</span>
       </div>
     </div>
@@ -105,30 +103,26 @@
 
 <section class="section band-white" id="workbench">
   <div class="container">
-    <span class="eyebrow" data-copy="wb.eyebrow">01 · 三栏精剪工作台 &amp; 原片时间线</span>
-    <h2 data-copy="wb.h2">像桌面专业剪辑器一样顺手，但起点是 AI 已经剪好的草稿。</h2>
-    <p class="lede" data-copy="wb.lede">左侧可折叠草稿栏切换多版本，中央 9:16 舞台直拖水平取景，底部连续多镜头时间轴支持拖拽修剪、S 键分割、一键去停顿、撤销/重做与 1.5 秒自动保存。</p>
+    <span class="eyebrow" data-copy="wb.eyebrow">01 · 三栏精剪台</span>
+    <h2 data-copy="wb.h2">拿来就剪的桌面时间轴。</h2>
+    <p class="lede" data-copy="wb.lede">拖剪、S 键分割、一键去停顿、舞台直拖取景，1.5 秒自动保存。</p>
 
-    <div class="sn-media-frame" style="margin-top:28px;">
-      <img src="assets/workbench-dario-en.gif" width="1160" height="725" alt="AutoClip 三栏 Studio 精剪工作台实操（Dario &amp; Daniela Amodei 访谈）">
+    <div class="sn-media-frame" style="margin-top:24px;">
+      <img src="assets/workbench-dario-en.gif" width="1160" height="725" alt="AutoClip 三栏 Studio 精剪台">
       <div class="sn-media-cap">
-        <span data-copy="wb.cap1">实拍：Anthropic CEO Dario &amp; Daniela Amodei（42 分钟访谈）— 12 条 AI 挑片、36 套旗舰风格与连续时间轴</span>
+        <span data-copy="wb.cap1">Dario &amp; Daniela Amodei · 42 分钟访谈实拍</span>
         <span class="mono">Studio Workbench</span>
       </div>
     </div>
 
     <div class="sn-grid-2">
       <div class="sn-media-frame">
-        <img src="assets/source-timeline-dario-zh.jpg" data-en-src="assets/source-timeline-dario-en.jpg" width="1440" height="900" loading="lazy" alt="项目结果页原片时间线">
-        <div class="sn-media-cap">
-          <span data-copy="wb.cap2">项目结果页「原片时间线」：按 42:05 原片等比例分布，点击秒跳毫秒切入点核对上下文</span>
-        </div>
+        <img src="assets/source-timeline-dario-zh.jpg" data-en-src="assets/source-timeline-dario-en.jpg" width="1440" height="900" loading="lazy" alt="原片时间线">
+        <div class="sn-media-cap"><span data-copy="wb.cap2">原片时间线：按原片比例回看切入点</span></div>
       </div>
       <div class="sn-media-frame">
-        <img src="assets/workbench-theo-en.jpg" width="1440" height="900" loading="lazy" alt="舞台直拖取景（Theo t3.gg）">
-        <div class="sn-media-cap">
-          <span data-copy="wb.cap3">舞台直拖水平取景（Theo · t3.gg）：无需切回复杂软件，直接拖动视频对准说话人</span>
-        </div>
+        <img src="assets/workbench-theo-en.jpg" width="1440" height="900" loading="lazy" alt="舞台直拖取景">
+        <div class="sn-media-cap"><span data-copy="wb.cap3">Theo (t3.gg) · 舞台直拖水平取景</span></div>
       </div>
     </div>
   </div>
@@ -136,33 +130,30 @@
 
 <section class="section" id="hooks">
   <div class="container">
-    <span class="eyebrow" data-copy="hk.eyebrow">02 · Hook Studio（开场 · 黄金前 3 秒）</span>
-    <h2 data-copy="hk.h2">黄金前 3 秒留住观众，一次批量产出多组 A/B 开场版本。</h2>
-    <p class="lede" data-copy="hk.lede">基于真实台词一键生成「反常识 / 数据结果 / 悬念提问」3 种开场大字，多选直接批量存为新版本草稿；独立开关把片中最炸金句原声前置到 0:00 做冷开场，导出非编软件自动写入 [HOOK] 标记。</p>
+    <span class="eyebrow" data-copy="hk.eyebrow">02 · 黄金前 3 秒</span>
+    <h2 data-copy="hk.h2">3 秒留人，一键批量 A/B。</h2>
+    <p class="lede" data-copy="hk.lede">生成 3 角度开场大字并批量建版本；独立开关把高能原声前置到 0:00。</p>
 
-    <div class="sn-media-frame" style="margin-top:28px;">
-      <img src="assets/hook-studio-musk-en.gif" width="1160" height="725" loading="lazy" alt="Hook Studio 黄金前 3 秒动态演示（Elon Musk 访谈）">
+    <div class="sn-media-frame" style="margin-top:24px;">
+      <img src="assets/hook-studio-musk-en.gif" width="1160" height="725" loading="lazy" alt="Hook Studio 黄金前 3 秒">
       <div class="sn-media-cap">
-        <span data-copy="hk.cap">实拍：Elon Musk 2026 访谈 — 3 角度开场大字多选批量建版本 + 0:00 前置 4.3 秒高能原声冷开场</span>
+        <span data-copy="hk.cap">Elon Musk 访谈 · 3 角度开场 + 0:00 高光冷开场</span>
         <span class="mono">First 3 Seconds</span>
       </div>
     </div>
 
     <div class="sn-grid-3">
       <article class="sn-card">
-        <span class="sn-badge" data-copy="hk.c1.tag">3 角度大字</span>
-        <h3 data-copy="hk.c1.h">反常识 · 数据 · 悬念提问</h3>
-        <p data-copy="hk.c1.p">全部严格锚定真实字幕生成，不编造事实；勾选 2–3 个方案一键批量创建 A/B 测试草稿。</p>
+        <h3 data-copy="hk.c1.h">3 角度开场大字</h3>
+        <p data-copy="hk.c1.p">反常识 / 数据 / 提问，多选批量生成 A/B 草稿。</p>
       </article>
       <article class="sn-card">
-        <span class="sn-badge" data-copy="hk.c2.tag">0:00 冷开场</span>
-        <h3 data-copy="hk.c2.h">高光原声前置开关</h3>
-        <p data-copy="hk.c2.p">独立试听片中最有冲突感的 2–5 秒金句，一键前置到 0:00，在时间轴生成专属蓝色 Hook 块。</p>
+        <h3 data-copy="hk.c2.h">0:00 高光冷开场</h3>
+        <p data-copy="hk.c2.p">试听片中金句原声，一键前置到开头。</p>
       </article>
       <article class="sn-card">
-        <span class="sn-badge" data-copy="hk.c3.tag">跨软件标记</span>
-        <h3 data-copy="hk.c3.h">自动写入 [HOOK] 标记</h3>
-        <p data-copy="hk.c3.p">无论直接渲染 MP4 还是导出到剪映/PR/达芬奇/FCPX，冷开场片段与标记均完整同步保留。</p>
+        <h3 data-copy="hk.c3.h">自动 [HOOK] 标记</h3>
+        <p data-copy="hk.c3.p">导出剪映 / PR / 达芬奇 / FCPX 同步保留。</p>
       </article>
     </div>
   </div>
@@ -170,14 +161,14 @@
 
 <section class="section band-white" id="nle">
   <div class="container">
-    <span class="eyebrow" data-copy="nle.eyebrow">03 · 原生 NLE 无损工程导出</span>
-    <h2 data-copy="nle.h2">一键直写剪映 / CapCut 草稿，无缝衔接 PR、达芬奇与 Final Cut Pro。</h2>
-    <p class="lede" data-copy="nle.lede">在导出弹窗切换「导出剪辑工程」，秒级生成无损直链原片的非破坏性工程——分段切点、竖屏构图偏移、同步 SRT 字幕与 [HOOK] 标记原样带走，零二次重编码画质损失。</p>
+    <span class="eyebrow" data-copy="nle.eyebrow">03 · NLE 无损导出</span>
+    <h2 data-copy="nle.h2">无损直通专业剪辑软件。</h2>
+    <p class="lede" data-copy="nle.lede">原片直链零转码，完整保留分段、构图、字幕与 [HOOK] 标记。</p>
 
-    <div class="sn-media-frame" style="margin-top:28px;">
-      <img src="assets/nle-export-garry-en.gif" width="1160" height="725" loading="lazy" alt="原生 NLE 无损工程导出（Garry Tan YC 访谈）">
+    <div class="sn-media-frame" style="margin-top:24px;">
+      <img src="assets/nle-export-garry-en.gif" width="1160" height="725" loading="lazy" alt="原生 NLE 无损导出">
       <div class="sn-media-cap">
-        <span data-copy="nle.cap">实拍：YC CEO Garry Tan 访谈 — 导出弹窗一键切换五大专业非编工程格式</span>
+        <span data-copy="nle.cap">Garry Tan (YC) · 5 大非编工程格式秒级导出</span>
         <span class="mono">Lossless NLE</span>
       </div>
     </div>
@@ -185,31 +176,31 @@
     <table class="sn-table">
       <thead>
         <tr>
-          <th data-copy="nle.t.h1">剪辑软件</th>
-          <th data-copy="nle.t.h2">导出格式</th>
-          <th data-copy="nle.t.h3">交付方式与保留内容</th>
+          <th data-copy="nle.t.h1">软件</th>
+          <th data-copy="nle.t.h2">格式</th>
+          <th data-copy="nle.t.h3">方式</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>剪映专业版 / CapCut Desktop</strong></td>
-          <td class="mono">draft_content.json + XML</td>
-          <td data-copy="nle.t.r1">桌面端支持一键直写本机草稿目录（或 .zip），保留分段、构图、字幕与 [HOOK] 标记</td>
+          <td><strong>剪映 / CapCut Desktop</strong></td>
+          <td class="mono">draft_content.json</td>
+          <td data-copy="nle.t.r1">一键直写本机草稿或 .zip</td>
         </tr>
         <tr>
           <td><strong>Premiere Pro / DaVinci Resolve</strong></td>
           <td class="mono">FCP7 XML + SRT</td>
-          <td data-copy="nle.t.r2">帧精确切点、水平取景裁剪位移、重排同步字幕与无损原片链接</td>
+          <td data-copy="nle.t.r2">帧精确切点、构图位移与字幕</td>
         </tr>
         <tr>
           <td><strong>Final Cut Pro / DaVinci Resolve</strong></td>
           <td class="mono">FCPXML 1.10 + SRT</td>
-          <td data-copy="nle.t.r3">原生磁性时间轴与关联字幕标题，开箱即精修</td>
+          <td data-copy="nle.t.r3">原生磁性时间轴与字幕标题</td>
         </tr>
         <tr>
-          <td><strong>Universal Cut List (Avid 等)</strong></td>
+          <td><strong>Avid / 通用非编</strong></td>
           <td class="mono">CMX 3600 EDL + SRT</td>
-          <td data-copy="nle.t.r4">行业通用纯文本时码剪辑表，兼容所有主流非编工作流</td>
+          <td data-copy="nle.t.r4">通用纯文本时码剪辑表</td>
         </tr>
       </tbody>
     </table>
@@ -218,29 +209,25 @@
 
 <section class="section" id="access">
   <div class="container">
-    <span class="eyebrow" data-copy="ac.eyebrow">04 · 免 API Key 接入 &amp; AI Agent 原生驱动</span>
-    <h2 data-copy="ac.h2">用 ChatGPT 订阅直接开剪，或者让 Claude Code / Cursor 一句话干活。</h2>
-    <p class="lede" data-copy="ac.lede">不再被 API Key 劝退：设置页一键 Sign in with ChatGPT（系统钥匙串 / Windows DPAPI 加密），或跑 Ollama 100% 离线免费；开发者还可通过官方插件市场一行命令接入 MCP，一句话扫描 3 小时 OBS 录屏导出 5 条爆款 Shorts。</p>
+    <span class="eyebrow" data-copy="ac.eyebrow">04 · 免 Key &amp; MCP</span>
+    <h2 data-copy="ac.h2">ChatGPT 免 Key，或交给 Agent。</h2>
+    <p class="lede" data-copy="ac.lede">支持 ChatGPT 订阅一键登录、Ollama 离线，以及 Claude Code / Cursor 一句话剪片。</p>
 
     <div class="sn-grid-2">
       <div class="sn-media-frame">
-        <img src="assets/siwc-chatgpt-zh.jpg" data-en-src="assets/siwc-chatgpt-en.jpg" width="1440" height="900" loading="lazy" alt="Sign in with ChatGPT 免 Key 登录">
-        <div class="sn-media-cap">
-          <span data-copy="ac.cap1">Sign in with ChatGPT（Beta）— 零 API Key 上手，凭证仅存本机系统加密区</span>
-        </div>
+        <img src="assets/siwc-chatgpt-zh.jpg" data-en-src="assets/siwc-chatgpt-en.jpg" width="1440" height="900" loading="lazy" alt="Sign in with ChatGPT">
+        <div class="sn-media-cap"><span data-copy="ac.cap1">Sign in with ChatGPT（Beta）· 免 API Key</span></div>
       </div>
       <div class="sn-media-frame">
-        <img src="assets/mcp-agent-terminal.jpg" width="1440" height="860" loading="lazy" alt="Claude Code MCP 一句话剪辑 OBS 录屏">
-        <div class="sn-media-cap">
-          <span data-copy="ac.cap2">Claude Code / Cursor / Codex — 一句话扫描 OBS 录屏 + 零 API Key 拆步出片</span>
-        </div>
+        <img src="assets/mcp-agent-terminal.jpg" width="1440" height="860" loading="lazy" alt="Claude Code MCP">
+        <div class="sn-media-cap"><span data-copy="ac.cap2">Claude Code / Cursor · 一句话剪 OBS 录屏</span></div>
       </div>
     </div>
 
-    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;">
-      <a class="btn btn-primary" href="../../#download" data-copy="ac.cta1">立即免费下载 AutoClip</a>
-      <a class="btn btn-secondary" href="../style-cloner/" data-copy="ac.cta2">探索 ✦ AI 克隆风格与 36 套模板 →</a>
-      <a class="btn btn-secondary" href="https://docs.autoclip.tv/cn/mcp" target="_blank" rel="noopener" data-copy="ac.cta3">查看 MCP &amp; Agent 文档 →</a>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;">
+      <a class="btn btn-primary" href="../../#download" data-copy="ac.cta1">免费下载 AutoClip</a>
+      <a class="btn btn-secondary" href="../style-cloner/" data-copy="ac.cta2">✦ AI 克隆风格 (36 模板) →</a>
+      <a class="btn btn-secondary" href="https://docs.autoclip.tv/cn/mcp" target="_blank" rel="noopener" data-copy="ac.cta3">MCP 文档 →</a>
     </div>
   </div>
 </section>
@@ -252,41 +239,31 @@
 <script>
 (function(){
   const EN = {
-    "nav.home":"Home","nav.wb":"Workbench","nav.hooks":"Hook Studio","nav.nle":"NLE Export","nav.access":"ChatGPT & MCP","nav.docs":"Docs","nav.cta":"Download Free",
-    "hero.badge":"Studio Workbench & NLE Export","hero.ver":"v1.6.6 · Zero Lock-In",
-    "hero.h1":"AI cuts 80%.<br>You direct the final 20%.",
-    "hero.lede":"AutoClip handles highlight picking, word-level captions, speaker tracking, and style cloning automatically — then gives you a 3-pane desktop timeline, First 3 Seconds Hook Studio, and 1-click lossless export straight into CapCut, Jianying, Premiere Pro, DaVinci Resolve, or Final Cut Pro.",
-    "hero.cta.primary":"Download Desktop App","hero.cta.secondary":"Read Workbench Docs →",
-    "hero.note":"Sign in with ChatGPT (No API Key) · Ollama 100% Offline · Free & MIT",
-    "hero.cap":"42-second real-footage tour: Workbench · Hook Studio · NLE Export · MCP",
-    "wb.eyebrow":"01 · 3-Pane Studio Workbench & Source Timeline",
-    "wb.h2":"Desktop timeline precision — starting from AI's rough cut.",
-    "wb.lede":"Collapsible Clip Rail on the left, direct horizontal crop drag on the 9:16 stage, continuous multi-scene timeline below (drag-trim, S-split, 1-click Trim pauses, undo/redo, 1.5s autosave), and contextual 5-tab inspector.",
-    "wb.cap1":"Real footage: Dario & Daniela Amodei (42m interview) — 12 AI clips, 36 flagship styles & continuous timeline",
-    "wb.cap2":"Source Timeline on project results: review every cut proportionally across the full 42:05 source with millisecond seeks",
-    "wb.cap3":"Direct horizontal stage reframing on Theo (t3.gg) with live caption preview",
-    "hk.eyebrow":"02 · Hook Studio (First 3 Seconds)",
-    "hk.h2":"Stop the scroll in 3 seconds — batch-generate A/B openings in one click.",
-    "hk.lede":"Synthesize 3 orthogonal opening headline angles (Contrarian, Data & Result, Question) grounded in the real transcript, tick multiple cards for batch A/B versions, and flip on Highlight Lead-In to prepend a punchy soundbite at 0:00.",
-    "hk.cap":"Real footage: Elon Musk interview — 3 opening angles, batch A/B versions & 4.3s 0:00 Highlight Lead-In",
-    "hk.c1.tag":"3 Opening Angles","hk.c1.h":"Contrarian · Data · Question","hk.c1.p":"Strictly grounded in transcript lines. Check 2–3 cards to spawn ready-to-export A/B draft variants instantly.",
-    "hk.c2.tag":"0:00 Cold Open","hk.c2.h":"Highlight Audio Lead-In","hk.c2.p":"Audition grounded 2–5s punchline soundbites and prepend your pick right at 0:00 as a blue Hook block.",
-    "hk.c3.tag":"NLE Markers","hk.c3.h":"Synced [HOOK] Markers","hk.c3.p":"Every lead-in segment carries [HOOK] markers cleanly when exported to CapCut, Premiere, Resolve, or FCPX.",
-    "nle.eyebrow":"03 · Native NLE Project Export",
-    "nle.h2":"1-click local CapCut / Jianying drafts — plus Premiere, Resolve & Final Cut Pro.",
-    "nle.lede":"Switch Export to 'Export NLE Project' for instantaneous, lossless timelines linking your original source video — preserving multi-scene cuts, framing offsets, synced SRT captions, and [HOOK] markers.",
-    "nle.cap":"Real footage: Garry Tan (YC) — switch between Render MP4 and 5 native lossless NLE targets",
-    "nle.t.h1":"Target Editor","nle.t.h2":"Format","nle.t.h3":"Delivery & What's Preserved",
-    "nle.t.r1":"1-click local desktop draft write (or .zip) preserving cuts, framing, captions, titles & [HOOK] markers",
-    "nle.t.r2":"Frame-accurate timeline.xml, crop transforms, re-timed subtitles.srt & lossless source link",
-    "nle.t.r3":"Native FCPXML 1.10 magnetic timeline with connected caption titles & [HOOK] markers",
-    "nle.t.r4":"Industry-standard plain-text CMX 3600 EDL compatible with Avid & all major NLEs",
-    "ac.eyebrow":"04 · Zero-Friction AI & Agent-Native MCP",
-    "ac.h2":"Start with ChatGPT Sign-In — or clip 3-hour streams from Claude Code & Cursor.",
-    "ac.lede":"No API key required: sign in with your ChatGPT subscription (OS-encrypted via Keychain / Windows DPAPI), run 100% offline with Ollama, or drive AutoClip from Claude Code, Cursor & Codex with zero-key split pipelines.",
-    "ac.cap1":"Sign in with ChatGPT (Beta) — zero API key setup, OS-encrypted local token storage",
-    "ac.cap2":"Claude Code / Cursor / Codex — 1-prompt OBS clipping & zero-API-key split workflow",
-    "ac.cta1":"Download AutoClip Free","ac.cta2":"Explore ✦ AI Style Cloner (36 Templates) →","ac.cta3":"Read MCP & Agent Docs →"
+    "nav.home":"Home","nav.wb":"Workbench","nav.hooks":"Hooks","nav.nle":"NLE Export","nav.access":"ChatGPT & MCP","nav.cta":"Download",
+    "hero.badge":"Studio & NLE","hero.ver":"v1.6.6",
+    "hero.h1":"AI rough-cuts.<br>You polish.",
+    "hero.lede":"Start with one-click AI clips — then refine on a desktop timeline or export lossless to CapCut, Premiere, Resolve & FCP.",
+    "hero.cta.primary":"Download Free","hero.cta.secondary":"Read Docs →",
+    "hero.note":"ChatGPT Sign-In · Ollama Offline · MIT",
+    "hero.cap":"Real-footage tour",
+    "wb.eyebrow":"01 · 3-Pane Workbench","wb.h2":"Desktop timeline, ready to polish.",
+    "wb.lede":"Drag-trim, S-split, Trim pauses, direct stage framing & 1.5s autosave.",
+    "wb.cap1":"Dario & Daniela Amodei · 42m interview","wb.cap2":"Source Timeline: jump to exact cuts in context","wb.cap3":"Theo (t3.gg) · direct horizontal reframing",
+    "hk.eyebrow":"02 · First 3 Seconds","hk.h2":"Hook viewers in 3 seconds.",
+    "hk.lede":"Generate 3 opening angles for batch A/B drafts + 0:00 highlight audio teaser.",
+    "hk.cap":"Elon Musk · 3 opening angles + 0:00 audio lead-in",
+    "hk.c1.h":"3 Opening Angles","hk.c1.p":"Contrarian, Data & Question — batch A/B in one click.",
+    "hk.c2.h":"0:00 Audio Lead-In","hk.c2.p":"Audition punchlines and prepend right at 0:00.",
+    "hk.c3.h":"Synced [HOOK] Markers","hk.c3.p":"Preserved across CapCut, Premiere, Resolve & FCP.",
+    "nle.eyebrow":"03 · Lossless NLE Export","nle.h2":"Straight to pro editors.",
+    "nle.lede":"Lossless source linking with cuts, framing, SRT captions & [HOOK] markers.",
+    "nle.cap":"Garry Tan (YC) · 5 native lossless NLE targets",
+    "nle.t.h1":"Editor","nle.t.h2":"Format","nle.t.h3":"Delivery",
+    "nle.t.r1":"1-click local desktop draft or .zip","nle.t.r2":"Frame-accurate cuts, framing & SRT","nle.t.r3":"Native magnetic timeline & titles","nle.t.r4":"Universal plain-text timecode list",
+    "ac.eyebrow":"04 · Zero-Key & MCP","ac.h2":"ChatGPT Sign-In or AI Agents.",
+    "ac.lede":"Sign in with ChatGPT, run Ollama offline, or clip streams from Claude Code & Cursor.",
+    "ac.cap1":"Sign in with ChatGPT (Beta) · No API key","ac.cap2":"Claude Code / Cursor · 1-prompt OBS clipping",
+    "ac.cta1":"Download AutoClip Free","ac.cta2":"✦ AI Style Cloner (36 Templates) →","ac.cta3":"MCP Docs →"
   };
   const sel = document.getElementById('language');
   const zhCache = {}, zhHtml = {}, zhSrc = {};
