@@ -36,3 +36,6 @@ AutoClip 是开源免费的桌面工具：贴一个链接，选好平台，一�
 - [Original first-run case](https://autoclip.tv/en/cases/autoclip-first-run/): official 1.5.0, supplied SRT, three Shorts and manual review findings.
 - [博客](https://autoclip.tv/blog/)
 - [研究：选对瞬间，而不是堆特效](https://autoclip.tv/blog/what-drives-views/)
+
+- [Studio 3-Pane Workbench, Hook Studio (First 3 Seconds) & Native NLE Export (CapCut, Jianying, Premiere, Resolve, FCPX)](https://autoclip.tv/features/studio-nle/)
+- [Official Documentation (8 Languages)](https://docs.autoclip.tv)
