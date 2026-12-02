@@ -115,11 +115,6 @@
   <url><loc>https://autoclip.tv/templates/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 
   <url>
-    <loc>https://autoclip.tv/features/studio-nle/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-
-  <url>
     <loc>https://autoclip.tv/blog/</loc>
     <lastmod>2026-10-09</lastmod>
   </url>
