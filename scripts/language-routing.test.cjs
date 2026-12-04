@@ -10,7 +10,7 @@ function boot(href){
 test('explicit language query routes to static English while preserving campaign and fragment',()=>{
  const p=boot('https://example.test/autoclip_intro/use-cases/podcast/?lang=en&utm_source=x#download');
  const url=new URL(p.actions[0][1]);assert.equal(p.actions[0][0],'replace');assert.equal(url.pathname,'/autoclip_intro/en/use-cases/podcast/');assert.equal(url.searchParams.get('utm_source'),'x');assert.equal(url.searchParams.has('lang'),false);assert.equal(url.hash,'#download');
- for(const route of ['features/style-cloner/','templates/','features/game-streams/']){
+ for(const route of ['features/style-cloner/','templates/','templates/streamer_split/','templates/editorial/','features/game-streams/','guides/twitch-vod-to-shorts/']){
   const r=boot('https://example.test/autoclip_intro/'+route+'?lang=en&utm_source=readme');
   const u=new URL(r.actions[0][1]);assert.equal(r.actions[0][0],'replace');assert.equal(u.pathname,'/autoclip_intro/en/'+route);assert.equal(u.searchParams.get('utm_source'),'readme');assert.equal(u.searchParams.has('lang'),false);
  }

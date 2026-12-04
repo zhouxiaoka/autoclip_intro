@@ -105,5 +105,39 @@ class SearchPages(unittest.TestCase):
         for p in (ROOT/'en').rglob('index.html'):
             self.assertNotIn('https://autoclip.tv/img/og.png', p.read_text(), str(p))
 
+    def test_all_36_template_seo_pages_are_unique_indexed_and_paired(self):
+        from xml.etree import ElementTree
+        data = json.loads((ROOT/'data/templates-seo.json').read_text())
+        catalog = json.loads((ROOT/'data/templates-catalog.json').read_text())
+        self.assertEqual(len(data['templates']), 36)
+        self.assertEqual(len(catalog['templates']), 31)
+        urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+        en_titles, zh_titles, en_descs = set(), set(), set()
+        for tpl in data['templates']:
+            tid = tpl['id']
+            for lang in ('zh', 'en'):
+                prefix = 'en/' if lang == 'en' else ''
+                url = f'https://autoclip.tv/{prefix}templates/{tid}/'
+                self.assertIn(url, urls)
+                text = (ROOT / f'{prefix}templates/{tid}/index.html').read_text()
+                self.assertIn(f'rel="canonical" href="{url}"', text)
+                self.assertEqual(re.findall(r'hreflang="([^"]+)"', text), ['zh-CN', 'en', 'x-default'])
+                self.assertIn(f'hreflang="x-default" href="https://autoclip.tv/en/templates/{tid}/"', text)
+                self.assertNotIn('ONNX', text)
+                title = re.search(r'<title>([^<]+)</title>', text)[1]
+                desc = re.search(r'<meta name="description" content="([^"]+)"', text)[1]
+                if lang == 'en':
+                    en_titles.add(title)
+                    en_descs.add(desc)
+                else:
+                    zh_titles.add(title)
+                graph = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', text)[1])['@graph']
+                self.assertTrue(any(x['@type'] == 'FAQPage' and len(x['mainEntity']) >= 2 for x in graph))
+                if tpl['source'] == 'catalog':
+                    self.assertTrue(any(x['@type'] == 'VideoObject' for x in graph))
+        self.assertEqual(len(en_titles), 36)
+        self.assertEqual(len(zh_titles), 36)
+        self.assertEqual(len(en_descs), 36)
+
 
 if __name__=='__main__':unittest.main()

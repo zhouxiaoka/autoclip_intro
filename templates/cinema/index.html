@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-static-language="zh" data-source-path="templates/cinema/">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电影（Cinema）内置模板：宽画幅窗口与克制低饱和叙事字幕 | AutoClip</title>
+<meta name="description" content="AutoClip 内置「电影」模板详解：保留横屏构图的居中窗口（window framing）、低饱和电影调色与 40px 底部克制字幕，适合纪录片、长访谈与故事化叙事。">
+<link rel="canonical" href="https://autoclip.tv/templates/cinema/">
+<meta property="og:title" content="电影（Cinema）内置模板：宽画幅窗口与克制低饱和叙事字幕 | AutoClip">
+<meta property="og:description" content="AutoClip 内置「电影」模板详解：保留横屏构图的居中窗口（window framing）、低饱和电影调色与 40px 底部克制字幕，适合纪录片、长访谈与故事化叙事。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://autoclip.tv/templates/cinema/">
+<meta property="og:image" content="https://autoclip.tv/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="电影（Cinema）内置模板：宽画幅窗口与克制低饱和叙事字幕 | AutoClip">
+<meta name="twitter:description" content="AutoClip 内置「电影」模板详解：保留横屏构图的居中窗口（window framing）、低饱和电影调色与 40px 底部克制字幕，适合纪录片、长访谈与故事化叙事。">
+<meta name="twitter:image" content="https://autoclip.tv/img/og.png">
+<meta name="theme-color" content="#F6F5F3">
+<link rel="icon" type="image/svg+xml" href="../../logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media=&#x27;all&#x27;">
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../assets/home.css?v=2026-10-02-player">
+<link rel="stylesheet" href="../../assets/article.css">
+<link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/templates/cinema/">
+<link rel="alternate" hreflang="en" href="https://autoclip.tv/en/templates/cinema/">
+<link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/templates/cinema/">
+<script src="../../assets/language-routing.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "电影（Cinema）· 居中宽画幅窗口与叙事模板",
+      "description": "AutoClip 内置「电影」模板详解：保留横屏构图的居中窗口（window framing）、低饱和电影调色与 40px 底部克制字幕，适合纪录片、长访谈与故事化叙事。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "url": "https://autoclip.tv/templates/cinema/",
+      "author": {
+        "@type": "Organization",
+        "name": "AutoClip",
+        "url": "https://autoclip.tv/"
+      },
+      "mainEntityOfPage": "https://autoclip.tv/templates/cinema/"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-CN",
+      "url": "https://autoclip.tv/templates/cinema/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "内置「电影（cinema）」和模板库的「银幕留白（cinema_letterbox）」有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "「电影（cinema）」采用居中窗口（window）完整保留横屏 16:9 画面并离线内置；「银幕留白（cinema_letterbox）」则针对竖屏全画面添加上下黑边遮幅并配细长无衬线逐词浮现动效。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "横屏多人物画面用它会被裁掉人吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。window 构图会完整保留原始横屏视野，特别适合双人访谈、舞台全景或带环境氛围的镜头。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="paper-article">
+<div class="footer-reveal" aria-hidden="true">
+  <img src="../../assets/art/reveal-01-camera.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../assets/art/reveal-02-wash.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../assets/art/reveal-03-scissors.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../assets/art/reveal-04-stamp.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../assets/art/reveal-05-lens.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../assets/art/reveal-06-clips.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+</div>
+<div class="site-flow">
+<header class="nav">
+  <div class="container nav-in">
+    <a class="brand serif" href="../../" aria-label="AutoClip"><img src="../../logo.svg" alt="">AutoClip</a>
+    <div class="nav-right">
+      <div id="ac-docsearch" class="nav-docsearch"></div>
+      <div class="lang">
+        <select id="language" aria-label="Language / 语言">
+          <option value="zh" lang="zh-CN" selected>简体中文</option>
+          <option value="en" lang="en">English</option>
+        </select>
+      </div>
+      <a class="btn btn-primary btn-sm" href="../../#download">下载</a>
+    </div>
+  </div>
+</header>
+<main class="article-main paper-main">
+  <article class="container article-content tpl-detail-content">
+    <div class="tpl-detail-hero">
+      <div>
+        <a class="back" href="../">‹ 模板广场</a>
+        <div class="tpl-detail-meta">桌面端内置 · 离线即用</div>
+        <h1>电影（Cinema）· 居中宽画幅窗口与叙事模板</h1>
+        <p class="lede">不想把精心拍好的横屏构图硬裁成竖屏大头？内置「电影」模板保留宽画幅居中窗口、低饱和电影级调色（saturation=0.8）与 40px 底部克制字幕，让叙事感一步到位。</p>
+        <div class="tpl-cli-box">
+          <span class="tpl-cli-label">CLI / Agent 一键使用</span>
+          <div class="tpl-cli-row">
+            <code id="tplCliCmd">autoclip run &lt;video_or_url&gt; --template cinema</code>
+            <button type="button" class="tpl-cli-copy" id="tplCopyBtn" data-copy-ok="已复制" data-copy-idle="复制">复制</button>
+          </div>
+        </div>
+        <div class="inner-cta">
+          <a class="btn btn-primary btn-sm" href="../../#download">免费下载桌面端</a>
+          <a class="btn btn-secondary btn-sm" href="../">浏览全部 36 款模板</a>
+        </div>
+      </div>
+      <div class="tpl-detail-preview">
+        <div class="tpl-blueprint-frame"><svg viewBox="0 0 270 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="电影 安全区与槽位蓝图"><rect x="0" y="0" width="270" height="480" fill="#FFFFFF"/><rect x="12" y="12" width="246" height="456" rx="4" fill="none" stroke="#E5E3DE" stroke-width="1"/><text x="20" y="28" font-family="ui-monospace,monospace" font-size="8" fill="#8C8984">1080×1920 · CINEMA</text><rect x="18" y="148" width="234" height="132" rx="4" fill="#F6F5F3" stroke="#1A1A19" stroke-width="1.2"/><text x="135" y="218" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9" fill="#1A1A19">16:9 WINDOW (UNCROPPED)</text><rect x="24" y="40" width="222" height="26" rx="3" fill="none" stroke="#1A1A19" stroke-width="1"/><text x="135" y="56" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8.5" fill="#1A1A19">HOOK · y=160px</text><rect x="20" y="417" width="230" height="32" rx="3" fill="#1A1A19"/><text x="135" y="436" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8.5" fill="#F6F5F3">SUBTITLE 40px · y=1668px</text></svg></div><p class="tpl-preview-cap">真实 template.yaml 构图与安全区线框示意（内置模板离线即用）</p>
+      </div>
+    </div>
+
+    <section class="article-section" id="design">
+      <h2>版式结构与视觉拆解</h2>
+      <p>「电影」是 AutoClip 四款内置 HTML 模板中唯一采用 window 居中窗口构图的款式：它不暴力裁切原片左右两侧，而是保留横屏景深与人物环境关系，让观众看到完整构图。调色上压低饱和度至 0.8 并微提对比度（1.05），开场 1.2 秒轻微 1.04× 呼吸缓推，40px 短语字幕安静落于 1668px 底部黑边区，彻底告别字幕盖脸或切掉双人对话的尴尬。</p>
+    </section>
+
+    <section class="article-section" id="specs">
+      <h2>真实技术参数与可调项</h2>
+      <div class="article-table-wrap">
+        <table class="article-table">
+          <thead><tr><th scope="col">参数项</th><th scope="col">模板实测配置</th></tr></thead>
+          <tbody><tr><td>模板 ID</td><td><code>cinema</code></td></tr><tr><td>来源与版本</td><td>桌面端内置 · 离线即用</td></tr><tr><td>输出画幅与帧率</td><td>1080×1920 · 30fps (9:16)</td></tr><tr><td>构图方式</td><td>居中 16:9 完整横屏窗口（保留双人/PPT 不裁切）</td></tr><tr><td>渲染与动效引擎</td><td>本地 30fps HTML/Canvas 确定性合成</td></tr><tr><td>字幕字号与分页</td><td>40px · phrase · bilingual: per_cue</td></tr><tr><td>平台安全区</td><td>抖音 / 视频号避让区</td></tr><tr><td>内置字体栈</td><td>Noto Sans CJK SC</td></tr><tr><td>可调品牌变量（Brand Kit）</td><td>固定视觉配色（零配置开箱即用；如需改色可导出原生 NLE 工程或使用 AI 风格克隆定制变体）</td></tr><tr><td>二次精剪导出（v1.6.8+）</td><td>免费开源版原生支持导出剪映 / CapCut、Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="article-section" id="fit">
+      <h2>适用题材与避坑建议</h2>
+      <div class="tpl-fit-grid">
+        <div class="tpl-fit-col">
+          <h3>最适合以下内容</h3>
+          <ul class="article-list"><li>纪录片片段、人物微电影、影视拉片与双人同框深度对谈</li><li>原本拍摄构图考究、不希望被竖屏暴力裁掉环境信息的横屏 16:9 素材</li><li>追求安静沉浸观感、反感花哨动态字幕条的创作者</li></ul>
+        </div>
+        <div class="tpl-fit-col">
+          <h3>以下场景建议换用其他模板</h3>
+          <ul class="article-list"><li>竖屏原生拍摄的口播 Vlog：window 居中窗口更适合横屏源片，原生竖屏建议改用「银幕留白（cinema_letterbox）」</li><li>需要前 1 秒炸裂红字钩子的强引流口播：建议改用「猩红急停（impact_red）」</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-section" id="tips">
+      <h2>实操调优建议</h2>
+      <ol class="article-steps"><li>横屏双人访谈（两人分坐左右）用「电影」或「人物切片（interview_card）」最省心，无需担心切说话人时裁掉另一位嘉宾。</li><li>内置模板离线可用，配合 --template cinema 即可直接渲染并自动生成 3:4 电影风封面。</li><li>因为字幕放在 1668px 低位区域，发布到抖音/Shorts 时留意平台底部文案栏高度，必要时可用 NLE 工程微调。</li></ol>
+    </section>
+
+    <section class="article-section" id="faq">
+      <h2>模板常见问题（FAQ）</h2>
+      <div class="article-faq"><details><summary>内置「电影（cinema）」和模板库的「银幕留白（cinema_letterbox）」有什么区别？</summary><p>「电影（cinema）」采用居中窗口（window）完整保留横屏 16:9 画面并离线内置；「银幕留白（cinema_letterbox）」则针对竖屏全画面添加上下黑边遮幅并配细长无衬线逐词浮现动效。</p></details><details><summary>横屏多人物画面用它会被裁掉人吗？</summary><p>不会。window 构图会完整保留原始横屏视野，特别适合双人访谈、舞台全景或带环境氛围的镜头。</p></details></div>
+    </section>
+
+    <nav class="article-related">
+      <h2>相似与搭配模板推荐</h2>
+      <div class="tpl-rel-grid"><a href="../cinema_letterbox/"><strong>银幕留白 (cinema_letterbox)</strong><span>对标 63 万播放 Chase Your Dreams：纯黑影院上下遮幅 + 细长无衬线轻字重逐词诗意浮现，绝不遮脸</span></a><a href="../editorial/"><strong>杂志风 (editorial)</strong><span>面向深度访谈与人物对谈的内置 9:16 竖屏模板：用暖调曲线 LUT 柔化生硬灯光，底部暗色渐层托住双语分组字幕与极细进度条，省去手动调色。</span></a><a href="../interview_card/"><strong>人物切片 (interview_card)</strong><span>深蓝卡片 + 居中横屏画框，顶部标题嘉宾、底部双语字幕与出处</span></a><a href="../podcast_dark/"><strong>午夜电台 (podcast_dark)</strong><span>极客暗黑播客卡片 + 青色高亮字幕与底部进度条，适合科技播客切片</span></a></div>
+      <a href="../../use-cases/podcast/" style="margin-top:12px;">延伸场景：访谈与播客自动切片指南</a>
+      <a href="../">浏览全部 36 款模板</a>
+    </nav>
+  </article>
+</main>
+<footer class="footer site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+      <div class="fcol"><h3 data-f="h.product">产品</h3><a href="../../#how" data-f="oneclick">一键出片</a><a href="../../cases/" data-f="cases">案例库</a><a href="../../#numbers" data-f="numbers">速度与成本</a><a href="../../#download" data-f="download">下载</a><a href="https://github.com/zhouxiaoka/autoclip/releases" target="_blank" rel="noopener" data-f="releases">版本发布</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CHANGELOG.md" target="_blank" rel="noopener" data-f="changelog">更新日志</a></div>
+      </div>
+      <nav class="footer-links" aria-label="页脚">
+      <div class="fcol"><h3 data-f="h.uses">使用场景</h3><a href="../../use-cases/podcast/" data-f="podcast">访谈播客</a><a href="../../use-cases/course/" data-f="course">课程讲解</a><a href="../../features/game-streams/" data-f="gamestreams">游戏直播切片 · 1.6</a><a href="../../features/publish/" data-f="publish">发布到各平台</a><a href="../../features/auto-cover/" data-f="cover">自动封面</a></div>
+      <div class="fcol"><h3 data-f="h.res">资源</h3><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/USER_INSTALLATION_GUIDE.md" target="_blank" rel="noopener" data-f="install">安装与首次出片</a><a href="../../guides/first-clips/" data-f="first">首次出片教程</a><a href="../../guides/podcast-to-shorts/" data-f="shortsGuide">播客剪成 Shorts</a><a href="../../guides/local-vs-cloud/" data-f="choice">本地与云端怎么选</a><a href="../../blog/" data-f="blog">博客</a><a href="../../guides/publish/" data-f="guide">发布教程</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/MULTI_LLM_PROVIDER_GUIDE.md" target="_blank" rel="noopener" data-f="models">模型配置</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/FAQ.md" target="_blank" rel="noopener" data-f="faq">常见问题</a><a href="../../analytics/" data-f="privacy">隐私政策</a></div>
+      <div class="fcol"><h3 data-f="h.dev">开发者</h3><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-f="github">GitHub</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-f="cli">CLI / MCP</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/DOCKER.md" target="_blank" rel="noopener" data-f="docker">Docker 部署</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener" data-f="skill">Agent skill</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-f="contrib">贡献指南</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-f="license">MIT 许可</a></div>
+      <div class="fcol"><h3 data-f="h.comm">社区</h3><a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-f="discuss">讨论区</a><a href="https://github.com/zhouxiaoka/autoclip/discussions/new?category=show-and-tell" target="_blank" rel="noopener" data-f="submit">投稿成片</a><a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-f="issue">反馈问题</a><a href="https://github.com/zhouxiaoka/autoclip/issues/96" target="_blank" rel="noopener" data-f="known">已知问题</a><a href="mailto:christine_zhouye@163.com" data-f="contact">联系合作</a></div>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-social">
+        <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"></path></svg></a>
+        <a href="mailto:christine_zhouye@163.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg></a>
+      </div>
+      <span data-f="copy">© 2025–2026 AutoClip · MIT 许可</span>
+    </div>
+    <a class="footer-mark" href="../../" aria-label="AutoClip">
+      <svg class="footer-wordmark" viewBox="0 0 920 168" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <text x="460" y="148" text-anchor="middle">AutoClip</text>
+      </svg>
+    </a>
+  </div>
+</footer>
+<div class="footer-reveal-end" aria-hidden="true"></div>
+</div>
+<script>
+document.getElementById('tplCopyBtn')?.addEventListener('click', function () {
+  var cmd = document.getElementById('tplCliCmd')?.textContent || '';
+  var btn = this;
+  navigator.clipboard?.writeText(cmd).then(function () {
+    btn.textContent = btn.dataset.copyOk;
+    setTimeout(function () { btn.textContent = btn.dataset.copyIdle; }, 1500);
+  });
+});
+</script>
+<script src="../../assets/footer.js"></script>
+<script src="../../assets/analytics-config.js"></script>
+<script src="../../assets/analytics.js"></script>
+</body>
+</html>

@@ -210,10 +210,13 @@ def schema(text, language, copy, source='index.html'):
 def build(check=False):
     from build_growth_content import build as build_content
     from build_blog import public_routes, build as build_blog
+    from build_template_pages import template_routes, build as build_templates
     ROUTES.update(public_routes())
+    ROUTES.update(template_routes())
     content_changed = build_content(check)
     c = catalogs()
     research_changed = build_blog(check, c['footer'], c['home'])
+    templates_changed = build_templates(check, c['footer'])
     changed = []
     for source in SOURCES:
         text = (ROOT/source).read_text()
@@ -234,7 +237,7 @@ def build(check=False):
                     target.parent.mkdir(parents=True,exist_ok=True);target.write_text(result)
     if changed: print(('Out of date: ' if check else 'Updated: ')+', '.join(changed))
     else: print('Search pages are current')
-    return bool(changed) or content_changed or research_changed if check else False
+    return bool(changed) or content_changed or research_changed or templates_changed if check else False
 
 
 if __name__ == '__main__':

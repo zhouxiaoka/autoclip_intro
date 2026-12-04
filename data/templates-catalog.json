@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "catalog_revision": null,
+  "updated_at": "2026-11-29T14:09:25.426615+00:00",
+  "templates": [
+    {
+      "id": "streamer_split",
+      "version": "1.0.0",
+      "name": {
+        "zh": "双屏高能",
+        "en": "Dual Arena",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "上 38% 全宽主播特写 + 下 62% 纯净游戏（自动避让双主播），中缝逐词高亮大字幕",
+        "en": "Full-bleed 38% top facecam + 62% bottom gameplay with seam kinetic captions",
+        "locales": {}
+      },
+      "tags": [
+        "gaming",
+        "livestream",
+        "split-screen",
+        "viral"
+      ],
+      "category": "gaming",
+      "order": 40,
+      "sha256": "41dd6e8bfdf5d9d0d6a3f859c4c8dc2ab620aa619c8175e7a2d35770f91e7b72",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.zip",
+      "size_bytes": 255533,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.preview.webm"
+    },
+    {
+      "id": "gta_wasted",
+      "version": "2.0.0",
+      "name": {
+        "zh": "名场面翻车",
+        "en": "Wasted Cut",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "平时 100% 满屏干净分屏，高能瞬间游戏层黑白去色 + 红黑横幅瞬时冲击",
+        "en": "Clean full-bleed split-screen with game-only B&W impact & slam banner on peak moments",
+        "locales": {}
+      },
+      "tags": [
+        "gaming",
+        "livestream",
+        "split-screen",
+        "viral"
+      ],
+      "category": "gaming",
+      "order": 41,
+      "sha256": "f5cbfb0f02e7454c7d06bf3da2bb3def1fecaf8566752b29667e5089bd138314",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.zip",
+      "size_bytes": 258288,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.preview.webm"
+    },
+    {
+      "id": "streamer_pip",
+      "version": "1.0.0",
+      "name": {
+        "zh": "画中画战局",
+        "en": "Clutch PiP",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "100% 满屏沉浸游戏画面 + 360px 圆角大反应窗，适合动作竞技与高画质单机",
+        "en": "100% full-bleed vertical gameplay with a large 360px rounded floating reaction cam",
+        "locales": {}
+      },
+      "tags": [
+        "gaming",
+        "livestream",
+        "split-screen",
+        "viral"
+      ],
+      "category": "gaming",
+      "order": 42,
+      "sha256": "073043360396ddea677ac98af997e4cc267a7d30c5daba7ed73a08d38e8fa43e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.zip",
+      "size_bytes": 279913,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.preview.webm"
+    },
+    {
+      "id": "meme_setup",
+      "version": "1.0.0",
+      "name": {
+        "zh": "反转梗图",
+        "en": "Plot Twist",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "顶部亮黄圆角情境大标题卡 + 粗黑边大字幕，专为抖音/B站游戏搞笑与情景反转切片打造",
+        "en": "Bold yellow rounded setup card on top + thick-stroked punchline captions for viral gaming & comedy clips",
+        "locales": {}
+      },
+      "tags": [
+        "gaming",
+        "comedy",
+        "meme",
+        "viral",
+        "bilibili",
+        "douyin"
+      ],
+      "category": "gaming",
+      "order": 43,
+      "sha256": "03721f6fc9676b8e178d6ec4e25e90451793be26d7276b8d1ef206cc5f3ca499",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.zip",
+      "size_bytes": 143942,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.preview.webm"
+    },
+    {
+      "id": "highlight_note",
+      "version": "1.0.0",
+      "name": {
+        "zh": "荧光划重点",
+        "en": "Highlighter",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "荧光黄便利贴标题 + 白底块状逐词高亮字幕，适合效率、认知与干货口播",
+        "en": "Yellow highlighter tape headline + crisp white sticker block captions for productivity & knowledge shorts",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "productivity",
+        "captions",
+        "viral",
+        "notes"
+      ],
+      "category": "knowledge",
+      "order": 45,
+      "sha256": "822b8e1a0c3d551b12bf4601e761ef7a99721b84125ed60e89d742349af70653",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.zip",
+      "size_bytes": 140045,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.preview.webm"
+    },
+    {
+      "id": "clean_pill",
+      "version": "1.0.0",
+      "name": {
+        "zh": "白瓷胶囊",
+        "en": "Porcelain Pill",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "极简白底黑字胶囊字幕 + 零干扰干净画幅，适合科技、效率与创始人深度口播",
+        "en": "Minimal crisp white pill captions with zero visual clutter for tech, founder & productivity shorts",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "minimal",
+        "productivity",
+        "interview",
+        "viral"
+      ],
+      "category": "knowledge",
+      "order": 46,
+      "sha256": "50cfae766b506691051a08b1d9e6bbfab69e4cfe2b85cd5a521f39e1cc3eb939",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.zip",
+      "size_bytes": 185815,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.preview.webm"
+    },
+    {
+      "id": "interview_card",
+      "version": "1.0.0",
+      "name": {
+        "zh": "人物切片",
+        "en": "Guest Card",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "深蓝卡片 + 居中横屏画框，顶部标题嘉宾、底部双语字幕与出处",
+        "en": "Navy card with a centered 16:9 window, headline, bilingual captions and source",
+        "locales": {}
+      },
+      "tags": [
+        "interview",
+        "podcast",
+        "bilingual",
+        "xiaohongshu"
+      ],
+      "category": "interview",
+      "order": 50,
+      "sha256": "80b06b88106e237271aa87d626a5a9e7878f17e9ec37797375b74ea63b315323",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.zip",
+      "size_bytes": 81320,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.preview.webm"
+    },
+    {
+      "id": "xhs_note",
+      "version": "1.0.0",
+      "name": {
+        "zh": "种草手卡",
+        "en": "Note Card",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖米白便签卡片 + 荧光黄重点标亮，适合小红书知识干货切片",
+        "en": "Warm paper note card with highlighter accents for Xiaohongshu knowledge clips",
+        "locales": {}
+      },
+      "tags": [
+        "xiaohongshu",
+        "knowledge",
+        "note",
+        "bilingual"
+      ],
+      "category": "interview",
+      "order": 55,
+      "sha256": "a4c90cf2fa631103c0c0baaff73e321e0ae9bba90cdcf03f1ffd705ebe87b111",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.zip",
+      "size_bytes": 85460,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.preview.webm"
+    },
+    {
+      "id": "podcast_dark",
+      "version": "1.0.0",
+      "name": {
+        "zh": "午夜电台",
+        "en": "Midnight FM",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "极客暗黑播客卡片 + 青色高亮字幕与底部进度条，适合科技播客切片",
+        "en": "Obsidian dark podcast frame with cyan keyword highlights and progress bar",
+        "locales": {}
+      },
+      "tags": [
+        "podcast",
+        "tech",
+        "dark",
+        "bilingual"
+      ],
+      "category": "podcast",
+      "order": 60,
+      "sha256": "bd5099988f0a709d3279d20dd4ff0e1d54fdd960d6729dd9da2790e710c02b45",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.zip",
+      "size_bytes": 83645,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.preview.webm"
+    },
+    {
+      "id": "solo_magenta",
+      "version": "1.0.0",
+      "name": {
+        "zh": "洋红快闪",
+        "en": "Magenta Cut",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 260 万播放 Your First Solo Weekend：高饱和洋红全屏节奏插页 + 正文避脸大小字混排动效",
+        "en": "Faithful to 2.6M-view Solo Weekend: punchy magenta interstitial title cuts + face-safe mixed-size kinetic captions",
+        "locales": {}
+      },
+      "tags": [
+        "viral",
+        "magenta",
+        "interstitial",
+        "minimal",
+        "animated"
+      ],
+      "category": "general",
+      "order": 60,
+      "sha256": "da3cd6a512d8904e67f212c0641f34a1ebe7da381f7716594a90d0412d99151b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.zip",
+      "size_bytes": 233619,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.preview.webm"
+    },
+    {
+      "id": "cinema_letterbox",
+      "version": "1.1.0",
+      "name": {
+        "zh": "银幕留白",
+        "en": "Cinema 24",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 63 万播放 Chase Your Dreams：纯黑影院上下遮幅 + 细长无衬线轻字重逐词诗意浮现，绝不遮脸",
+        "en": "Faithful to 631K-view Chase Your Dreams: pure black cinema letterbox with ultra-light condensed word-by-word reveal",
+        "locales": {}
+      },
+      "tags": [
+        "cinema",
+        "minimal",
+        "letterbox",
+        "aesthetic",
+        "animated"
+      ],
+      "category": "general",
+      "order": 61,
+      "sha256": "bcaaa2aa44eddcf58b739c8a19293252af162c12a3cda7d18b477783c985b5ba",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.zip",
+      "size_bytes": 244592,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.preview.webm"
+    },
+    {
+      "id": "impact_red",
+      "version": "2.0.0",
+      "name": {
+        "zh": "猩红急停",
+        "en": "Crimson Drop",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 Starting a Clothing Brand：开场 1.35s 背景真高斯模糊+居中红白大字冲击，正片清晰后字幕自动下移避脸",
+        "en": "True timeline blur on 1.35s crimson/white center hook, then crisp face-safe lower captions once sharp",
+        "locales": {}
+      },
+      "tags": [
+        "editorial",
+        "impact",
+        "crimson",
+        "blur",
+        "face-safe"
+      ],
+      "category": "general",
+      "order": 62,
+      "sha256": "ec0c50ee821351d7982d2d97779493f12fbbde61b10dd5d8128c3859d463b186",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.zip",
+      "size_bytes": 264440,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.preview.webm"
+    },
+    {
+      "id": "red_list_hook",
+      "version": "1.0.0",
+      "name": {
+        "zh": "红榜盘点",
+        "en": "Red Rank",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 110 万播放 Better Date Questions：顶部固定白标题 + 避脸区大号红字 #1/#2/#3 编号与白字清单",
+        "en": "Faithful to 1.1M-view Date Questions: persistent top white headline + bold crimson #1/#2/#3 numbered takeaways",
+        "locales": {}
+      },
+      "tags": [
+        "list",
+        "hook",
+        "crimson",
+        "tips",
+        "animated"
+      ],
+      "category": "knowledge",
+      "order": 63,
+      "sha256": "b532cb0ab96362c51a04c3ff7f8ce2e4a37b6f91366fbb87648f7770c7f5f1a7",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.zip",
+      "size_bytes": 295142,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.preview.webm"
+    },
+    {
+      "id": "editorial_serif",
+      "version": "2.0.0",
+      "name": {
+        "zh": "画报诗行",
+        "en": "Atelier Serif",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 An Unforgettable Party：丝滑逐词柔焦浮现 + 句内大小字体/正斜体混排（重点词自动放大斜体衬线），避脸高级感",
+        "en": "Silky word-by-word focus reveal with mixed-size regular/italic Instrument Serif emphasis words in face-safe zone",
+        "locales": {}
+      },
+      "tags": [
+        "editorial",
+        "serif",
+        "mixed-type",
+        "silky",
+        "face-safe"
+      ],
+      "category": "general",
+      "order": 64,
+      "sha256": "0b65da3aa3bf8fa1c506b148aba4cb5a4a05aee77132d72a7ac5626031705ab7",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.zip",
+      "size_bytes": 289245,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.preview.webm"
+    },
+    {
+      "id": "garden_vlog",
+      "version": "1.0.0",
+      "name": {
+        "zh": "手账漫记",
+        "en": "Doodle Diary",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 250 万播放 Garden Storytime：无边框生活化 Vlog，顶部粗白小写 + 镂空手绘描边字与小星芒涂鸦",
+        "en": "Faithful to 2.5M-view Garden Storytime: frameless lifestyle vlog with bold lowercase sans + hollow outlined hand-drawn accent words",
+        "locales": {}
+      },
+      "tags": [
+        "vlog",
+        "handdrawn",
+        "doodle",
+        "lifestyle",
+        "animated"
+      ],
+      "category": "general",
+      "order": 65,
+      "sha256": "63fb41d7715b8844985a1c6bfd48f7b4f4912dda95c82935975d870c41e1858a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.zip",
+      "size_bytes": 436085,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.preview.webm"
+    },
+    {
+      "id": "stats_kpi",
+      "version": "1.0.0",
+      "name": {
+        "zh": "战绩大屏",
+        "en": "Scoreboard",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 86 万播放 Faceless Content Page：顶部暗透数据战绩卡动态滚数 + 底部经典白字黑边框字幕",
+        "en": "Faithful to 864K-view Faceless Content Page: animated dark frosted KPI metrics pill + crisp white black-outlined captions",
+        "locales": {}
+      },
+      "tags": [
+        "stats",
+        "kpi",
+        "creator",
+        "business",
+        "animated"
+      ],
+      "category": "knowledge",
+      "order": 66,
+      "sha256": "a9c15356a807cafa74f5ef923172330b7080f40f092ad0721ca6dac9b6254662",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.zip",
+      "size_bytes": 185310,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.preview.webm"
+    },
+    {
+      "id": "cinema_card_motion",
+      "version": "1.0.0",
+      "name": {
+        "zh": "流光卡片",
+        "en": "Motion Card",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "GSAP 时间轴引擎驱动：暗色磨砂卡片滑入 + 底部流光进度线 + 柔焦字幕浮现",
+        "en": "GSAP paused-timeline motion: frosted dark glass header card with animated accent sweep and soft-focus captions",
+        "locales": {}
+      },
+      "tags": [
+        "gsap",
+        "editorial",
+        "glass",
+        "card",
+        "animated"
+      ],
+      "category": "general",
+      "order": 67,
+      "sha256": "9f33c56db53215c078f093032d31e78c5b293c14af7c8a3d8d4c618dba93c6de",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_card_motion-1.0.0.zip",
+      "size_bytes": 170873,
+      "min_app_version": "1.6.4",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_card_motion-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_card_motion-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_card_motion-1.0.0.preview.webm"
+    },
+    {
+      "id": "editorial_pairing",
+      "version": "1.0.0",
+      "name": {
+        "zh": "手写情书",
+        "en": "Script & Serif",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 140 万播放 Better Snack Combos：顶部复古衬线大标题 + 优雅花体手写副标 + 极简小字字幕",
+        "en": "Faithful to 1.4M-view Better Snack Combos: condensed serif header + delicate cursive script pairing + whisper-clean captions",
+        "locales": {}
+      },
+      "tags": [
+        "editorial",
+        "serif",
+        "script",
+        "aesthetic",
+        "animated"
+      ],
+      "category": "general",
+      "order": 67,
+      "sha256": "c5cc1cf39e11e01da0189b67891b64af2d64a6ae7f0324f8ccc2c9613efc354d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.zip",
+      "size_bytes": 376338,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.preview.webm"
+    },
+    {
+      "id": "kinetic_slam_pro",
+      "version": "1.0.0",
+      "name": {
+        "zh": "重锤动效",
+        "en": "Kinetic Slam",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "GSAP 时间轴引擎驱动：弹性重锤开场胶囊 + 节拍爆点动态字幕，自带主色与字号调节",
+        "en": "GSAP paused-timeline motion: elastic slam opener badge and rhythmic kinetic pulse captions",
+        "locales": {}
+      },
+      "tags": [
+        "gsap",
+        "kinetic",
+        "motion",
+        "viral",
+        "animated"
+      ],
+      "category": "general",
+      "order": 68,
+      "sha256": "1ded4cdea6e5622b8af2bc0e8229f31a270825e4d39039dfc170ab1485e6e205",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kinetic_slam_pro-1.0.0.zip",
+      "size_bytes": 82891,
+      "min_app_version": "1.6.4",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kinetic_slam_pro-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kinetic_slam_pro-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kinetic_slam_pro-1.0.0.preview.webm"
+    },
+    {
+      "id": "sticker_steps",
+      "version": "1.0.0",
+      "name": {
+        "zh": "贴纸攻略",
+        "en": "Step Sticker",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 17 万播放 Travel Light：顶部 3 步状态切换标签（当前步亮红）+ 底部逐词弹跳贴纸块字幕",
+        "en": "Faithful to 169K-view Travel Light: top 3-step active-red progress pills + spring-popping word-by-word sticker tile captions",
+        "locales": {}
+      },
+      "tags": [
+        "steps",
+        "stickers",
+        "tutorial",
+        "tips",
+        "animated"
+      ],
+      "category": "knowledge",
+      "order": 68,
+      "sha256": "a5f9b1701ff7819c1415f9849c36f012175d13a695b25a29c826066a3d8895fc",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.zip",
+      "size_bytes": 329204,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.preview.webm"
+    },
+    {
+      "id": "red_white_kinetic",
+      "version": "1.0.0",
+      "name": {
+        "zh": "高能双拍",
+        "en": "Pulse Clash",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "专为高能观点口播打造：红白交错大小字体 30fps 弹性动效字幕，重点词巨幅红白交替炸屏且严格避脸",
+        "en": "High-energy alternating crimson-red and pure-white mixed-size kinetic captions with bouncy 30fps spring motion",
+        "locales": {}
+      },
+      "tags": [
+        "kinetic",
+        "red",
+        "white",
+        "viral",
+        "animated"
+      ],
+      "category": "general",
+      "order": 69,
+      "sha256": "a6ad1cbb14c68f9cd53ab1b8ce00aec4cbcfb8a65e5b79b00ad15cbcf265dc48",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.zip",
+      "size_bytes": 250783,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.preview.webm"
+    },
+    {
+      "id": "depth_billboard",
+      "version": "1.0.0",
+      "name": {
+        "zh": "穿影巨幕",
+        "en": "Depth Titan",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "3 层本地人像抠图：巨幅 Anton 标题从人物头肩背后穿过，前景安全区叠加利落动态字幕",
+        "en": "Local 3-layer subject matte: monumental Anton headline passing cleanly behind the speaker's head and shoulders",
+        "locales": {}
+      },
+      "tags": [
+        "depth",
+        "3d",
+        "behind",
+        "viral",
+        "animated"
+      ],
+      "category": "general",
+      "order": 70,
+      "sha256": "61c0df9d0cbe89cf124d31547dfdf7dc1b20dc67b919e89d102c9f2685e25048",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.zip",
+      "size_bytes": 352348,
+      "min_app_version": "1.6.3",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.preview.webm"
+    },
+    {
+      "id": "depth_zen",
+      "version": "1.0.0",
+      "name": {
+        "zh": "浮世留白",
+        "en": "Zen Behind",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 Bonsai Patience：3 层人像抠图实现句首文字藏于人物背后，前景以修长斜体衬线大字承接金句",
+        "en": "Faithful to Bonsai Patience: 3-layer subject matte puts lead-in text behind the speaker with foreground italic serif emphasis",
+        "locales": {}
+      },
+      "tags": [
+        "depth",
+        "serif",
+        "editorial",
+        "zen",
+        "animated"
+      ],
+      "category": "general",
+      "order": 71,
+      "sha256": "0eff4b5870fd29b3433622b083ee9c2f0936b11b6a017d07230102614024a9f3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.zip",
+      "size_bytes": 361841,
+      "min_app_version": "1.6.3",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.preview.webm"
+    },
+    {
+      "id": "dynamic_word_shout",
+      "version": "1.0.0",
+      "name": {
+        "zh": "重拍炸词",
+        "en": "Kinetic Shout",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 Build Your Keyboard（修复静态字）：每句口播动态切换巨幅大白关键词 + 下方紧凑黑底字幕条",
+        "en": "Faithful to Build Your Keyboard: giant white uppercase hero word dynamically updates on every cue above a tight black bar",
+        "locales": {}
+      },
+      "tags": [
+        "shout",
+        "dynamic",
+        "white",
+        "viral",
+        "animated"
+      ],
+      "category": "general",
+      "order": 72,
+      "sha256": "151c570da4148d6eb7fa65e8f3bd3b3839223071c055b870af45991413999a7a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.zip",
+      "size_bytes": 308114,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.preview.webm"
+    },
+    {
+      "id": "yellow_sans_hook",
+      "version": "1.0.0",
+      "name": {
+        "zh": "高光金句",
+        "en": "Spotlight Gold",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 35 万播放 How to Draw Better：纯无衬线高对比亮黄粗体左对齐字幕 + 顶部极简主题签，绝不遮脸",
+        "en": "Faithful to 354K-view How to Draw Better: crisp bold sans-serif vivid yellow left-aligned captions in face-safe zone",
+        "locales": {}
+      },
+      "tags": [
+        "yellow",
+        "sans",
+        "tips",
+        "creator",
+        "animated"
+      ],
+      "category": "knowledge",
+      "order": 73,
+      "sha256": "7bc0ee9942070e478310fa4a03e615a4e0bfe151e104ca0920697e800c5394ff",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.zip",
+      "size_bytes": 219068,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.preview.webm"
+    },
+    {
+      "id": "verdict_meter",
+      "version": "1.0.0",
+      "name": {
+        "zh": "红黑裁判",
+        "en": "Verdict Bar",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "对标 20 万播放 Battery Health Myth：顶部动态三档评测条（MYTH / NEUTRAL / PROVEN）随口播高亮 + 底部白字黑边字幕",
+        "en": "Faithful to 204K-view Battery Health Myth: animated 3-tier verdict meter bar at top + crisp white outlined captions",
+        "locales": {}
+      },
+      "tags": [
+        "review",
+        "verdict",
+        "myth",
+        "tech",
+        "animated"
+      ],
+      "category": "knowledge",
+      "order": 74,
+      "sha256": "aefe22b5b2b663377710ce41e97d29d201507e674d36e28912c6c4231b099b1e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.zip",
+      "size_bytes": 244181,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.preview.webm"
+    },
+    {
+      "id": "split_headline_pop",
+      "version": "1.0.0",
+      "name": {
+        "zh": "酸橙跳词",
+        "en": "Acid Pop",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "高留存口播神器：荧光绿胶囊随说话节奏逐词丝滑跳跃高亮当前词，清晰现代且严格避让人脸",
+        "en": "High-retention kinetic captions: electric-lime pill smoothly hops word-by-word in sync with speech in the face-safe zone",
+        "locales": {}
+      },
+      "tags": [
+        "lime",
+        "karaoke",
+        "pill",
+        "viral",
+        "animated"
+      ],
+      "category": "general",
+      "order": 75,
+      "sha256": "cc85f118377fb1230ddf797ff1ce7dc54b93b2681b75620eec082327adcae64f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.zip",
+      "size_bytes": 227021,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.preview.webm"
+    },
+    {
+      "id": "magazine_issue",
+      "version": "1.0.0",
+      "name": {
+        "zh": "封面特刊",
+        "en": "Cover Issue",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "高质感时尚刊物风：顶部极细横线刊号栏（ISSUE · 标题）+ 底部 Playfair Display 衬线斜体混排字幕",
+        "en": "High-fashion editorial magazine look: hairline issue header at top + refined Playfair Display regular/italic captions",
+        "locales": {}
+      },
+      "tags": [
+        "magazine",
+        "editorial",
+        "playfair",
+        "fashion",
+        "animated"
+      ],
+      "category": "general",
+      "order": 76,
+      "sha256": "12bab528b01cc095854d6ecf3edf17dd9642b3742d801c8b5bdd03b08ee7a033",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.zip",
+      "size_bytes": 470200,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.preview.webm"
+    },
+    {
+      "id": "depth_chapter_num",
+      "version": "1.0.0",
+      "name": {
+        "zh": "序幕破界",
+        "en": "Chapter Zero",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "3 层人像抠图：巨幅半透明 01/02/03 章节号随干货要点从人物背后动态滑出，前景配清晰要点字幕",
+        "en": "3-layer subject matte: monumental translucent 01/02/03 chapter numbers dynamically slide behind speaker per takeaway",
+        "locales": {}
+      },
+      "tags": [
+        "depth",
+        "chapter",
+        "list",
+        "tips",
+        "3d"
+      ],
+      "category": "knowledge",
+      "order": 77,
+      "sha256": "1ba6318b127defce9ce0c13417904e57919f0175603cc1887bbeb97d2261e20f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.zip",
+      "size_bytes": 333086,
+      "min_app_version": "1.6.3",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.preview.webm"
+    },
+    {
+      "id": "depth_neon_glow",
+      "version": "1.0.0",
+      "name": {
+        "zh": "赛博背光",
+        "en": "Cyber Halo",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "3 层人像抠图：赛博发光网格与霓虹光晕环绕人物背后，动态发光关键词穿背而出，适合科技/AI/游戏赛道",
+        "en": "3-layer subject matte: cyber neon grid aura + dynamic glowing power word behind speaker for tech, AI & gaming clips",
+        "locales": {}
+      },
+      "tags": [
+        "depth",
+        "neon",
+        "cyber",
+        "tech",
+        "3d"
+      ],
+      "category": "general",
+      "order": 78,
+      "sha256": "8e2be522beca696c2bae8fd131edf9a71af30f4868684461cd61e63395dfec6b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.zip",
+      "size_bytes": 357954,
+      "min_app_version": "1.6.3",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.preview.webm"
+    },
+    {
+      "id": "depth_card_peek",
+      "version": "1.0.0",
+      "name": {
+        "zh": "肩后情报",
+        "en": "Alpha Peek",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "3 层人像抠图：暗黑金融/增长走势数据卡从人物头肩背后动态探出并画线，前景配利落商业口播字幕",
+        "en": "3-layer subject matte: dark financial/KPI trend card peeks smoothly out from behind the speaker with live sparkline",
+        "locales": {}
+      },
+      "tags": [
+        "depth",
+        "finance",
+        "kpi",
+        "business",
+        "3d"
+      ],
+      "category": "knowledge",
+      "order": 79,
+      "sha256": "93a8a208a7718f98b900e3f7a666c14ad0c106a865d837e32878c9e4f02b0dc0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.zip",
+      "size_bytes": 261449,
+      "min_app_version": "1.6.3",
+      "author": "AutoClip",
+      "featured": false,
+      "badge": null,
+      "status": "published",
+      "target_locales": [],
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.preview.webm"
+    }
+  ],
+  "overrides": {},
+  "removed_ids": []
+}

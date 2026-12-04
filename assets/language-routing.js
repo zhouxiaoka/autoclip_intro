@@ -3,6 +3,7 @@
   'use strict';
   const root = new URL('../', document.currentScript.src);
   const routes = new Set(['', 'cases/', 'use-cases/podcast/', 'use-cases/course/', 'features/publish/', 'features/auto-cover/', 'features/style-cloner/', 'templates/', 'features/game-streams/', 'alternatives/opusclip/', 'guides/first-clips/', 'guides/podcast-to-shorts/', 'guides/local-vs-cloud/', 'guides/twitch-vod-to-shorts/', 'cases/jensen-dwarkesh/', 'cases/tim-luoyonghao/', 'cases/autoclip-first-run/', 'blog/', 'blog/what-drives-views/', 'blog/what-drives-views/sources/']);
+  const isPaired = page => routes.has(page) || /^templates\/[a-z0-9_-]+\/$/.test(page);
   function path(url) {
     if (url.origin !== root.origin || !url.pathname.startsWith(root.pathname)) return null;
     return url.pathname.slice(root.pathname.length).replace(/^en\//, '').replace(/index\.html$/, '');
@@ -10,7 +11,7 @@
   function localized(url, language) {
     const page = path(url);
     if (page === null) return url;
-    if (routes.has(page)) {
+    if (isPaired(page)) {
       if (!['zh', 'en'].includes(language)) return url;
       url.pathname = root.pathname + (language === 'en' ? 'en/' : '') + page;
       url.searchParams.delete('lang');
