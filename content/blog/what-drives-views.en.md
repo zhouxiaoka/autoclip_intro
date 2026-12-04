@@ -1,5 +1,5 @@
 ---
-title: "Pick the moment, not the effect: what 158 short clips taught us about what drives views"
+title: "What Drives Short-Form Views? Data From 158 Clips | AutoClip"
 date: 2026-10-09
 authors: AutoClip Team
 tags: [Research]

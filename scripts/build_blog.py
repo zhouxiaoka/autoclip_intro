@@ -609,6 +609,7 @@ def header_html(page_route, language, home):
       {''.join(links)}
     </nav>
     <div class="nav-right">
+      <div id="ac-docsearch" class="nav-docsearch"></div>
       <div class="lang">
         <select id="language" aria-label="Language / 语言">
           {''.join(opts)}
@@ -703,7 +704,7 @@ def pager_html(older, newer, page_route, language):
 
 
 def alternates(zh_url, en_url):
-    default = zh_url or en_url
+    default = en_url or zh_url
     lines = []
     if zh_url:
         lines.append(f'<link rel="alternate" hreflang="zh-CN" href="{esc(zh_url)}">')
@@ -719,6 +720,11 @@ def document(page_route, language, title, description, image, zh_url, en_url, js
     locale = 'zh_CN' if language == 'zh' else 'en_US'
     feed = ('en/' if language == 'en' else '') + 'blog/feed.xml'
     head_links = alternates(zh_url, en_url)
+    fonts_href = (
+        'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;display=swap'
+        if language == 'en'
+        else 'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500&amp;family=Noto+Serif+SC:wght@600&amp;display=swap'
+    )
     return f'''<!DOCTYPE html>
 <html lang="{html_lang}" data-static-language="{language}" data-source-path="{esc(source_path)}">
 <head>
@@ -740,7 +746,7 @@ def document(page_route, language, title, description, image, zh_url, en_url, js
 <link rel="icon" href="{esc(asset(page_route, 'logo.svg'))}">
 {head_links}
 <link rel="alternate" type="application/rss+xml" title="{esc(COPY[language]['index_title'])}" href="{esc(rel_to(page_route, feed))}">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500&amp;family=Noto+Serif+SC:wght@600&amp;display=swap" rel="stylesheet">
+<link href="{fonts_href}" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="{esc(asset(page_route, 'tokens.css'))}">
 <link rel="stylesheet" href="{esc(asset(page_route, 'assets/home.css?v=2026-10-09-blog'))}">
 <link rel="stylesheet" href="{esc(asset(page_route, 'assets/blog.css?v=2026-10-09-meta'))}">

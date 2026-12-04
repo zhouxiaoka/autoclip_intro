@@ -24,6 +24,8 @@ class SearchPages(unittest.TestCase):
             self.assertIn('rel="canonical" href="https://autoclip.tv/en/'+path+'"',text)
             self.assertEqual(re.findall(r'hreflang="([^"]+)"',text),['zh-CN','en','x-default'])
             self.assertIn('hreflang="zh-CN" href="https://autoclip.tv/'+path+'"',text)
+            self.assertIn('hreflang="en" href="https://autoclip.tv/en/'+path+'"',text)
+            self.assertIn('hreflang="x-default" href="https://autoclip.tv/en/'+path+'"',text)
             if not path:self.assertIn('Cloud transcription, image generation and publishing-service fees are excluded.',body)
 
     def test_case_video_schema_matches_playable_output_and_sitemap_has_all_articles(self):
@@ -74,20 +76,30 @@ class SearchPages(unittest.TestCase):
                 a=re.search(fr'data-i18n="faq.{i}.a">([^<]*)',text)[1]
                 self.assertEqual(unescape(q),question['name']);self.assertEqual(unescape(a),question['acceptedAnswer']['text'])
 
-    def test_homepage_social_cards_default_to_english_and_en_pages_use_english_og_image(self):
+    def test_homepage_social_cards_match_page_language_and_en_pages_use_english_og_image(self):
         import html
-        from build_search_pages import SOCIAL_DESC_EN, SOCIAL_IMAGE_EN, SOCIAL_TITLE_EN, SOCIAL_IMAGE_ALT_EN
+        from build_search_pages import SOCIAL_IMAGE_ZH, SOCIAL_IMAGE_ALT_ZH, SOCIAL_IMAGE_EN, SOCIAL_IMAGE_ALT_EN, catalogs
+        self.assertTrue((ROOT/'img/og.png').is_file())
         self.assertTrue((ROOT/'img/og-en.png').is_file())
-        alt_escaped = html.escape(SOCIAL_IMAGE_ALT_EN, quote=True)
-        desc_escaped = html.escape(SOCIAL_DESC_EN, quote=True)
-        for rel in ('index.html', 'en/index.html'):
+        home = catalogs()['home']
+        for rel, lang, img, alt, locale, alt_locale in (
+            ('index.html', 'zh', SOCIAL_IMAGE_ZH, SOCIAL_IMAGE_ALT_ZH, 'zh_CN', 'en_US'),
+            ('en/index.html', 'en', SOCIAL_IMAGE_EN, SOCIAL_IMAGE_ALT_EN, 'en_US', 'zh_CN'),
+        ):
             text = (ROOT/rel).read_text()
-            self.assertIn(f'<meta property="og:title" content="{SOCIAL_TITLE_EN}">', text)
-            self.assertIn(f'<meta name="twitter:title" content="{SOCIAL_TITLE_EN}">', text)
+            title_escaped = html.escape(home[lang]['title'], quote=True)
+            desc_escaped = html.escape(home[lang]['meta.desc'], quote=True)
+            alt_escaped = html.escape(alt, quote=True)
+            self.assertIn(f'<title>{title_escaped}</title>', text)
+            self.assertIn(f'<meta name="description" content="{desc_escaped}">', text)
+            self.assertIn(f'<meta property="og:title" content="{title_escaped}">', text)
+            self.assertIn(f'<meta name="twitter:title" content="{title_escaped}">', text)
             self.assertIn(f'<meta property="og:description" content="{desc_escaped}">', text)
             self.assertIn(f'<meta name="twitter:description" content="{desc_escaped}">', text)
-            self.assertIn(f'<meta property="og:image" content="{SOCIAL_IMAGE_EN}">', text)
-            self.assertIn(f'<meta name="twitter:image" content="{SOCIAL_IMAGE_EN}">', text)
+            self.assertIn(f'<meta property="og:locale" content="{locale}">', text)
+            self.assertIn(f'<meta property="og:locale:alternate" content="{alt_locale}">', text)
+            self.assertIn(f'<meta property="og:image" content="{img}">', text)
+            self.assertIn(f'<meta name="twitter:image" content="{img}">', text)
             self.assertIn(f'<meta property="og:image:alt" content="{alt_escaped}">', text)
             self.assertIn(f'<meta name="twitter:image:alt" content="{alt_escaped}">', text)
         for p in (ROOT/'en').rglob('index.html'):

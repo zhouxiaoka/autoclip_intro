@@ -27,6 +27,6 @@
 .locale-globe{display:block;width:17px;height:17px;flex:none}.locale-label-short{display:none}.locale-trigger{cursor:pointer}.locale-trigger:focus-visible{outline:2px solid var(--ac-accent);outline-offset:3px}
 
 /* Algolia DocSearch button alignment in top navbar */
-.nav-docsearch { display: inline-flex; align-items: center; }
+.nav-docsearch { display: inline-flex; align-items: center; min-width: 62px; height: 34px; }
 .nav-docsearch .DocSearch-Button { margin: 0; height: 34px; padding: 0 10px; border-radius: 999px; font-size: 13px; }
-@media (max-width: 720px) { .nav-docsearch .DocSearch-Button-Placeholder, .nav-docsearch .DocSearch-Button-Keys { display: none; } }
+@media (max-width: 720px) { .nav-docsearch { min-width: 34px; } .nav-docsearch .DocSearch-Button-Placeholder, .nav-docsearch .DocSearch-Button-Keys { display: none; } }

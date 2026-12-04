@@ -58,7 +58,8 @@ h2{font-size:var(--ac-fs-h2);font-weight:500;line-height:1.2;letter-spacing:-.01
 .gh svg{width:16px;height:16px;flex-shrink:0}
 .gh .mono{font-size:.8125rem;color:var(--ac-muted)}
 .lang select{font:inherit;font-size:.8125rem;color:var(--ac-ink);background:var(--ac-card);border:1px solid var(--ac-line);border-radius:var(--ac-r-pill);padding:6px 10px;max-width:124px;cursor:pointer}
-.nav-docsearch{display:flex;align-items:center;flex-shrink:0}
+.nav-docsearch{display:flex;align-items:center;flex-shrink:0;min-width:62px;height:34px}
+@media (max-width:720px){.nav-docsearch{min-width:34px}}
 .nav-docsearch .DocSearch-Button{margin:0;height:34px;padding:0 10px;border-radius:999px;border:1px solid var(--ac-line);background:var(--ac-card);color:var(--ac-sub);font-size:.8125rem}
 .nav-docsearch .DocSearch-Button:hover{border-color:var(--ac-muted);color:var(--ac-ink);box-shadow:none}
 .nav-docsearch .DocSearch-Search-Icon{width:14px;height:14px;color:var(--ac-sub)}

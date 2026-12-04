@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-static-language="en" data-source-path="features/game-streams/">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Stream Clipping · AutoClip v1.6.0</title>
+<meta name="description" content="Now in AutoClip 1.6.0: local game stream clipping for GTA 6, Black Myth: Wukong, Phantom Blade Zero and more. Connect OBS or import a VOD, get ready-to-post clips locally. Open source, no monthly plan.">
+<meta property="og:title" content="Game Stream Clipping · AutoClip v1.6.0">
+<meta property="og:description" content="Now in AutoClip 1.6.0: local game stream clipping for GTA 6, Black Myth: Wukong, Phantom Blade Zero and more. Connect OBS or import a VOD, get ready-to-post clips locally. Open source, no monthly plan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://autoclip.tv/en/features/game-streams/">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://autoclip.tv/en/features/game-streams/">
+<meta property="og:image" content="https://autoclip.tv/features/game-streams/assets/stream-source.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Game Stream Clipping · AutoClip v1.6.0">
+<meta name="twitter:description" content="Now in AutoClip 1.6.0: local game stream clipping for GTA 6, Black Myth: Wukong, Phantom Blade Zero and more. Connect OBS or import a VOD, get ready-to-post clips locally. Open source, no monthly plan.">
+<meta name="twitter:image" content="https://autoclip.tv/features/game-streams/assets/stream-source.webp">
+<meta name="theme-color" content="#F6F5F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#19181A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../../../logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media=&#x27;all&#x27;">
+<link rel="stylesheet" href="../../../tokens.css">
+<link rel="stylesheet" href="../../../assets/home.css?v=2026-11-23-launch">
+<link rel="stylesheet" href="../../../features/game-streams/launch.css?v=2026-11-23-v7">
+<link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/features/game-streams/">
+<link rel="alternate" hreflang="en" href="https://autoclip.tv/en/features/game-streams/">
+<link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/features/game-streams/">
+<script src="../../../assets/language-routing.js"></script>
+</head>
+<body class="v2 gs-launch">
+<div class="footer-reveal" aria-hidden="true">
+  <img src="../../../assets/art/reveal-01-camera.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../assets/art/reveal-02-wash.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../assets/art/reveal-03-scissors.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../assets/art/reveal-04-stamp.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../assets/art/reveal-05-lens.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../assets/art/reveal-06-clips.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+</div>
+<div class="page-sheet">
+
+<header class="nav">
+  <div class="container nav-in">
+    <a class="brand serif" href="../../" data-home aria-label="AutoClip"><img src="../../../logo.svg" alt="">AutoClip</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../../" data-home data-copy="nav.home">Home</a>
+      <a href="#sources" data-copy="nav.sources">6 sources</a>
+      <a href="#gta6" data-copy="nav.gta6">Highlights</a>
+      <a href="#checklist" data-copy="nav.checklist">3-step setup</a>
+    </nav>
+    <div class="nav-right">
+      <div id="ac-docsearch" class="nav-docsearch"></div>
+      <a class="gh" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">
+        <svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"></path></svg>
+        <span>GitHub</span>
+      </a>
+      <div class="lang">
+        <select id="language" aria-label="Language / 语言">
+          <option value="zh" lang="zh-CN">简体中文</option>
+          <option value="en" lang="en" selected>English</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="ko" lang="ko">한국어</option>
+          <option value="es" lang="es">Español</option>
+          <option value="pt" lang="pt-BR">Português (Brasil)</option>
+          <option value="ru" lang="ru">Русский</option>
+          <option value="fr" lang="fr">Français</option>
+        </select>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#download" data-copy="nav.cta">Download v1.6.0</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero hero-split">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="badge-row">
+        <span class="badge"><i class="rec"></i><span data-copy="hero.badge">Game stream clipping</span></span>
+        <span class="badge badge-soon" data-copy="hero.soon">Now in v1.6.0</span>
+      </div>
+      <h1 data-copy-html="hero.h1">Stream ends.<br><em>Highlights stay.</em></h1>
+      <p class="lede" data-copy="hero.lede">GTA 6, Black Myth: Wukong, Phantom Blade Zero — any game you play. Connect OBS or import a VOD, and get clips, covers and copy locally.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" id="hero-releases-cta" href="https://github.com/zhouxiaoka/autoclip/releases/latest" target="_blank" rel="noopener">
+          <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 01-3.46 0"></path></svg>
+          <span data-copy="hero.cta.primary">Download v1.6.0</span>
+        </a>
+        <a class="btn btn-secondary" href="#download" data-copy="hero.cta.secondary">Choose installer</a>
+      </div>
+      <div class="hero-alt">
+        <span class="mono" data-copy="hero.alt.note">v1.6.0 available now · macOS &amp; Windows · MIT open source</span>
+      </div>
+    </div>
+
+    <div class="hero-art" id="gs-hero-art">
+      <div class="art-panel art-a"><img data-develop src="../../../features/game-streams/assets/riso-marks.webp" width="864" height="1152" decoding="async" alt=""></div>
+      <div class="art-panel art-b"><img data-develop src="../../../features/game-streams/assets/vice-hero.webp" width="864" height="1152" fetchpriority="high" alt=""></div>
+
+      <div class="gs-hero-stack">
+        <div class="demo gs-demo" id="gs-demo">
+          <div class="demo-bar">
+            <span class="demo-dots"><i></i><i></i><i></i></span>
+            <span class="demo-bar-title"><b></b><span data-copy="demo.bar">OBS connected · v1.6.0</span></span>
+            <button type="button" class="gs-demo-replay" id="gs-demo-replay" data-copy="demo.replay">Replay</button>
+          </div>
+          <div class="demo-body">
+            <div class="gs-demo-file">
+              <div class="gs-demo-file-meta">
+                <strong data-copy="demo.file">GTA6_ViceCity_LateNight.mkv</strong>
+                <span class="mono" data-copy="demo.meta">04:18:22 · 16.4 GB · Local file</span>
+              </div>
+              <span class="gs-demo-badge" data-copy="demo.tag">Offline</span>
+            </div>
+            <div class="demo-pills">
+              <span data-copy="demo.p1">Douyin</span>
+              <span data-copy="demo.p2">Bilibili</span>
+              <span data-copy="demo.p3">TikTok</span>
+              <span data-copy="demo.p4">Shorts</span>
+            </div>
+            <ol class="demo-steps">
+              <li><span data-copy="demo.s1">Auto-starts after stream ends</span><em class="mono" data-copy="demo.s1v">Auto</em></li>
+              <li><span data-copy="demo.s2">Trim pre/post private desktop</span><em class="mono" data-copy="demo.s2v">Instant</em></li>
+              <li><span data-copy="demo.s3">Pick action + first-reaction peaks</span><em class="mono" data-copy="demo.s3v">8–45s</em></li>
+              <li><span data-copy="demo.s4">Export ready-to-post kits</span><em class="mono" data-copy="demo.s4v">6 ready</em></li>
+            </ol>
+            <div class="demo-done">
+              <span class="mono" id="gs-demo-clock">0:00</span>
+              <span data-copy="demo.done.label">Done locally · 0 GB uploaded</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gs-clip-fan" aria-hidden="true">
+          <article class="gs-mini-card">
+            <img src="../../../features/game-streams/assets/split-chase.webp" width="540" height="960" alt="">
+            <div class="gs-mini-foot">
+              <div class="gs-mini-top">
+                <span class="gs-mini-pill"><span class="gs-mini-dot" style="background:#FF6F59"></span><span data-copy="card1.tag">Douyin</span></span>
+                <span class="gs-mini-dur">0:18</span>
+              </div>
+              <strong data-copy="card1.title">5-star drift escape clutch</strong>
+            </div>
+          </article>
+          <article class="gs-mini-card">
+            <img src="../../../features/game-streams/assets/split-wuxia.webp" width="540" height="960" alt="">
+            <div class="gs-mini-foot">
+              <div class="gs-mini-top">
+                <span class="gs-mini-pill"><span class="gs-mini-dot" style="background:#F4DC3C"></span><span data-copy="card2.tag">Bilibili</span></span>
+                <span class="gs-mini-dur">0:26</span>
+              </div>
+              <strong data-copy="card2.title">1-HP parry boss clear</strong>
+            </div>
+          </article>
+          <article class="gs-mini-card">
+            <img src="../../../features/game-streams/assets/split-squad.webp" width="540" height="960" alt="">
+            <div class="gs-mini-foot">
+              <div class="gs-mini-top">
+                <span class="gs-mini-pill"><span class="gs-mini-dot" style="background:#5A8BFF"></span><span data-copy="card3.tag">TikTok</span></span>
+                <span class="gs-mini-dur">0:34</span>
+              </div>
+              <strong data-copy="card3.title">Heist blown with 10s left</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stage" id="sources">
+  <div class="container">
+    <div class="stage-head">
+      <div>
+        <span class="eyebrow" data-copy="src.eyebrow">6 replay sources</span>
+        <h2 data-copy="src.h2">Wherever you stream, every replay lands in one flow.</h2>
+        <p class="lede" data-copy="src.lede">OBS recordings, platform VODs or console capture files — pick your target platforms and export locally.</p>
+      </div>
+    </div>
+
+    <div class="gs-sources-grid">
+      <div class="gs-src-list" id="gs-src-list" role="group" aria-label="Replay sources"></div>
+      <div class="gs-src-detail" id="gs-src-detail" aria-live="polite"></div>
+    </div>
+
+    <div class="gs-archetypes" id="gta6">
+      <span class="eyebrow" data-copy="arch.eyebrow">Every game genre</span>
+      <h2 data-copy="arch.h2">One marathon stream, ready-to-post clips for every platform.</h2>
+      <p class="lede" data-copy="arch.lede">From GTA 6 open-world chaos to Phantom Blade Zero and Black Myth: Wukong boss fights — auto-reframed with facecam, covers and copy.</p>
+
+      <div class="gs-board">
+        <div class="gs-board-src">
+          <img src="../../../features/game-streams/assets/stream-source.webp" width="960" height="540" alt="" loading="lazy">
+          <span class="gs-board-src-pill"><i></i><span data-copy="board.src.tag">Twitch / OBS live VOD</span></span>
+          <span class="gs-board-src-dur">8:36:14</span>
+        </div>
+
+        <div class="gs-board-bridge">
+          <span data-copy="board.bridge.label">Highlight detection + facecam split-screen reframe</span>
+          <strong data-copy="board.bridge.btn">AutoClip 1.6.0</strong>
+        </div>
+
+        <div class="gs-multi-strip">
+          <article class="gs-mcard is-wide">
+            <span class="gs-mcard-plat" style="--plat-bg:#C92434" data-copy="arch.4.src">YouTube / Bilibili · 16:9</span>
+            <div class="gs-mcard-frame">
+              <img src="../../../features/game-streams/assets/wide-guide.webp" width="960" height="540" alt="" loading="lazy">
+              <div class="gs-mcard-foot">
+                <div class="gs-mcard-cap">
+                  <strong data-copy="arch.4.h">Coastal secret route guide</strong>
+                  <span data-copy="arch.4.meta">0:48 · Walkthrough</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="gs-mcard">
+            <span class="gs-mcard-plat" style="--plat-bg:#1D1C22" data-copy="arch.1.src">Douyin · 9:16</span>
+            <div class="gs-mcard-frame">
+              <img src="../../../features/game-streams/assets/split-chase.webp" width="540" height="960" alt="" loading="lazy">
+              <div class="gs-mcard-foot">
+                <div class="gs-mcard-cap">
+                  <strong data-copy="arch.1.h">5-star drift escape clutch</strong>
+                  <span data-copy="arch.1.meta">0:18 · GTA 6</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="gs-mcard">
+            <span class="gs-mcard-plat" style="--plat-bg:#008AC5" data-copy="arch.3.src">Bilibili · 9:16</span>
+            <div class="gs-mcard-frame">
+              <img src="../../../features/game-streams/assets/split-wuxia.webp" width="540" height="960" alt="" loading="lazy">
+              <div class="gs-mcard-foot">
+                <div class="gs-mcard-cap">
+                  <strong data-copy="arch.3.h">1-HP parry boss clear</strong>
+                  <span data-copy="arch.3.meta">0:26 · Phantom Blade / Wukong</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="gs-mcard">
+            <span class="gs-mcard-plat" style="--plat-bg:#2A1F3D" data-copy="arch.2.src">TikTok / Shorts</span>
+            <div class="gs-mcard-frame">
+              <img src="../../../features/game-streams/assets/split-squad.webp" width="540" height="960" alt="" loading="lazy">
+              <div class="gs-mcard-foot">
+                <div class="gs-mcard-cap">
+                  <strong data-copy="arch.2.h">Heist blown with 10s left</strong>
+                  <span data-copy="arch.2.meta">0:34 · Squad reaction</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="gs-strip-pills">
+          <div class="gs-strip-pill"><b data-copy="arch.1.t1">8s+ short beats</b><span data-copy="arch.1.p">Short 8s+ stunts stay intact instead of getting dropped.</span></div>
+          <div class="gs-strip-pill"><b data-copy="arch.2.t1">Keep first reaction</b><span data-copy="arch.2.p">Holds past the moment to keep the gasp and squad laugh.</span></div>
+          <div class="gs-strip-pill"><b data-copy="arch.3.t1">Every game genre</b><span data-copy="arch.3.p">Built for GTA 6, Phantom Blade Zero, Wukong and more.</span></div>
+          <div class="gs-strip-pill"><b data-copy="arch.4.t1">16:9 + 9:16 together</b><span data-copy="arch.4.p">Landscape guides and vertical facecam cuts in one run.</span></div>
+        </div>
+      </div>
+
+      <div class="gs-case-callout">
+        <span data-copy="arch.callout">Frames above model real Twitch / Bilibili stream framing in v1.6.0. Try v1.6.0 and submit your real clips to the showcase.</span>
+        <a href="https://github.com/zhouxiaoka/autoclip/discussions/new?category=show-and-tell" target="_blank" rel="noopener" data-copy="arch.submit">Submit your stream clips →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section band-white" id="why">
+  <div class="container">
+    <span class="eyebrow" data-copy="ways.eyebrow">Why switch</span>
+    <h2 data-copy="ways.h2">Skip late-night scrubbing and cloud upload queues.</h2>
+    <p class="lede" data-copy="ways.lede">After a long stream, let your computer handle trimming, picking and packaging.</p>
+    <div class="ways">
+      <article class="way old">
+        <span class="way-k mono" data-copy="ways.a.k">Manual editing</span>
+        <div class="tline" aria-hidden="true">
+          <i class="ph"></i>
+          <div class="tr"><b style="left:3%;width:26%"></b><b style="left:33%;width:18%"></b><b style="left:55%;width:36%"></b></div>
+          <div class="tr"><b style="left:6%;width:42%"></b><b style="left:54%;width:28%"></b></div>
+          <div class="tr sub"><b style="left:2%;width:12%"></b><b style="left:16%;width:10%"></b><b style="left:29%;width:14%"></b><b style="left:46%;width:9%"></b><b style="left:59%;width:16%"></b><b style="left:78%;width:12%"></b></div>
+        </div>
+        <p data-copy="ways.a.p">Scrubbing a 15 GB recording at 3 AM for highlights and captions burns you out fast.</p>
+      </article>
+      <article class="way old">
+        <span class="way-k mono" data-copy="ways.b.k">Cloud subscriptions</span>
+        <div class="gs-upload-box" aria-hidden="true">
+          <div class="gs-upload-row"><span data-copy="ways.b.file">Uploading 16.4 GB...</span><span data-copy="ways.b.pct">24% · Queued</span></div>
+          <div class="gs-upload-bar"><i></i></div>
+          <div class="gs-upload-tags"><span data-copy="ways.b.t1">Peak-hour queues</span><span data-copy="ways.b.t2">$19–$49/mo plans</span></div>
+        </div>
+        <p data-copy="ways.b.p">Upload gigabytes first, wait in queues, and pay every month.</p>
+      </article>
+      <article class="way now">
+        <span class="way-k mono" data-copy="ways.c.k">AutoClip 1.6.0</span>
+        <div class="one-btn" aria-hidden="true"><span data-copy="ways.c.btn">Auto post-stream</span></div>
+        <ul class="one-list">
+          <li data-copy="ways.c.1">Auto-starts after OBS stops, trims desktop fast</li>
+          <li data-copy="ways.c.2">Picks action peaks plus first reactions</li>
+          <li data-copy="ways.c.3">Delivers clips, covers and platform copy</li>
+        </ul>
+        <p data-copy="ways.c.p">Runs locally. Open source, free, no monthly plan.</p>
+      </article>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b data-copy="stat.1.v">0 sec</b><span data-copy="stat.1.l">Waiting on multi-GB cloud uploads</span></div>
+      <div class="stat"><b data-copy="stat.2.v">Instant trim</b><span data-copy="stat.2.l">Cuts pre/post desktop in seconds with zero quality loss</span></div>
+      <div class="stat"><b data-copy="stat.3.v">8–45s</b><span data-copy="stat.3.l">Keeps both short stunts and full reactions</span></div>
+      <div class="stat"><b data-copy="stat.4.v">No sub</b><span data-copy="stat.4.l">Free open-source app; bring your own key or local model</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="checklist">
+  <div class="container">
+    <span class="eyebrow" data-copy="story.eyebrow">3-step setup</span>
+    <h2 data-copy="story.h2">Three minutes before you go live. Sleep right after.</h2>
+    <div class="story">
+      <ol class="story-nav">
+        <li data-story-nav="0"><span class="mono">01</span><b data-copy="story.1.h">Connect OBS, privacy trim &amp; budget</b></li>
+        <li data-story-nav="1"><span class="mono">02</span><b data-copy="story.2.h">Or import Twitch / capture recordings</b></li>
+        <li data-story-nav="2"><span class="mono">03</span><b data-copy="story.3.h">Review in 5 minutes, post everywhere</b></li>
+      </ol>
+      <div class="story-panels">
+        <article class="panel" data-story="0">
+          <h3 data-copy="story.1.h">Connect OBS, privacy trim &amp; budget</h3>
+          <p data-copy="story.1.p">Turn on OBS connection, pick how many minutes to trim at start/end, and set a per-session budget cap.</p>
+          <div class="pane">
+            <div class="gs-pane-kv">
+              <div class="gs-kv"><span data-copy="story.1.k1">OBS link</span><strong data-copy="story.1.v1">Detects stream end</strong></div>
+              <div class="gs-kv"><span data-copy="story.1.k2">Privacy trim</span><strong data-copy="story.1.v2">Cuts head &amp; tail desktop</strong></div>
+              <div class="gs-kv"><span data-copy="story.1.k3">Budget cap</span><strong data-copy="story.1.v3">Custom AI call limit</strong></div>
+            </div>
+          </div>
+        </article>
+        <article class="panel" data-story="1">
+          <h3 data-copy="story.2.h">Or import Twitch / capture recordings</h3>
+          <p data-copy="story.2.p">Pull recent Twitch VODs quietly in the background, or drop in PS5 capture and local files anytime.</p>
+          <div class="pane">
+            <ul class="gs-pane-list">
+              <li><span data-copy="story.2.i1">OBS auto-capture</span><em data-copy="story.2.v1">Starts once saved</em></li>
+              <li><span data-copy="story.2.i2">Twitch VODs</span><em data-copy="story.2.v2">Background fetch</em></li>
+              <li><span data-copy="story.2.i3">Console capture / local</span><em data-copy="story.2.v3">Pick file and go</em></li>
+            </ul>
+          </div>
+        </article>
+        <article class="panel" data-story="2">
+          <h3 data-copy="story.3.h">Review in 5 minutes, post everywhere</h3>
+          <p data-copy="story.3.p">Browse candidates grouped by topic and grab finished clips, covers and copy for every platform.</p>
+          <div class="pane">
+            <div class="kit-mock">
+              <span class="mono" data-copy="story.3.k">Publish kit · Game stream</span>
+              <b data-copy="story.3.title">5-star alley clutch — entire squad loses it on comms</b>
+              <i class="sk w90"></i><i class="sk w70"></i><i class="sk w40 accent"></i>
+              <div class="kit-files mono">
+                <span data-copy="story.3.f1">clip_9x16.mp4</span>
+                <span data-copy="story.3.f2">clip_16x9.mp4</span>
+                <span data-copy="story.3.f3">cover.jpg + post.txt</span>
+              </div>
+              <div class="kit-btns">
+                <span data-copy="story.3.b1">Copy text</span>
+                <span class="cta" data-copy="story.3.b2">Export kit</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="compare">
+  <div class="container">
+    <span class="eyebrow" data-copy="cmp.eyebrow">Local open source vs cloud plans</span>
+    <h2 data-copy="cmp.h2">Skip the upload queue and the monthly subscription.</h2>
+    <div class="compare">
+      <div class="crow head"><span class="l"></span><span class="a" data-copy="cmp.col.a">AutoClip 1.6.0</span><span class="b" data-copy="cmp.col.b">Cloud clipping subscriptions</span></div>
+      <div class="crow"><span class="l" data-copy="cmp.1.l">Multi-GB VODs</span><span class="a" data-copy="cmp.1.a">Processed locally; instant desktop trim, zero upload</span><span class="b" data-copy="cmp.1.b">Upload first; peak-hour server queues</span></div>
+      <div class="crow"><span class="l" data-copy="cmp.2.l">Pricing</span><span class="a" data-copy="cmp.2.a">Free MIT app; pay only your own API usage with caps</span><span class="b" data-copy="cmp.2.b">Monthly plans ($19–$49/mo) with minute caps</span></div>
+      <div class="crow"><span class="l" data-copy="cmp.3.l">Privacy</span><span class="a" data-copy="cmp.3.a">Raw VODs stay on your PC; desktop trimmed before analysis</span><span class="b" data-copy="cmp.3.b">Full recordings uploaded to third-party servers</span></div>
+      <div class="crow"><span class="l" data-copy="cmp.4.l">Platforms</span><span class="a" data-copy="cmp.4.a">TikTok, Shorts, Reels, YouTube, Douyin, Bilibili &amp; XHS</span><span class="b" data-copy="cmp.4.b">Mostly Western vertical platforms</span></div>
+      <div class="crow"><span class="l" data-copy="cmp.5.l">Control</span><span class="a" data-copy="cmp.5.a">Grouped review keeping 8–45s stunts and reactions</span><span class="b" data-copy="cmp.5.b">Black-box cuts that drop short plays or reactions</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="download">
+  <div class="container">
+    <div class="cta-band">
+      <img class="cta-art" data-develop src="../../../features/game-streams/assets/riso-collage.webp" width="1280" height="720" alt="" loading="lazy">
+      <div class="cta-card">
+        <span class="eyebrow" data-copy="cta.eyebrow">Now in v1.6.0</span>
+        <h2 data-copy="cta.h2">Download AutoClip 1.6.0 — turn tonight’s stream into clips.</h2>
+        <p class="lede" data-copy="cta.lede">Built for Apple Silicon macOS and Windows x64 with Python and FFmpeg bundled.</p>
+        <div class="gs-cta-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/zhouxiaoka/autoclip/releases/latest" target="_blank" rel="noopener" data-copy="cta.releases">Download on GitHub Releases</a>
+          <a class="btn btn-secondary btn-sm" href="../../" data-home data-copy="cta.docs">Back to home</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="dl">
+      <div class="dlcard" id="dl-card-mac">
+        <div class="hd">
+          <h3><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"></path></svg>macOS</h3>
+          <span class="ver">v1.6.8 · 197 MB</span>
+        </div>
+        <p class="req" data-copy="dl.mac.req">Apple Silicon (M-series) · macOS 13+. Portable runtime bundled — ready out of the box.</p>
+        <a class="btn btn-primary" id="dl-mac-btn" href="https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.8/AutoClip.Desktop_1.6.8_aarch64.dmg" data-copy="dl.mac.btn">Download macOS (.dmg)</a>
+      </div>
+      <div class="dlcard" id="dl-card-win">
+        <div class="hd">
+          <h3><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1.03v7.25H3V5.5zm0 13l7.5 1.03v-7.16H3v6.13zm8.32 1.14L21 21v-8.63h-9.68v7.27zm0-15.28v7.36H21V3l-9.68 1.36z"></path></svg>Windows</h3>
+          <span class="ver">v1.6.8 · 205 MB</span>
+        </div>
+        <p class="req" data-copy="dl.win.req">Windows 10 / 11, x64. Per-user install with portable runtime bundled.</p>
+        <a class="btn btn-primary" id="dl-win-btn" href="https://github.com/zhouxiaoka/autoclip/releases/download/v1.6.8/AutoClip.Desktop_1.6.8_x64-setup.exe" data-copy="dl.win.btn">Download Windows (.exe)</a>
+      </div>
+    </div>
+
+    <div class="gs-share-bar">
+      <div class="gs-share-copy">
+        <strong data-copy="share.title">Share with your squad or editor</strong>
+        <span data-copy="share.desc">Drop this link in Discord or your creator group so everyone can try v1.6.0.</span>
+      </div>
+      <button type="button" class="btn btn-secondary btn-sm" id="gs-share-btn" data-copy="share.btn">Copy page link</button>
+    </div>
+
+    <p class="gs-disclaimer" data-copy="disclaimer">Trademark &amp; artwork notice: Grand Theft Auto / GTA 6 is a registered trademark of Rockstar Games / Take-Two Interactive; all other game titles belong to their respective owners. AutoClip is an independent open-source tool with no official affiliation. Visuals are original stylized illustrations, not in-game footage.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="fcol"><h3 data-f="h.product">Product</h3><a href="../../#how" data-f="oneclick">One-click clips</a><a href="../../cases/" data-f="cases">Case library</a><a href="../../#numbers" data-f="numbers">Speed &amp; cost</a><a href="../../#download" data-f="download">Download</a><a href="https://github.com/zhouxiaoka/autoclip/releases/latest" target="_blank" rel="noopener" data-f="releases">Releases</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CHANGELOG.md" target="_blank" rel="noopener" data-f="changelog">Changelog</a></div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <div class="fcol"><h3 data-f="h.uses">Use cases</h3><a href="../../use-cases/podcast/" data-f="podcast">Interviews &amp; podcasts</a><a href="../../use-cases/course/" data-f="course">Courses</a><a href="./" data-f="gamestreams">Game streams · 1.6</a><a href="../publish/" data-f="publish">Publish everywhere</a><a href="../auto-cover/" data-f="cover">Auto cover</a></div>
+        <div class="fcol"><h3 data-f="h.res">Resources</h3><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/USER_INSTALLATION_GUIDE.md" target="_blank" rel="noopener" data-f="install">Install &amp; first clip</a><a href="../../guides/first-clips/" data-f="first">First clips</a><a href="../../guides/podcast-to-shorts/" data-f="shortsGuide">Podcast to Shorts</a><a href="../../guides/local-vs-cloud/" data-f="choice">Local vs cloud</a><a href="../../blog/" data-f="blog">Blog</a><a href="../../../guides/publish/?lang=en" data-f="guide">Publish guide</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/MULTI_LLM_PROVIDER_GUIDE.md" target="_blank" rel="noopener" data-f="models">Model setup</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/FAQ.md" target="_blank" rel="noopener" data-f="faq">FAQ</a><a href="../../../llms.txt" data-f="llms">For AI systems</a><a href="../../../analytics/" data-f="privacy">Privacy</a></div>
+        <div class="fcol"><h3 data-f="h.dev">Developers</h3><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-f="github">GitHub</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-f="cli">CLI / MCP</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/DOCKER.md" target="_blank" rel="noopener" data-f="docker">Docker</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener" data-f="skill">Agent skill</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-f="contrib">Contributing</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-f="license">MIT License</a></div>
+        <div class="fcol"><h3 data-f="h.comm">Community</h3><a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-f="discuss">Discussions</a><a href="https://github.com/zhouxiaoka/autoclip/discussions/new?category=show-and-tell" target="_blank" rel="noopener" data-f="submit">Share your clips</a><a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-f="issue">Report a bug</a><a href="https://github.com/zhouxiaoka/autoclip/issues/96" target="_blank" rel="noopener" data-f="known">Known issues</a><a href="mailto:christine_zhouye@163.com" data-f="contact">Contact</a></div>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-social">
+        <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" aria-label="GitHub"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"></path></svg></a>
+        <a href="mailto:christine_zhouye@163.com" aria-label="Email"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg></a>
+      </div>
+      <span data-f="copy">© 2025–2026 AutoClip · MIT License</span>
+    </div>
+    <a class="footer-mark" href="../../" data-home aria-label="AutoClip">
+      <svg class="footer-wordmark" viewbox="0 0 920 168" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <text x="460" y="148" text-anchor="middle">AutoClip</text>
+      </svg>
+    </a>
+  </div>
+</footer>
+<div class="footer-reveal-end" aria-hidden="true"></div>
+</div>
+
+<script src="../../../features/game-streams/launch.js?v=2026-11-23-v7"></script>
+<script src="../../../assets/footer.js"></script>
+<script src="../../../assets/motion.js"></script>
+<script src="../../../assets/analytics-config.js"></script>
+<script src="../../../assets/analytics.js"></script>
+</body>
+</html>

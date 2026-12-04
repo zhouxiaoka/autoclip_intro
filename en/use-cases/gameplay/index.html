@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="robots" content="noindex">
 <title>Game stream clipping | AutoClip</title>
-<link rel="canonical" href="https://autoclip.tv/features/game-streams/">
-<meta http-equiv="refresh" content="0; url=../../../features/game-streams/?lang=en">
+<link rel="canonical" href="https://autoclip.tv/en/features/game-streams/">
+<meta http-equiv="refresh" content="0; url=../../features/game-streams/">
 <script>
 const params = new URLSearchParams(location.search);
-if (!params.has('lang')) params.set('lang', 'en');
-location.replace('../../../features/game-streams/?' + params.toString() + location.hash);
+params.delete('lang');
+const qs = params.toString();
+location.replace('../../features/game-streams/' + (qs ? '?' + qs : '') + location.hash);
 </script>
 </head>
 <body>
-<p>This page has moved to <a href="../../../features/game-streams/?lang=en">Game stream clipping · AutoClip 1.6.0</a>.</p>
+<p>This page has moved to <a href="../../features/game-streams/">Game stream clipping · AutoClip</a>.</p>
 </body>
 </html>

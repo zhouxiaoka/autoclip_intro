@@ -9,6 +9,9 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 ## Guides and recorded cases
 
 - [English website](https://autoclip.tv/en/)
+- [AI Style Cloner](https://autoclip.tv/en/features/style-cloner/)
+- [Template Gallery](https://autoclip.tv/en/templates/)
+- [Game stream clipping](https://autoclip.tv/en/features/game-streams/)
 - [First clips](https://autoclip.tv/en/guides/first-clips/)
 - [Podcast to Shorts](https://autoclip.tv/en/guides/podcast-to-shorts/)
 - [Local vs cloud](https://autoclip.tv/en/guides/local-vs-cloud/)

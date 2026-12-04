@@ -2,6 +2,8 @@
   'use strict';
 
   const RELEASES_URL = 'https://github.com/zhouxiaoka/autoclip/releases/latest';
+  const ASSET_BASE = document.currentScript ? new URL('./', document.currentScript.src) : new URL('./', location.href);
+  const assetUrl = (rel) => new URL(rel, ASSET_BASE).href;
 
   const COPY = {
     zh: {
@@ -516,7 +518,7 @@
       btn.setAttribute('aria-pressed', src.id === activeSourceId ? 'true' : 'false');
       btn.innerHTML =
         '<div class="gs-src-head">' +
-          '<span class="gs-src-icon"><img src="' + src.icon + '" alt="" width="18" height="18"></span>' +
+          '<span class="gs-src-icon"><img src="' + assetUrl(src.icon) + '" alt="" width="18" height="18"></span>' +
           '<span class="gs-src-mode">' + s.mode + '</span>' +
         '</div>' +
         '<div>' +
@@ -543,7 +545,7 @@
       '<div>' +
         '<div class="gs-detail-top">' +
           '<div class="gs-detail-title">' +
-            '<span class="gs-src-icon"><img src="' + src.icon + '" alt="" width="20" height="20"></span>' +
+            '<span class="gs-src-icon"><img src="' + assetUrl(src.icon) + '" alt="" width="20" height="20"></span>' +
             '<h3>' + s.name + '</h3>' +
           '</div>' +
           '<span class="gs-detail-pill">' + s.mode + '</span>' +
@@ -591,7 +593,7 @@
       const u = new URL(raw, location.href);
       if (u.origin !== location.origin) return;
       u.searchParams.set('lang', lang);
-      a.href = u.href;
+      a.href = window.AutoClipLocale ? window.AutoClipLocale.localized(u, lang).href : u.href;
     });
 
     const relCta = document.getElementById('hero-releases-cta');
@@ -728,10 +730,11 @@
   let saved = null;
   try { saved = localStorage.getItem('autoclip.lang'); } catch {}
   const q = new URLSearchParams(location.search).get('lang');
+  const fixed = document.documentElement.dataset && document.documentElement.dataset.staticLanguage;
   const navLang = (navigator.languages || [navigator.language || 'en'])
     .map((l) => l.toLowerCase().split('-')[0])
     .filter((l) => ATTR[l])[0];
-  applyLang(ATTR[q] ? q : ATTR[saved] ? saved : navLang || 'zh');
+  applyLang(ATTR[q] ? q : ATTR[fixed] ? fixed : ATTR[saved] ? saved : navLang || 'zh');
 
   document.getElementById('language')?.addEventListener('change', (e) => {
     applyLang(e.target.value);

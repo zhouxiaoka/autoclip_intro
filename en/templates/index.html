@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en" data-static-language="en" data-source-path="templates/">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Template Gallery — Free Open-Source AI Video Templates | AutoClip</title>
+<meta name="description" content="Browse 29+ free open-source short-form video templates for AutoClip: local 3D subject depth, editorial serifs, cinema letterbox, numbered hooks, KPI cards and streamer splits. Zero subscription.">
+<meta property="og:title" content="Template Gallery — Free Open-Source AI Video Templates | AutoClip">
+<meta property="og:description" content="Browse 29+ free open-source short-form video templates for AutoClip: local 3D subject depth, editorial serifs, cinema letterbox, numbered hooks, KPI cards and streamer splits. Zero subscription.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://autoclip.tv/en/templates/">
+<meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://autoclip.tv/en/templates/">
+<meta property="og:image" content="https://autoclip.tv/img/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Template Gallery — Free Open-Source AI Video Templates | AutoClip">
+<meta name="twitter:description" content="Browse 29+ free open-source short-form video templates for AutoClip: local 3D subject depth, editorial serifs, cinema letterbox, numbered hooks, KPI cards and streamer splits. Zero subscription.">
+<meta name="twitter:image" content="https://autoclip.tv/img/og-en.png">
+<meta name="theme-color" content="#F6F5F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#19181A" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../../logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media=&#x27;all&#x27;">
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../assets/home.css?v=2026-11-23-launch">
+<style>
+  /* Templates gallery — built strictly on AutoClip Calm Premium tokens & home.css */
+  .tpl-hero {
+    padding: clamp(56px, 7vw, 96px) 0 clamp(44px, 5vw, 68px);
+    text-align: center;
+  }
+  .tpl-hero h1 {
+    margin: 22px auto 0;
+    font-size: var(--ac-fs-display);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -.02em;
+    max-width: 22ch;
+    text-wrap: balance;
+  }
+  .tpl-hero .lede {
+    margin: 18px auto 0;
+    text-wrap: pretty;
+  }
+
+  /* Filter & search bar inside the signature dark .stage */
+  .tpl-controls {
+    margin-top: clamp(28px, 3vw, 40px);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--stage-line);
+  }
+  .tpl-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tpl-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 34px;
+    padding: 0 14px;
+    border-radius: var(--ac-r-pill);
+    border: 1px solid var(--stage-line);
+    background: transparent;
+    color: var(--stage-sub);
+    font-size: .8125rem;
+    font-weight: 500;
+    transition: border-color var(--ac-t-short), color var(--ac-t-short), background var(--ac-t-short);
+  }
+  .tpl-pill:hover {
+    border-color: var(--stage-muted);
+    color: var(--stage-ink);
+  }
+  .tpl-pill.active {
+    background: var(--stage-ink);
+    border-color: var(--stage-ink);
+    color: var(--stage-bg);
+  }
+  .tpl-pill .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--ac-accent);
+  }
+  .tpl-pill .cnt {
+    font-family: var(--ac-font-mono);
+    font-size: .75rem;
+    opacity: .65;
+  }
+  .tpl-search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .tpl-search-wrap svg {
+    position: absolute;
+    left: 12px;
+    width: 15px;
+    height: 15px;
+    color: var(--stage-muted);
+    pointer-events: none;
+  }
+  .tpl-search {
+    height: 36px;
+    width: 240px;
+    padding: 0 14px 0 34px;
+    border-radius: var(--ac-r-pill);
+    border: 1px solid var(--stage-line);
+    background: var(--stage-card);
+    color: var(--stage-ink);
+    font: inherit;
+    font-size: .8125rem;
+    outline: none;
+    transition: border-color var(--ac-t-short);
+  }
+  .tpl-search::placeholder { color: var(--stage-muted); }
+  .tpl-search:focus { border-color: var(--stage-muted); }
+
+  /* Responsive gallery grid matching .clip visual language */
+  .tpl-wall {
+    margin-top: clamp(28px, 3vw, 40px);
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: 24px 18px;
+  }
+  .tpl-card {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    min-width: 0;
+    cursor: pointer;
+  }
+  .tpl-card .clip-media {
+    aspect-ratio: 9 / 16;
+    background: var(--stage-card);
+    border: 1px solid var(--stage-line);
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    transition: transform var(--ac-t-short) var(--ac-ease-out), border-color var(--ac-t-short);
+  }
+  .tpl-card:hover .clip-media {
+    transform: translateY(-2px);
+    border-color: var(--stage-muted);
+  }
+  .tpl-card .clip-media img,
+  .tpl-card .clip-media video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .tpl-card .clip-media video {
+    opacity: 0;
+    transition: opacity var(--ac-t-short);
+  }
+  .tpl-card:hover .clip-media video,
+  .tpl-card.is-playing .clip-media video {
+    opacity: 1;
+  }
+  .tpl-card .tag-depth {
+    color: #ECEAE6;
+    background: rgba(45, 107, 255, .82);
+  }
+  .tpl-card:hover .play-hint { opacity: 1; }
+  .tpl-meta {
+    margin-top: 12px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .tpl-meta h3 {
+    font-size: .9375rem;
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--stage-ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .tpl-meta .ver {
+    flex: none;
+    font-family: var(--ac-font-mono);
+    font-size: .6875rem;
+    color: var(--stage-muted);
+  }
+  .tpl-desc {
+    margin-top: 4px;
+    font-size: .75rem;
+    line-height: 1.5;
+    color: var(--stage-muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .tpl-empty {
+    grid-column: 1 / -1;
+    padding: 64px 0;
+    text-align: center;
+    color: var(--stage-muted);
+    font-size: var(--ac-fs-small);
+  }
+
+  /* Agent Skill / Cloner band — Calm Premium paper section */
+  .cloner-grid {
+    margin-top: clamp(28px, 4vw, 44px);
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: stretch;
+  }
+  .cloner-card {
+    background: var(--ac-card);
+    border: 1px solid var(--ac-line);
+    border-radius: var(--ac-r-card);
+    padding: 24px;
+    box-shadow: var(--ac-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .cloner-card .k {
+    font-family: var(--ac-font-mono);
+    font-size: var(--ac-fs-label);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ac-muted);
+  }
+  .cloner-cmd {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: var(--ac-r-sm);
+    background: var(--ac-bg);
+    border: 1px solid var(--ac-line);
+    font-family: var(--ac-font-mono);
+    font-size: .8125rem;
+    color: var(--ac-ink);
+    word-break: break-all;
+  }
+  .cloner-copy {
+    flex: none;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: var(--ac-r-pill);
+    border: 1px solid var(--ac-line);
+    background: var(--ac-card);
+    color: var(--ac-sub);
+    font-size: .75rem;
+    font-weight: 500;
+    transition: border-color var(--ac-t-short), color var(--ac-t-short);
+  }
+  .cloner-copy:hover {
+    border-color: var(--ac-muted);
+    color: var(--ac-ink);
+  }
+  .cloner-steps {
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: var(--ac-fs-small);
+    color: var(--ac-sub);
+  }
+  .cloner-steps li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .cloner-steps em {
+    font-style: normal;
+    font-family: var(--ac-font-mono);
+    font-size: .75rem;
+    color: var(--ac-muted);
+  }
+  @media (max-width: 820px) {
+    .cloner-grid { grid-template-columns: 1fr; }
+    .tpl-search { width: 100%; }
+    .tpl-search-wrap { width: 100%; }
+  }
+
+  /* Preview Modal — Calm Premium native light/dark */
+  .tpl-modal-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(20, 19, 21, .72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .tpl-modal-bg.open { display: flex; }
+  .tpl-modal {
+    width: 100%;
+    max-width: 820px;
+    background: var(--ac-card);
+    color: var(--ac-ink);
+    border: 1px solid var(--ac-line);
+    border-radius: var(--ac-r-card);
+    box-shadow: var(--ac-shadow-frame);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+  .tpl-m-media {
+    background: #141315;
+    aspect-ratio: 9 / 16;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .tpl-m-media video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .tpl-m-body {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    min-width: 0;
+  }
+  .tpl-m-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .tpl-m-head h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.25;
+  }
+  .tpl-m-sub {
+    margin-top: 6px;
+    font-family: var(--ac-font-mono);
+    font-size: .75rem;
+    color: var(--ac-muted);
+  }
+  .tpl-close {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--ac-line);
+    color: var(--ac-sub);
+    display: grid;
+    place-items: center;
+    font-size: 1rem;
+    flex: none;
+  }
+  .tpl-close:hover {
+    border-color: var(--ac-muted);
+    color: var(--ac-ink);
+  }
+  .tpl-m-desc {
+    margin-top: 14px;
+    font-size: .9375rem;
+    line-height: 1.65;
+    color: var(--ac-sub);
+  }
+  .tpl-m-tags {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tpl-chip {
+    font-family: var(--ac-font-mono);
+    font-size: .75rem;
+    padding: 3px 10px;
+    border-radius: var(--ac-r-pill);
+    border: 1px solid var(--ac-line);
+    color: var(--ac-sub);
+  }
+  .tpl-m-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  @media (max-width: 720px) {
+    .tpl-modal {
+      grid-template-columns: 1fr;
+      max-height: 90svh;
+      overflow-y: auto;
+    }
+    .tpl-m-media { max-height: 52svh; }
+  }
+</style>
+<link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/templates/">
+<link rel="alternate" hreflang="en" href="https://autoclip.tv/en/templates/">
+<link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/templates/">
+<script src="../../assets/language-routing.js"></script>
+</head>
+<body class="v2">
+<div class="page-sheet">
+
+<header class="nav">
+  <div class="container nav-in">
+    <a class="brand serif" href="../" aria-label="AutoClip"><img src="../../logo.svg" alt="">AutoClip</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../guides/first-clips/" data-i="nav.quickstart">Quickstart</a>
+      <a href="./" aria-current="page" data-i="nav.templates">Templates</a>
+      <a href="../#clips" data-i="nav.clips">Examples</a>
+      <a href="../features/game-streams/" data-i="nav.gamestreams">Game Streams</a>
+      <a class="nav-blog" href="../blog/" data-i="nav.blog">Blog</a>
+    </nav>
+    <div class="nav-right">
+      <a class="gh" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">
+        <svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"></path></svg>
+        <span>GitHub</span>
+      </a>
+      <div class="lang">
+        <select id="language" aria-label="Language / 语言">
+          <option value="zh" lang="zh-CN">简体中文</option>
+          <option value="en" lang="en" selected>English</option>
+        </select>
+      </div>
+      <a class="btn btn-primary btn-sm" href="../#download" data-i="nav.cta">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="tpl-hero">
+  <div class="container">
+    <span class="badge"><i></i><span data-i="hero.badge">29+ Open-Source Templates · Local Render · 3D Subject Depth</span></span>
+    <h1 data-i="hero.h1">Pick a style, clip in one click.</h1>
+    <p class="lede" data-i="hero.lede">Hover any card to preview real rendered motion. Every template hot-updates inside AutoClip Desktop and works directly with CLI, MCP, and Agent Skills — rendered locally on your machine.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://github.com/zhouxiaoka/autoclip/releases/latest" target="_blank" rel="noopener">
+        <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"></path></svg>
+        <span data-i="hero.dl">Download Desktop</span>
+      </a>
+      <a class="btn btn-secondary" href="#stage" onclick="selectCategory(&#x27;depth&#x27;)" data-i="hero.depth">Explore 3D Depth</a>
+    </div>
+    <div class="hero-alt">
+      <span class="mono" data-i="hero.note">MIT Open-Source · No subscription · Auto-synced in Desktop</span>
+    </div>
+  </div>
+</section>
+
+<section class="stage" id="stage" aria-labelledby="stage-title">
+  <div class="container">
+    <div class="stage-head">
+      <div>
+        <span class="eyebrow" data-i="stage.eyebrow">TEMPLATE CATALOG</span>
+        <h2 id="stage-title" data-i="stage.h2">29 official templates, always up to date.</h2>
+        <p class="lede" data-i="stage.lede">Featuring 1.6.3 local 3-layer subject segmentation depth, editorial serifs, cinema letterbox, numbered hooks, KPI cards, and streamer splits. Click any card for CLI usage.</p>
+      </div>
+    </div>
+
+    <div class="tpl-controls">
+      <div class="tpl-pills" id="pills" role="tablist"></div>
+      <div class="tpl-search-wrap">
+        <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+        <input class="tpl-search" id="searchInput" type="search" placeholder="Search templates, styles, 3D depth..." data-i-placeholder="searchPh" aria-label="Search templates">
+      </div>
+    </div>
+
+    <div class="tpl-wall" id="grid"></div>
+  </div>
+</section>
+
+<section class="section" id="cloner">
+  <div class="container">
+    <span class="eyebrow" data-i="cloner.eyebrow">AGENT SKILL</span>
+    <h2 data-i="cloner.h2">Turn any viral short into your own template.</h2>
+    <p class="lede" data-i="cloner.lede">AutoClip ships with the template-cloner skill. Give Claude Code or Codex any reference video to dissect its typography, timing, and 3D depth layers, then hot-install locally.</p>
+
+    <div class="cloner-grid">
+      <div class="cloner-card">
+        <div>
+          <span class="k" data-i="cloner.cmdk">Install Agent Skill</span>
+          <div class="cloner-cmd">
+            <span id="skillCmd">npx skills add zhouxiaoka/autoclip</span>
+            <button type="button" class="cloner-copy" id="copySkillBtn" onclick="copyText(&#x27;skillCmd&#x27;,&#x27;copySkillBtn&#x27;)" data-i="copy">Copy</button>
+          </div>
+          <ol class="cloner-steps">
+            <li><em>01</em><span data-i="cloner.s1">Install the AutoClip skill pack in Claude Code or Codex</span></li>
+            <li><em>02</em><span data-i="cloner.s2">Pass any reference short to generate a verified template package</span></li>
+            <li><em>03</em><span data-i="cloner.s3">Hot-install locally and reuse across Desktop &amp; CLI</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="cloner-card">
+        <div>
+          <span class="k" data-i="cloner.clik">Apply via CLI in one command</span>
+          <div class="cloner-cmd">
+            <span id="cliExample">autoclip run &lt;video_or_url&gt; --template depth_billboard</span>
+            <button type="button" class="cloner-copy" id="copyCliExBtn" onclick="copyText(&#x27;cliExample&#x27;,&#x27;copyCliExBtn&#x27;)" data-i="copy">Copy</button>
+          </div>
+        </div>
+        <div class="tpl-m-actions" style="margin-top:20px;">
+          <a class="btn btn-primary btn-sm" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-i="cloner.gh">View on GitHub</a>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-i="cloner.docs">CLI &amp; MCP Docs</a>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/zhouxiaoka/autoclip/issues/new?template=template_request.yml" target="_blank" rel="noopener" data-i="cloner.req">Request a Template</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="fcol">
+          <h3 data-i="f.product">Product</h3>
+          <a href="../#how" data-i="f.oneclick">One-click clips</a>
+          <a href="./" aria-current="page" data-i="f.templates">Templates</a>
+          <a href="../cases/" data-i="f.cases">Examples</a>
+          <a href="../#download" data-i="f.download">Download</a>
+          <a href="https://github.com/zhouxiaoka/autoclip/releases" target="_blank" rel="noopener" data-i="f.releases">Releases</a>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <div class="fcol">
+          <h3 data-i="f.uses">Use cases</h3>
+          <a href="../use-cases/podcast/" data-i="f.podcast">Podcasts</a>
+          <a href="../use-cases/course/" data-i="f.course">Courses</a>
+          <a href="../features/game-streams/" data-i="f.gamestreams">Game Streams · 1.6</a>
+          <a href="../features/publish/" data-i="f.publish">Publish</a>
+        </div>
+        <div class="fcol">
+          <h3 data-i="f.dev">Developers</h3>
+          <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener">CLI / MCP</a>
+          <a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener">Agent Skill</a>
+          <a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-i="f.license">MIT License</a>
+        </div>
+        <div class="fcol">
+          <h3 data-i="f.comm">Community</h3>
+          <a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-i="f.discuss">Discussions</a>
+          <a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-i="f.issue">Issues</a>
+          <a href="mailto:christine_zhouye@163.com" data-i="f.contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-social">
+        <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" aria-label="GitHub"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"></path></svg></a>
+        <a href="mailto:christine_zhouye@163.com" aria-label="Email"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg></a>
+      </div>
+      <span>© 2025–2026 AutoClip · MIT</span>
+    </div>
+    <a class="footer-mark" href="#top" aria-label="AutoClip">
+      <svg class="footer-wordmark" viewbox="0 0 920 168" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <text x="460" y="148" text-anchor="middle">AutoClip</text>
+      </svg>
+    </a>
+  </div>
+</footer>
+</div>
+
+<div class="tpl-modal-bg" id="modalBg" onclick="if(event.target===this)closeModal()">
+  <div class="tpl-modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="tpl-m-media"><video id="mVideo" controls autoplay loop muted playsinline></video></div>
+    <div class="tpl-m-body">
+      <div>
+        <div class="tpl-m-head">
+          <div>
+            <h2 id="mTitle"></h2>
+            <div class="tpl-m-sub" id="mSub"></div>
+          </div>
+          <button type="button" class="tpl-close" onclick="closeModal()" aria-label="Close">×</button>
+        </div>
+        <p class="tpl-m-desc" id="mDesc"></p>
+        <div class="tpl-m-tags" id="mTags"></div>
+      </div>
+      <div>
+        <div class="cloner-card" style="padding:14px 16px;box-shadow:none;">
+          <span class="k" data-i="m.cli">Run via CLI / Agent</span>
+          <div class="cloner-cmd" style="margin-top:8px;">
+            <span id="mCli"></span>
+            <button type="button" class="cloner-copy" id="copyBtn" onclick="copyText(&#x27;mCli&#x27;,&#x27;copyBtn&#x27;)" data-i="copy">Copy</button>
+          </div>
+        </div>
+        <div class="tpl-m-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/zhouxiaoka/autoclip/releases/latest" target="_blank" rel="noopener" data-i="m.dl">Download Desktop</a>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-i="cloner.docs">CLI &amp; MCP Docs</a>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/zhouxiaoka/autoclip/issues/new?template=template_request.yml" target="_blank" rel="noopener" data-i="cloner.req">Request a Template</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const FALLBACK_TEMPLATES = [{"id": "streamer_split", "version": "1.0.0", "name": {"zh": "双屏高能", "en": "Dual Arena", "locales": {}}, "desc": {"zh": "上 38% 全宽主播特写 + 下 62% 纯净游戏（自动避让双主播），中缝逐词高亮大字幕", "en": "Full-bleed 38% top facecam + 62% bottom gameplay with seam kinetic captions", "locales": {}}, "tags": ["gaming", "livestream", "split-screen", "viral"], "category": "gaming", "order": 40, "sha256": "c620988954f85517806a0f18cbdb48b8453644eef230eca2351019f2981e29b0", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.zip", "size_bytes": 255533, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_split-1.0.0.preview.webm"}, {"id": "gta_wasted", "version": "2.0.0", "name": {"zh": "名场面翻车", "en": "Wasted Cut", "locales": {}}, "desc": {"zh": "平时 100% 满屏干净分屏，高能瞬间游戏层黑白去色 + 红黑横幅瞬时冲击", "en": "Clean full-bleed split-screen with game-only B&W impact & slam banner on peak moments", "locales": {}}, "tags": ["gaming", "livestream", "split-screen", "viral"], "category": "gaming", "order": 41, "sha256": "bcb4d4945db7c32b9e93bc62fc5aff16842e9cf2123c3928bc8222bab8772524", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.zip", "size_bytes": 258288, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gta_wasted-2.0.0.preview.webm"}, {"id": "streamer_pip", "version": "1.0.0", "name": {"zh": "画中画战局", "en": "Clutch PiP", "locales": {}}, "desc": {"zh": "100% 满屏沉浸游戏画面 + 360px 圆角大反应窗，适合动作竞技与高画质单机", "en": "100% full-bleed vertical gameplay with a large 360px rounded floating reaction cam", "locales": {}}, "tags": ["gaming", "livestream", "split-screen", "viral"], "category": "gaming", "order": 42, "sha256": "c144e6355be77ccfc61deb9c733b6880f4e7d4e3b976d011ae782613ce356dc9", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.zip", "size_bytes": 279913, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/streamer_pip-1.0.0.preview.webm"}, {"id": "meme_setup", "version": "1.0.0", "name": {"zh": "反转梗图", "en": "Plot Twist", "locales": {}}, "desc": {"zh": "顶部亮黄圆角情境大标题卡 + 粗黑边大字幕，专为抖音/B站游戏搞笑与情景反转切片打造", "en": "Bold yellow rounded setup card on top + thick-stroked punchline captions for viral gaming & comedy clips", "locales": {}}, "tags": ["gaming", "comedy", "meme", "viral", "bilibili", "douyin"], "category": "gaming", "order": 43, "sha256": "e7912ede6bae8cb789e4dc6ddc86a0e01925f5191e3f5383c77e8e7d5770e903", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.zip", "size_bytes": 143942, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/meme_setup-1.0.0.preview.webm"}, {"id": "highlight_note", "version": "1.0.0", "name": {"zh": "荧光划重点", "en": "Highlighter", "locales": {}}, "desc": {"zh": "荧光黄便利贴标题 + 白底块状逐词高亮字幕，适合效率、认知与干货口播", "en": "Yellow highlighter tape headline + crisp white sticker block captions for productivity & knowledge shorts", "locales": {}}, "tags": ["knowledge", "productivity", "captions", "viral", "notes"], "category": "knowledge", "order": 45, "sha256": "a02f36a50e0ad69604fca7a472618a225e81cc1a4912249da4a0d597a23e757a", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.zip", "size_bytes": 139817, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/highlight_note-1.0.0.preview.webm"}, {"id": "clean_pill", "version": "1.0.0", "name": {"zh": "白瓷胶囊", "en": "Porcelain Pill", "locales": {}}, "desc": {"zh": "极简白底黑字胶囊字幕 + 零干扰干净画幅，适合科技、效率与创始人深度口播", "en": "Minimal crisp white pill captions with zero visual clutter for tech, founder & productivity shorts", "locales": {}}, "tags": ["knowledge", "minimal", "productivity", "interview", "viral"], "category": "knowledge", "order": 46, "sha256": "6af21824d9073ef8ac1e5368f391f8f47ab3c502effe958cf2b309a7470a0d83", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.zip", "size_bytes": 185577, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/clean_pill-1.0.0.preview.webm"}, {"id": "interview_card", "version": "1.0.0", "name": {"zh": "人物切片", "en": "Guest Card", "locales": {}}, "desc": {"zh": "深蓝卡片 + 居中横屏画框，顶部标题嘉宾、底部双语字幕与出处", "en": "Navy card with a centered 16:9 window, headline, bilingual captions and source", "locales": {}}, "tags": ["interview", "podcast", "bilingual", "xiaohongshu"], "category": "interview", "order": 50, "sha256": "f16dbf951fdd092aeac9352c788c61a93f3aea00a21dcfcec2bb35f7c2377a1a", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.zip", "size_bytes": 83412, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.0.0.preview.webm"}, {"id": "xhs_note", "version": "1.0.0", "name": {"zh": "种草手卡", "en": "Note Card", "locales": {}}, "desc": {"zh": "暖米白便签卡片 + 荧光黄重点标亮，适合小红书知识干货切片", "en": "Warm paper note card with highlighter accents for Xiaohongshu knowledge clips", "locales": {}}, "tags": ["xiaohongshu", "knowledge", "note", "bilingual"], "category": "interview", "order": 55, "sha256": "90d6ed2fc285928d53b83613b45796b8b6090a04ab58d779b9b20e3571cfe2bf", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.zip", "size_bytes": 85460, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/xhs_note-1.0.0.preview.webm"}, {"id": "podcast_dark", "version": "1.0.0", "name": {"zh": "午夜电台", "en": "Midnight FM", "locales": {}}, "desc": {"zh": "极客暗黑播客卡片 + 青色高亮字幕与底部进度条，适合科技播客切片", "en": "Obsidian dark podcast frame with cyan keyword highlights and progress bar", "locales": {}}, "tags": ["podcast", "tech", "dark", "bilingual"], "category": "podcast", "order": 60, "sha256": "29d2071f915dcd6c2698829b964283c9ea572d37effabbd8e9decccbdcc642d3", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.zip", "size_bytes": 83645, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": null, "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/podcast_dark-1.0.0.preview.webm"}, {"id": "solo_magenta", "version": "1.0.0", "name": {"zh": "洋红快闪", "en": "Magenta Cut", "locales": {}}, "desc": {"zh": "对标 260 万播放 Your First Solo Weekend：高饱和洋红全屏节奏插页 + 正文避脸大小字混排动效", "en": "Faithful to 2.6M-view Solo Weekend: punchy magenta interstitial title cuts + face-safe mixed-size kinetic captions", "locales": {}}, "tags": ["viral", "magenta", "interstitial", "minimal", "animated"], "category": "general", "order": 60, "sha256": "bf1410e039c3ea053183b6694725b2b35a035c4396b224a8dcc7626725b28781", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.zip", "size_bytes": 233619, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/solo_magenta-1.0.0.preview.webm"}, {"id": "cinema_letterbox", "version": "1.1.0", "name": {"zh": "银幕留白", "en": "Cinema 24", "locales": {}}, "desc": {"zh": "对标 63 万播放 Chase Your Dreams：纯黑影院上下遮幅 + 细长无衬线轻字重逐词诗意浮现，绝不遮脸", "en": "Faithful to 631K-view Chase Your Dreams: pure black cinema letterbox with ultra-light condensed word-by-word reveal", "locales": {}}, "tags": ["cinema", "minimal", "letterbox", "aesthetic", "animated"], "category": "general", "order": 61, "sha256": "5e362c11260ff79214769008dd3c6f1d74e803f1436ffa777e3bf7b9026874ed", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.zip", "size_bytes": 244592, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cinema_letterbox-1.1.0.preview.webm"}, {"id": "impact_red", "version": "2.0.0", "name": {"zh": "猩红急停", "en": "Crimson Drop", "locales": {}}, "desc": {"zh": "对标 Starting a Clothing Brand：开场 1.35s 背景真高斯模糊+居中红白大字冲击，正片清晰后字幕自动下移避脸", "en": "True timeline blur on 1.35s crimson/white center hook, then crisp face-safe lower captions once sharp", "locales": {}}, "tags": ["editorial", "impact", "crimson", "blur", "face-safe"], "category": "general", "order": 62, "sha256": "9b00508fe0a3f4c284f5558165a52807e517c4bbb88730c8abc85f8d6cf8489a", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.zip", "size_bytes": 264201, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/impact_red-2.0.0.preview.webm"}, {"id": "red_list_hook", "version": "1.0.0", "name": {"zh": "红榜盘点", "en": "Red Rank", "locales": {}}, "desc": {"zh": "对标 110 万播放 Better Date Questions：顶部固定白标题 + 避脸区大号红字 #1/#2/#3 编号与白字清单", "en": "Faithful to 1.1M-view Date Questions: persistent top white headline + bold crimson #1/#2/#3 numbered takeaways", "locales": {}}, "tags": ["list", "hook", "crimson", "tips", "animated"], "category": "knowledge", "order": 63, "sha256": "8c9bd0465cae308d1ee5296366ad67092644a2fb983f6dad80b104a4d1cdaa00", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.zip", "size_bytes": 295142, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_list_hook-1.0.0.preview.webm"}, {"id": "editorial_serif", "version": "2.0.0", "name": {"zh": "画报诗行", "en": "Atelier Serif", "locales": {}}, "desc": {"zh": "对标 An Unforgettable Party：丝滑逐词柔焦浮现 + 句内大小字体/正斜体混排（重点词自动放大斜体衬线），避脸高级感", "en": "Silky word-by-word focus reveal with mixed-size regular/italic Instrument Serif emphasis words in face-safe zone", "locales": {}}, "tags": ["editorial", "serif", "mixed-type", "silky", "face-safe"], "category": "general", "order": 64, "sha256": "20ff9fc0e165a98121c3df7a4007bf458a635d81103c7c14def32923d226654c", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.zip", "size_bytes": 289016, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_serif-2.0.0.preview.webm"}, {"id": "garden_vlog", "version": "1.0.0", "name": {"zh": "手账漫记", "en": "Doodle Diary", "locales": {}}, "desc": {"zh": "对标 250 万播放 Garden Storytime：无边框生活化 Vlog，顶部粗白小写 + 镂空手绘描边字与小星芒涂鸦", "en": "Faithful to 2.5M-view Garden Storytime: frameless lifestyle vlog with bold lowercase sans + hollow outlined hand-drawn accent words", "locales": {}}, "tags": ["vlog", "handdrawn", "doodle", "lifestyle", "animated"], "category": "general", "order": 65, "sha256": "dad5b80a4f57604f9cceea09835c785035936431f09fb7e21615269ae20c3d5e", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.zip", "size_bytes": 436085, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_vlog-1.0.0.preview.webm"}, {"id": "stats_kpi", "version": "1.0.0", "name": {"zh": "战绩大屏", "en": "Scoreboard", "locales": {}}, "desc": {"zh": "对标 86 万播放 Faceless Content Page：顶部暗透数据战绩卡动态滚数 + 底部经典白字黑边框字幕", "en": "Faithful to 864K-view Faceless Content Page: animated dark frosted KPI metrics pill + crisp white black-outlined captions", "locales": {}}, "tags": ["stats", "kpi", "creator", "business", "animated"], "category": "knowledge", "order": 66, "sha256": "d0448dcdaf77fa48fbcf651e8b0c3ae687fb21b912ca5448484ee06d04227e12", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.zip", "size_bytes": 185130, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.0.0.preview.webm"}, {"id": "editorial_pairing", "version": "1.0.0", "name": {"zh": "手写情书", "en": "Script & Serif", "locales": {}}, "desc": {"zh": "对标 140 万播放 Better Snack Combos：顶部复古衬线大标题 + 优雅花体手写副标 + 极简小字字幕", "en": "Faithful to 1.4M-view Better Snack Combos: condensed serif header + delicate cursive script pairing + whisper-clean captions", "locales": {}}, "tags": ["editorial", "serif", "script", "aesthetic", "animated"], "category": "general", "order": 67, "sha256": "cb49346ced88588222aed1cd9e88369be9723e8de471180d908b00d6f39ab044", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.zip", "size_bytes": 376338, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/editorial_pairing-1.0.0.preview.webm"}, {"id": "sticker_steps", "version": "1.0.0", "name": {"zh": "贴纸攻略", "en": "Step Sticker", "locales": {}}, "desc": {"zh": "对标 17 万播放 Travel Light：顶部 3 步状态切换标签（当前步亮红）+ 底部逐词弹跳贴纸块字幕", "en": "Faithful to 169K-view Travel Light: top 3-step active-red progress pills + spring-popping word-by-word sticker tile captions", "locales": {}}, "tags": ["steps", "stickers", "tutorial", "tips", "animated"], "category": "knowledge", "order": 68, "sha256": "39a042d7fc66ac2071a42f32142a3625bdaa763a81dba155627604d828f2a105", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.zip", "size_bytes": 329204, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sticker_steps-1.0.0.preview.webm"}, {"id": "red_white_kinetic", "version": "1.0.0", "name": {"zh": "高能双拍", "en": "Pulse Clash", "locales": {}}, "desc": {"zh": "专为高能观点口播打造：红白交错大小字体 30fps 弹性动效字幕，重点词巨幅红白交替炸屏且严格避脸", "en": "High-energy alternating crimson-red and pure-white mixed-size kinetic captions with bouncy 30fps spring motion", "locales": {}}, "tags": ["kinetic", "red", "white", "viral", "animated"], "category": "general", "order": 69, "sha256": "da7370e861f78116bfd49d2c97843b0deaaae6f838904839a5b75a825a2a5758", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.zip", "size_bytes": 250557, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/red_white_kinetic-1.0.0.preview.webm"}, {"id": "depth_billboard", "version": "1.0.0", "name": {"zh": "穿影巨幕", "en": "Depth Titan", "locales": {}}, "desc": {"zh": "3 层本地人像抠图：巨幅 Anton 标题从人物头肩背后穿过，前景安全区叠加利落动态字幕", "en": "Local 3-layer subject matte: monumental Anton headline passing cleanly behind the speaker's head and shoulders", "locales": {}}, "tags": ["depth", "3d", "behind", "viral", "animated"], "category": "general", "order": 70, "sha256": "da8bdbeab97201a105c8015a50ec9e12577acf36191baa6c7d08d0eb6ff9d120", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.zip", "size_bytes": 351957, "min_app_version": "1.6.3", "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_billboard-1.0.0.preview.webm"}, {"id": "depth_zen", "version": "1.0.0", "name": {"zh": "浮世留白", "en": "Zen Behind", "locales": {}}, "desc": {"zh": "对标 Bonsai Patience：3 层人像抠图实现句首文字藏于人物背后，前景以修长斜体衬线大字承接金句", "en": "Faithful to Bonsai Patience: 3-layer subject matte puts lead-in text behind the speaker with foreground italic serif emphasis", "locales": {}}, "tags": ["depth", "serif", "editorial", "zen", "animated"], "category": "general", "order": 71, "sha256": "8f07e242ed37b25e03c9a291bdcb0a425d2f2af682ea32566a0c7b97d4b90252", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.zip", "size_bytes": 361430, "min_app_version": "1.6.3", "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.0.0.preview.webm"}, {"id": "dynamic_word_shout", "version": "1.0.0", "name": {"zh": "重拍炸词", "en": "Kinetic Shout", "locales": {}}, "desc": {"zh": "对标 Build Your Keyboard（修复静态字）：每句口播动态切换巨幅大白关键词 + 下方紧凑黑底字幕条", "en": "Faithful to Build Your Keyboard: giant white uppercase hero word dynamically updates on every cue above a tight black bar", "locales": {}}, "tags": ["shout", "dynamic", "white", "viral", "animated"], "category": "general", "order": 72, "sha256": "b7f6359ad3e4271da1f61de6ab8aebb86f2dfa94dbebebee49bff377a98943ae", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.zip", "size_bytes": 308114, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dynamic_word_shout-1.0.0.preview.webm"}, {"id": "yellow_sans_hook", "version": "1.0.0", "name": {"zh": "高光金句", "en": "Spotlight Gold", "locales": {}}, "desc": {"zh": "对标 35 万播放 How to Draw Better：纯无衬线高对比亮黄粗体左对齐字幕 + 顶部极简主题签，绝不遮脸", "en": "Faithful to 354K-view How to Draw Better: crisp bold sans-serif vivid yellow left-aligned captions in face-safe zone", "locales": {}}, "tags": ["yellow", "sans", "tips", "creator", "animated"], "category": "knowledge", "order": 73, "sha256": "cca038ee1b0fe3d717219bfbeae1fc7e4a9d3597a031c4a2f52c853d093b251b", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.zip", "size_bytes": 218879, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_sans_hook-1.0.0.preview.webm"}, {"id": "verdict_meter", "version": "1.0.0", "name": {"zh": "红黑裁判", "en": "Verdict Bar", "locales": {}}, "desc": {"zh": "对标 20 万播放 Battery Health Myth：顶部动态三档评测条（MYTH / NEUTRAL / PROVEN）随口播高亮 + 底部白字黑边字幕", "en": "Faithful to 204K-view Battery Health Myth: animated 3-tier verdict meter bar at top + crisp white outlined captions", "locales": {}}, "tags": ["review", "verdict", "myth", "tech", "animated"], "category": "knowledge", "order": 74, "sha256": "6d39613625a1051b5d02725e2dccf22a0d69684856d0fc0a0583e076d053bfc8", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.zip", "size_bytes": 244181, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/verdict_meter-1.0.0.preview.webm"}, {"id": "split_headline_pop", "version": "1.0.0", "name": {"zh": "酸橙跳词", "en": "Acid Pop", "locales": {}}, "desc": {"zh": "高留存口播神器：荧光绿胶囊随说话节奏逐词丝滑跳跃高亮当前词，清晰现代且严格避让人脸", "en": "High-retention kinetic captions: electric-lime pill smoothly hops word-by-word in sync with speech in the face-safe zone", "locales": {}}, "tags": ["lime", "karaoke", "pill", "viral", "animated"], "category": "general", "order": 75, "sha256": "d04de014908e96c2823f738357bda13e21b48996310a378d524e48d860c537da", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.zip", "size_bytes": 227021, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/split_headline_pop-1.0.0.preview.webm"}, {"id": "magazine_issue", "version": "1.0.0", "name": {"zh": "封面特刊", "en": "Cover Issue", "locales": {}}, "desc": {"zh": "高质感时尚刊物风：顶部极细横线刊号栏（ISSUE · 标题）+ 底部 Playfair Display 衬线斜体混排字幕", "en": "High-fashion editorial magazine look: hairline issue header at top + refined Playfair Display regular/italic captions", "locales": {}}, "tags": ["magazine", "editorial", "playfair", "fashion", "animated"], "category": "general", "order": 76, "sha256": "403f175fdfdd96829ebb1c843083e96b67d99b80af1bb47f62150f174655ffd0", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.zip", "size_bytes": 470200, "min_app_version": null, "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/magazine_issue-1.0.0.preview.webm"}, {"id": "depth_chapter_num", "version": "1.0.0", "name": {"zh": "序幕破界", "en": "Chapter Zero", "locales": {}}, "desc": {"zh": "3 层人像抠图：巨幅半透明 01/02/03 章节号随干货要点从人物背后动态滑出，前景配清晰要点字幕", "en": "3-layer subject matte: monumental translucent 01/02/03 chapter numbers dynamically slide behind speaker per takeaway", "locales": {}}, "tags": ["depth", "chapter", "list", "tips", "3d"], "category": "knowledge", "order": 77, "sha256": "d769233865c65c788078faba78612119fe7e07c6d22e183d2eb84fe0ef4edfdf", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.zip", "size_bytes": 332659, "min_app_version": "1.6.3", "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.0.0.preview.webm"}, {"id": "depth_neon_glow", "version": "1.0.0", "name": {"zh": "赛博背光", "en": "Cyber Halo", "locales": {}}, "desc": {"zh": "3 层人像抠图：赛博发光网格与霓虹光晕环绕人物背后，动态发光关键词穿背而出，适合科技/AI/游戏赛道", "en": "3-layer subject matte: cyber neon grid aura + dynamic glowing power word behind speaker for tech, AI & gaming clips", "locales": {}}, "tags": ["depth", "neon", "cyber", "tech", "3d"], "category": "general", "order": 78, "sha256": "b8a3e6a854643ff5a090cefe288b3a88d2b7d0922638215926010afecfa7c607", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.zip", "size_bytes": 357516, "min_app_version": "1.6.3", "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_neon_glow-1.0.0.preview.webm"}, {"id": "depth_card_peek", "version": "1.0.0", "name": {"zh": "肩后情报", "en": "Alpha Peek", "locales": {}}, "desc": {"zh": "3 层人像抠图：暗黑金融/增长走势数据卡从人物头肩背后动态探出并画线，前景配利落商业口播字幕", "en": "3-layer subject matte: dark financial/KPI trend card peeks smoothly out from behind the speaker with live sparkline", "locales": {}}, "tags": ["depth", "finance", "kpi", "business", "3d"], "category": "knowledge", "order": 79, "sha256": "ad5e2926d3b030a74a4cd0e76fa114d92ca65d1f58b817e22c7ccf893d8aa0b7", "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.zip", "size_bytes": 261149, "min_app_version": "1.6.3", "author": "AutoClip", "featured": false, "badge": "new", "status": "published", "target_locales": [], "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.poster.webp", "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.preview.mp4", "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.0.0.preview.webm"}];
+const LIVE_CATALOG_URL = "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/catalog.json";
+
+const COPY = {
+  zh: {
+    'title': '模板广场 — AutoClip 开源 AI 短视频剪辑模板',
+    'meta.desc': '浏览 AutoClip 官方免费开源短视频模板广场：涵盖 3D 人像景深穿背、杂志衬线、影院遮幅、红号清单、数据战绩卡、游戏主播分屏等 29+ 款可热更新模板，本地零费用渲染。',
+    'nav.quickstart': '快速上手', 'nav.templates': '模板广场', 'nav.clips': '案例',
+    'nav.gamestreams': '游戏直播切片', 'nav.blog': '博客', 'nav.cta': '下载',
+    'hero.badge': '29+ 开源模板 · 本地免费渲染 · 支持 3D 人像景深',
+    'hero.h1': '选一套风格，一键出片。',
+    'hero.lede': '悬停任意卡片预览真实渲染动效。所有模板在桌面端一键热更新，也支持 CLI、MCP 与 Agent Skill 直接调用，剪辑与合成全程在你的电脑上完成。',
+    'hero.dl': '免费下载桌面端', 'hero.depth': '看 3D 景深模板',
+    'hero.note': 'MIT 开源 · 无需订阅 · 桌面端自动同步线上模板库',
+    'stage.eyebrow': '模板货架', 'stage.h2': '29 套官方模板，持续热更新。',
+    'stage.lede': '包含 1.6.3 本地 3 层人像景深抠图、杂志衬线、影院遮幅、红号清单、数据战绩卡与游戏主播分屏。点开任意卡片查看 CLI 用法。',
+    'cloner.eyebrow': 'AGENT SKILL', 'cloner.h2': '刷到喜欢的爆款，变成你的专属模板。',
+    'cloner.lede': 'AutoClip 内置 template-cloner 技能包。在 Claude Code 或 Codex 里贴入参考视频，自动拆解字体、布局、节奏动效与 3D 景深层，一键安装到本机。',
+    'cloner.cmdk': '安装 Agent Skill', 'cloner.clik': 'CLI 一条命令套用模板',
+    'cloner.s1': '在 Claude Code / Codex 里运行上方命令安装 AutoClip 技能包',
+    'cloner.s2': '丢给 Agent 一条爆款参考视频，自动生成合规的模板包与预览',
+    'cloner.s3': '热装到本机后，桌面端与 CLI 即可直接复用',
+    'cloner.gh': '查看 GitHub 源码', 'cloner.docs': 'CLI & MCP 文档', 'cloner.req': '许愿 / 投稿新模板',
+    'm.cli': 'CLI / Agent 一键使用', 'm.dl': '下载桌面端使用',
+    'copy': '复制', 'copied': '已复制',
+    'searchPh': '搜索模板、风格、3D 景深...', 'empty': '没有匹配的模板，换个关键词试试。',
+    'f.product': '产品', 'f.oneclick': '一键出片', 'f.templates': '模板广场', 'f.cases': '案例库',
+    'f.download': '下载', 'f.releases': '版本发布', 'f.uses': '使用场景', 'f.podcast': '访谈播客',
+    'f.course': '课程讲解', 'f.gamestreams': '游戏直播切片 · 1.6', 'f.publish': '发布到各平台',
+    'f.dev': '开发者', 'f.license': 'MIT 许可', 'f.comm': '社区', 'f.discuss': '讨论区',
+    'f.issue': '反馈问题', 'f.contact': '联系合作'
+  },
+  en: {
+    'title': 'Template Gallery — Free Open-Source AI Video Templates | AutoClip',
+    'meta.desc': 'Browse 29+ free open-source short-form video templates for AutoClip: local 3D subject depth, editorial serifs, cinema letterbox, numbered hooks, KPI cards and streamer splits. Zero subscription.',
+    'nav.quickstart': 'Quickstart', 'nav.templates': 'Templates', 'nav.clips': 'Examples',
+    'nav.gamestreams': 'Game Streams', 'nav.blog': 'Blog', 'nav.cta': 'Download',
+    'hero.badge': '29+ Open-Source Templates · Local Render · 3D Subject Depth',
+    'hero.h1': 'Pick a style, clip in one click.',
+    'hero.lede': 'Hover any card to preview real rendered motion. Every template hot-updates inside AutoClip Desktop and works directly with CLI, MCP, and Agent Skills — rendered locally on your machine.',
+    'hero.dl': 'Download Desktop', 'hero.depth': 'Explore 3D Depth',
+    'hero.note': 'MIT Open-Source · No subscription · Auto-synced in Desktop',
+    'stage.eyebrow': 'TEMPLATE CATALOG', 'stage.h2': '29 official templates, always up to date.',
+    'stage.lede': 'Featuring 1.6.3 local 3-layer subject segmentation depth, editorial serifs, cinema letterbox, numbered hooks, KPI cards, and streamer splits. Click any card for CLI usage.',
+    'cloner.eyebrow': 'AGENT SKILL', 'cloner.h2': 'Turn any viral short into your own template.',
+    'cloner.lede': 'AutoClip ships with the template-cloner skill. Give Claude Code or Codex any reference video to dissect its typography, timing, and 3D depth layers, then hot-install locally.',
+    'cloner.cmdk': 'Install Agent Skill', 'cloner.clik': 'Apply via CLI in one command',
+    'cloner.s1': 'Install the AutoClip skill pack in Claude Code or Codex',
+    'cloner.s2': 'Pass any reference short to generate a verified template package',
+    'cloner.s3': 'Hot-install locally and reuse across Desktop & CLI',
+    'cloner.gh': 'View on GitHub', 'cloner.docs': 'CLI & MCP Docs', 'cloner.req': 'Request a Template',
+    'm.cli': 'Run via CLI / Agent', 'm.dl': 'Download Desktop',
+    'copy': 'Copy', 'copied': 'Copied',
+    'searchPh': 'Search templates, styles, 3D depth...', 'empty': 'No matching templates found.',
+    'f.product': 'Product', 'f.oneclick': 'One-click clips', 'f.templates': 'Templates', 'f.cases': 'Examples',
+    'f.download': 'Download', 'f.releases': 'Releases', 'f.uses': 'Use cases', 'f.podcast': 'Podcasts',
+    'f.course': 'Courses', 'f.gamestreams': 'Game Streams · 1.6', 'f.publish': 'Publish',
+    'f.dev': 'Developers', 'f.license': 'MIT License', 'f.comm': 'Community', 'f.discuss': 'Discussions',
+    'f.issue': 'Issues', 'f.contact': 'Contact'
+  }
+};
+
+const CATS = [
+  { id: 'all', zh: '全部', en: 'All', fn: () => true },
+  { id: 'depth', zh: '3D 景深', en: '3D Depth', dot: true, fn: t => (t.tags||[]).includes('depth') || t.id.startsWith('depth_') },
+  { id: 'editorial', zh: '杂志与电影', en: 'Editorial & Cinema', fn: t => ['editorial_serif','editorial_pairing','cinema_letterbox','magazine_issue','garden_vlog','depth_zen','clean_pill'].includes(t.id) },
+  { id: 'viral', zh: '爆款口播', en: 'Viral Hooks', fn: t => ['impact_red','dynamic_word_shout','red_white_kinetic','solo_magenta','split_headline_pop','red_list_hook','yellow_sans_hook'].includes(t.id) },
+  { id: 'knowledge', zh: '干货与测评', en: 'Knowledge & Review', fn: t => t.category === 'knowledge' || ['interview_card','xhs_note','podcast_dark','depth_card_peek'].includes(t.id) },
+  { id: 'gaming', zh: '游戏直播', en: 'Gaming', fn: t => t.category === 'gaming' }
+];
+
+let templates = FALLBACK_TEMPLATES;
+const qLang = new URLSearchParams(location.search).get('lang');
+let lang = (qLang === 'en' || qLang === 'zh') ? qLang : (document.documentElement.dataset.staticLanguage || 'zh');
+let activeCat = 'all';
+let query = '';
+
+function applyLang() {
+  const dict = COPY[lang] || COPY.zh;
+  document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+  if (dict.title) document.title = dict.title;
+  document.getElementById('language').value = lang;
+  document.querySelectorAll('[data-i]').forEach(el => {
+    const k = el.getAttribute('data-i');
+    if (dict[k]) el.textContent = dict[k];
+  });
+  document.getElementById('searchInput').placeholder = dict.searchPh;
+  renderPills();
+  renderGrid();
+}
+
+function selectCategory(catId) {
+  activeCat = catId;
+  renderPills();
+  renderGrid();
+}
+
+function renderPills() {
+  const el = document.getElementById('pills');
+  el.innerHTML = CATS.map(c => {
+    const count = templates.filter(c.fn).length;
+    const cls = 'tpl-pill' + (activeCat === c.id ? ' active' : '');
+    const dot = c.dot ? '<i class="dot" aria-hidden="true"></i>' : '';
+    return `<button type="button" role="tab" aria-selected="${activeCat===c.id}" class="${cls}" onclick="selectCategory('${c.id}')">${dot}<span>${lang==='en'?c.en:c.zh}</span><span class="cnt">${count}</span></button>`;
+  }).join('');
+}
+
+function renderGrid() {
+  const grid = document.getElementById('grid');
+  const cat = CATS.find(c => c.id === activeCat) || CATS[0];
+  const q = query.trim().toLowerCase();
+  const list = templates.filter(t => {
+    if (!cat.fn(t)) return false;
+    if (!q) return true;
+    const hay = [t.id, t.name?.zh, t.name?.en, t.desc?.zh, t.desc?.en, ...(t.tags||[])].join(' ').toLowerCase();
+    return hay.includes(q);
+  }).sort((a, b) => (b.order||0) - (a.order||0));
+
+  if (!list.length) {
+    grid.innerHTML = `<div class="tpl-empty">${COPY[lang].empty}</div>`;
+    return;
+  }
+
+  grid.innerHTML = list.map(t => {
+    const isDepth = (t.tags||[]).includes('depth') || t.id.startsWith('depth_');
+    const title = (lang === 'en' ? t.name?.en : t.name?.zh) || t.id;
+    const desc = (lang === 'en' ? t.desc?.en : t.desc?.zh) || '';
+    const tagHtml = isDepth
+      ? `<span class="tag tl tag-depth">3D · ${t.min_app_version || '1.6.3'}</span>`
+      : (t.badge === 'new' ? `<span class="tag tl">NEW</span>` : '');
+    return `
+      <article class="tpl-card" tabindex="0" onclick="openModal('${t.id}')" onkeydown="if(event.key==='Enter')openModal('${t.id}')" onmouseenter="playVid(this)" onmouseleave="stopVid(this)">
+        <div class="clip-media">
+          <img src="${t.poster_url}?v=b4" alt="${title}" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="${t.preview_mp4_url}?v=b4"></video>
+          ${tagHtml}
+          <span class="play-hint" aria-hidden="true">▶</span>
+        </div>
+        <div class="tpl-meta">
+          <h3>${title}</h3>
+          <span class="ver">v${t.version}</span>
+        </div>
+        <p class="tpl-desc">${desc}</p>
+      </article>
+    `;
+  }).join('');
+}
+
+function playVid(card) {
+  const v = card.querySelector('video');
+  if (!v) return;
+  if (!v.src && v.dataset.src) v.src = v.dataset.src;
+  v.play().then(() => card.classList.add('is-playing')).catch(() => {});
+}
+function stopVid(card) {
+  const v = card.querySelector('video');
+  if (!v) return;
+  card.classList.remove('is-playing');
+  v.pause();
+}
+
+function openModal(id) {
+  const t = templates.find(x => x.id === id);
+  if (!t) return;
+  const v = document.getElementById('mVideo');
+  v.src = t.preview_mp4_url + "?v=b4";
+  v.poster = t.poster_url + "?v=b4";
+  v.play().catch(() => {});
+  document.getElementById('mTitle').textContent = (lang==='en' ? t.name?.en : t.name?.zh) || t.id;
+  document.getElementById('mSub').textContent = `${t.id} · v${t.version}${t.min_app_version ? ' · Desktop ≥ ' + t.min_app_version : ''}`;
+  document.getElementById('mDesc').textContent = (lang==='en' ? t.desc?.en : t.desc?.zh) || '';
+  document.getElementById('mTags').innerHTML = (t.tags||[]).map(tag => `<span class="tpl-chip">#${tag}</span>`).join('');
+  document.getElementById('mCli').textContent = `autoclip run <video_or_url> --template ${t.id}`;
+  document.getElementById('modalBg').classList.add('open');
+}
+function closeModal() {
+  const v = document.getElementById('mVideo');
+  v.pause();
+  v.removeAttribute('src');
+  document.getElementById('modalBg').classList.remove('open');
+}
+function copyText(srcId, btnId) {
+  const txt = document.getElementById(srcId).textContent;
+  navigator.clipboard.writeText(txt).then(() => {
+    const btn = document.getElementById(btnId);
+    btn.textContent = COPY[lang].copied;
+    setTimeout(() => { btn.textContent = COPY[lang].copy; }, 1600);
+  });
+}
+
+document.getElementById('language').addEventListener('change', e => {
+  lang = e.target.value;
+  applyLang();
+});
+document.getElementById('searchInput').addEventListener('input', e => {
+  query = e.target.value;
+  renderGrid();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+applyLang();
+
+fetch(LIVE_CATALOG_URL, { cache: 'no-store' })
+  .then(r => r.ok ? r.json() : null)
+  .then(data => {
+    if (data && Array.isArray(data.templates) && data.templates.length) {
+      templates = data.templates;
+      renderPills();
+      renderGrid();
+    }
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
