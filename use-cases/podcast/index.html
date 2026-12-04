@@ -75,6 +75,7 @@
 </script>
 <link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/use-cases/podcast/">
 <link rel="alternate" hreflang="en" href="https://autoclip.tv/en/use-cases/podcast/">
+<link rel="alternate" hreflang="es" href="https://autoclip.tv/es/use-cases/podcast/">
 <link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/use-cases/podcast/">
 <script src="../../assets/language-routing.js"></script>
 </head>
@@ -344,6 +345,54 @@
       'rel.2':'Quickstart: Cut Long Videos into Shorts Locally (10–30 Min Test)',
       'rel.3':'Local Open-Source AI Video Clipper vs Cloud Subscriptions',
       'rel.case':'Read the Jensen × Dwarkesh benchmark breakdown'
+    },
+    es:{
+      title:'Cortar podcasts y entrevistas largas en Shorts, TikTok y Reels gratis en local | AutoClip',
+      'meta.desc':'Convierte podcasts, entrevistas y streams largos de 1 a 3 horas en YouTube Shorts, TikTok y Reels desde tu equipo. Sin suscripciones ni marcas de agua, con tiempos reales medidos, subtítulos bilingües y exportación gratuita a CapCut, Premiere y DaVinci.',
+      download:'Descargar gratis',back:'‹ Inicio',eyebrow:'Caso de uso',h1:'La frase que vale la pena, ya recortada.',
+      lede:'Entrevistas y podcasts de 1 a 3 horas (Dwarkesh, The Diary Of A CEO o tus propios episodios en local) se convierten en clips verticales listos para publicar desde un solo enlace. Abajo ves resultados reales sin edición manual.',
+      p1h:'Pega tu episodio',p1:'Enlace de YouTube, Bilibili o archivo local (MP4/MKV). Aprovecha subtítulos existentes o transcribe en local con Whisper / SenseVoice.',
+      p2h:'Elige ideas completas',p2:'Detecta pasajes con pregunta, argumento y cierre en lugar de frases sacadas de contexto, y los encuadra para Shorts, TikTok y Reels.',
+      p3h:'Publica o edita en tu NLE',p3:'Recibes video, portada, título y descripción en un kit, o exportas la línea de tiempo nativa gratis a CapCut, Premiere Pro, DaVinci Resolve y Final Cut Pro.',all:'Ver todos los casos',
+      'bench.h':'Tiempos y costes reales: dos episodios largos medidos de principio a fin',
+      'bench.p':'El mayor cuello de botella al recortar podcasts no es encontrar una buena cita: es subir archivos de 10 GB y quemar 120–180 créditos mensuales por episodio en la nube. Estos son dos registros reales medidos el 1 de octubre de 2026 en un Mac con Apple Silicon (una sola cola de baja prioridad):',
+      'tbl.c0':'Episodio documentado','tbl.c1':'Archivo y subtítulos de entrada','tbl.c2':'Selección y entrega automática','tbl.c3':'Tiempo medido y coste estimado de texto',
+      'tbl.r0c0':'Jensen Huang × Dwarkesh Patel',
+      'tbl.r0c1':'Entrevista en inglés de 1 h 43 min con subtítulos del creador, analizada con qwen-plus',
+      'tbl.r0c2':'21 candidatos → 10 clips renderizados (destacado: 01:07:04, ~77 s sobre las 5 capas de la IA, con portada y texto)',
+      'tbl.r0c3':'~7,5 min en total; ~¥0,09 estimados en tokens de texto ($0 en transcripción en la nube)',
+      'tbl.r1c0':'TIM × Luo Yonghao',
+      'tbl.r1c1':'Entrevista de 2 h 52 min sin subtítulos: transcripción local con Whisper base → análisis con qwen-plus',
+      'tbl.r1c2':'18 candidatos → 10 clips verticales renderizados (destacado: 01:46:49, ~65 s)',
+      'tbl.r1c3':'~29,5 min en total; ~¥0,20 estimados en tokens de texto (Whisper offline = $0 en STT en la nube)',
+      'bench.note':'Nota: Como ambos episodios difieren en idioma, duración y disponibilidad de subtítulos, son ejecuciones reales documentadas y no una comparativa controlada A/B. El coste estimado excluye transcripción en la nube opcional, generación de imágenes, hardware y tiempo de revisión humana.',
+      'flow.h':'4 pasos para convertir un episodio completo en una semana de Shorts y Reels',
+      'flow.p':'Todo el recorte, el reencuadre y el renderizado permanecen en tu Mac o PC con Windows, manteniendo tus entrevistas inéditas en tu propio disco:',
+      'flow.s1':'Importa el episodio: pega un enlace de YouTube o arrastra tu grabación local en 1080p/4K (con .srt opcional). Si no tiene subtítulos, AutoClip transcribe en local con Whisper o SenseVoice.',
+      'flow.s2':'Extrae argumentos completos: tu modelo configurado (Qwen, DeepSeek, OpenAI, Gemini u Ollama / LM Studio gratis en local) lee el contexto completo y prioriza respuestas autosuficientes con inicio y cierre claros.',
+      'flow.s3':'Adapta formato y subtítulos: aplica reencuadre del hablante, subtítulos en un idioma o bilingües y cualquiera de las 36 plantillas (incluidas 14 con variables de marca) para YouTube Shorts, TikTok y Reels.',
+      'flow.s4':'Revisa y publica — o llévalo a tu editor: confirma encuadres, nombres propios y cortes. Publica los MP4 con portada y texto listos, o exporta gratis la línea de tiempo nativa a CapCut, Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro (v1.6.8+).',
+      'limit.h':'Límites reales que conviene conocer antes de cambiar tu flujo',
+      'limit.p':'Pasar al recorte local open source elimina las cuotas por minuto, pero implica estas condiciones reales:',
+      'limit.i1':'Requiere app de escritorio y equipo compatible: no hay versión web alojada. Actualmente funciona en macOS 13+ con Apple Silicon (sin soporte para Mac Intel por ahora) y Windows 10/11 x64, con un aviso de seguridad del sistema la primera vez que la abres.',
+      'limit.i2':'Debes conectar tu propio modelo: el software es gratuito bajo licencia MIT, sin marcas de agua ni límites de minutos, pero necesitas ingresar tu propia clave API de LLM o configurar Ollama / LM Studio en local.',
+      'limit.i3':'Planos abiertos con varios invitados requieren un vistazo rápido: el seguimiento automático depende del encuadre y la luz; cuando hay interrupciones rápidas o planos generales, ajusta el recorte en el editor integrado o en la línea de tiempo NLE exportada.',
+      'limit.i4':'Límites de publicación por plataforma: YouTube Shorts, TikTok y Reels pueden publicarse mediante Upload-Post opcional (en privado por defecto para probar con seguridad) y Bilibili usa cookies locales; Douyin y Xiaohongshu usan kits de exportación sin bots automatizados.',
+      'faq.h':'Preguntas frecuentes sobre recorte de podcasts',
+      'faq.1.q':'¿Mis episodios inéditos de 2 horas se suben a algún servidor?',
+      'faq.1.a':'No. El recorte, el reencuadre, la transcripción local con Whisper / SenseVoice y el renderizado con FFmpeg se ejecutan en tu computadora. Al analizar con un LLM en la nube solo se envía el texto de los subtítulos relevantes; con Ollama o LM Studio tampoco se envía texto fuera de tu equipo.',
+      'faq.2.q':'¿Puedo usar AutoClip también para streams largos de Twitch u OBS?',
+      'faq.2.a':'Sí. AutoClip v1.6+ incluye captura automática al terminar en OBS, recorte sin pérdida de escritorios privados al inicio y final, importación de VODs de Twitch y plantillas verticales 9:16 con cámara + gameplay.',
+      'faq.3.q':'¿Puedo exportar los cortes de mi podcast a Premiere Pro, DaVinci Resolve o CapCut?',
+      'faq.3.a':'Sí. Desde v1.6.8, la edición gratuita open source exporta líneas de tiempo nativas a CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro sin pagar planes Pro.',
+      'faq.4.q':'¿Qué hago si mi grabación local de podcast no tiene subtítulos?',
+      'faq.4.a':'Puedes importar un archivo .srt existente o dejar que AutoClip transcriba en local con Whisper o SenseVoice antes de analizar los mejores momentos. Conviene revisar nombres propios y siglas antes de renderizar en lote.',
+      'rel.h':'Seguir leyendo',
+      'rel.0':'Cómo convertir un podcast en Shorts, Reels y TikTok en local (EN)',
+      'rel.1':'AutoClip vs OpusClip (2026): comparativa objetiva con precios verificados (EN)',
+      'rel.2':'Descarga e inicio rápido: corta tu primer video largo en Shorts gratis (ES)',
+      'rel.3':'Recorte local open source frente a suscripciones en la nube (EN)',
+      'rel.case':'Ver el caso medido de Jensen × Dwarkesh (EN)'
     }
   };</script>
 <script src="../../assets/inner-page.js"></script>

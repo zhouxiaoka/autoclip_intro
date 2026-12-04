@@ -3,14 +3,20 @@
   'use strict';
   const root = new URL('../', document.currentScript.src);
   const routes = new Set(['', 'cases/', 'use-cases/podcast/', 'use-cases/course/', 'features/publish/', 'features/auto-cover/', 'features/style-cloner/', 'templates/', 'features/game-streams/', 'alternatives/opusclip/', 'guides/first-clips/', 'guides/podcast-to-shorts/', 'guides/local-vs-cloud/', 'guides/twitch-vod-to-shorts/', 'cases/jensen-dwarkesh/', 'cases/tim-luoyonghao/', 'cases/autoclip-first-run/', 'blog/', 'blog/what-drives-views/', 'blog/what-drives-views/sources/']);
+  const esRoutes = new Set(['', 'guides/first-clips/', 'use-cases/podcast/']);
   const isPaired = page => routes.has(page) || /^templates\/[a-z0-9_-]+\/$/.test(page);
   function path(url) {
     if (url.origin !== root.origin || !url.pathname.startsWith(root.pathname)) return null;
-    return url.pathname.slice(root.pathname.length).replace(/^en\//, '').replace(/index\.html$/, '');
+    return url.pathname.slice(root.pathname.length).replace(/^(?:en|es)\//, '').replace(/index\.html$/, '');
   }
   function localized(url, language) {
     const page = path(url);
     if (page === null) return url;
+    if (language === 'es' && esRoutes.has(page)) {
+      url.pathname = root.pathname + 'es/' + page;
+      url.searchParams.delete('lang');
+      return url;
+    }
     if (isPaired(page)) {
       if (!['zh', 'en'].includes(language)) return url;
       url.pathname = root.pathname + (language === 'en' ? 'en/' : '') + page;
@@ -33,14 +39,14 @@
   }});
   const current = new URL(location.href);
   const requested = current.searchParams.get('lang');
-  if (['zh', 'en'].includes(requested)) {
+  if (['zh', 'en', 'es'].includes(requested)) {
     const target = localized(new URL(current), requested);
     if (target.pathname !== current.pathname) { location.replace(target.href); return; }
   }
   document.addEventListener('DOMContentLoaded', () => {
     const selector = document.getElementById('language');
     selector?.addEventListener('change', event => {
-      if (!['zh', 'en'].includes(event.target.value)) return;
+      if (!['zh', 'en', 'es'].includes(event.target.value)) return;
       const target = localized(new URL(location.href), event.target.value);
       if (target.pathname === location.pathname) return;
       event.stopImmediatePropagation();

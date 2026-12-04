@@ -14,7 +14,7 @@ class SearchPages(unittest.TestCase):
         subprocess.run(['python3',str(ROOT/'scripts/build_search_pages.py'),'--check'],cwd=ROOT,check=True)
 
     def test_english_pages_have_static_content_self_canonicals_and_real_language_pairs(self):
-        from build_search_pages import SOURCES, route
+        from build_search_pages import SOURCES, ES_ROUTES, route
         for path in [route(source) for source in SOURCES]:
             p=ROOT/'en'/path/'index.html';text=p.read_text()
             body=text.split('<body',1)[1].split('<script',1)[0]
@@ -22,9 +22,12 @@ class SearchPages(unittest.TestCase):
             self.assertRegex(body,r'<h1[^>]*>[^<]*\S')
             self.assertNotRegex(body,r'<(?:h1|h3|p)[^>]*data-copy[^>]*>\s*</')
             self.assertIn('rel="canonical" href="https://autoclip.tv/en/'+path+'"',text)
-            self.assertEqual(re.findall(r'hreflang="([^"]+)"',text),['zh-CN','en','x-default'])
+            expected_hreflangs = ['zh-CN','en','es','x-default'] if path in ES_ROUTES else ['zh-CN','en','x-default']
+            self.assertEqual(re.findall(r'hreflang="([^"]+)"',text),expected_hreflangs)
             self.assertIn('hreflang="zh-CN" href="https://autoclip.tv/'+path+'"',text)
             self.assertIn('hreflang="en" href="https://autoclip.tv/en/'+path+'"',text)
+            if path in ES_ROUTES:
+                self.assertIn('hreflang="es" href="https://autoclip.tv/es/'+path+'"',text)
             self.assertIn('hreflang="x-default" href="https://autoclip.tv/en/'+path+'"',text)
             if not path:self.assertIn('Cloud transcription, image generation and publishing-service fees are excluded.',body)
 
@@ -55,7 +58,7 @@ class SearchPages(unittest.TestCase):
                 d=dict(attrs)
                 for k in ['href','src','poster']:
                     if d.get(k):self.links.append((tag,k,d[k]))
-        for p in (ROOT/'en').rglob('index.html'):
+        for p in list((ROOT/'en').rglob('index.html')) + list((ROOT/'es').rglob('index.html')):
             links=Links();links.feed(p.read_text())
             for tag,key,value in links.links:
                 u=urlsplit(value)
@@ -138,6 +141,23 @@ class SearchPages(unittest.TestCase):
         self.assertEqual(len(en_titles), 36)
         self.assertEqual(len(zh_titles), 36)
         self.assertEqual(len(en_descs), 36)
+
+    def test_spanish_lean_3_page_pilot_is_complete_and_strictly_bounded(self):
+        from xml.etree import ElementTree
+        from build_search_pages import ES_ROUTES
+        es_pages = sorted(str(p.relative_to(ROOT)) for p in (ROOT/'es').rglob('index.html'))
+        self.assertEqual(es_pages, ['es/guides/first-clips/index.html', 'es/index.html', 'es/use-cases/podcast/index.html'])
+        urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+        for path in ES_ROUTES:
+            url = f'https://autoclip.tv/es/{path}'
+            self.assertIn(url, urls)
+            text = (ROOT / 'es' / path / 'index.html').read_text()
+            self.assertRegex(text, r'<html lang="es"[^>]*data-static-language="es"')
+            self.assertIn(f'rel="canonical" href="{url}"', text)
+            self.assertIn('property="og:locale" content="es_ES"', text)
+            self.assertEqual(re.findall(r'hreflang="([^"]+)"', text), ['zh-CN', 'en', 'es', 'x-default'])
+            self.assertNotIn('https://autoclip.tv/img/og.png', text)
+            self.assertNotIn('ONNX', text)
 
 
 if __name__=='__main__':unittest.main()

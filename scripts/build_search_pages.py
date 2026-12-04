@@ -25,6 +25,8 @@ SOURCES = ['index.html', 'cases/index.html', 'use-cases/podcast/index.html',
            'features/style-cloner/index.html', 'templates/index.html',
            'features/game-streams/index.html']
 SOURCES += [p+'index.html' for p in json.loads((ROOT/'data/growth-content.json').read_text())]
+ES_SOURCES = {'index.html', 'guides/first-clips/index.html', 'use-cases/podcast/index.html'}
+ES_ROUTES = {'', 'guides/first-clips/', 'use-cases/podcast/'}
 ROUTES = {str(Path(p).parent).replace('.', '') + ('/' if Path(p).parent != Path('.') else '') for p in SOURCES}
 ROUTES.update({'blog/'})
 VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
@@ -65,8 +67,12 @@ def relocate(value, source, destination, language, tag):
     normalized = target.removesuffix('/index.html') + '/' if target != '.' else ''
     if tag == 'a' and language == 'en' and normalized in ROUTES:
         target = 'en/' + normalized
-    elif tag == 'a' and language == 'en' and normalized == 'guides/publish/':
-        u = u._replace(query='lang=en')
+    elif tag == 'a' and language == 'es' and normalized in ES_ROUTES:
+        target = 'es/' + normalized
+    elif tag == 'a' and language == 'es' and normalized in ROUTES:
+        target = 'en/' + normalized
+    elif tag == 'a' and language in ('en', 'es') and normalized == 'guides/publish/':
+        u = u._replace(query=f'lang={language}')
     rel = os.path.relpath(target, os.path.dirname(destination) or '.')
     if u.path.endswith('/') or target.endswith('/') or target == '.': rel += '/'
     return urlunsplit(('', '', rel, u.query, u.fragment))
@@ -79,7 +85,7 @@ class Render(HTMLParser):
         self.copy, self.footer = copy, footer
         self.out, self.skip = [], 0
         self.page = route(source)
-        self.canonical = SITE + ('en/' if language == 'en' else '') + self.page
+        self.canonical = SITE + (f'{language}/' if language != 'zh' else '') + self.page
 
     def link(self, value, tag, key):
         return relocate(value, self.source, self.destination, self.language, tag)
@@ -91,7 +97,7 @@ class Render(HTMLParser):
         a = dict(attrs)
         if tag == 'link' and a.get('rel') == 'alternate' and 'hreflang' in a: return
         if tag == 'html':
-            a['lang'] = 'zh-CN' if self.language == 'zh' else 'en'
+            a['lang'] = 'zh-CN' if self.language == 'zh' else self.language
             a['data-static-language'] = self.language
             a['data-source-path'] = self.page
         if tag == 'link' and a.get('rel') == 'canonical': a['href'] = self.canonical
@@ -105,13 +111,16 @@ class Render(HTMLParser):
             if key in a and not (tag == 'link' and a.get('rel') == 'canonical'):
                 a[key] = self.link(a[key], tag, key)
         if tag == 'link' and a.get('rel') == 'stylesheet' and 'fonts.googleapis.com/css2' in a.get('href', ''):
-            if self.language == 'en':
+            if self.language != 'zh':
                 a['href'] = re.sub(r'&(?:amp;)?family=Noto\+(?:Sans|Serif)\+SC:[^&]+', '', a['href'])
             a['media'] = 'print'
             a['onload'] = "this.media='all'"
         if tag == 'nav' and self.language == 'en':
             if a.get('aria-label') == '主导航': a['aria-label'] = 'Main navigation'
             elif a.get('aria-label') == '页脚': a['aria-label'] = 'Footer'
+        elif tag == 'nav' and self.language == 'es':
+            if a.get('aria-label') == '主导航': a['aria-label'] = 'Navegación principal'
+            elif a.get('aria-label') == '页脚': a['aria-label'] = 'Pie de página'
         if tag == 'meta':
             name = a.get('name') or a.get('property')
             title = self.copy.get('title', '')
@@ -119,17 +128,17 @@ class Render(HTMLParser):
             if name == 'description' and description: a['content'] = description
             if name in ('og:description', 'twitter:description') and description: a['content'] = description
             if name in ('og:title', 'twitter:title') and title: a['content'] = title
-            if name == 'og:locale': a['content'] = 'zh_CN' if self.language == 'zh' else 'en_US'
-            if name == 'og:locale:alternate': a['content'] = 'en_US' if self.language == 'zh' else 'zh_CN'
+            if name == 'og:locale': a['content'] = {'zh': 'zh_CN', 'en': 'en_US', 'es': 'es_ES'}.get(self.language, 'en_US')
+            if name == 'og:locale:alternate': a['content'] = 'en_US' if self.language != 'en' else 'zh_CN'
             if name in ('og:image', 'twitter:image'):
-                if self.language == 'en' and a.get('content') == SOCIAL_IMAGE_ZH:
+                if self.language != 'zh' and a.get('content') == SOCIAL_IMAGE_ZH:
                     a['content'] = SOCIAL_IMAGE_EN
                 elif self.language == 'zh' and a.get('content') == SOCIAL_IMAGE_EN:
                     a['content'] = SOCIAL_IMAGE_ZH
             if name in ('og:image:alt', 'twitter:image:alt'):
                 a['content'] = SOCIAL_IMAGE_ALT_ZH if self.language == 'zh' else SOCIAL_IMAGE_ALT_EN
             if name == 'og:url': a['content'] = self.canonical
-        if tag == 'option' and a.get('value') in ('zh','en'):
+        if tag == 'option' and a.get('value') in ('zh','en','es'):
             a.pop('selected', None)
             if a['value'] == self.language: a['selected'] = None
         self.out.append('<' + tag + ''.join(' '+k+(('="'+html.escape(v,quote=True)+'"') if v is not None else '') for k,v in a.items()) + '>')
@@ -149,7 +158,8 @@ class Render(HTMLParser):
             if not self.skip: self.out.append('</'+tag+'>')
             return
         if tag == 'head':
-            self.out.append('\n<link rel="alternate" hreflang="zh-CN" href="'+SITE+self.page+'">\n<link rel="alternate" hreflang="en" href="'+SITE+'en/'+self.page+'">\n<link rel="alternate" hreflang="x-default" href="'+SITE+'en/'+self.page+'">\n')
+            es_alt = '\n<link rel="alternate" hreflang="es" href="'+SITE+'es/'+self.page+'">' if self.page in ES_ROUTES else ''
+            self.out.append('\n<link rel="alternate" hreflang="zh-CN" href="'+SITE+self.page+'">\n<link rel="alternate" hreflang="en" href="'+SITE+'en/'+self.page+'">'+es_alt+'\n<link rel="alternate" hreflang="x-default" href="'+SITE+'en/'+self.page+'">\n')
             asset = os.path.relpath('assets/language-routing.js',os.path.dirname(self.destination) or '.')
             self.out.append('<script src="'+asset+'"></script>\n')
         self.out.append('</'+tag+'>')
@@ -171,28 +181,30 @@ class Render(HTMLParser):
 
 
 def schema(text, language, copy, source='index.html'):
+    prefix = f'{language}/' if language != 'zh' else ''
+    in_lang = 'zh-CN' if language == 'zh' else language
     def replace(m):
         d = json.loads(m[1])
         for item in d.get('@graph', []):
             if item['@type'] in ('Article','VideoObject'):
-                item['inLanguage'] = 'zh-CN' if language == 'zh' else 'en'
-                item['url'] = SITE + ('en/' if language == 'en' else '') + route(source)
+                item['inLanguage'] = in_lang
+                item['url'] = SITE + prefix + route(source)
                 item['description'] = copy['lede']
                 if item['@type'] == 'Article':
                     item['headline'] = copy['h1'];item['mainEntityOfPage'] = item['url']
                 else:
                     item['name'] = copy['h1']
-                    dest = source if language == 'zh' else 'en/'+source
+                    dest = source if language == 'zh' else prefix+source
                     for key in ('contentUrl', 'thumbnailUrl'):
                         if item.get(key): item[key] = relocate(item[key], source, dest, language, 'video')
             if item['@type'] == 'SoftwareApplication':
                 item['description'] = copy['meta.desc']
                 item['softwareVersion'] = re.search(r"var REL = .*?v([\d.]+)/",text).group(1)
                 if item.get('screenshot') in (SOCIAL_IMAGE_ZH, SOCIAL_IMAGE_EN):
-                    item['screenshot'] = SOCIAL_IMAGE_EN if language == 'en' else SOCIAL_IMAGE_ZH
+                    item['screenshot'] = SOCIAL_IMAGE_EN if language != 'zh' else SOCIAL_IMAGE_ZH
             if item['@type'] == 'FAQPage':
-                item['inLanguage'] = 'zh-CN' if language == 'zh' else 'en'
-                item['url'] = SITE + ('en/' if language == 'en' else '') + route(source) + '#faq'
+                item['inLanguage'] = in_lang
+                item['url'] = SITE + prefix + route(source) + '#faq'
                 if source == 'index.html':
                     item['mainEntity'] = [{'@type':'Question','name':copy[f'faq.{i}.q'],'acceptedAnswer':{'@type':'Answer','text':copy[f'faq.{i}.a']}} for i in (1,2,3)]
                 else:
@@ -217,6 +229,8 @@ def build(check=False):
     c = catalogs()
     research_changed = build_blog(check, c['footer'], c['home'])
     templates_changed = build_templates(check, c['footer'])
+    growth_contents = json.loads((ROOT/'data/growth-content.json').read_text())
+    from build_growth_content import render as render_growth
     changed = []
     for source in SOURCES:
         text = (ROOT/source).read_text()
@@ -224,10 +238,15 @@ def build(check=False):
         text = re.sub(r'\s*<script src="[^"]*assets/language-routing\.js"></script>', '', text)
         text = re.sub(r'\s*<link rel="alternate"[^>]*hreflang[^>]*>', '', text)
         text = re.sub(r'\s*</head>', '</head>', text)
-        for language in ('zh','en'):
-            destination = source if language == 'zh' else 'en/'+source
+        langs = ('zh', 'en', 'es') if source in ES_SOURCES else ('zh', 'en')
+        for language in langs:
+            destination = source if language == 'zh' else f'{language}/{source}'
+            src_html = text
+            if language == 'es' and route(source) in growth_contents:
+                src_html = render_growth(route(source), growth_contents[route(source)], growth_contents, base_lang='es')
+                src_html = re.sub(r'\s*</head>', '</head>', src_html)
             copy = c['home'][language] if source == 'index.html' else c['pages'].get(source,{}).get(language,{})
-            content = schema(text,language,copy,source)
+            content = schema(src_html,language,copy,source)
             parser = Render(source,destination,language,copy,c['footer'][language]); parser.feed(content)
             result = ''.join(parser.out)
             target = ROOT/destination

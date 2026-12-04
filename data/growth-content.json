@@ -61,6 +61,56 @@
         ]
       ]
     },
+    "es": {
+      "title": "Descarga e inicio rápido: corta videos largos en Shorts gratis en local | AutoClip",
+      "lede": "Descarga AutoClip gratis para macOS (Apple Silicon) o Windows x64, conecta tu clave API u Ollama en local y convierte un video de 10–30 minutos en Shorts, TikTok o Reels con subtítulos, portada y kit de publicación.",
+      "meta_note": "AutoClip v1.6.8 · Software libre MIT · Python y FFmpeg incluidos en el instalador",
+      "verdict": [
+        "Antes de empezar",
+        "AutoClip es una app de escritorio gratuita y open source sin suscripciones, sin marcas de agua y sin límites de minutos. Empieza con un video propio o autorizado de 10–30 minutos (idealmente con subtítulos) para validar tu flujo antes de procesar un podcast de 3 horas."
+      ],
+      "sections": [
+        [
+          "1. Descarga el instalador oficial y verifica tu equipo",
+          "Descarga el paquete oficial desde el botón inferior o GitHub Releases: macOS 13+ (Apple Silicon serie M; los Mac con Intel aún no son compatibles) o Windows 10/11 x64. Python y FFmpeg vienen incluidos. Como el instalador aún no está notarizado ni firmado digitalmente, macOS Gatekeeper o Windows SmartScreen mostrarán un aviso la primera vez: autorízalo una sola vez desde Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente (macOS) o Más información → Ejecutar de todas formas (Windows)."
+        ],
+        [
+          "2. Configura y prueba tu modelo de análisis",
+          "Abre Ajustes → Proveedores y modelos, pega tu propia clave API (Qwen, DeepSeek, OpenAI, Gemini, OpenRouter, etc.) y pulsa Probar conexión. Si prefieres cero gastos en la nube, conecta Ollama o LM Studio en tu propia computadora. Desactiva la transcripción en la nube y la generación de imágenes en tu primera prueba para simplificar cualquier diagnóstico."
+        ],
+        [
+          "3. Elige tu video según los subtítulos disponibles",
+          "Pega un enlace de YouTube o Bilibili, o arrastra un archivo MP4/MKV local. Si el video ya tiene subtítulos del creador o un archivo .srt, AutoClip los aprovecha directamente para acelerar el análisis. Si no tiene subtítulos, transcribe en tu equipo con Whisper o SenseVoice (sin subir el video original), o usa la transcripción en la nube que configures."
+        ],
+        [
+          "4. Elige una plataforma y genera tus primeros clips",
+          "Empieza seleccionando una sola plataforma destino: YouTube Shorts, TikTok o Instagram Reels (o Douyin / Xiaohongshu / Bilibili si produces contenido bilingüe). El destino ajusta el encuadre, las plantillas, la portada y el texto de publicación. Para videos cortos de menos de 3 minutos prueba primero con Shorts; el formato largo de YouTube requiere segmentos completos de al menos 180 segundos."
+        ],
+        [
+          "5. Revisa cada clip, guarda el kit o exporta a tu editor (NLE)",
+          "Reproduce cada clip completo antes de subirlo: verifica que la idea se entienda sin contexto previo, que los subtítulos no tapen rostros ni gráficos y que el título refleje fielmente lo dicho. Guarda el video, la portada y el texto del kit; si quieres pulir ritmo, color o B-Roll, la versión gratuita (v1.6.8+) exporta líneas de tiempo nativas a CapCut, Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+        ],
+        [
+          "Si algo se detiene, separa la etapa exacta",
+          "Error de descarga: revisa el enlace y la conexión. Error de transcripción: confirma que el modelo local terminó de descargarse y prueba con un .srt como control. Error de modelo: verifica la clave API y el saldo de tu proveedor. Error de renderizado: anota tu sistema operativo, duración del archivo, versión de AutoClip y los logs (sin compartir nunca tu clave API)."
+        ]
+      ],
+      "faq_heading": "Preguntas frecuentes sobre la primera prueba",
+      "faq": [
+        [
+          "¿De verdad es gratis y sin marcas de agua?",
+          "Sí. AutoClip es software open source bajo licencia MIT: cero cuotas mensuales, cero marcas de agua y sin límites de minutos. Si usas un LLM en la nube pagas solo el consumo directo de tu propia clave API; si ejecutas Whisper local con Ollama o LM Studio, el coste de API en la nube es $0."
+        ],
+        [
+          "¿Tengo que subir mi video original a algún servidor?",
+          "No. La transcripción local (Whisper / SenseVoice), el recorte, el reencuadre y el renderizado con FFmpeg se ejecutan en tu computadora. Al usar un LLM en la nube solo se envía el texto de los subtítulos necesarios para elegir momentos."
+        ],
+        [
+          "¿Puedo abrir los cortes en CapCut, Premiere Pro o DaVinci Resolve?",
+          "Sí. Desde v1.6.8 la edición gratuita open source incluye exportación nativa de líneas de tiempo para CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve y Final Cut Pro."
+        ]
+      ]
+    },
     "links": [
       "cases/autoclip-first-run/",
       "guides/podcast-to-shorts/",
@@ -78,6 +128,11 @@
           "src": "media/step2-api-setup-en.gif",
           "alt": "AutoClip API key setup walkthrough",
           "caption": "Walkthrough: open Settings → Providers & models, pick a provider, paste your API key, and click Test & enable."
+        },
+        "es": {
+          "src": "media/step2-api-setup-en.gif",
+          "alt": "Guía paso a paso para configurar tu clave API en AutoClip",
+          "caption": "Paso a paso: abre Ajustes → Proveedores y modelos, elige un proveedor, pega tu clave API y pulsa Probar y activar."
         }
       },
       "3": {
@@ -90,6 +145,11 @@
           "src": "media/step3-import-output-en.gif",
           "alt": "AutoClip import video and select platforms walkthrough",
           "caption": "Walkthrough: import a link or local video, pick target platforms, toggle captions or branded outro, and click Generate videos."
+        },
+        "es": {
+          "src": "media/step3-import-output-en.gif",
+          "alt": "Guía paso a paso para importar video y elegir plataformas en AutoClip",
+          "caption": "Paso a paso: importa un enlace o video local, selecciona tus plataformas, activa subtítulos o cierre de marca y pulsa Generar videos."
         }
       }
     }

@@ -14,6 +14,11 @@ test('explicit language query routes to static English while preserving campaign
   const r=boot('https://example.test/autoclip_intro/'+route+'?lang=en&utm_source=readme');
   const u=new URL(r.actions[0][1]);assert.equal(r.actions[0][0],'replace');assert.equal(u.pathname,'/autoclip_intro/en/'+route);assert.equal(u.searchParams.get('utm_source'),'readme');assert.equal(u.searchParams.has('lang'),false);
  }
+ for(const route of ['','guides/first-clips/','use-cases/podcast/']){
+  const r=boot('https://example.test/autoclip_intro/'+route+'?lang=es&utm_source=gsc#download');
+  const u=new URL(r.actions[0][1]);assert.equal(r.actions[0][0],'replace');assert.equal(u.pathname,'/autoclip_intro/es/'+route);assert.equal(u.searchParams.get('utm_source'),'gsc');assert.equal(u.searchParams.has('lang'),false);assert.equal(u.hash,'#download');
+ }
+ assert.equal(boot('https://example.test/autoclip_intro/templates/?lang=es').actions.length,0);
 });
 test('static paths stay stable without language requests and do not redirect unknown pages',()=>{
  for(const path of ['','en/','private/?lang=en'])assert.equal(boot('https://example.test/autoclip_intro/'+path).actions.length,0);

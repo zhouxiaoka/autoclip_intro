@@ -13,34 +13,33 @@ def e(value):
     return html.escape(str(value), quote=True)
 
 
-def render(path, item, contents):
+def render(path, item, contents, base_lang='zh'):
     shell = (ROOT/'use-cases/podcast/index.html').read_text()
     header = re.search(r'<header[\s\S]*?</header>', shell)[0]
     footer = re.search(r'<footer[\s\S]*?</footer>', shell)[0]
     for old,new in [('href="./"','href="../../use-cases/podcast/"'),('href="../course/"','href="../../use-cases/course/"')]:
         footer=footer.replace(old,new)
     copies = {}
-    is_paper = item['kind'] == 'alternative' or item.get('surface') == 'paper'
-    updated = item.get('updated', '2026-10-02')
+    is_paper = item['kind'] == 'alternative' or item.get('surface') == 'paper' or base_lang == 'es'
+    updated = item.get('updated', '2026-12-04' if base_lang == 'es' else '2026-10-02')
     eyebrow_map = {
-        'case': ('实测案例', 'Recorded case'),
-        'guide': ('使用教程', 'Guide'),
-        'alternative': ('客观对比', 'Comparison'),
+        'case': {'zh': '实测案例', 'en': 'Recorded case', 'es': 'Caso real'},
+        'guide': {'zh': '使用教程', 'en': 'Guide', 'es': 'Guía rápida'},
+        'alternative': {'zh': '客观对比', 'en': 'Comparison', 'es': 'Comparativa'},
     }
-    for lang in ('zh', 'en'):
+    langs = [l for l in ('zh', 'en', 'es') if l in item]
+    for lang in langs:
         d = item[lang]
-        eb_zh, eb_en = eyebrow_map.get(item['kind'], ('使用教程', 'Guide'))
+        eb = eyebrow_map.get(item['kind'], eyebrow_map['guide']).get(lang, 'Guide')
+        ui_copy = {
+            'zh': ('下载','‹ 首页','继续阅读','查看原片','这条成片的自动封面','原片版权属于原作者。此页展示已有公开案例的自动输出，不构成转发授权。','安装与故障排查','CLI / MCP 文档','模型配置文档','常见问题','官方来源与查证日期'),
+            'en': ('Download','‹ Home','Read next','View original source','Automatic cover for this output','The source belongs to its original creator. This page demonstrates an existing public output and does not grant redistribution rights.','Installation and troubleshooting','CLI / MCP documentation','Model configuration','Frequently asked questions','Official sources & verification date'),
+            'es': ('Descargar gratis','‹ Inicio','Seguir leyendo','Ver video original','Portada automática de este clip','Los derechos del video original pertenecen a su creador. Esta página muestra un resultado público existente y no otorga derechos de redistribución.','Guía de instalación','Documentación CLI / MCP','Configuración de modelos','Preguntas frecuentes','Fuentes oficiales y fecha de verificación'),
+        }[lang]
         c = {'title':d['title'], 'meta.desc':d['lede'], 'h1':d['title'].removesuffix(' | AutoClip'),
-             'lede':d['lede'], 'download':'下载' if lang=='zh' else 'Download',
-             'back':'‹ 首页' if lang=='zh' else '‹ Home',
-             'eyebrow':eb_zh if lang=='zh' else eb_en,
-             'related':'继续阅读' if lang=='zh' else 'Read next',
-             'source':'查看原片' if lang=='zh' else 'View original source',
-             'cover':'这条成片的自动封面' if lang=='zh' else 'Automatic cover for this output',
-             'rights':'原片版权属于原作者。此页展示已有公开案例的自动输出，不构成转发授权。' if lang=='zh' else 'The source belongs to its original creator. This page demonstrates an existing public output and does not grant redistribution rights.',
-             'install':'安装与故障排查' if lang=='zh' else 'Installation and troubleshooting',
-             'cli':'CLI / MCP 文档' if lang=='zh' else 'CLI / MCP documentation',
-             'models':'模型配置文档' if lang=='zh' else 'Model configuration'}
+             'lede':d['lede'], 'download':ui_copy[0], 'back':ui_copy[1], 'eyebrow':eb,
+             'related':ui_copy[2], 'source':ui_copy[3], 'cover':ui_copy[4], 'rights':ui_copy[5],
+             'install':ui_copy[6], 'cli':ui_copy[7], 'models':ui_copy[8]}
         if d.get('meta_note'):
             c['meta_note'] = d['meta_note']
         if d.get('verdict'):
@@ -72,16 +71,16 @@ def render(path, item, contents):
                 h, p = sec
                 c.update({f's{i}h':h, f's{i}p':p})
         if d.get('faq'):
-            c['faq_h'] = d.get('faq_heading') or ('常见问题' if lang=='zh' else 'Frequently asked questions')
+            c['faq_h'] = d.get('faq_heading') or ui_copy[9]
             for fi, (fq, fa) in enumerate(d['faq'], 1):
                 c[f'faq.{fi}.q'] = fq
                 c[f'faq.{fi}.a'] = fa
         if d.get('sources'):
-            c['sources_h'] = d.get('sources_heading') or ('官方来源与查证日期' if lang=='zh' else 'Official sources & verification date')
+            c['sources_h'] = d.get('sources_heading') or ui_copy[10]
             for si, src in enumerate(d['sources']):
                 c[f'src_{si}'] = src['label']
         for idx,fig in (item.get('figures') or {}).items():
-            f = fig[lang]
+            f = fig.get(lang) or fig['en']
             c.update({f's{idx}fig_src':f['src'], f's{idx}fig_alt':f['alt'], f's{idx}fig_cap':f['caption']})
         if item.get('original'):
             c['rights'] = '原创教程与合成旁白，可用于介绍 AutoClip，请保留来源标注。' if lang=='zh' else 'Original lesson with synthetic narration. Reuse to introduce AutoClip with source attribution.'
@@ -90,9 +89,14 @@ def render(path, item, contents):
             c['workflow'] = '55 秒流程演示（静音双语）' if lang=='zh' else '55-second workflow film (silent, bilingual)'
             c['library'] = '查看完整案例库' if lang=='zh' else 'Open the complete case library'
         for i,link in enumerate(item['links']):
-            c[f'link{i}'] = link[lang] if isinstance(link, dict) else contents[link][lang]['title'].removesuffix(' | AutoClip')
+            if isinstance(link, dict):
+                c[f'link{i}'] = link.get(lang) or link['en']
+            else:
+                target_item = contents[link]
+                c[f'link{i}'] = (target_item.get(lang) or target_item['en'])['title'].removesuffix(' | AutoClip')
         copies[lang]=c
-    c=copies['zh']
+    b = item[base_lang]
+    c = copies[base_lang]
     main = f'<a class="back" href="../../" data-copy="back">{e(c["back"])}</a><span class="eyebrow" data-copy="eyebrow">{c["eyebrow"]}</span><h1 data-copy="h1">{e(c["h1"])}</h1>'
     graph=[{'@type':'Article','headline':c['h1'],'description':c['lede'],'inLanguage':'zh-CN',
             'datePublished':updated,'dateModified':updated,'url':SITE+path,
@@ -108,12 +112,12 @@ def render(path, item, contents):
                       'thumbnailUrl':media+out['poster'],'contentUrl':media+out['video'],
                       'uploadDate':case['added']+'T00:00:00+08:00','duration':f'PT{out["duration_sec"]}S','url':SITE+path})
     main+=f'<p class="lede" data-copy="lede">{e(c["lede"])}</p>'
-    if item['zh'].get('meta_note'):
+    if b.get('meta_note'):
         main+=f'<p class="article-meta" data-copy="meta_note">{e(c["meta_note"])}</p>'
-    if item['zh'].get('verdict'):
+    if b.get('verdict'):
         main+=f'<aside class="article-verdict"><span class="verdict-k" data-copy="verdict_k">{e(c["verdict_k"])}</span><p data-copy="verdict_p">{e(c["verdict_p"])}</p></aside>'
-    if item['zh'].get('table'):
-        tbl = item['zh']['table']
+    if b.get('table'):
+        tbl = b['table']
         thead = ''.join(f'<th scope="col" data-copy="tbl_c{ci}">{e(c[f"tbl_c{ci}"])}</th>' for ci in range(len(tbl['columns'])))
         tbody_rows = []
         for ri, row in enumerate(tbl['rows']):
@@ -129,10 +133,10 @@ def render(path, item, contents):
         note_html = f'<p class="article-table-note" data-copy="tbl_note">{e(c["tbl_note"])}</p>' if tbl.get('note') else ''
         main+=f'<section class="article-section" id="comparison"><h2 data-copy="tbl_h">{e(c["tbl_h"])}</h2>{intro_html}<div class="article-table-wrap"><table class="article-table"><thead><tr>{thead}</tr></thead><tbody>{"".join(tbody_rows)}</tbody></table></div>{note_html}</section>'
     figures = item.get('figures') or {}
-    for i, sec in enumerate(item['zh']['sections']):
+    for i, sec in enumerate(b['sections']):
         fig_html = ''
         if str(i) in figures:
-            fig = figures[str(i)]['zh']
+            fig = figures[str(i)].get(base_lang) or figures[str(i)]['en']
             fig_html = (
                 f'<figure style="margin:18px 0 0;">'
                 f'<img src="{e(fig["src"])}" data-copy-src="s{i}fig_src" data-copy-alt="s{i}fig_alt" '
@@ -154,16 +158,16 @@ def render(path, item, contents):
             main+=f'<section class="article-section"><h2 data-copy="s{i}h">{e(c[f"s{i}h"])}</h2><p data-copy="s{i}p">{e(c[f"s{i}p"])}</p>{fig_html}</section>'
         if i==2 and item['kind']=='case':
             main+=f'<figure class="output-cover"><img src="{e(media+out["cover"])}" alt="{e(out.get("post",{}).get("title",c["h1"]))}" loading="lazy"><figcaption data-copy="cover">{c["cover"]}</figcaption></figure>'
-    if item['zh'].get('faq'):
+    if b.get('faq'):
         faq_items = []
         faq_ld = []
-        for fi in range(1, len(item['zh']['faq']) + 1):
+        for fi in range(1, len(b['faq']) + 1):
             faq_items.append(f'<details><summary data-copy="faq.{fi}.q">{e(c[f"faq.{fi}.q"])}</summary><p data-copy="faq.{fi}.a">{e(c[f"faq.{fi}.a"])}</p></details>')
             faq_ld.append({'@type':'Question','name':c[f'faq.{fi}.q'],'acceptedAnswer':{'@type':'Answer','text':c[f'faq.{fi}.a']}})
         main+=f'<section class="article-section" id="faq"><h2 data-copy="faq_h">{e(c["faq_h"])}</h2><div class="article-faq">{"".join(faq_items)}</div></section>'
         graph.append({'@type':'FAQPage','inLanguage':'zh-CN','url':SITE+path+'#faq','mainEntity':faq_ld})
-    if item['zh'].get('sources'):
-        src_lis = ''.join(f'<li><a href="{e(src["url"])}" target="_blank" rel="noopener" data-copy="src_{si}">{e(c[f"src_{si}"])}</a></li>' for si, src in enumerate(item['zh']['sources']))
+    if b.get('sources'):
+        src_lis = ''.join(f'<li><a href="{e(src["url"])}" target="_blank" rel="noopener" data-copy="src_{si}">{e(c[f"src_{si}"])}</a></li>' for si, src in enumerate(b['sources']))
         main+=f'<section class="article-sources"><h2 data-copy="sources_h">{e(c["sources_h"])}</h2><ul>{src_lis}</ul></section>'
     main+=f'<nav class="article-related"><h2 data-copy="related">{c["related"]}</h2>'
     for i,link in enumerate(item['links']):

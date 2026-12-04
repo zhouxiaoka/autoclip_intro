@@ -9,6 +9,7 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 ## Guides and recorded cases
 
 - [English website](https://autoclip.tv/en/)
+- [Spanish landing pages (Español)](https://autoclip.tv/es/)
 - [AI Style Cloner](https://autoclip.tv/en/features/style-cloner/)
 - [Template Gallery](https://autoclip.tv/en/templates/)
 - [Game stream clipping](https://autoclip.tv/en/features/game-streams/)
