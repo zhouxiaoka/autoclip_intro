@@ -192,8 +192,17 @@ def schema(text, language, copy, source='index.html'):
                     item['screenshot'] = SOCIAL_IMAGE_EN if language == 'en' else SOCIAL_IMAGE_ZH
             if item['@type'] == 'FAQPage':
                 item['inLanguage'] = 'zh-CN' if language == 'zh' else 'en'
-                item['url'] = SITE + ('en/' if language == 'en' else '') + '#faq'
-                item['mainEntity'] = [{'@type':'Question','name':copy[f'faq.{i}.q'],'acceptedAnswer':{'@type':'Answer','text':copy[f'faq.{i}.a']}} for i in (1,2,3)]
+                item['url'] = SITE + ('en/' if language == 'en' else '') + route(source) + '#faq'
+                if source == 'index.html':
+                    item['mainEntity'] = [{'@type':'Question','name':copy[f'faq.{i}.q'],'acceptedAnswer':{'@type':'Answer','text':copy[f'faq.{i}.a']}} for i in (1,2,3)]
+                else:
+                    qs = []
+                    idx = 1
+                    while f'faq.{idx}.q' in copy and f'faq.{idx}.a' in copy:
+                        qs.append({'@type':'Question','name':copy[f'faq.{idx}.q'],'acceptedAnswer':{'@type':'Answer','text':copy[f'faq.{idx}.a']}})
+                        idx += 1
+                    if qs:
+                        item['mainEntity'] = qs
         return '<script type="application/ld+json">\n'+json.dumps(d,ensure_ascii=False,indent=2)+'\n</script>'
     return re.sub(r'<script type="application/ld\+json">([\s\S]*?)</script>',replace,text)
 

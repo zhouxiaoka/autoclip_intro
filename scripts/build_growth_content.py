@@ -20,12 +20,20 @@ def render(path, item, contents):
     for old,new in [('href="./"','href="../../use-cases/podcast/"'),('href="../course/"','href="../../use-cases/course/"')]:
         footer=footer.replace(old,new)
     copies = {}
+    is_paper = item['kind'] == 'alternative' or item.get('surface') == 'paper'
+    updated = item.get('updated', '2026-10-02')
+    eyebrow_map = {
+        'case': ('实测案例', 'Recorded case'),
+        'guide': ('使用教程', 'Guide'),
+        'alternative': ('客观对比', 'Comparison'),
+    }
     for lang in ('zh', 'en'):
         d = item[lang]
+        eb_zh, eb_en = eyebrow_map.get(item['kind'], ('使用教程', 'Guide'))
         c = {'title':d['title'], 'meta.desc':d['lede'], 'h1':d['title'].removesuffix(' | AutoClip'),
              'lede':d['lede'], 'download':'下载' if lang=='zh' else 'Download',
              'back':'‹ 首页' if lang=='zh' else '‹ Home',
-             'eyebrow':('实测案例' if item['kind']=='case' else '使用教程') if lang=='zh' else ('Recorded case' if item['kind']=='case' else 'Guide'),
+             'eyebrow':eb_zh if lang=='zh' else eb_en,
              'related':'继续阅读' if lang=='zh' else 'Read next',
              'source':'查看原片' if lang=='zh' else 'View original source',
              'cover':'这条成片的自动封面' if lang=='zh' else 'Automatic cover for this output',
@@ -33,7 +41,45 @@ def render(path, item, contents):
              'install':'安装与故障排查' if lang=='zh' else 'Installation and troubleshooting',
              'cli':'CLI / MCP 文档' if lang=='zh' else 'CLI / MCP documentation',
              'models':'模型配置文档' if lang=='zh' else 'Model configuration'}
-        for i,(h,p) in enumerate(d['sections']): c.update({f's{i}h':h,f's{i}p':p})
+        if d.get('meta_note'):
+            c['meta_note'] = d['meta_note']
+        if d.get('verdict'):
+            c['verdict_k'] = d['verdict'][0]
+            c['verdict_p'] = d['verdict'][1]
+        if d.get('table'):
+            tbl = d['table']
+            c['tbl_h'] = tbl['heading']
+            if tbl.get('intro'):
+                c['tbl_intro'] = tbl['intro']
+            for ci, col in enumerate(tbl['columns']):
+                c[f'tbl_c{ci}'] = col
+            for ri, row in enumerate(tbl['rows']):
+                for ci, cell in enumerate(row):
+                    if isinstance(cell, dict):
+                        c[f'tbl_r{ri}_c{ci}'] = cell['label']
+                    else:
+                        c[f'tbl_r{ri}_c{ci}'] = cell
+            if tbl.get('note'):
+                c['tbl_note'] = tbl['note']
+        for i, sec in enumerate(d['sections']):
+            if isinstance(sec, dict):
+                c[f's{i}h'] = sec['h']
+                if sec.get('p'):
+                    c[f's{i}p'] = sec['p']
+                for li, line in enumerate(sec.get('items') or []):
+                    c[f's{i}i{li}'] = line
+            else:
+                h, p = sec
+                c.update({f's{i}h':h, f's{i}p':p})
+        if d.get('faq'):
+            c['faq_h'] = d.get('faq_heading') or ('常见问题' if lang=='zh' else 'Frequently asked questions')
+            for fi, (fq, fa) in enumerate(d['faq'], 1):
+                c[f'faq.{fi}.q'] = fq
+                c[f'faq.{fi}.a'] = fa
+        if d.get('sources'):
+            c['sources_h'] = d.get('sources_heading') or ('官方来源与查证日期' if lang=='zh' else 'Official sources & verification date')
+            for si, src in enumerate(d['sources']):
+                c[f'src_{si}'] = src['label']
         for idx,fig in (item.get('figures') or {}).items():
             f = fig[lang]
             c.update({f's{idx}fig_src':f['src'], f's{idx}fig_alt':f['alt'], f's{idx}fig_cap':f['caption']})
@@ -48,7 +94,7 @@ def render(path, item, contents):
     c=copies['zh']
     main = f'<a class="back" href="../../" data-copy="back">{e(c["back"])}</a><span class="eyebrow" data-copy="eyebrow">{c["eyebrow"]}</span><h1 data-copy="h1">{e(c["h1"])}</h1>'
     graph=[{'@type':'Article','headline':c['h1'],'description':c['lede'],'inLanguage':'zh-CN',
-            'datePublished':'2026-10-02','dateModified':'2026-10-02','url':SITE+path,
+            'datePublished':updated,'dateModified':updated,'url':SITE+path,
             'author':{'@type':'Organization','name':'AutoClip','url':SITE},
             'mainEntityOfPage':SITE+path}]
     if item['kind']=='case':
@@ -61,8 +107,28 @@ def render(path, item, contents):
                       'thumbnailUrl':media+out['poster'],'contentUrl':media+out['video'],
                       'uploadDate':case['added']+'T00:00:00+08:00','duration':f'PT{out["duration_sec"]}S','url':SITE+path})
     main+=f'<p class="lede" data-copy="lede">{e(c["lede"])}</p>'
+    if item['zh'].get('meta_note'):
+        main+=f'<p class="article-meta" data-copy="meta_note">{e(c["meta_note"])}</p>'
+    if item['zh'].get('verdict'):
+        main+=f'<aside class="article-verdict"><span class="verdict-k" data-copy="verdict_k">{e(c["verdict_k"])}</span><p data-copy="verdict_p">{e(c["verdict_p"])}</p></aside>'
+    if item['zh'].get('table'):
+        tbl = item['zh']['table']
+        thead = ''.join(f'<th scope="col" data-copy="tbl_c{ci}">{e(c[f"tbl_c{ci}"])}</th>' for ci in range(len(tbl['columns'])))
+        tbody_rows = []
+        for ri, row in enumerate(tbl['rows']):
+            cells = []
+            for ci, cell in enumerate(row):
+                key = f'tbl_r{ri}_c{ci}'
+                if isinstance(cell, dict):
+                    cells.append(f'<td><a href="{e(cell["url"])}" target="_blank" rel="noopener" data-copy="{key}">{e(c[key])}</a></td>')
+                else:
+                    cells.append(f'<td data-copy="{key}">{e(c[key])}</td>')
+            tbody_rows.append('<tr>' + ''.join(cells) + '</tr>')
+        intro_html = f'<p data-copy="tbl_intro">{e(c["tbl_intro"])}</p>' if tbl.get('intro') else ''
+        note_html = f'<p class="article-table-note" data-copy="tbl_note">{e(c["tbl_note"])}</p>' if tbl.get('note') else ''
+        main+=f'<section class="article-section" id="comparison"><h2 data-copy="tbl_h">{e(c["tbl_h"])}</h2>{intro_html}<div class="article-table-wrap"><table class="article-table"><thead><tr>{thead}</tr></thead><tbody>{"".join(tbody_rows)}</tbody></table></div>{note_html}</section>'
     figures = item.get('figures') or {}
-    for i,_ in enumerate(item['zh']['sections']):
+    for i, sec in enumerate(item['zh']['sections']):
         fig_html = ''
         if str(i) in figures:
             fig = figures[str(i)]['zh']
@@ -74,9 +140,30 @@ def render(path, item, contents):
                 f'<figcaption style="margin-top:8px;font-size:13px;color:var(--muted,#666);" data-copy="s{i}fig_cap">{e(fig["caption"])}</figcaption>'
                 f'</figure>'
             )
-        main+=f'<section class="article-section"><h2 data-copy="s{i}h">{e(c[f"s{i}h"])}</h2><p data-copy="s{i}p">{e(c[f"s{i}p"])}</p>{fig_html}</section>'
+        if isinstance(sec, dict):
+            p_html = f'<p data-copy="s{i}p">{e(c[f"s{i}p"])}</p>' if sec.get('p') else ''
+            list_html = ''
+            if sec.get('items'):
+                tag_name = 'ol' if sec.get('ordered') else 'ul'
+                cls = 'article-steps' if sec.get('ordered') else 'article-list'
+                lis = ''.join(f'<li data-copy="s{i}i{li}">{e(c[f"s{i}i{li}"])}</li>' for li in range(len(sec['items'])))
+                list_html = f'<{tag_name} class="{cls}">{lis}</{tag_name}>'
+            main+=f'<section class="article-section"><h2 data-copy="s{i}h">{e(c[f"s{i}h"])}</h2>{p_html}{list_html}{fig_html}</section>'
+        else:
+            main+=f'<section class="article-section"><h2 data-copy="s{i}h">{e(c[f"s{i}h"])}</h2><p data-copy="s{i}p">{e(c[f"s{i}p"])}</p>{fig_html}</section>'
         if i==2 and item['kind']=='case':
             main+=f'<figure class="output-cover"><img src="{e(media+out["cover"])}" alt="{e(out.get("post",{}).get("title",c["h1"]))}" loading="lazy"><figcaption data-copy="cover">{c["cover"]}</figcaption></figure>'
+    if item['zh'].get('faq'):
+        faq_items = []
+        faq_ld = []
+        for fi in range(1, len(item['zh']['faq']) + 1):
+            faq_items.append(f'<details><summary data-copy="faq.{fi}.q">{e(c[f"faq.{fi}.q"])}</summary><p data-copy="faq.{fi}.a">{e(c[f"faq.{fi}.a"])}</p></details>')
+            faq_ld.append({'@type':'Question','name':c[f'faq.{fi}.q'],'acceptedAnswer':{'@type':'Answer','text':c[f'faq.{fi}.a']}})
+        main+=f'<section class="article-section" id="faq"><h2 data-copy="faq_h">{e(c["faq_h"])}</h2><div class="article-faq">{"".join(faq_items)}</div></section>'
+        graph.append({'@type':'FAQPage','inLanguage':'zh-CN','url':SITE+path+'#faq','mainEntity':faq_ld})
+    if item['zh'].get('sources'):
+        src_lis = ''.join(f'<li><a href="{e(src["url"])}" target="_blank" rel="noopener" data-copy="src_{si}">{e(c[f"src_{si}"])}</a></li>' for si, src in enumerate(item['zh']['sources']))
+        main+=f'<section class="article-sources"><h2 data-copy="sources_h">{e(c["sources_h"])}</h2><ul>{src_lis}</ul></section>'
     main+=f'<nav class="article-related"><h2 data-copy="related">{c["related"]}</h2>'
     for i,link in enumerate(item['links']):main+=f'<a href="../../{link}" data-copy="link{i}">{e(c[f"link{i}"])}</a>'
     main+='</nav><div class="article-resources">'
@@ -87,13 +174,15 @@ def render(path, item, contents):
     for key,file in [('install','USER_INSTALLATION_GUIDE.md'),('models','MULTI_LLM_PROVIDER_GUIDE.md'),('cli','CLI_AND_MCP.md')]:
         main+=f'<a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/{file}" target="_blank" rel="noopener" data-copy="{key}">{c[key]}</a>'
     main+='</div><div class="inner-cta"><a class="btn btn-primary" href="../../#download" data-copy="download">下载</a></div>'
+    body_cls = 'paper-article' if is_paper else 'cases-page'
+    main_cls = 'article-main paper-main' if is_paper else 'stage article-main'
     return f'''<!DOCTYPE html>
 <html lang="zh-CN" data-media-origin="https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(c['title'])}</title><meta name="description" content="{e(c['lede'])}">
-<link rel="canonical" href="{SITE+path}"><meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['lede'])}"><meta property="og:url" content="{SITE+path}"><meta property="og:type" content="article">
+<link rel="canonical" href="{SITE+path}"><meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['lede'])}"><meta property="og:url" content="{SITE+path}"><meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="{SITE}img/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(c['title'])}"><meta name="twitter:description" content="{e(c['lede'])}"><meta name="twitter:image" content="{SITE}img/og.png">
 <link rel="icon" href="../../logo.svg"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../../assets/home.css?v=2026-10-02-player"><link rel="stylesheet" href="../../assets/article.css">
 <script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False)}</script>
-</head><body class="cases-page"><div class="site-flow">{header}<main class="stage article-main"><article class="container article-content">{main}</article></main>{footer}<div class="footer-reveal-end" aria-hidden="true"></div></div>
+</head><body class="{body_cls}"><div class="site-flow">{header}<main class="{main_cls}"><article class="container article-content">{main}</article></main>{footer}<div class="footer-reveal-end" aria-hidden="true"></div></div>
 <script>window.INNER_COPY = {json.dumps(copies,ensure_ascii=False)};</script>
 <script src="../../assets/inner-page.js"></script><script src="../../assets/footer.js"></script><script src="../../assets/analytics-config.js"></script><script src="../../assets/analytics.js"></script>
 </body></html>

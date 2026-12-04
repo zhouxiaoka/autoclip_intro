@@ -85,6 +85,7 @@ The English website has a separate static URL at https://autoclip.tv/en/.
 First-run guide: https://autoclip.tv/en/guides/first-clips/
 Podcast-to-Shorts guide: https://autoclip.tv/en/guides/podcast-to-shorts/
 Local vs hosted workflow: https://autoclip.tv/en/guides/local-vs-cloud/
+OpusClip alternative comparison: https://autoclip.tv/en/alternatives/opusclip/
 Blog: https://autoclip.tv/en/blog/
 Research note, what drives views: https://autoclip.tv/en/blog/what-drives-views/
 Jensen × Dwarkesh recorded case: https://autoclip.tv/en/cases/jensen-dwarkesh/
