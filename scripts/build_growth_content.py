@@ -89,7 +89,8 @@ def render(path, item, contents):
             c['receipt'] = '查看运行记录' if lang=='zh' else 'View run receipt'
             c['workflow'] = '55 秒流程演示（静音双语）' if lang=='zh' else '55-second workflow film (silent, bilingual)'
             c['library'] = '查看完整案例库' if lang=='zh' else 'Open the complete case library'
-        for i,link in enumerate(item['links']): c[f'link{i}'] = contents[link][lang]['title'].removesuffix(' | AutoClip')
+        for i,link in enumerate(item['links']):
+            c[f'link{i}'] = link[lang] if isinstance(link, dict) else contents[link][lang]['title'].removesuffix(' | AutoClip')
         copies[lang]=c
     c=copies['zh']
     main = f'<a class="back" href="../../" data-copy="back">{e(c["back"])}</a><span class="eyebrow" data-copy="eyebrow">{c["eyebrow"]}</span><h1 data-copy="h1">{e(c["h1"])}</h1>'
@@ -165,7 +166,9 @@ def render(path, item, contents):
         src_lis = ''.join(f'<li><a href="{e(src["url"])}" target="_blank" rel="noopener" data-copy="src_{si}">{e(c[f"src_{si}"])}</a></li>' for si, src in enumerate(item['zh']['sources']))
         main+=f'<section class="article-sources"><h2 data-copy="sources_h">{e(c["sources_h"])}</h2><ul>{src_lis}</ul></section>'
     main+=f'<nav class="article-related"><h2 data-copy="related">{c["related"]}</h2>'
-    for i,link in enumerate(item['links']):main+=f'<a href="../../{link}" data-copy="link{i}">{e(c[f"link{i}"])}</a>'
+    for i,link in enumerate(item['links']):
+        href = link['href'] if isinstance(link, dict) else link
+        main+=f'<a href="../../{href}" data-copy="link{i}">{e(c[f"link{i}"])}</a>'
     main+='</nav><div class="article-resources">'
     if item.get('original'):
         for key,file in [('srt','source.srt'),('receipt','run-receipt.json'),('workflow','workflow-55s.mp4')]:

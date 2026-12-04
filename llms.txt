@@ -16,6 +16,7 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 - [Podcast to Shorts](https://autoclip.tv/en/guides/podcast-to-shorts/)
 - [Local vs cloud](https://autoclip.tv/en/guides/local-vs-cloud/)
 - [AutoClip vs OpusClip (open-source local alternative)](https://autoclip.tv/en/alternatives/opusclip/)
+- [Turn Twitch VOD into Shorts locally](https://autoclip.tv/en/guides/twitch-vod-to-shorts/)
 - [Blog](https://autoclip.tv/en/blog/)
 - [Research: what drives views](https://autoclip.tv/en/blog/what-drives-views/)
 - [Jensen × Dwarkesh, creator captions](https://autoclip.tv/en/cases/jensen-dwarkesh/)

@@ -97,7 +97,7 @@
   "guides/podcast-to-shorts/": {
     "kind": "guide",
     "zh": {
-      "title": "播客如何自动剪成 Shorts：从长访谈到可发布短视频",
+      "title": "播客长访谈怎么自动剪成 Shorts / 抖音 / 小红书（本地免费开源教程）| AutoClip",
       "lede": "适合短视频的播客片段，需要一个完整观点和足够的上下文。AutoClip 可从长视频中分析候选段落，按平台渲染视频、字幕、封面和发布文案；发布前仍应检查原意和观看体验。",
       "sections": [
         [
@@ -127,8 +127,8 @@
       ]
     },
     "en": {
-      "title": "How to turn a podcast into Shorts with AutoClip",
-      "lede": "A useful podcast short needs a complete idea and enough context. AutoClip analyzes candidate segments and renders platform-specific video, captions, covers and post copy. Review the meaning and viewing experience before publishing.",
+      "title": "How to Turn a Podcast into Shorts, Reels & TikToks Locally (Free, MIT) | AutoClip",
+      "lede": "Turn 1–3 hour podcasts and interviews into vertical Shorts, Reels and TikToks on your own Mac or Windows PC—with speaker reframing, bilingual captions, auto-covers and native NLE export.",
       "sections": [
         [
           "Check whether the idea stands on its own",
@@ -226,9 +226,9 @@
     },
     "links": [
       "alternatives/opusclip/",
+      "guides/twitch-vod-to-shorts/",
       "guides/first-clips/",
-      "cases/jensen-dwarkesh/",
-      "cases/tim-luoyonghao/"
+      "cases/jensen-dwarkesh/"
     ]
   },
   "cases/jensen-dwarkesh/": {
@@ -347,8 +347,8 @@
       "guides/podcast-to-shorts/"
     ],
     "zh": {
-      "title": "AutoClip 1.5 首次出片实测：原创教程生成三条 Shorts | AutoClip",
-      "lede": "正式版 AutoClip 1.5.0 用 2 分 7 秒原创教程和配套 SRT，自动生成三条竖屏 Shorts、封面和发布素材包。本页保留输入条件、生产阶段耗时及人工审核发现，方便按相同流程复现。",
+      "title": "62 秒本地自动剪出 3 条竖屏 Shorts：AutoClip 首次出片全流程实测（附 SRT 复现）| AutoClip",
+      "lede": "正式版 AutoClip 1.5.0 用 2 分 7 秒原创教程和配套 SRT，62.4 秒本地自动生成三条竖屏 Shorts、封面和发布素材包。本页保留输入条件、实测耗时与人工审核发现，方便按相同流程复现。",
       "sections": [
         [
           "输入与运行条件",
@@ -373,8 +373,8 @@
       ]
     },
     "en": {
-      "title": "AutoClip 1.5 first-run case: an original lesson becomes three Shorts | AutoClip",
-      "lede": "AutoClip 1.5.0 produced three portrait Shorts, covers and export kits from a 2-minute-7-second original lesson with a matching SRT. This case records the input conditions, production-stage timing and manual review findings for reproduction.",
+      "title": "62s Local Run: Turn a 2-Min Lesson + SRT into 3 YouTube Shorts (Reproducible) | AutoClip",
+      "lede": "AutoClip produced three vertical YouTube Shorts, covers and export kits from a 2m07s original lesson + SRT in ~62.4 seconds locally. Includes downloadable source, run receipt and candid review notes.",
       "sections": [
         [
           "Input and run conditions",
@@ -405,9 +405,9 @@
     "updated": "2026-12-04",
     "links": [
       "guides/local-vs-cloud/",
+      "guides/twitch-vod-to-shorts/",
       "guides/first-clips/",
-      "cases/jensen-dwarkesh/",
-      "guides/podcast-to-shorts/"
+      "cases/jensen-dwarkesh/"
     ],
     "zh": {
       "title": "AutoClip vs OpusClip（2026）：开源本地剪辑替代方案客观对比 | AutoClip",
@@ -695,6 +695,196 @@
         {"label": "OpusClip Privacy Policy — https://www.opus.pro/privacy-policy", "url": "https://www.opus.pro/privacy-policy"},
         {"label": "OpusClip Help Center — https://help.opus.pro/docs/article/introduction-to-opusclip", "url": "https://help.opus.pro/docs/article/introduction-to-opusclip"},
         {"label": "AutoClip GitHub repository & releases — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"}
+      ]
+    }
+  },
+  "guides/twitch-vod-to-shorts/": {
+    "kind": "guide",
+    "surface": "paper",
+    "updated": "2026-12-04",
+    "links": [
+      {"href": "features/game-streams/", "zh": "游戏直播切片 · OBS 自动接管与 6 种回放来源", "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"},
+      "alternatives/opusclip/",
+      "guides/first-clips/",
+      "guides/local-vs-cloud/"
+    ],
+    "zh": {
+      "title": "Twitch / 游戏直播录像怎么剪成短视频：OBS 下播自动切片与本地无损裁切教程 | AutoClip",
+      "lede": "一场 4 小时 Twitch 或 OBS 直播录像动辄 15–30 GB，上传云端既费时又会瞬间烧光按分钟计费的订阅积分。本文说明如何用开源桌面工具 AutoClip 在本机直接拉取 Twitch VOD 或接管 OBS 录像，无损裁掉私人桌面并批量产出 9:16 竖屏分屏切片。",
+      "meta_note": "适用版本：AutoClip v1.6.8（MIT 开源免费桌面端 · Apple Silicon macOS / Windows x64）",
+      "verdict": [
+        "核心思路",
+        "不要把十几 GB 的游戏直播原片传上云端按分钟扣费。用 AutoClip 桌面端在本地接管 OBS 录像或后台拉取 Twitch VOD，先秒级无损裁掉开播前后的私人桌面，再用本地 Whisper / SenseVoice 转写与模型挑出高能片段，直接套用主播分屏模板出片，或导出原生时间轴到剪映 / Premiere / 达芬奇 / Final Cut Pro 精修。"
+      ],
+      "table": {
+        "heading": "游戏直播切片本地流水线关键能力",
+        "intro": "以下是 AutoClip v1.6.8 已上线的游戏直播切片核心环节，全部运行在你自己的电脑上：",
+        "columns": ["环节", "AutoClip 本地处理方式", "解决的主播痛点"],
+        "rows": [
+          [
+            "片源接入",
+            "支持 OBS 下播自动接管（自动监听录制完成）、Twitch VOD 后台拉取、B 站 / YouTube 回放链接，以及采集卡 / ShadowPlay / GeForce Experience 本地 MP4/MKV 文件。",
+            "不用手动搬运十几 GB 录像，也不必先上传到云端服务器。"
+          ],
+          [
+            "私人桌面无损裁切",
+            "分析前可直接在时间轴首尾标记有效直播区间，采用 FFmpeg 流拷贝秒级无损裁掉开播前准备和下播后切屏画面。",
+            "防止聊天窗口、桌面通知或登录界面误入转写与成片，同时减少无效分析时长。"
+          ],
+          [
+            "语音转写与高能挑片",
+            "无字幕原片支持本机 Whisper / SenseVoice 离线转写（或自选云端转写），再由你配置的 LLM（如 Qwen、DeepSeek、OpenAI、Gemini 或本地 Ollama）结合语境挑出完整团战/名场面/爆笑对话段落。",
+            "跳过 4 小时手动拉进度条找高能，且无云端分钟额度上限。"
+          ],
+          [
+            "主播竖屏分屏模板",
+            "内置与热更新模板包含「双屏高能（上 38% 主播特写 + 下 62% 游戏画面 + 中缝动态字幕）」「名场面翻车」等 9:16 主播专属版式，支持保存品牌色。",
+            "一套操作直接生成适合 Shorts、TikTok、Reels、抖音与 B 站的竖屏成片。"
+          ],
+          [
+            "原生 NLE 工程导出",
+            "v1.6.8 免费开源版支持直接导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 与 Final Cut Pro 时间轴工程，同时交付成片 MP4、封面与文案包。",
+            "想加音效、缩放特写或慢动作复盘时，无需从头重剪。"
+          ]
+        ],
+        "note": "提示：游戏直播画面包含高频特效与人声/游戏音轨混叠，语音识别和自动挑片结果受麦克风清晰度与游戏背景音量影响，发布前建议人工抽查高能片段首尾与字幕。"
+      },
+      "sections": [
+        {
+          "h": "5 步把 4 小时 Twitch VOD / OBS 录像剪成 Shorts 与抖音切片",
+          "p": "第一次试用建议先拿一段 20–40 分钟的直播回放跑通流程，确认摄像头裁切位置与字幕效果后再接整场 4 小时录像：",
+          "ordered": true,
+          "items": [
+            "安装桌面端并配置模型：下载 macOS（Apple Silicon）或 Windows x64 正式版（内置 FFmpeg 与 Python）。在「设置 → 服务商与模型」填入自己的 LLM API Key 并测试连接，或配置本地 Ollama / LM Studio 实现零云端 API 费用。",
+            "导入 Twitch VOD 或开启 OBS 自动接管：粘贴公开 Twitch VOD 链接进入后台拉取，或在游戏直播模式绑定 OBS 录制目录——下播停止录制后自动发现新录像，也可直接拖入采集卡本地文件。",
+            "无损裁掉开播前与下播后杂项：用首尾无损裁切去掉等待画面、切出桌面和收尾闲聊，既保护隐私又缩短后续转写耗时。",
+            "选择目标平台与主播分屏模板：勾选 YouTube Shorts / TikTok / Reels 或抖音 / B 站，选择主播分屏模板（如双屏高能），开启本地 Whisper / SenseVoice 转写并点击一键生成。",
+            "核对成片或导出到剪映 / PR 精修：逐条检查高能起止点、摄像头裁切和游戏黑话字幕；满意的直接用交付包发布，想加慢镜头或梗图特效的直接导出原生 NLE 时间轴工程继续精剪。"
+          ]
+        },
+        {
+          "h": "耗时、硬盘与成本的真实预期（诚实说明）",
+          "p": "把长直播录像放在本地处理能省掉云端订阅费，但会消耗你自己的电脑算力与磁盘空间，开工前请先确认以下边界：",
+          "items": [
+            "系统与硬件门槛：桌面版目前支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（暂不支持 Intel Mac，也无浏览器托管版）。4 小时 1080p60 录像连同缓存与成片，建议预留至少 20–40 GB 可用磁盘空间。",
+            "转写是主要耗时项：无字幕的 3–4 小时直播录像，本地 Whisper / SenseVoice 离线转写耗时取决于本机芯片/显卡与模型大小；如果只想先看效果，建议先裁出 30 分钟高能局试跑。",
+            "混音环境会影响识别：游戏爆炸声、队友麦与主播人声混在同一条音轨时，口播字幕可能出现错词或漏字。若使用 OBS，建议把麦克风与游戏音分开多轨录制，可明显提高字幕与选片准确度。",
+            "多平台发布边界：YouTube Shorts / TikTok / Reels 支持配置 Upload-Post 直发，B 站支持本机 Cookie 投稿；抖音与小红书采用零风控导出交付包方式手动确认发布，不使用自动爬虫。"
+          ]
+        }
+      ],
+      "faq_heading": "游戏直播切片常见问题（FAQ）",
+      "faq": [
+        [
+          "Twitch VOD 链接可以直接粘贴吗？还是必须先手动下载？",
+          "可以直接粘贴公开的 Twitch VOD 链接，AutoClip 会在后台拉取并进入本地剪辑流程；如果原片已在你电脑上（OBS、采集卡或 ShadowPlay 录制），直接导入本地文件速度更快，省去重新下载。"
+        ],
+        [
+          "把 4 小时游戏直播剪成 10 条短视频要花多少钱？",
+          "AutoClip 软件本身免费、MIT 开源，无水印也无分钟额度限制。使用本地 Whisper / SenseVoice 转写不产生云端转写费；若分析阶段使用自带云端 LLM API Key，仅按实际文本 token 向服务商付费；若连接本地 Ollama / LM Studio，则无云端 API 费用。"
+        ],
+        [
+          "OBS 下播后怎么避免把私人桌面或聊天软件录进去？",
+          "AutoClip 提供秒级无损首尾裁切，在进入转写和分析前就能把开播前的桌面准备画面与下播后的切屏画面裁掉，不重新编码、不损画质，也不把这些区间送进模型分析。"
+        ],
+        [
+          "竖屏分屏能把主播摄像头和游戏画面分开排版吗？",
+          "可以。模板库内置「双屏高能」「名场面翻车」等游戏主播专属 9:16 分屏模板，自动把主播摄像头区与核心游戏画面分别排布在上下区域，并在中缝叠加动态字幕；不同游戏 UI 位置差异较大时，也可在桌面微调器或导出的剪映 / Premiere / 达芬奇工程里细调裁切框。"
+        ],
+        [
+          "生成的切片可以直接进剪映、Premiere Pro 或 DaVinci Resolve 二次精剪吗？",
+          "可以。AutoClip v1.6.8+ 免费开源版已原生支持导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 时间轴工程，方便你继续加音效、缩放镜头或表情包。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "How to Turn a Twitch VOD into Shorts & TikToks Locally (Free, No Uploads) | AutoClip",
+      "lede": "A 4-hour Twitch VOD or OBS recording easily runs 15–30 GB—uploading it to cloud clippers burns hours and hundreds of per-minute credits. Here is how to pull a Twitch VOD or OBS capture locally with free, MIT open-source AutoClip, losslessly trim pre/post desktop footage, and render 9:16 split-screen Shorts.",
+      "meta_note": "Built for AutoClip v1.6.8 · Free, MIT open-source desktop app (Apple Silicon macOS 13+ & Windows 10/11 x64)",
+      "verdict": [
+        "Bottom line",
+        "Skip multi-GB cloud upload queues and 1-credit-per-minute caps. AutoClip pulls public Twitch VODs or watches your OBS recording folder locally, losslessly trims private pre/post desktop footage in seconds, runs local Whisper / SenseVoice transcription + LLM highlight detection, and exports either ready-to-post 9:16 streamer split-screens or native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro timelines."
+      ],
+      "table": {
+        "heading": "What runs locally on a 4-hour Twitch VOD or OBS capture",
+        "intro": "Every step below is shipped in AutoClip v1.6.8 and runs directly on your own Mac or Windows PC:",
+        "columns": ["Stage", "How AutoClip handles it locally", "Streamer problem solved"],
+        "rows": [
+          [
+            "Replay ingestion",
+            "Background Twitch VOD fetch from a public URL, OBS post-stream auto-capture (detects finished recordings automatically), YouTube/Bilibili replay links, or direct local MP4/MKV files from Elgato / ShadowPlay.",
+            "Zero multi-GB browser uploads and no manual file shuffling after a late-night stream."
+          ],
+          [
+            "Lossless private desktop trim",
+            "Mark your live start/end window before analysis; FFmpeg stream-copy trims pre-stream setup and post-stream desktop switching in seconds without re-encoding.",
+            "Keeps Discord chats, browser tabs and OS notifications out of both transcription and final clips."
+          ],
+          [
+            "Transcription & highlight detection",
+            "Runs local Whisper / SenseVoice offline transcription (or your configured cloud STT), then uses your chosen LLM (Qwen, DeepSeek, OpenAI, Gemini, or $0 local Ollama / LM Studio) to isolate complete clutches, fails and banter.",
+            "Cuts hours of manual timeline scrubbing without burning 240+ paid cloud credits on a single 4-hour VOD."
+          ],
+          [
+            "9:16 streamer split-screen templates",
+            "Includes dedicated gaming layouts such as Dual Arena (38% top facecam + 62% bottom gameplay with seam kinetic captions) and Wasted Cut, plus customizable Brand Kits.",
+            "Turns 16:9 gameplay + facecam into vertical Shorts, TikToks and Reels without rebuilding layouts from scratch."
+          ],
+          [
+            "Native NLE timeline export",
+            "Free open-source edition (v1.6.8+) exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro alongside finished MP4s, covers and post copy.",
+            "Drop rough cuts straight into your NLE when you want custom SFX, zoom-ins or slow-motion replays."
+          ]
+        ],
+        "note": "Honest note: Loud game audio, Discord voices and mic bleed on a single audio track can lower speech-recognition accuracy. Always review captions and clip boundaries before publishing."
+      },
+      "sections": [
+        {
+          "h": "Step-by-step: Turn a Twitch VOD or OBS recording into Shorts in 5 steps",
+          "p": "Start with a 20–40 minute highlight match or test VOD to dial in your facecam framing and caption style before processing a full 4–6 hour broadcast:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip and connect a model: download the macOS (Apple Silicon) or Windows x64 release (FFmpeg and Python are bundled). In Settings → Providers & models, enter your own LLM API key and click Test connection—or point to local Ollama / LM Studio for $0 API cost.",
+            "Import your Twitch VOD or link OBS: paste a public Twitch VOD URL for background download, bind your OBS output folder for automatic post-stream capture, or drop a local capture-card recording directly into the app.",
+            "Losslessly trim pre-stream and post-stream footage: snip the \"Starting Soon\" screen, desktop alt-tabs and ending raid chatter using instant stream-copy trim before transcription starts.",
+            "Pick destination & streamer layout: choose YouTube Shorts, TikTok or Reels, select a vertical gaming template (such as Dual Arena), enable local Whisper / SenseVoice transcription, and run production.",
+            "Review clips or open in your NLE: inspect the hook, clutch ending, facecam crop and gaming slang captions. Publish ready MP4s directly (or via optional Upload-Post), or export the native timeline to CapCut, Premiere Pro, DaVinci Resolve or Final Cut Pro for meme edits and SFX."
+          ]
+        },
+        {
+          "h": "Realistic runtime, disk space & honest trade-offs",
+          "p": "Local clipping eliminates recurring cloud minutes, but your own hardware does the work. Plan for these real constraints:",
+          "items": [
+            "Desktop install & OS requirements: there is no hosted browser app. Desktop builds require Apple Silicon macOS 13+ (no Intel Mac support yet) or Windows 10/11 x64, and installers currently show a one-time OS security prompt on first launch.",
+            "Disk space for multi-hour VODs: a 4-hour 1080p60 recording plus working cache and rendered vertical outputs typically needs 20–40 GB of free local storage.",
+            "Local transcription takes real compute time: uncaptioned 3–4 hour streams spend most of their runtime in local Whisper / SenseVoice transcription depending on your CPU/GPU and model size. Trimming dead air first saves significant time.",
+            "Separate mic track improves results: if you record in OBS, putting your commentary mic on its own track (separate from loud game audio and music) improves both caption accuracy and LLM highlight detection.",
+            "Publishing scope: YouTube Shorts, TikTok and Reels can publish via optional Upload-Post (defaulting to private/self-only for safety), and Bilibili uses local cookies; Douyin and Xiaohongshu use zero-risk export publish kits rather than automated bots."
+          ]
+        }
+      ],
+      "faq_heading": "Twitch VOD to Shorts FAQ",
+      "faq": [
+        [
+          "Can I paste a Twitch VOD URL directly without downloading it manually first?",
+          "Yes. Paste a public Twitch VOD URL and AutoClip fetches it in the background before running local analysis and rendering. If you already record locally in OBS, Elgato or ShadowPlay, importing the local file directly skips the download wait."
+        ],
+        [
+          "How much does it cost to clip a 4-hour Twitch VOD with AutoClip?",
+          "AutoClip itself is free, MIT open-source software with zero watermarks and no minute caps. Local Whisper / SenseVoice transcription has zero cloud STT fee. You only pay direct API usage to your chosen LLM provider for transcript analysis—or $0 in cloud fees if you run Ollama or LM Studio locally."
+        ],
+        [
+          "How do I stop my private desktop or Discord from showing up in clips?",
+          "Use AutoClip's lossless pre/post trim right after import or OBS auto-capture. It stream-copies only the live gameplay window in seconds without re-encoding, so pre-stream and post-stream desktop footage never enters transcription or rendered clips."
+        ],
+        [
+          "Does AutoClip support 9:16 facecam + gameplay split-screen layouts?",
+          "Yes. Built-in and hot-updatable gaming templates like Dual Arena (38% top facecam + 62% bottom gameplay with seam captions) and Wasted Cut format 16:9 streams for vertical Shorts, TikTok and Reels. Because HUD layouts vary by game, you can fine-tune framing in the tweak editor or exported NLE project."
+        ],
+        [
+          "Can I export rough cuts to Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?",
+          "Yes. AutoClip v1.6.8+'s free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro—no paid Pro tier required."
+        ]
       ]
     }
   }

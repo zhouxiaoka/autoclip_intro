@@ -24,8 +24,8 @@ TAG_LABEL = {
 MONTHS = ['', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 COPY = {
     'zh': {
-        'index_title': '博客 · AutoClip',
-        'index_desc': 'AutoClip 的研究笔记和备忘。',
+        'index_title': '短视频增长研究与本地开源剪辑笔记博客 | AutoClip',
+        'index_desc': 'AutoClip 团队关于短视频播放量拆解、长视频切片方法论与本地开源剪辑工程的实证研究笔记和备忘。',
         'index_kicker': '博客',
         'index_h1': '研究与备忘',
         'index_lede': '研究笔记和备忘。',
@@ -39,8 +39,8 @@ COPY = {
         'sources_back': '‹ 返回文章',
     },
     'en': {
-        'index_title': 'Blog · AutoClip',
-        'index_desc': 'Research notes and memos from the AutoClip team.',
+        'index_title': 'Short-Form Video & Open-Source Clipping Research Blog | AutoClip',
+        'index_desc': 'Empirical studies, retention mechanics and engineering memos on turning long videos into YouTube Shorts, TikToks and Reels locally.',
         'index_kicker': 'Blog',
         'index_h1': 'Research and memos',
         'index_lede': 'Research notes and memos.',

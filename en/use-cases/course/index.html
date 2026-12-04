@@ -3,15 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Courses &amp; talks | AutoClip</title>
-<meta name="description" content="Talks, keynotes and explainer videos go through the same one-click path. These new clips are from DevDay, Dreamforce, a chip explainer and Jimmy Carr.">
-<meta property="og:title" content="Courses &amp; talks | AutoClip">
-<meta property="og:description" content="Talks, keynotes and explainer videos go through the same one-click path. These new clips are from DevDay, Dreamforce, a chip explainer and Jimmy Carr.">
+<title>Turn Online Courses, Lectures &amp; Keynotes into Short Clips Locally | AutoClip</title>
+<meta name="description" content="Keep paid course recordings private on your own Mac or Windows PC while extracting self-contained teaching Shorts, covers and native NLE timelines. Free, MIT open-source with a reproducible 62s lesson benchmark.">
+<meta property="og:title" content="Turn Online Courses, Lectures &amp; Keynotes into Short Clips Locally | AutoClip">
+<meta property="og:description" content="Keep paid course recordings private on your own Mac or Windows PC while extracting self-contained teaching Shorts, covers and native NLE timelines. Free, MIT open-source with a reproducible 62s lesson benchmark.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:url" content="https://autoclip.tv/en/use-cases/course/">
 <link rel="canonical" href="https://autoclip.tv/en/use-cases/course/">
 <meta property="og:image" content="https://autoclip.tv/img/og-en.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Turn Online Courses, Lectures &amp; Keynotes into Short Clips Locally | AutoClip">
+<meta name="twitter:description" content="Keep paid course recordings private on your own Mac or Windows PC while extracting self-contained teaching Shorts, covers and native NLE timelines. Free, MIT open-source with a reproducible 62s lesson benchmark.">
+<meta name="twitter:image" content="https://autoclip.tv/img/og-en.png">
 <meta name="theme-color" content="#141315">
 <link rel="icon" type="image/svg+xml" href="../../../logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32.png">
@@ -21,6 +26,53 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media=&#x27;all&#x27;">
 <link rel="stylesheet" href="../../../tokens.css">
 <link rel="stylesheet" href="../../../assets/home.css?v=2026-10-02-player">
+<link rel="stylesheet" href="../../../assets/article.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "url": "https://autoclip.tv/en/use-cases/course/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do my paid course videos get uploaded to AutoClip servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Video files stay permanently on your local disk, and local Whisper / SenseVoice transcription plus FFmpeg rendering run on your computer. Cloud LLM analysis sends only relevant transcript text; for confidential corporate training, connect local Ollama or LM Studio to avoid external text APIs altogether."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What aspect ratios work best for slide-and-speaker recordings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AutoClip supports both 9:16 vertical (YouTube Shorts, TikTok, Reels, Douyin, Xiaohongshu) and 16:9 horizontal (YouTube & Bilibili topic clips). For screen-heavy coding or slide decks, 16:9 clips or NLE timeline export give you full control over readability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I open AutoClip course rough cuts in Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. AutoClip v1.6.8+ includes native NLE timeline export for CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro in the free MIT open-source edition—making it easy to layer clean slide PNGs or callout graphics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I batch-clip an entire 20-lesson course from the terminal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. AutoClip ships a CLI (with --json output) and MCP server sharing the exact desktop pipeline. Validate your template and settings on one sample lesson first, then script the rest of your course library locally."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/use-cases/course/">
 <link rel="alternate" hreflang="en" href="https://autoclip.tv/en/use-cases/course/">
 <link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/use-cases/course/">
@@ -75,6 +127,97 @@
   </div>
   <nav class="container evidence-links" aria-label="Case studies"><a href="../../cases/autoclip-first-run/">AutoClip 1.5.0</a><a href="../../cases/jensen-dwarkesh/">Jensen × Dwarkesh</a><a href="../../cases/tim-luoyonghao/">TIM × 罗永浩</a></nav>
 <div data-library="scene" data-ids="jimmy-carr,openai-devday-2026,dreamforce-keynote,apple-a20" data-limit="10"></div>
+
+  <section class="paper-article usecase-editorial">
+    <div class="container article-content">
+      <section class="article-section" id="benchmarks">
+        <h2 data-copy="bench.h">Before &amp; after benchmarks: turning lessons and keynotes into standalone clips</h2>
+        <p data-copy="bench.p">Educators and training teams face two real constraints: paid course recordings should not be uploaded to third-party cloud servers, and a 60-minute lecture usually contains 5–8 self-contained teaching points worth sharing. Here is our reproducible original-lesson run alongside the live keynote examples above:</p>
+        <div class="article-table-wrap">
+          <table class="article-table">
+            <thead>
+              <tr>
+                <th scope="col" data-copy="tbl.c0">Documented sample</th>
+                <th scope="col" data-copy="tbl.c1">Source &amp; model setup</th>
+                <th scope="col" data-copy="tbl.c2">Automatic deliverables</th>
+                <th scope="col" data-copy="tbl.c3">Measured result &amp; honest review note</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-copy="tbl.r0c0">AutoClip Original Lesson (downloadable &amp; reproducible)</td>
+                <td data-copy="tbl.r0c1">2m 07s graphics-based narrated lesson + matching .srt, qwen-plus analysis, local FFmpeg render</td>
+                <td data-copy="tbl.r0c2">3 vertical YouTube Shorts (44.3s, 23.1s, 22.1s) + covers + titles, descriptions, tags and export kit</td>
+                <td data-copy="tbl.r0c3">~62.4s production stage locally; manual review caught one mid-sentence description cutoff and a shortened tag—confirming why a 2-minute human pass matters</td>
+              </tr>
+              <tr>
+                <td data-copy="tbl.r1c0">Keynotes &amp; technical explainers (DevDay, Dreamforce, Apple A20)</td>
+                <td data-copy="tbl.r1c1">16:9 stage talks and diagram explainers with creator captions or local Whisper / SenseVoice STT</td>
+                <td data-copy="tbl.r1c2">45–120s standalone concept clips structured around problem → mechanism → takeaway</td>
+                <td data-copy="tbl.r1c3">Untouched outputs playable in the clip wall above so you can inspect pacing and selection quality yourself</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="article-table-note" data-copy="bench.note">Note: A 62.4-second run on a 2-minute lesson with supplied SRT does not scale linearly to an uncaptioned 2-hour lecture. Real turnaround depends on duration, local transcription time and your machine.</p>
+      </section>
+
+      <section class="article-section" id="workflow">
+        <h2 data-copy="flow.h">4 steps to repurpose a course or lecture locally</h2>
+        <p data-copy="flow.p">Your raw course modules stay on your own drive from import through final export:</p>
+        <ol class="article-steps">
+          <li data-copy="flow.s1">Import local lectures or public talks: drop MP4/MKV course recordings (OBS, Zoom, Loom, Keynote exports) with an optional .srt, or paste a YouTube/Bilibili URL. Uncaptioned videos transcribe offline with local Whisper or SenseVoice.</li>
+          <li data-copy="flow.s2">Extract complete teaching units: your chosen LLM (Qwen, DeepSeek, OpenAI, Gemini, or 100% offline Ollama / LM Studio) groups explanations so each clip starts with the premise and ends with the conclusion—not mid-formula.</li>
+          <li data-copy="flow.s3">Apply knowledge-first templates &amp; Brand Kits: pick from 36 built-in and hot-updatable templates (editorial serifs, numbered hooks, KPI cards, clean captions), lock in your school or creator Brand Kit, and add single-language or bilingual subtitles.</li>
+          <li data-copy="flow.s4">Spot-check terminology or polish in your NLE: verify technical terms and ensure captions do not cover charts. Need crisp full-screen slide inserts or callouts? AutoClip v1.6.8+ exports native timelines for CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro for free.</li>
+        </ol>
+      </section>
+
+      <section class="article-section" id="tradeoffs">
+        <h2 data-copy="limit.h">Honest trade-offs for educators &amp; technical creators</h2>
+        <p data-copy="limit.p">Slide-heavy lessons and coding tutorials behave differently from talking-head clips—keep these constraints in mind:</p>
+        <ul class="article-list">
+          <li data-copy="limit.i1">Dense slides &amp; small IDE text do not survive blind 9:16 cropping: if a lesson depends on full-width code or spreadsheets, export 16:9 landscape topic clips (for YouTube / Bilibili) or use native NLE export to keyframe-zoom the relevant region.</li>
+          <li data-copy="limit.i2">Always review technical copy &amp; captions: as shown in our reproducible lesson run, automatic descriptions can occasionally clip a sentence or shorten a tag. Treat automatic kits as an 80% draft before hitting publish.</li>
+          <li data-copy="limit.i3">Desktop &amp; BYO-model setup: there is no hosted web editor; desktop installers support Apple Silicon macOS 13+ (no Intel Mac yet) and Windows 10/11 x64, and require your own API key or local Ollama / LM Studio.</li>
+        </ul>
+      </section>
+
+      <section class="article-section" id="faq">
+        <h2 data-copy="faq.h">Course &amp; lecture clipping FAQ</h2>
+        <div class="article-faq">
+          <details>
+            <summary data-copy="faq.1.q">Do my paid course videos get uploaded to AutoClip servers?</summary>
+            <p data-copy="faq.1.a">No. Video files stay permanently on your local disk, and local Whisper / SenseVoice transcription plus FFmpeg rendering run on your computer. Cloud LLM analysis sends only relevant transcript text; for confidential corporate training, connect local Ollama or LM Studio to avoid external text APIs altogether.</p>
+          </details>
+          <details>
+            <summary data-copy="faq.2.q">What aspect ratios work best for slide-and-speaker recordings?</summary>
+            <p data-copy="faq.2.a">AutoClip supports both 9:16 vertical (YouTube Shorts, TikTok, Reels, Douyin, Xiaohongshu) and 16:9 horizontal (YouTube &amp; Bilibili topic clips). For screen-heavy coding or slide decks, 16:9 clips or NLE timeline export give you full control over readability.</p>
+          </details>
+          <details>
+            <summary data-copy="faq.3.q">Can I open AutoClip course rough cuts in Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?</summary>
+            <p data-copy="faq.3.a">Yes. AutoClip v1.6.8+ includes native NLE timeline export for CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro in the free MIT open-source edition—making it easy to layer clean slide PNGs or callout graphics.</p>
+          </details>
+          <details>
+            <summary data-copy="faq.4.q">Can I batch-clip an entire 20-lesson course from the terminal?</summary>
+            <p data-copy="faq.4.a">Yes. AutoClip ships a CLI (with --json output) and MCP server sharing the exact desktop pipeline. Validate your template and settings on one sample lesson first, then script the rest of your course library locally.</p>
+          </details>
+        </div>
+      </section>
+
+      <nav class="article-related">
+        <h2 data-copy="rel.h">Read next</h2>
+        <a href="../../cases/autoclip-first-run/" data-copy="rel.0">62s Local Run: Turn a 2-Min Lesson + SRT into 3 YouTube Shorts (Reproducible)</a>
+        <a href="../../guides/first-clips/" data-copy="rel.1">Quickstart: Cut Long Videos into Shorts Locally (Free, MIT)</a>
+        <a href="../../alternatives/opusclip/" data-copy="rel.2">AutoClip vs OpusClip (2026): Free Open-Source Local Alternative</a>
+        <a href="../../guides/local-vs-cloud/" data-copy="rel.3">Local Open-Source AI Video Clipper vs Cloud Subscriptions</a>
+      </nav>
+      <div class="inner-cta">
+        <a class="btn btn-primary" href="../../#download" data-home data-copy="download">Download</a>
+        <a class="btn btn-secondary" href="../../cases/autoclip-first-run/" data-copy="rel.case">Download the test lesson &amp; reproduce the 62s run</a>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="footer site-footer">
   <div class="container">
@@ -106,20 +249,104 @@
 <div class="footer-reveal-end" aria-hidden="true"></div>
 </div>
 <script>window.INNER_COPY = {
-    zh:{title:'课程讲解 | AutoClip',download:'下载',back:'‹ 首页',eyebrow:'使用场景',h1:'讲座里的金句，不用再手剪。',
+    zh:{
+      title:'课程与讲座自动切片：网课、发布会本地提炼干货短视频 | AutoClip',
+      'meta.desc':'把在线课程、技术讲解、Keynote 发布会与公开课在本地自动切成竖屏干货短视频与引流 Shorts。含 62 秒原创课程复现实测、四步流程、原生 NLE 工程导出与 FAQ。',
+      download:'下载',back:'‹ 首页',eyebrow:'使用场景',h1:'讲座里的金句，不用再手剪。',
       lede:'发布会、讲解和长演讲同样能一键出片。这次用 DevDay、Dreamforce、芯片讲解和 Jimmy Carr 的新成片来示范。',
       p1h:'导入讲解',p1:'课程、Keynote 或产品发布，链接和本地文件都可以。',
       p2h:'抽出能讲清的一段',p2:'不是整场回放，是观众愿意停下来看完的那几分钟。',
       p3h:'带上标题再发',p3:'按平台包装好画幅和字幕，封面和文案也在交付包里。',
       note:'案例库里还没有单独的网课样本。下面用这次新做的演讲和讲解成片，说明同一条流水线怎么处理「讲清楚一件事」的视频。',
-      all:'查看全部案例'},
-    en:{title:'Courses & talks | AutoClip',download:'Download',back:'‹ Home',eyebrow:'Use case',h1:'The point of the lecture, already a clip.',
+      all:'查看全部案例',
+      'bench.h':'真实前后对比：课程与技术演讲如何拆成知识点短视频',
+      'bench.p':'课程讲师和教研团队常见的问题是：付费课程视频不能外泄到第三方云端，而 1 小时录屏里只有 5–8 个自洽知识点适合做成引流短视频。下面是可复现的原创教程实测与上方演讲案例的对应输出：',
+      'tbl.c0':'实测样本','tbl.c1':'输入素材与配置','tbl.c2':'自动产出交付物','tbl.c3':'实测结果与复核记录',
+      'tbl.r0c0':'AutoClip 原创教程实测（可下载复现）',
+      'tbl.r0c1':'2 分 07 秒无人物教学画面 + 配套英文 .srt，qwen-plus 分析，本地 FFmpeg 渲染',
+      'tbl.r0c2':'3 条竖屏 YouTube Shorts（44.3s / 23.1s / 22.1s）+ 自动封面 + 标题/简介/标签交付包',
+      'tbl.r0c3':'生产阶段耗时约 62.4 秒；人工复核发现第 1 条简介句尾截断与第 3 条标签缩写，提示发布前必须核对文案',
+      'tbl.r1c0':'技术发布会与深度讲解（DevDay / Dreamforce / 芯片解析）',
+      'tbl.r1c1':'16:9 横屏演讲与 PPT / 图表讲解视频，单人或舞台机位，支持作者字幕或本地转写',
+      'tbl.r1c2':'按“提出问题 → 核心机制 → 结论”拆出 45–120 秒独立知识点片段，保留完整论证链',
+      'tbl.r1c3':'上方视频墙可直接播放未经人工二次修改的自动成片，适合评估选片逻辑与节奏',
+      'bench.note':'说明：两分钟自带 SRT 教程的 62.4 秒生产耗时不可直接线性推算为两小时无字幕网课耗时；真实耗时取决于原片长度、是否需要本地转写与本机性能。',
+      'flow.h':'4 步把整套网课 / 讲座做成持续引流的知识点切片',
+      'flow.p':'无需把付费课程原片上传到第三方云端，全流程在你自己的电脑上本地执行：',
+      'flow.s1':'导入本地课程录像或公开演讲链接：支持 MP4 / MKV 本地录像（如录课软件、Zoom / 腾讯会议回放或 Keynote 录像）及配套 .srt；没有字幕时用本地 Whisper / SenseVoice 离线转写。',
+      'flow.s2':'按“讲清一个概念”自动提炼章节：配置的 LLM（支持 Qwen、DeepSeek、OpenAI、Gemini 或完全离线的本地 Ollama）会识别完整教学单元，避免把“上文提到的公式”硬切出来导致观众看不懂。',
+      'flow.s3':'选择知识类模板与品牌色：从 36 款内置及热更新模板中挑选知识卡片、红号清单、干货测评或杂志衬线版式，一键保存机构品牌色（Brand Kit）与双语字幕。',
+      'flow.s4':'复核术语与 PPT 画面，或导出 NLE 精剪：快速检查专业术语、代码/图表是否被字幕遮挡；如需在切片里补插清晰 PPT 全屏页，免费开源版（v1.6.8+）可直接导出剪映 / CapCut、Premiere Pro、DaVinci Resolve、Final Cut Pro 原生工程。',
+      'limit.h':'课程切片必须留意的现实限制（诚实说明）',
+      'limit.p':'教学与代码录屏类视频和纯口播不同，使用前建议先看清以下几点边界：',
+      'limit.i1':'密集小字 PPT / 代码录屏不适合直接硬裁 9:16：如果原片依赖满屏小字公式或 IDE 代码，直接裁成竖屏会看不清细节，建议保留 16:9 横屏（如 B 站 / YouTube 知识点片段）或导出 NLE 工程手动缩放关键区域。',
+      'limit.i2':'专业名词与自动文案必须人工复核：从原创教程实测中可以看到，AI 生成的简介偶有句尾截断或术语偏差，适合当作“80% 初稿”，发布前花 2 分钟校对标题与字幕最稳妥。',
+      'limit.i3':'桌面端与模型配置要求：仅支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（无网页版、暂不支持 Intel Mac），且需要自备 LLM API Key 或本地 Ollama / LM Studio。',
+      'faq.h':'课程与讲座切片常见问题（FAQ）',
+      'faq.1.q':'付费网课原片放在本地处理安全吗？会不会被上传？',
+      'faq.1.a':'课程视频文件始终留在你自己的硬盘，转写（Whisper / SenseVoice）、裁切与 FFmpeg 渲染全部在本地完成。选用云端 LLM 时仅发送相关字幕文本；如果涉及高度保密的内训课程，可以连接本地 Ollama / LM Studio 做到完全不发外部文本。',
+      'faq.2.q':'横屏录课（PPT + 讲师小窗）能输出什么画幅？',
+      'faq.2.a':'同时支持 9:16 竖屏（抖音 / 小红书 / YouTube Shorts / Reels）与 16:9 横屏（B 站 / YouTube 完整知识点片段）。对于满屏图表或代码录屏，推荐输出 16:9 横屏或用导出的剪映 / Premiere / 达芬奇工程做画中画缩放。',
+      'faq.3.q':'切完的知识点片段能导出到剪映、Premiere 或达芬奇加 PPT 插图吗？',
+      'faq.3.a':'可以。AutoClip v1.6.8+ 免费开源版原生支持导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 时间轴工程，方便教研剪辑继续加课件图片、标注箭头或片尾引导页。',
+      'faq.4.q':'可以把整门 20 节课用命令行批量切片吗？',
+      'faq.4.a':'可以。AutoClip 内置与桌面端共用同一条流水线的 CLI（含 --json 输出）与 MCP Server，技术团队可以先用 1 节课验证参数和模板，再用脚本按批次处理整门课的回放素材。',
+      'rel.h':'继续阅读',
+      'rel.0':'62 秒本地自动剪出 3 条竖屏 Shorts：原创教程完整复现实测',
+      'rel.1':'AutoClip 首次出片教程：有字幕与无字幕视频怎么开始',
+      'rel.2':'AutoClip vs OpusClip（2026）：开源本地替代方案客观对比',
+      'rel.3':'本地开源视频切片工具与云端剪辑服务怎么选',
+      'rel.case':'下载测试素材并复现 62 秒实测'
+    },
+    en:{
+      title:'Turn Online Courses, Lectures & Keynotes into Short Clips Locally | AutoClip',
+      'meta.desc':'Keep paid course recordings private on your own Mac or Windows PC while extracting self-contained teaching Shorts, covers and native NLE timelines. Free, MIT open-source with a reproducible 62s lesson benchmark.',
+      download:'Download',back:'‹ Home',eyebrow:'Use case',h1:'The point of the lecture, already a clip.',
       lede:'Talks, keynotes and explainer videos go through the same one-click path. These new clips are from DevDay, Dreamforce, a chip explainer and Jimmy Carr.',
       p1h:'Bring the talk',p1:'A course, a keynote or a product launch — link or local file.',
       p2h:'Keep the part that teaches',p2:'Not the full replay. The few minutes someone will actually watch.',
       p3h:'Ship with a title',p3:'Framed and captioned per platform. Cover and copy sit in the kit.',
       note:'The library does not yet have a dedicated classroom sample. These new talk and explainer clips show the same pipeline on “make one idea land”.',
-      all:'See all clips'}
+      all:'See all clips',
+      'bench.h':'Before & after benchmarks: turning lessons and keynotes into standalone clips',
+      'bench.p':'Educators and training teams face two real constraints: paid course recordings should not be uploaded to third-party cloud servers, and a 60-minute lecture usually contains 5–8 self-contained teaching points worth sharing. Here is our reproducible original-lesson run alongside the live keynote examples above:',
+      'tbl.c0':'Documented sample','tbl.c1':'Source & model setup','tbl.c2':'Automatic deliverables','tbl.c3':'Measured result & honest review note',
+      'tbl.r0c0':'AutoClip Original Lesson (downloadable & reproducible)',
+      'tbl.r0c1':'2m 07s graphics-based narrated lesson + matching .srt, qwen-plus analysis, local FFmpeg render',
+      'tbl.r0c2':'3 vertical YouTube Shorts (44.3s, 23.1s, 22.1s) + covers + titles, descriptions, tags and export kit',
+      'tbl.r0c3':'~62.4s production stage locally; manual review caught one mid-sentence description cutoff and a shortened tag—confirming why a 2-minute human pass matters',
+      'tbl.r1c0':'Keynotes & technical explainers (DevDay, Dreamforce, Apple A20)',
+      'tbl.r1c1':'16:9 stage talks and diagram explainers with creator captions or local Whisper / SenseVoice STT',
+      'tbl.r1c2':'45–120s standalone concept clips structured around problem → mechanism → takeaway',
+      'tbl.r1c3':'Untouched outputs playable in the clip wall above so you can inspect pacing and selection quality yourself',
+      'bench.note':'Note: A 62.4-second run on a 2-minute lesson with supplied SRT does not scale linearly to an uncaptioned 2-hour lecture. Real turnaround depends on duration, local transcription time and your machine.',
+      'flow.h':'4 steps to repurpose a course or lecture locally',
+      'flow.p':'Your raw course modules stay on your own drive from import through final export:',
+      'flow.s1':'Import local lectures or public talks: drop MP4/MKV course recordings (OBS, Zoom, Loom, Keynote exports) with an optional .srt, or paste a YouTube/Bilibili URL. Uncaptioned videos transcribe offline with local Whisper or SenseVoice.',
+      'flow.s2':'Extract complete teaching units: your chosen LLM (Qwen, DeepSeek, OpenAI, Gemini, or 100% offline Ollama / LM Studio) groups explanations so each clip starts with the premise and ends with the conclusion—not mid-formula.',
+      'flow.s3':'Apply knowledge-first templates & Brand Kits: pick from 36 built-in and hot-updatable templates (editorial serifs, numbered hooks, KPI cards, clean captions), lock in your school or creator Brand Kit, and add single-language or bilingual subtitles.',
+      'flow.s4':'Spot-check terminology or polish in your NLE: verify technical terms and ensure captions do not cover charts. Need crisp full-screen slide inserts or callouts? AutoClip v1.6.8+ exports native timelines for CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro for free.',
+      'limit.h':'Honest trade-offs for educators & technical creators',
+      'limit.p':'Slide-heavy lessons and coding tutorials behave differently from talking-head clips—keep these constraints in mind:',
+      'limit.i1':'Dense slides & small IDE text do not survive blind 9:16 cropping: if a lesson depends on full-width code or spreadsheets, export 16:9 landscape topic clips (for YouTube / Bilibili) or use native NLE export to keyframe-zoom the relevant region.',
+      'limit.i2':'Always review technical copy & captions: as shown in our reproducible lesson run, automatic descriptions can occasionally clip a sentence or shorten a tag. Treat automatic kits as an 80% draft before hitting publish.',
+      'limit.i3':'Desktop & BYO-model setup: there is no hosted web editor; desktop installers support Apple Silicon macOS 13+ (no Intel Mac yet) and Windows 10/11 x64, and require your own API key or local Ollama / LM Studio.',
+      'faq.h':'Course & lecture clipping FAQ',
+      'faq.1.q':'Do my paid course videos get uploaded to AutoClip servers?',
+      'faq.1.a':'No. Video files stay permanently on your local disk, and local Whisper / SenseVoice transcription plus FFmpeg rendering run on your computer. Cloud LLM analysis sends only relevant transcript text; for confidential corporate training, connect local Ollama or LM Studio to avoid external text APIs altogether.',
+      'faq.2.q':'What aspect ratios work best for slide-and-speaker recordings?',
+      'faq.2.a':'AutoClip supports both 9:16 vertical (YouTube Shorts, TikTok, Reels, Douyin, Xiaohongshu) and 16:9 horizontal (YouTube & Bilibili topic clips). For screen-heavy coding or slide decks, 16:9 clips or NLE timeline export give you full control over readability.',
+      'faq.3.q':'Can I open AutoClip course rough cuts in Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?',
+      'faq.3.a':'Yes. AutoClip v1.6.8+ includes native NLE timeline export for CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro in the free MIT open-source edition—making it easy to layer clean slide PNGs or callout graphics.',
+      'faq.4.q':'Can I batch-clip an entire 20-lesson course from the terminal?',
+      'faq.4.a':'Yes. AutoClip ships a CLI (with --json output) and MCP server sharing the exact desktop pipeline. Validate your template and settings on one sample lesson first, then script the rest of your course library locally.',
+      'rel.h':'Read next',
+      'rel.0':'62s Local Run: Turn a 2-Min Lesson + SRT into 3 YouTube Shorts (Reproducible)',
+      'rel.1':'Quickstart: Cut Long Videos into Shorts Locally (Free, MIT)',
+      'rel.2':'AutoClip vs OpusClip (2026): Free Open-Source Local Alternative',
+      'rel.3':'Local Open-Source AI Video Clipper vs Cloud Subscriptions',
+      'rel.case':'Download the test lesson & reproduce the 62s run'
+    }
   };</script>
 <script src="../../../assets/inner-page.js"></script>
 <script src="../../../assets/library.js?v=2026-10-09-jensen"></script>

@@ -3,15 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>访谈播客 | AutoClip</title>
-<meta name="description" content="鲁豫、Dwarkesh、The Diary Of A CEO 这类对谈，贴一个链接就能出一排竖屏和横屏成片。下面是这次新做的真实输出，没有人工改。">
-<meta property="og:title" content="访谈播客 | AutoClip">
-<meta property="og:description" content="鲁豫、Dwarkesh、The Diary Of A CEO 这类对谈，贴一个链接就能出一排竖屏和横屏成片。下面是这次新做的真实输出，没有人工改。">
+<title>访谈与播客自动切片：长对谈本地生成 Shorts / 抖音 / 小红书 | AutoClip</title>
+<meta name="description" content="把 1–3 小时访谈与视频播客在本地自动切成竖屏 Shorts、TikTok、抖音和小红书成片。含黄仁勋、TIM 真实耗时与成本实测、四步流程、原生剪映/PR/达芬奇工程导出与 FAQ。">
+<meta property="og:title" content="访谈与播客自动切片：长对谈本地生成 Shorts / 抖音 / 小红书 | AutoClip">
+<meta property="og:description" content="把 1–3 小时访谈与视频播客在本地自动切成竖屏 Shorts、TikTok、抖音和小红书成片。含黄仁勋、TIM 真实耗时与成本实测、四步流程、原生剪映/PR/达芬奇工程导出与 FAQ。">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://autoclip.tv/use-cases/podcast/">
 <link rel="canonical" href="https://autoclip.tv/use-cases/podcast/">
 <meta property="og:image" content="https://autoclip.tv/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="访谈与播客自动切片：长对谈本地生成 Shorts / 抖音 / 小红书 | AutoClip">
+<meta name="twitter:description" content="把 1–3 小时访谈与视频播客在本地自动切成竖屏 Shorts、TikTok、抖音和小红书成片。含黄仁勋、TIM 真实耗时与成本实测、四步流程、原生剪映/PR/达芬奇工程导出与 FAQ。">
+<meta name="twitter:image" content="https://autoclip.tv/img/og.png">
 <meta name="theme-color" content="#141315">
 <link rel="icon" type="image/svg+xml" href="../../logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
@@ -21,6 +26,53 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Noto+Sans+SC:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media=&#x27;all&#x27;">
 <link rel="stylesheet" href="../../tokens.css">
 <link rel="stylesheet" href="../../assets/home.css?v=2026-10-02-player">
+<link rel="stylesheet" href="../../assets/article.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-CN",
+      "url": "https://autoclip.tv/use-cases/podcast/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2–3 小时的播客原片会被上传到云端服务器吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。视频剪辑、人物重取景、本地 Whisper / SenseVoice 转写与 FFmpeg 渲染全部在你自己的电脑上完成，未播出的独家访谈原片不离开硬盘。使用云端 LLM 分析时仅发送相关字幕文本；全部改用本地 Ollama / LM Studio 时无需发送云端文本。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "英文播客能自动生成中英双语字幕并适配国内平台吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。导入英文播客后可同时生成中英双语字幕，并按小红书、抖音、B 站或 YouTube Shorts / TikTok 的画幅与排版习惯输出成片、封面标题与平台文案。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "切出来的播客片段可以导出到剪映、Premiere 或达芬奇精剪吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。AutoClip v1.6.8+ 免费开源版原生支持导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 时间轴工程，无需付费订阅即可继续做多机位切换、音频降噪或加空镜。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有现成字幕的本地播客录像怎么处理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "优先支持导入你已有的 .srt 字幕；若无字幕，内置本地 Whisper / SenseVoice 离线转写可直接生成带时间戳的逐字稿。专业术语、人名和数字建议先快速浏览一遍再批量出片。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/use-cases/podcast/">
 <link rel="alternate" hreflang="en" href="https://autoclip.tv/en/use-cases/podcast/">
 <link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/use-cases/podcast/">
@@ -74,6 +126,98 @@
   </div>
   <nav class="container evidence-links" aria-label="Case studies"><a href="../../cases/autoclip-first-run/">AutoClip 1.5.0</a><a href="../../cases/jensen-dwarkesh/">Jensen × Dwarkesh</a><a href="../../cases/tim-luoyonghao/">TIM × 罗永浩</a></nav>
 <div data-library="scene" data-scenes="interview,podcast" data-limit="10"></div>
+
+  <section class="paper-article usecase-editorial">
+    <div class="container article-content">
+      <section class="article-section" id="benchmarks">
+        <h2 data-copy="bench.h">真实前后对比：两场公开长访谈的实测耗时与成本</h2>
+        <p data-copy="bench.p">视频播客最大的痛点不是“找不到金句”，而是每期 1–3 小时素材动辄数 GB、云端工具按分钟扣积分且上传缓慢。下面列出 2026 年 10 月 1 日在 Apple Silicon Mac 单队列低优先级下记录的两场真实访谈跑测数据：</p>
+        <div class="article-table-wrap">
+          <table class="article-table">
+            <thead>
+              <tr>
+                <th scope="col" data-copy="tbl.c0">公开实测案例</th>
+                <th scope="col" data-copy="tbl.c1">原片输入条件</th>
+                <th scope="col" data-copy="tbl.c2">自动选片与产出</th>
+                <th scope="col" data-copy="tbl.c3">耗时与文本模型估算费</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-copy="tbl.r0c0">Jensen Huang × Dwarkesh Patel</td>
+                <td data-copy="tbl.r0c1">1 小时 43 分钟英文访谈，有作者字幕，分析模型 qwen-plus</td>
+                <td data-copy="tbl.r0c2">筛出 21 个候选，渲染 10 条成片（示例 01:07:04 约 77 秒「AI 五层蛋糕」含封面与文案）</td>
+                <td data-copy="tbl.r0c3">约 7.5 分钟；文本模型估算约 ¥0.09（无云端转写费）</td>
+              </tr>
+              <tr>
+                <td data-copy="tbl.r1c0">影视飓风 TIM × 罗永浩</td>
+                <td data-copy="tbl.r1c1">2 小时 52 分钟中文对谈，无现成字幕，先本地 Whisper base 转写再由 qwen-plus 分析</td>
+                <td data-copy="tbl.r1c2">筛出 18 个候选，渲染 10 条抖音成片（示例 01:46:49 约 65 秒）</td>
+                <td data-copy="tbl.r1c3">约 29.5 分钟；文本模型估算约 ¥0.20（本地离线转写无云端 STT 费）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="article-table-note" data-copy="bench.note">说明：以上两组原片语言、时长与字幕条件不同，不是严格控制变量的速度对比实验；估算费用仅统计记录到的文本 token，不含可选云端转写、生图、硬件与人工审核时间。</p>
+      </section>
+
+      <section class="article-section" id="workflow">
+        <h2 data-copy="flow.h">4 步把整期视频播客变成一周的短视频素材库</h2>
+        <p data-copy="flow.p">从导入到拿到可发布交付包或进入专业剪辑软件精修，整条链路都在你自己的电脑上运行：</p>
+        <ol class="article-steps">
+          <li data-copy="flow.s1">导入播客原片与字幕：粘贴 YouTube / B 站链接，或直接拖入本地多机位导出的 4K/1080p MP4（支持配套 .srt）。无字幕时自动调用本地 Whisper / SenseVoice 离线转写。</li>
+          <li data-copy="flow.s2">按完整观点自动挑片：由你配置的 LLM（如 Qwen、DeepSeek、OpenAI、Gemini 或零 API 费用的本地 Ollama）通读上下文，优先挑选“有提问、有论据、有结论”的完整段落，而不是断章取义的单句金句。</li>
+          <li data-copy="flow.s3">多平台版式与双语字幕：为 YouTube Shorts / TikTok / Reels 或抖音 / 小红书 / B 站套用访谈分屏与品牌色模板（内置 + 热更新共 36 款），英文播客可一键生成中英双语字幕。</li>
+          <li data-copy="flow.s4">人工抽检，直接交付或导出 NLE 工程：播放核对切入点、说话人画面取景与专有名词字幕。满意的成片带自动封面与文案包直接发布；想继续加 B-Roll 或调色的，免费开源版（v1.6.8+）即可直接导出剪映 / CapCut、Premiere Pro、DaVinci Resolve、Final Cut Pro 原生时间轴工程。</li>
+        </ol>
+      </section>
+
+      <section class="article-section" id="tradeoffs">
+        <h2 data-copy="limit.h">上线前需要了解的真实边界（诚实说明）</h2>
+        <p data-copy="limit.p">播客剪辑对语境与人物构图要求高，选择本地开源工具前请确认以下现实边界：</p>
+        <ul class="article-list">
+          <li data-copy="limit.i1">需要本机桌面端环境：目前支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（暂不支持 Intel Mac，也无浏览器托管版），首次打开需按系统提示放行一次。</li>
+          <li data-copy="limit.i2">需要自备 LLM API Key 或本地模型：软件本身 MIT 免费开源无订阅费、无水印、无分钟上限，但需自行配置 API Key 或 Ollama / LM Studio。</li>
+          <li data-copy="limit.i3">双人/多人同框仍需抽检：自动人物取景受镜头机位与画面质量影响，嘉宾快速插话或多人大远景时，建议在桌面微调器或导出的剪映 / PR / 达芬奇时间轴里微调裁切框。</li>
+          <li data-copy="limit.i4">国内与海外发布方式不同：海外平台支持配置 Upload-Post 直发（默认私密试发），B 站支持本机 Cookie 投稿；抖音与小红书采用零风控导出交付包方式，不使用自动爬虫。</li>
+        </ul>
+      </section>
+
+      <section class="article-section" id="faq">
+        <h2 data-copy="faq.h">播客切片常见问题（FAQ）</h2>
+        <div class="article-faq">
+          <details>
+            <summary data-copy="faq.1.q">2–3 小时的播客原片会被上传到云端服务器吗？</summary>
+            <p data-copy="faq.1.a">不会。视频剪辑、人物重取景、本地 Whisper / SenseVoice 转写与 FFmpeg 渲染全部在你自己的电脑上完成，未播出的独家访谈原片不离开硬盘。使用云端 LLM 分析时仅发送相关字幕文本；全部改用本地 Ollama / LM Studio 时无需发送云端文本。</p>
+          </details>
+          <details>
+            <summary data-copy="faq.2.q">英文播客能自动生成中英双语字幕并适配国内平台吗？</summary>
+            <p data-copy="faq.2.a">可以。导入英文播客后可同时生成中英双语字幕，并按小红书、抖音、B 站或 YouTube Shorts / TikTok 的画幅与排版习惯输出成片、封面标题与平台文案。</p>
+          </details>
+          <details>
+            <summary data-copy="faq.3.q">切出来的播客片段可以导出到剪映、Premiere 或达芬奇精剪吗？</summary>
+            <p data-copy="faq.3.a">可以。AutoClip v1.6.8+ 免费开源版原生支持导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 时间轴工程，无需付费订阅即可继续做多机位切换、音频降噪或加空镜。</p>
+          </details>
+          <details>
+            <summary data-copy="faq.4.q">没有现成字幕的本地播客录像怎么处理？</summary>
+            <p data-copy="faq.4.a">优先支持导入你已有的 .srt 字幕；若无字幕，内置本地 Whisper / SenseVoice 离线转写可直接生成带时间戳的逐字稿。专业术语、人名和数字建议先快速浏览一遍再批量出片。</p>
+          </details>
+        </div>
+      </section>
+
+      <nav class="article-related">
+        <h2 data-copy="rel.h">继续阅读</h2>
+        <a href="../../guides/podcast-to-shorts/" data-copy="rel.0">播客长访谈怎么自动剪成 Shorts / 抖音 / 小红书（完整教程）</a>
+        <a href="../../alternatives/opusclip/" data-copy="rel.1">AutoClip vs OpusClip（2026）：开源本地替代方案客观对比</a>
+        <a href="../../guides/first-clips/" data-copy="rel.2">AutoClip 首次出片教程：10–30 分钟素材上手清单</a>
+        <a href="../../guides/local-vs-cloud/" data-copy="rel.3">本地开源视频切片工具与云端剪辑服务怎么选</a>
+      </nav>
+      <div class="inner-cta">
+        <a class="btn btn-primary" href="../../#download" data-home data-copy="download">下载</a>
+        <a class="btn btn-secondary" href="../../cases/jensen-dwarkesh/" data-copy="rel.case">查看黄仁勋访谈实测拆解</a>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="footer site-footer">
   <div class="container">
@@ -105,16 +249,102 @@
 <div class="footer-reveal-end" aria-hidden="true"></div>
 </div>
 <script>window.INNER_COPY = {
-    zh:{title:'访谈播客 | AutoClip',download:'下载',back:'‹ 首页',eyebrow:'使用场景',h1:'长访谈里的那一句，单独拿出来。',
+    zh:{
+      title:'访谈与播客自动切片：长对谈本地生成 Shorts / 抖音 / 小红书 | AutoClip',
+      'meta.desc':'把 1–3 小时访谈与视频播客在本地自动切成竖屏 Shorts、TikTok、抖音和小红书成片。含黄仁勋、TIM 真实耗时与成本实测、四步流程、原生剪映/PR/达芬奇工程导出与 FAQ。',
+      download:'下载',back:'‹ 首页',eyebrow:'使用场景',h1:'长访谈里的那一句，单独拿出来。',
       lede:'鲁豫、Dwarkesh、The Diary Of A CEO 这类对谈，贴一个链接就能出一排竖屏和横屏成片。下面是这次新做的真实输出，没有人工改。',
       p1h:'贴进原片',p1:'B 站、YouTube 或本地文件。有字幕就直接用，没有就在本地转写。',
       p2h:'它来挑片',p2:'自动找出值得发的段落，按抖音、小红书、TikTok、B 站分别包装。',
-      p3h:'拿走去发',p3:'成片、封面、标题和简介一起给你。点开就能复制和保存。',all:'查看全部案例'},
-    en:{title:'Interviews & podcasts | AutoClip',download:'Download',back:'‹ Home',eyebrow:'Use case',h1:'The line worth keeping, already cut.',
+      p3h:'拿走去发',p3:'成片、封面、标题和简介一起给你。点开就能复制和保存。',all:'查看全部案例',
+      'bench.h':'真实前后对比：两场公开长访谈的实测耗时与成本',
+      'bench.p':'视频播客最大的痛点不是“找不到金句”，而是每期 1–3 小时素材动辄数 GB、云端工具按分钟扣积分且上传缓慢。下面列出 2026 年 10 月 1 日在 Apple Silicon Mac 单队列低优先级下记录的两场真实访谈跑测数据：',
+      'tbl.c0':'公开实测案例','tbl.c1':'原片输入条件','tbl.c2':'自动选片与产出','tbl.c3':'耗时与文本模型估算费',
+      'tbl.r0c0':'Jensen Huang × Dwarkesh Patel',
+      'tbl.r0c1':'1 小时 43 分钟英文访谈，有作者字幕，分析模型 qwen-plus',
+      'tbl.r0c2':'筛出 21 个候选，渲染 10 条成片（示例 01:07:04 约 77 秒「AI 五层蛋糕」含封面与文案）',
+      'tbl.r0c3':'约 7.5 分钟；文本模型估算约 ¥0.09（无云端转写费）',
+      'tbl.r1c0':'影视飓风 TIM × 罗永浩',
+      'tbl.r1c1':'2 小时 52 分钟中文对谈，无现成字幕，先本地 Whisper base 转写再由 qwen-plus 分析',
+      'tbl.r1c2':'筛出 18 个候选，渲染 10 条抖音成片（示例 01:46:49 约 65 秒）',
+      'tbl.r1c3':'约 29.5 分钟；文本模型估算约 ¥0.20（本地离线转写无云端 STT 费）',
+      'bench.note':'说明：以上两组原片语言、时长与字幕条件不同，不是严格控制变量的速度对比实验；估算费用仅统计记录到的文本 token，不含可选云端转写、生图、硬件与人工审核时间。',
+      'flow.h':'4 步把整期视频播客变成一周的短视频素材库',
+      'flow.p':'从导入到拿到可发布交付包或进入专业剪辑软件精修，整条链路都在你自己的电脑上运行：',
+      'flow.s1':'导入播客原片与字幕：粘贴 YouTube / B 站链接，或直接拖入本地多机位导出的 4K/1080p MP4（支持配套 .srt）。无字幕时自动调用本地 Whisper / SenseVoice 离线转写。',
+      'flow.s2':'按完整观点自动挑片：由你配置的 LLM（如 Qwen、DeepSeek、OpenAI、Gemini 或零 API 费用的本地 Ollama）通读上下文，优先挑选“有提问、有论据、有结论”的完整段落，而不是断章取义的单句金句。',
+      'flow.s3':'多平台版式与双语字幕：为 YouTube Shorts / TikTok / Reels 或抖音 / 小红书 / B 站套用访谈分屏与品牌色模板（内置 + 热更新共 36 款），英文播客可一键生成中英双语字幕。',
+      'flow.s4':'人工抽检，直接交付或导出 NLE 工程：播放核对切入点、说话人画面取景与专有名词字幕。满意的成片带自动封面与文案包直接发布；想继续加 B-Roll 或调色的，免费开源版（v1.6.8+）即可直接导出剪映 / CapCut、Premiere Pro、DaVinci Resolve、Final Cut Pro 原生时间轴工程。',
+      'limit.h':'上线前需要了解的真实边界（诚实说明）',
+      'limit.p':'播客剪辑对语境与人物构图要求高，选择本地开源工具前请确认以下现实边界：',
+      'limit.i1':'需要本机桌面端环境：目前支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（暂不支持 Intel Mac，也无浏览器托管版），首次打开需按系统提示放行一次。',
+      'limit.i2':'需要自备 LLM API Key 或本地模型：软件本身 MIT 免费开源无订阅费、无水印、无分钟上限，但需自行配置 API Key 或 Ollama / LM Studio。',
+      'limit.i3':'双人/多人同框仍需抽检：自动人物取景受镜头机位与画面质量影响，嘉宾快速插话或多人大远景时，建议在桌面微调器或导出的剪映 / PR / 达芬奇时间轴里微调裁切框。',
+      'limit.i4':'国内与海外发布方式不同：海外平台支持配置 Upload-Post 直发（默认私密试发），B 站支持本机 Cookie 投稿；抖音与小红书采用零风控导出交付包方式，不使用自动爬虫。',
+      'faq.h':'播客切片常见问题（FAQ）',
+      'faq.1.q':'2–3 小时的播客原片会被上传到云端服务器吗？',
+      'faq.1.a':'不会。视频剪辑、人物重取景、本地 Whisper / SenseVoice 转写与 FFmpeg 渲染全部在你自己的电脑上完成，未播出的独家访谈原片不离开硬盘。使用云端 LLM 分析时仅发送相关字幕文本；全部改用本地 Ollama / LM Studio 时无需发送云端文本。',
+      'faq.2.q':'英文播客能自动生成中英双语字幕并适配国内平台吗？',
+      'faq.2.a':'可以。导入英文播客后可同时生成中英双语字幕，并按小红书、抖音、B 站或 YouTube Shorts / TikTok 的画幅与排版习惯输出成片、封面标题与平台文案。',
+      'faq.3.q':'切出来的播客片段可以导出到剪映、Premiere 或达芬奇精剪吗？',
+      'faq.3.a':'可以。AutoClip v1.6.8+ 免费开源版原生支持导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 时间轴工程，无需付费订阅即可继续做多机位切换、音频降噪或加空镜。',
+      'faq.4.q':'没有现成字幕的本地播客录像怎么处理？',
+      'faq.4.a':'优先支持导入你已有的 .srt 字幕；若无字幕，内置本地 Whisper / SenseVoice 离线转写可直接生成带时间戳的逐字稿。专业术语、人名和数字建议先快速浏览一遍再批量出片。',
+      'rel.h':'继续阅读',
+      'rel.0':'播客长访谈怎么自动剪成 Shorts / 抖音 / 小红书（完整教程）',
+      'rel.1':'AutoClip vs OpusClip（2026）：开源本地替代方案客观对比',
+      'rel.2':'AutoClip 首次出片教程：10–30 分钟素材上手清单',
+      'rel.3':'本地开源视频切片工具与云端剪辑服务怎么选',
+      'rel.case':'查看黄仁勋访谈实测拆解'
+    },
+    en:{
+      title:'Turn Podcasts & Long Interviews into Shorts Locally (Free, MIT) | AutoClip',
+      'meta.desc':'Cut 1–3 hour video podcasts and interviews into vertical Shorts, TikToks and Reels locally—zero watermarks, no per-minute cloud credits, documented runtime/cost benchmarks, and free NLE export.',
+      download:'Download',back:'‹ Home',eyebrow:'Use case',h1:'The line worth keeping, already cut.',
       lede:'Long conversations — Lu Yu, Dwarkesh, The Diary Of A CEO — become a row of ready clips from one pasted link. These are new, untouched outputs.',
       p1h:'Paste the source',p1:'Bilibili, YouTube or a local file. Official captions if they exist; local transcription if not.',
       p2h:'It picks the moments',p2:'The strongest passages, framed and packaged for Douyin, Xiaohongshu, TikTok and Bilibili.',
-      p3h:'Take them out',p3:'Video, cover, title and description come together. Copy or save from the kit.',all:'See all clips'}
+      p3h:'Take them out',p3:'Video, cover, title and description come together. Copy or save from the kit.',all:'See all clips',
+      'bench.h':'Before & after benchmarks: two documented full-episode runs',
+      'bench.p':'The biggest bottleneck in podcast repurposing is not finding a quote—it is uploading 10 GB episodes and burning 120–180 paid cloud credits per episode. Below are two documented runs recorded on Oct 1, 2026 on an Apple Silicon Mac (single low-priority queue):',
+      'tbl.c0':'Documented episode','tbl.c1':'Source & caption input','tbl.c2':'Automatic selection & output','tbl.c3':'Measured runtime & token estimate',
+      'tbl.r0c0':'Jensen Huang × Dwarkesh Patel',
+      'tbl.r0c1':'1h 43m English interview, creator captions supplied, qwen-plus analysis',
+      'tbl.r0c2':'21 candidates → 10 rendered clips (featured: 01:07:04, ~77s "AI five-layer stack" with cover & copy)',
+      'tbl.r0c3':'~7.5 min total; ~¥0.09 estimated text-model tokens (zero cloud STT fee)',
+      'tbl.r1c0':'TIM × Luo Yonghao',
+      'tbl.r1c1':'2h 52m Chinese interview, no captions, local Whisper base STT → qwen-plus analysis',
+      'tbl.r1c2':'18 candidates → 10 rendered vertical clips (featured: 01:46:49, ~65s)',
+      'tbl.r1c3':'~29.5 min total; ~¥0.20 estimated text-model tokens (local offline Whisper = $0 cloud STT)',
+      'bench.note':'Note: Because language, duration and caption availability differ between episodes, these are real documented runs rather than a controlled A/B speed test. Token estimates exclude optional cloud transcription, cover generation, hardware and human review time.',
+      'flow.h':'4 steps from a full podcast episode to a week of Shorts & Reels',
+      'flow.p':'Every cutting, reframing and rendering step runs locally on your Mac or Windows PC—keeping unreleased guest interviews on your own drive:',
+      'flow.s1':'Bring the episode: paste a YouTube or Bilibili link, or drop a local 1080p/4K recording (with optional .srt). If no captions exist, AutoClip transcribes locally with Whisper or SenseVoice.',
+      'flow.s2':'Isolate complete arguments: your configured LLM (Qwen, DeepSeek, OpenAI, Gemini, or $0 local Ollama / LM Studio) reads context and picks self-contained question → explanation → takeaway passages instead of out-of-context soundbites.',
+      'flow.s3':'Frame & style per platform: apply speaker reframing, bilingual subtitles and one of 36 built-in or hot-updatable templates (plus custom Brand Kits) for YouTube Shorts, TikTok, Reels, Douyin or Xiaohongshu.',
+      'flow.s4':'Review and ship—or hand off to your NLE: verify hooks, framing and guest names. Publish finished MP4s with auto-covers and post copy, or export native timelines directly to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro (included free in v1.6.8+).',
+      'limit.h':'Honest limitations before switching your podcast workflow',
+      'limit.p':'Local open-source clipping removes recurring per-minute subscriptions, but comes with real operational trade-offs:',
+      'limit.i1':'Desktop install required: no hosted browser app. Builds currently support Apple Silicon macOS 13+ (no Intel Mac yet) and Windows 10/11 x64, with a one-time OS security prompt on first launch.',
+      'limit.i2':'Bring-your-own model setup: AutoClip is MIT open-source with zero subscription fees, zero watermarks and no minute caps, but you supply your own LLM API key or run local Ollama / LM Studio.',
+      'limit.i3':'Two-shot & cross-talk framing still needs a quick pass: automatic speaker reframing depends on camera angles and lighting; for rapid banter or wide multi-guest tables, fine-tune crops in the desktop editor or exported NLE timeline.',
+      'limit.i4':'Platform publishing boundaries: YouTube Shorts, TikTok and Reels publish via optional Upload-Post (private by default); Bilibili uses local cookies; Douyin and Xiaohongshu use zero-risk export publish kits rather than automated bots.',
+      'faq.h':'Podcast clipping FAQ',
+      'faq.1.q':'Do my unreleased 2-hour podcast recordings get uploaded to a cloud server?',
+      'faq.1.a':'No. Cutting, speaker reframing, local Whisper / SenseVoice transcription and FFmpeg rendering all run locally on your machine. Cloud LLM analysis sends only relevant transcript text; switching to local Ollama or LM Studio avoids cloud text APIs completely.',
+      'faq.2.q':'Can AutoClip generate bilingual captions for international and Chinese audiences?',
+      'faq.2.a':'Yes. You can keep English-only captions for YouTube Shorts, TikTok and Reels, or generate English + Chinese bilingual subtitles and platform-native covers for Xiaohongshu, Douyin and Bilibili from the same episode.',
+      'faq.3.q':'Can I export rough podcast cuts to Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?',
+      'faq.3.a':'Yes. AutoClip v1.6.8+ exports native NLE timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro in the free open-source edition—ideal for multi-cam polish, audio EQ or adding custom B-Roll.',
+      'faq.4.q':'What if my local podcast video has no captions yet?',
+      'faq.4.a':'AutoClip accepts matching .srt files when you have them, and falls back to built-in local Whisper or SenseVoice transcription when you do not. Spot-check guest names, acronyms and numbers before batch rendering.',
+      'rel.h':'Read next',
+      'rel.0':'How to Turn a Podcast into Shorts, Reels & TikToks Locally (Full Guide)',
+      'rel.1':'AutoClip vs OpusClip (2026): Free Open-Source Local Alternative',
+      'rel.2':'Quickstart: Cut Long Videos into Shorts Locally (10–30 Min Test)',
+      'rel.3':'Local Open-Source AI Video Clipper vs Cloud Subscriptions',
+      'rel.case':'Read the Jensen × Dwarkesh benchmark breakdown'
+    }
   };</script>
 <script src="../../assets/inner-page.js"></script>
 <script src="../../assets/library.js?v=2026-10-09-jensen"></script>
