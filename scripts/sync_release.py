@@ -50,6 +50,7 @@ PUBLISH_SLOTS = (
 SITEMAP_LOCS = (
     f"{SITE}",
     f"{SITE}en/",
+    f"{SITE}es/",
     f"{SITE}guides/publish/",
     f"{SITE}llms.txt",
     f"{SITE}llms-full.txt",
