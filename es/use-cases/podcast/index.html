@@ -177,7 +177,7 @@
         <h2 data-copy="limit.h">Límites reales que conviene conocer antes de cambiar tu flujo</h2>
         <p data-copy="limit.p">Pasar al recorte local open source elimina las cuotas por minuto, pero implica estas condiciones reales:</p>
         <ul class="article-list">
-          <li data-copy="limit.i1">Requiere app de escritorio y equipo compatible: no hay versión web alojada. Actualmente funciona en macOS 13+ con Apple Silicon (sin soporte para Mac Intel por ahora) y Windows 10/11 x64, con un aviso de seguridad del sistema la primera vez que la abres.</li>
+          <li data-copy="limit.i1">Requiere app de escritorio y equipo compatible: no hay versión web alojada. Funciona en macOS 13+ con Apple Silicon (firmado con Apple Developer ID y notarizado por Apple en v1.7.3+ para abrir directamente; sin soporte para Mac Intel por ahora) y Windows 10/11 x64 (aún sin firma digital, con un aviso único de SmartScreen).</li>
           <li data-copy="limit.i2">Debes conectar tu propio modelo: el software es gratuito bajo licencia MIT, sin marcas de agua ni límites de minutos, pero necesitas ingresar tu propia clave API de LLM o configurar Ollama / LM Studio en local.</li>
           <li data-copy="limit.i3">Planos abiertos con varios invitados requieren un vistazo rápido: el seguimiento automático depende del encuadre y la luz; cuando hay interrupciones rápidas o planos generales, ajusta el recorte en el editor integrado o en la línea de tiempo NLE exportada.</li>
           <li data-copy="limit.i4">Límites de publicación por plataforma: YouTube Shorts, TikTok y Reels pueden publicarse mediante Upload-Post opcional (en privado por defecto para probar con seguridad) y Bilibili usa cookies locales; Douyin y Xiaohongshu usan kits de exportación sin bots automatizados.</li>
@@ -278,7 +278,7 @@
       'flow.s4':'人工抽检，直接交付或导出 NLE 工程：播放核对切入点、说话人画面取景与专有名词字幕。满意的成片带自动封面与文案包直接发布；想继续加 B-Roll 或调色的，免费开源版（v1.6.8+）即可直接导出剪映 / CapCut、Premiere Pro、DaVinci Resolve、Final Cut Pro 原生时间轴工程。',
       'limit.h':'上线前需要了解的真实边界（诚实说明）',
       'limit.p':'播客剪辑对语境与人物构图要求高，选择本地开源工具前请确认以下现实边界：',
-      'limit.i1':'需要本机桌面端环境：目前支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（暂不支持 Intel Mac，也无浏览器托管版），首次打开需按系统提示放行一次。',
+      'limit.i1':'需要本机桌面端环境：目前支持 Apple Silicon macOS 13+（v1.7.3+ 已通过 Apple Developer ID 签名与官方公证，拖入应用程序后可直接双击打开）与 Windows 10/11 x64（尚未完成代码签名，首次运行需 SmartScreen 放行一次）；暂不支持 Intel Mac，也无浏览器托管版。',
       'limit.i2':'需要自备 LLM API Key 或本地模型：软件本身 MIT 免费开源无订阅费、无水印、无分钟上限，但需自行配置 API Key 或 Ollama / LM Studio。',
       'limit.i3':'双人/多人同框仍需抽检：自动人物取景受镜头机位与画面质量影响，嘉宾快速插话或多人大远景时，建议在桌面微调器或导出的剪映 / PR / 达芬奇时间轴里微调裁切框。',
       'limit.i4':'国内与海外发布方式不同：海外平台支持配置 Upload-Post 直发（默认私密试发），B 站支持本机 Cookie 投稿；抖音与小红书采用零风控导出交付包方式，不使用自动爬虫。',
@@ -326,7 +326,7 @@
       'flow.s4':'Review and ship—or hand off to your NLE: verify hooks, framing and guest names. Publish finished MP4s with auto-covers and post copy, or export native timelines directly to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro (included free in v1.6.8+).',
       'limit.h':'Honest limitations before switching your podcast workflow',
       'limit.p':'Local open-source clipping removes recurring per-minute subscriptions, but comes with real operational trade-offs:',
-      'limit.i1':'Desktop install required: no hosted browser app. Builds currently support Apple Silicon macOS 13+ (no Intel Mac yet) and Windows 10/11 x64, with a one-time OS security prompt on first launch.',
+      'limit.i1':'Desktop install required: no hosted browser app. Builds currently support Apple Silicon macOS 13+ (signed with Apple Developer ID and notarized by Apple in v1.7.3+ to open directly; no Intel Mac yet) and Windows 10/11 x64 (not code-signed yet, one-time SmartScreen prompt).',
       'limit.i2':'Bring-your-own model setup: AutoClip is MIT open-source with zero subscription fees, zero watermarks and no minute caps, but you supply your own LLM API key or run local Ollama / LM Studio.',
       'limit.i3':'Two-shot & cross-talk framing still needs a quick pass: automatic speaker reframing depends on camera angles and lighting; for rapid banter or wide multi-guest tables, fine-tune crops in the desktop editor or exported NLE timeline.',
       'limit.i4':'Platform publishing boundaries: YouTube Shorts, TikTok and Reels publish via optional Upload-Post (private by default); Bilibili uses local cookies; Douyin and Xiaohongshu use zero-risk export publish kits rather than automated bots.',
@@ -374,7 +374,7 @@
       'flow.s4':'Revisa y publica — o llévalo a tu editor: confirma encuadres, nombres propios y cortes. Publica los MP4 con portada y texto listos, o exporta gratis la línea de tiempo nativa a CapCut, Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro (v1.6.8+).',
       'limit.h':'Límites reales que conviene conocer antes de cambiar tu flujo',
       'limit.p':'Pasar al recorte local open source elimina las cuotas por minuto, pero implica estas condiciones reales:',
-      'limit.i1':'Requiere app de escritorio y equipo compatible: no hay versión web alojada. Actualmente funciona en macOS 13+ con Apple Silicon (sin soporte para Mac Intel por ahora) y Windows 10/11 x64, con un aviso de seguridad del sistema la primera vez que la abres.',
+      'limit.i1':'Requiere app de escritorio y equipo compatible: no hay versión web alojada. Funciona en macOS 13+ con Apple Silicon (firmado con Apple Developer ID y notarizado por Apple en v1.7.3+ para abrir directamente; sin soporte para Mac Intel por ahora) y Windows 10/11 x64 (aún sin firma digital, con un aviso único de SmartScreen).',
       'limit.i2':'Debes conectar tu propio modelo: el software es gratuito bajo licencia MIT, sin marcas de agua ni límites de minutos, pero necesitas ingresar tu propia clave API de LLM o configurar Ollama / LM Studio en local.',
       'limit.i3':'Planos abiertos con varios invitados requieren un vistazo rápido: el seguimiento automático depende del encuadre y la luz; cuando hay interrupciones rápidas o planos generales, ajusta el recorte en el editor integrado o en la línea de tiempo NLE exportada.',
       'limit.i4':'Límites de publicación por plataforma: YouTube Shorts, TikTok y Reels pueden publicarse mediante Upload-Post opcional (en privado por defecto para probar con seguridad) y Bilibili usa cookies locales; Douyin y Xiaohongshu usan kits de exportación sin bots automatizados.',

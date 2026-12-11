@@ -243,11 +243,12 @@ class FactsStayTrue(unittest.TestCase):
     def test_static_claims_match_v1_5_8_docs(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         retired = (ROOT / "项目介绍文档.md").read_text(encoding="utf-8")
-        self.assertIn("macOS 15 及以上", html)
-        self.assertIn("隐私与安全性 → 仍要打开", html)
-        self.assertIn("System Settings → Privacy & Security → Open Anyway", html)
-        self.assertIn("尚未做 Apple 公证", html)
-        self.assertIn("not notarized", html)
+        self.assertIn("Apple Developer ID 签名与官方公证", html)
+        self.assertIn("Signed with Apple Developer ID and notarized by Apple (v1.7.3+)", html)
+        self.assertIn("SmartScreen 会拦一次", html)
+        self.assertIn("not code-signed yet, so SmartScreen warns once", html)
+        self.assertNotIn("尚未做 Apple 公证", html)
+        self.assertNotIn("not notarized by Apple yet", html)
         self.assertIn("Intel Mac 暂不支持", html)
         self.assertIn("Windows 10 / 11", html)
         self.assertIn("CLI / MCP", html)
@@ -257,7 +258,9 @@ class FactsStayTrue(unittest.TestCase):
         self.assertNotIn("B站自动上传", retired)
         self.assertIn("https://autoclip.tv/", retired)
         full = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
-        self.assertIn("Privacy & Security → Open Anyway", full)
+        self.assertIn("signed with Apple Developer ID and notarized by Apple", full)
+        self.assertIn("choose More info, then Run anyway", full)
+        self.assertNotIn("Privacy & Security → Open Anyway", full)
         self.assertNotIn("云端模型只收字幕文本", full)
 
 

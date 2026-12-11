@@ -72,7 +72,7 @@
       "sections": [
         [
           "1. Descarga el instalador oficial y verifica tu equipo",
-          "Descarga el paquete oficial desde el botón inferior o GitHub Releases: macOS 13+ (Apple Silicon serie M; los Mac con Intel aún no son compatibles) o Windows 10/11 x64. Python y FFmpeg vienen incluidos. Como el instalador aún no está notarizado ni firmado digitalmente, macOS Gatekeeper o Windows SmartScreen mostrarán un aviso la primera vez: autorízalo una sola vez desde Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente (macOS) o Más información → Ejecutar de todas formas (Windows)."
+          "Descarga el paquete oficial desde el botón inferior o GitHub Releases: macOS 13+ (Apple Silicon serie M; los Mac con Intel aún no son compatibles) o Windows 10/11 x64. Python y FFmpeg vienen incluidos. La versión macOS Apple Silicon (v1.7.3+) está firmada con Apple Developer ID y notarizada por Apple: arrástrala a Aplicaciones y ábrela directamente con doble clic. En Windows, el instalador aún no está firmado digitalmente, así que SmartScreen avisará una sola vez: elige Más información → Ejecutar de todas formas."
         ],
         [
           "2. Configura y prueba tu modelo de análisis",
@@ -502,7 +502,7 @@
           ],
           [
             "部署门槛与系统要求",
-            "需要安装桌面应用（macOS 13+ Apple Silicon 或 Windows 10/11 x64，暂不支持 Intel Mac）；安装包尚未做 Apple 公证与 Windows 代码签名，首次打开需系统放行；需自备 API Key 或本地模型。",
+            "需要安装桌面应用（macOS 13+ Apple Silicon 或 Windows 10/11 x64，暂不支持 Intel Mac）；v1.7.3+ macOS Apple Silicon 版已通过 Apple Developer ID 签名与官方公证可直接打开，Windows 版仍待代码签名（首次需 SmartScreen 放行）；需自备 API Key 或本地模型。",
             "纯浏览器即开即用，无需安装软件，不挑本机 CPU/GPU 与硬盘空间，注册即可开始（Free 版无需绑卡）。",
             {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
           ],
@@ -555,7 +555,7 @@
           "p": "我们不把 AutoClip 包装成“全方位碾压”。在决定迁移前，请先确认你能接受以下真实限制：",
           "items": [
             "需要本地安装桌面端且挑硬件：目前仅支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（暂不支持 Intel Mac，也无官方托管浏览器版）。本地渲染与本地转写会占用本机算力与磁盘空间。",
-            "首次安装有系统安全提示：桌面安装包尚未完成 Apple 公证与 Windows 代码签名，首次打开需要在 macOS 系统设置或 Windows SmartScreen 手动放行一次。",
+            "Windows 首次安装仍有安全提示：v1.7.3+ macOS Apple Silicon 版已通过 Apple Developer ID 签名与官方公证，拖入应用程序即可直接双击打开；但 Windows x64 安装包的代码签名仍在签发中，首次运行需在 SmartScreen 点「更多信息 → 仍要运行」。",
             "需要自备模型 API Key 或配置本地模型：下载软件后需填入自己的模型 Key（如 Qwen、DeepSeek、OpenAI、Gemini、OpenRouter）或连接 Ollama / LM Studio，没有“交一份月费零配置全包”的托管订阅。",
             "暂缺云端团队协作与素材库 B-Roll：目前没有云端多席位审核空间、内置版权图库/AI B-Roll，也没有托管式社媒定时排期器。"
           ]
@@ -574,7 +574,7 @@
           "p": "建议先用一条 10–30 分钟、已有字幕的自有视频做对照测试，再决定是否停掉月度订阅：",
           "ordered": true,
           "items": [
-            "下载并安装桌面版：从官网或 GitHub Releases 下载 macOS（Apple Silicon .dmg）或 Windows（x64 .exe），首次打开按提示放行系统拦截。",
+            "下载并安装桌面版：从官网或 GitHub Releases 下载 macOS（Apple Silicon .dmg，v1.7.3+ 已签名公证，拖入应用程序后直接双击打开）或 Windows（x64 .exe，首次运行在 SmartScreen 选「更多信息 → 仍要运行」）。",
             "配置分析模型：在「设置 → 服务商与模型」填入你的 LLM API Key 并点击测试连接；若希望完全离线零 API 费用，可配置本地 Ollama / LM Studio。",
             "复刻你原本的品牌视觉：从内置与热更新的 36 款模板中选一套，调好主色与字号并点「存为品牌色（Brand Kit）」；也可把过往爆款成片拖入「AI 风格克隆」，约 60 秒生成可复用的本机 .zip 模板。",
             "同一条原片对照验收：导入与 OpusClip 相同的视频与目标平台，对比成片观点完整性、字幕准确度、可用条数与总耗时，确认满足日常出片质量后再取消原订阅。"
@@ -646,7 +646,7 @@
           ],
           [
             "Setup & system requirements",
-            "Requires desktop installation on macOS 13+ (Apple Silicon only; no Intel Mac support yet) or Windows 10/11 x64. Installers are not yet Apple-notarized / Windows code-signed (one-time OS prompt on first launch) and require your own API key or local model setup.",
+            "Requires desktop installation on macOS 13+ (Apple Silicon only; no Intel Mac support yet) or Windows 10/11 x64. macOS Apple Silicon builds (v1.7.3+) are signed with Apple Developer ID and notarized by Apple to open directly; the Windows installer is not code-signed yet (one-time SmartScreen prompt). Requires your own API key or local model setup.",
             "Runs completely in the browser with zero local install or GPU/CPU requirements; Free tier starts without a credit card.",
             {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
           ],
@@ -699,7 +699,7 @@
           "p": "AutoClip is not a drop-in replacement for every cloud workflow. Before switching, make sure these real trade-offs work for you:",
           "items": [
             "Desktop install and hardware required: there is no official hosted web app. Desktop builds currently require Apple Silicon macOS 13+ (Intel Macs are not supported yet) or Windows 10/11 x64, and rendering speed depends on your own machine.",
-            "First-launch OS security prompt: desktop installers are not yet Apple-notarized or Microsoft code-signed, so macOS Gatekeeper / Windows SmartScreen require a one-time manual approval on first launch.",
+            "Windows first-launch SmartScreen prompt: macOS Apple Silicon builds (v1.7.3+) are signed with Apple Developer ID and notarized by Apple—drag to Applications and double-click to open directly. Windows x64 code signing is still pending, so SmartScreen requires a one-time \"More info → Run anyway\" approval.",
             "Bring-your-own-model setup: you need to enter your own LLM API key (Qwen, DeepSeek, OpenAI, Gemini, OpenRouter, etc.) or configure local Ollama / LM Studio—there is no single zero-config cloud subscription.",
             "No cloud team workspace or built-in B-Roll library yet: AutoClip does not include multi-seat cloud review links, built-in stock/AI B-Roll generation, or a hosted social media scheduler."
           ]
@@ -718,7 +718,7 @@
           "p": "Run one side-by-side test on a 10–30 minute video you already clipped in OpusClip before canceling your monthly plan:",
           "ordered": true,
           "items": [
-            "Install the desktop app: download the Apple Silicon macOS (.dmg) or Windows x64 (.exe) installer from the homepage or GitHub Releases (Python and FFmpeg are bundled), and approve the one-time first-launch OS prompt.",
+            "Install the desktop app: download the Apple Silicon macOS (.dmg — signed & notarized in v1.7.3+, drag to Applications and open directly) or Windows x64 (.exe — approve the one-time SmartScreen prompt) installer from the homepage or GitHub Releases (Python and FFmpeg are bundled).",
             "Connect an analysis model: open Settings → Providers & models, paste your own API key (or point to local Ollama / LM Studio) and click Test connection.",
             "Match your channel look: pick from 36 built-in and hot-updatable templates and save your Brand Kit—or drop one of your past OpusClip exports into AI Style Cloner to generate a reusable local .zip template pack in ~60 seconds.",
             "Benchmark on the same source video: compare clip coherence, caption accuracy, framing, usable clip count and total turnaround time before switching your weekly workflow."
@@ -915,7 +915,7 @@
           "h": "Realistic runtime, disk space & honest trade-offs",
           "p": "Local clipping eliminates recurring cloud minutes, but your own hardware does the work. Plan for these real constraints:",
           "items": [
-            "Desktop install & OS requirements: there is no hosted browser app. Desktop builds require Apple Silicon macOS 13+ (no Intel Mac support yet) or Windows 10/11 x64, and installers currently show a one-time OS security prompt on first launch.",
+            "Desktop install & OS requirements: there is no hosted browser app. Desktop builds require Apple Silicon macOS 13+ (no Intel Mac support yet; v1.7.3+ is signed with Apple Developer ID and notarized by Apple to open directly) or Windows 10/11 x64 (not code-signed yet, so SmartScreen shows a one-time prompt).",
             "Disk space for multi-hour VODs: a 4-hour 1080p60 recording plus working cache and rendered vertical outputs typically needs 20–40 GB of free local storage.",
             "Local transcription takes real compute time: uncaptioned 3–4 hour streams spend most of their runtime in local Whisper / SenseVoice transcription depending on your CPU/GPU and model size. Trimming dead air first saves significant time.",
             "Separate mic track improves results: if you record in OBS, putting your commentary mic on its own track (separate from loud game audio and music) improves both caption accuracy and LLM highlight detection.",

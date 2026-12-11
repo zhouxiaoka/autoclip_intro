@@ -32,7 +32,7 @@ You do not need a timeline editor. You do not need to chat with an AI to get the
 | --- | --- |
 | License | MIT, open source |
 | Desktop | macOS 13+ Apple Silicon; Windows 10/11 x64 |
-| Not yet | Intel Mac; Apple notarization; Windows code signing (first-launch OS warning) |
+| Not yet | Intel Mac; Windows code signing (one-time SmartScreen warning; macOS Apple Silicon v1.7.3+ is signed with Apple Developer ID and notarized by Apple) |
 | Installers | Self-contained (Python + FFmpeg bundled). macOS ~195 MB, Windows ~203 MB |
 | Other surfaces | CLI, MCP, Docker |
 | Sources | YouTube, Bilibili, local files |
@@ -61,7 +61,7 @@ Editing and rendering are local. Anonymous website analytics on this GitHub Page
 
 **Is the video uploaded?** Editing and rendering stay local. Cloud analysis receives relevant subtitles and copy; optional vision and reference-frame image generation receive sampled frames, and cloud transcription receives audio. Local analysis and transcription avoid those cloud APIs. Finished clips upload only when the user chooses to publish to a connected platform.
 
-**First-launch warnings?** Builds are not notarized or code-signed yet. On macOS 15 or later, double-click once; if blocked, use System Settings → Privacy & Security → Open Anyway. On older macOS, right-click the app and choose Open. On Windows, choose More info, then Run anyway.
+**First-launch warnings?** macOS Apple Silicon builds (v1.7.3+) are signed with Apple Developer ID and notarized by Apple — drag to Applications and double-click to open directly. Windows installers are not code-signed yet: on SmartScreen, choose More info, then Run anyway.
 
 **How to try it first?** Use a 10–30 minute interview or podcast that already has subtitles. Pick one or two platforms.
 
@@ -69,7 +69,7 @@ Editing and rendering are local. Anonymous website analytics on this GitHub Page
 
 Good fit: creators, teachers, and developers who have long interviews, podcasts, courses or talks and want Douyin / Xiaohongshu / TikTok / Shorts clips without a subscription, and who can run a desktop app.
 
-Poor fit: people who want a fully hosted browser tool, Intel Mac users, or anyone who needs Apple-notarized / Microsoft-signed installers today.
+Poor fit: people who want a fully hosted browser tool, Intel Mac users, or anyone who requires Microsoft-signed Windows installers today.
 
 Download: https://github.com/zhouxiaoka/autoclip/releases/latest
 Cases: https://autoclip.tv/cases/
