@@ -812,22 +812,23 @@ function renderGrid() {
     const tagHtml = isDepth
       ? `<span class="tag tl tag-depth">3D · ${t.min_app_version || '1.6.3'}</span>`
       : (t.badge === 'new' ? `<span class="tag tl">NEW</span>` : '');
-    return `
-      <article class="tpl-card" tabindex="0" onclick="openModal('${t.id}')" onkeydown="if(event.key==='Enter')openModal('${t.id}')" onmouseenter="playVid(this)" onmouseleave="stopVid(this)">
-        <div class="clip-media">
-          <img src="${t.poster_url}?v=b4" alt="${title}" loading="lazy">
-          <video muted loop playsinline preload="none" data-src="${t.preview_mp4_url}?v=b4"></video>
-          ${tagHtml}
-          <span class="play-hint" aria-hidden="true">▶</span>
-        </div>
-        <div class="tpl-meta">
-          <h3>${title}</h3>
-          <span class="ver">v${t.version}</span>
-        </div>
-        <p class="tpl-desc">${desc}</p>
-        <a class="tpl-card-more" href="./${t.id}/" onclick="event.stopPropagation()">${COPY[lang].cardMore}</a>
-      </article>
-    `;
+    const detailHref = ['.', encodeURIComponent(t.id), ''].join('/');
+    return [
+      `<article class="tpl-card" tabindex="0" onclick="openModal('${t.id}')" onkeydown="if(event.key==='Enter')openModal('${t.id}')" onmouseenter="playVid(this)" onmouseleave="stopVid(this)">`,
+      `  <div class="clip-media">`,
+      `    <img src="${t.poster_url}?v=b4" alt="${title}" loading="lazy">`,
+      `    <video muted loop playsinline preload="none" data-src="${t.preview_mp4_url}?v=b4"></video>`,
+      `    ${tagHtml}`,
+      `    <span class="play-hint" aria-hidden="true">▶</span>`,
+      `  </div>`,
+      `  <div class="tpl-meta">`,
+      `    <h3>${title}</h3>`,
+      `    <span class="ver">v${t.version}</span>`,
+      `  </div>`,
+      `  <p class="tpl-desc">${desc}</p>`,
+      '  <a class="tpl-card-more" ' + 'href="' + detailHref + '" onclick="event.stopPropagation()">' + COPY[lang].cardMore + '</a>',
+      `</article>`
+    ].join('\n');
   }).join('');
 }
 
@@ -856,7 +857,7 @@ function openModal(id) {
   document.getElementById('mDesc').textContent = (lang==='en' ? t.desc?.en : t.desc?.zh) || '';
   document.getElementById('mTags').innerHTML = (t.tags||[]).map(tag => `<span class="tpl-chip">#${tag}</span>`).join('');
   document.getElementById('mCli').textContent = `autoclip run <video_or_url> --template ${t.id}`;
-  const dl = document.getElementById('mDetailLink'); if (dl) dl.href = `./${t.id}/`;
+  const dl = document.getElementById('mDetailLink'); if (dl) dl.href = ['.', encodeURIComponent(t.id), ''].join('/');
   document.getElementById('modalBg').classList.add('open');
 }
 function closeModal() {

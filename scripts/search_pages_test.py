@@ -160,4 +160,11 @@ class SearchPages(unittest.TestCase):
             self.assertNotIn('ONNX', text)
 
 
+    def test_templates_index_has_no_literal_template_href_crawler_trap(self):
+        for rel in ('templates/index.html', 'en/templates/index.html'):
+            text = (ROOT / rel).read_text(encoding='utf-8')
+            self.assertNotIn('href="./${', text, f'{rel} must not expose literal template interpolation in href')
+            self.assertNotIn('href="${', text, f'{rel} must not expose literal template interpolation in href')
+
+
 if __name__=='__main__':unittest.main()

@@ -464,6 +464,7 @@
     "surface": "paper",
     "updated": "2026-12-04",
     "links": [
+      "alternatives/vizard/",
       "guides/local-vs-cloud/",
       "guides/twitch-vod-to-shorts/",
       "guides/first-clips/",
@@ -945,6 +946,230 @@
           "Can I export rough cuts to Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?",
           "Yes. AutoClip v1.6.8+'s free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro—no paid Pro tier required."
         ]
+      ]
+    }
+  },
+  "alternatives/vizard/": {
+    "kind": "guide",
+    "surface": "paper",
+    "updated": "2026-12-15",
+    "links": [
+      "alternatives/opusclip/",
+      "guides/local-vs-cloud/",
+      "guides/twitch-vod-to-shorts/",
+      "guides/podcast-to-shorts/",
+      "guides/first-clips/"
+    ],
+    "zh": {
+      "title": "AutoClip vs Vizard（2026）：免费开源本地剪辑替代方案客观对比 | AutoClip",
+      "lede": "如果你不想受限于 Vizard 免费版的 60 积分/月、720p 与水印限制，不想把十几 GB 播客或直播录像传到云端，或希望在开源本地环境免费导出剪映 / Premiere / 达芬奇时间轴，AutoClip 是 Vizard.ai 的免费本地替代方案；但如果你需要浏览器即开即用、云端存储与最多 20 个社媒账号协作排期，Vizard 依然更省心。",
+      "meta_note": "数据核证日期：2026-12-15 · 对应 AutoClip v1.7.6 与 Vizard 官方公开定价页（vizard.ai/pricing）",
+      "verdict": [
+        "一句话结论",
+        "AutoClip 胜在免费 MIT 开源、无水印、无月度分钟/积分上限、原片留在本机，且免费开源版即支持最高原始画质导出、原生剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 时间轴、本机 CLI / MCP 与中文平台模板；Vizard 胜在免安装浏览器即用、云端 100 GB 至无限存储、最多 20 个社媒账号排期协作，以及免自备 API Key 的云端 Vizard Agent。"
+      ],
+      "table": {
+        "heading": "核心维度客观对比（逐条附官方来源）",
+        "intro": "下表 Vizard 档位与限制均于 2026-12-15 核对自 vizard.ai 官方定价页；涉及地区促销或动态阶梯单价的项目均以官方实时页为准，不作臆测；AutoClip 仅列当前正式版（v1.7.6）已上线能力。",
+        "columns": ["对比维度", "AutoClip（v1.7.6 开源本地）", "Vizard.ai（云端 SaaS）", "官方来源与查证日期"],
+        "rows": [
+          [
+            "免费版额度、画质与水印",
+            "软件本体 MIT 开源永久免费：无水印、无月度分钟/积分上限、无导出时长限制、保持本机原画质（1080p/4K 视原片与硬件而定）。使用云端 LLM 时按自有 API Key 实耗向服务商付费；使用本地 Ollama / LM Studio 时零云端 API 费用。",
+            "Free 档 $0/月：每月 60 积分（Vizard Clipping 与 Vizard Agent 共用）、最高 720p 导出、单条最长 10 分钟导出、单文件上限 1 GB、3 天云存储、1 个社媒账号，且每条视频均带水印。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "付费订阅与用量计费",
+            "无订阅月费或年费；不锁积分清零。若用开源模型或本地 Ollama，仅消耗本机算力；若用云端文本模型（如 Qwen、DeepSeek、OpenAI、Gemini），在 2026-10-01 实测中 1h43m 带字幕访谈出 10 条成片文本模型估算约 ¥0.09。",
+            "Creator 与 Business 均为按积分/时长计费的订阅制（年付档位从 7,200 积分/年起按档递增，实时美元单价以官网结账页为准）；付费后去水印、解锁 4K 导出与 30 GB 单文件上传。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "数据处理与隐私边界",
+            "本地 Whisper / SenseVoice 离线转写、人物重取景、字幕与 FFmpeg 渲染全部在本机完成，不上传十几 GB 原片视频。启用云端 LLM 分析时仅发相关字幕文本；全本地 Ollama 模式可完全离线。",
+            "基于云端上传与渲染：Free 档单文件 1 GB（存 3 天），Creator 档单文件 30 GB（100 GB 存储），Business 档单文件 30 GB（无限存储）。适合依赖云端随时跨设备访问的团队。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "安装门槛与设备要求",
+            "需要下载安装桌面客户端（macOS 13+ Apple Silicon 已通过 v1.7.3+ Apple Developer ID 签名与官方公证，可直接打开；Windows 10/11 x64 安装包暂未代码签名，首次需 SmartScreen 放行；暂不支持 Intel Mac）；需自备 API Key 或本地模型。",
+            "纯浏览器即开即用，无需下载软件、不挑本机 CPU/GPU 与硬盘空间，注册即可开始处理。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "剪辑软件工程导出（NLE）与模板",
+            "免费开源版即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程；内置 + 热更新 36 款模板与 AI 风格克隆（可导出 .zip 共享）。",
+            "提供在线浏览器剪辑器、Brand Kit、自定义模板与最高 4K 成片导出，主打云端一站式剪完即排期发布，不以本地 NLE 工程文件交互为主。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "社媒排期、团队协作与中文平台",
+            "支持 TikTok / Shorts / Reels（可接 Upload-Post 直发或排期）、B 站（本机 Cookie）及抖音 / 小红书专属版式与零风控交付包；暂无云端多席位协作空间。",
+            "Creator 档支持 6 个社媒账号与定时排期；Business 档支持 20 个社媒账号、邀请团队成员协作与 Brand Kit；主要面向海外社媒生态。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "开发者 API 与 Agent MCP",
+            "双方均支持 MCP：AutoClip 提供 MIT 开源可审计的本地 CLI、MCP Server（直接接入 Claude / Cursor / opencode）与 Docker 自部署，可自由换模型且不绑定单家云额度。",
+            "双方均支持 MCP：Vizard 提供云端 API 与 Vizard Agent（支持接入 Claude Code / Codex / OpenCode，登录账号即可用、免配 API Key），但消耗 Vizard 订阅积分。",
+            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+          ]
+        ],
+        "note": "诚实提示：Vizard 的月度/年度美元促销价会随地区和活动页面动态变化，本文仅引用 2026-12-15 其官方定价页明确写出的免费档限制、积分共享规则、画质、存储与账号配额，具体付费金额请直接以 vizard.ai/pricing 实时页面为准。"
+      },
+      "sections": [
+        {
+          "h": "什么时候选 AutoClip，什么时候继续用 Vizard？",
+          "p": "两者面向的是两类不同工作流——选错工具反而更慢，下面是基于真实短处的选型建议：",
+          "items": [
+            "优先选 AutoClip：你是播客主、课程讲师、游戏主播（OBS / Twitch 15–30 GB 大录像）或中文跨平台创作者，讨厌按分钟买积分、不想把未公开原片上传到第三方服务器，需要免费去水印 + 剪映 / Premiere / 达芬奇原生工程导出，或者想用开源 CLI / MCP 与本地 Ollama 跑批量流水线。",
+            "优先选 Vizard：你希望零安装打开浏览器就能剪、电脑配置较旧或磁盘紧张、需要云端托管存储和最多 20 个海外社媒账号自动排期、有多人团队在线审片需求，或者想在 Claude Code / Codex 里直接登录云端 Agent 而不愿自己申请管理 LLM API Key。",
+            "AutoClip 的真实短处（先看清再装）：必须安装本机桌面端（不支持 Intel Mac，Windows 首次运行仍有 SmartScreen 提示）、首次需配置自己的 API Key 或下载本地转写/推理模型、渲染会占用你的本机 CPU/GPU 与硬盘，且暂无云端多席位协作后台。"
+          ]
+        },
+        {
+          "h": "从 Vizard 迁移到 AutoClip 的 4 个步骤",
+          "p": "建议先用一段 10–30 分钟、带字幕的自有素材做双边对照测试，确认成片质量后再调整订阅：",
+          "ordered": true,
+          "items": [
+            "安装桌面正式版：从官网或 GitHub Releases 下载 macOS（Apple Silicon .dmg，v1.7.3+ 已通过 Apple Developer ID 签名与官方公证，拖入应用程序后直接双击打开）或 Windows（x64 .exe，首次运行在 SmartScreen 选「更多信息 → 仍要运行」）。",
+            "接入模型服务：在「设置 → 服务商与模型」填入自己的 API Key（Qwen、DeepSeek、OpenAI、Gemini 等）并测试连接，或接入本机 Ollama / LM Studio 实现零云端 API 费用。",
+            "挑选或克隆品牌样式：在 36 款免费模板中挑选版式并保存品牌色，或把你过去在 Vizard 剪出的满意样片拖进「AI 风格克隆」生成可复用的本机 .zip 模板。",
+            "同原片对照验证：用同一条长视频输出短视频、字幕与封面，对比高光完整度、成片画质与导出 NLE 工程体验，确认满意后再决定是否取消云端订阅。"
+          ]
+        }
+      ],
+      "faq_heading": "从 Vizard 切换到 AutoClip 常见问题（FAQ）",
+      "faq": [
+        [
+          "Vizard 免费版和 AutoClip 免费版最大的区别是什么？",
+          "根据 2026-12-15 的 Vizard 官方定价页，Vizard 免费版限制为 60 积分/月、720p 导出、单条最长 10 分钟、1 GB 上传、3 天存储且每条视频带水印；AutoClip 是 MIT 开源桌面软件，本地剪辑渲染永久免费、无水印、无分钟积分上限。你只需在选用云端 LLM 时直接向所选模型商按实耗付费（用本地 Ollama 则为零云端 API 费）。"
+        ],
+        [
+          "Vizard 也有 MCP / Agent，AutoClip 的 CLI 和 MCP 有什么不同？",
+          "Vizard Agent 通过云端账号登录接入 Claude Code / Codex / OpenCode，优点是免配 API Key，但消耗 Vizard 订阅积分且媒体走云端；AutoClip 的 CLI 与 MCP Server 是开源代码、全部在本机运行，你可以自由切换任意模型服务商或本地 Ollama，且直接操作本机视频与 NLE 工程。"
+        ],
+        [
+          "AutoClip 处理大体积播客或直播录像会不会卡在上传限制？",
+          "不会。AutoClip 直接读取你电脑上的本地文件，或后台拉取公开链接后在本机用 FFmpeg 与本地 Whisper / SenseVoice 处理，不受 1 GB 或 30 GB 的浏览器上传上限约束，也不按分钟扣除云端积分。"
+        ],
+        [
+          "导出到剪映、Premiere Pro 或 DaVinci Resolve 需要付费吗？",
+          "不需要。AutoClip 免费开源版（v1.6.8+）已自带剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 原生时间轴工程导出，同时输出成片 MP4、封面与文案交付包。"
+        ]
+      ],
+      "sources_heading": "官方查证来源（核证日期：2026-12-15）",
+      "sources": [
+        {"label": "Vizard 官方定价与各档位配额 — https://vizard.ai/pricing", "url": "https://vizard.ai/pricing"},
+        {"label": "AutoClip GitHub 开源仓库与正式版发布 — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"},
+        {"label": "AutoClip vs OpusClip 客观对比 — https://autoclip.tv/alternatives/opusclip/", "url": "https://autoclip.tv/alternatives/opusclip/"}
+      ]
+    },
+    "en": {
+      "title": "AutoClip vs Vizard (2026): Free Open-Source Local Alternative | AutoClip",
+      "lede": "If you want to skip Vizard's free-tier watermark, 720p cap and 60 credits/month limit—or keep multi-gigabyte podcasts and VODs off cloud servers—AutoClip is a free, MIT open-source local alternative. If you prefer a zero-install browser editor with hosted storage and 20-account social scheduling, Vizard may still fit better.",
+      "meta_note": "Fact-checked 2026-12-15 · Compares AutoClip v1.7.6 against Vizard's public pricing page (vizard.ai/pricing)",
+      "verdict": [
+        "Bottom line",
+        "Choose AutoClip for free MIT open-source local clipping with zero watermarks, zero monthly credit caps, local rendering on your own machine, free native timeline exports to CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro, and local CLI / MCP automation. Choose Vizard for a zero-install browser workspace, 100 GB to unlimited cloud storage, multi-account social scheduling (up to 20 accounts), team seats, and a hosted Vizard Agent that needs no API-key setup."
+      ],
+      "table": {
+        "heading": "Side-by-side comparison with verified official sources",
+        "intro": "Every Vizard tier limit below was verified on 2026-12-15 from Vizard's public pricing page (vizard.ai/pricing). Dynamic promotional USD rates vary by billing cycle and region, so check Vizard's live checkout page for exact pricing. AutoClip lists only shipped v1.7.6 features.",
+        "columns": ["Dimension", "AutoClip (v1.7.6 Local Open Source)", "Vizard.ai (Cloud SaaS)", "Verified source & date"],
+        "rows": [
+          [
+            "Free tier limits, resolution & watermark",
+            "MIT open-source desktop app is free forever: no watermarks, no monthly credit/minute caps, no 10-minute export limit, full local source quality (1080p/4K). Cloud LLM calls bill directly to your own API key—or $0 in cloud fees with local Ollama / LM Studio.",
+            "Free plan ($0/mo): 60 credits/month (shared between Vizard Clipping and Vizard Agent), 720p export max, 10-minute export length cap, 1 GB upload limit, 3-day storage, 1 social account, and a watermark on every exported video.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "Paid plans & usage billing",
+            "No monthly or annual subscription and no expiring cloud credits. In our 2026-10-01 published benchmark (1h43m captioned interview -> 10 clips via qwen-plus on Apple Silicon), estimated text-model cost was ~CNY 0.09 (excluding hardware and optional cloud STT/image tools).",
+            "Creator and Business are credit-capped subscriptions (annual tiers start at 7,200 credits/year and scale upward; check live checkout page for current monthly/annual USD rate). Paid plans remove watermarks and unlock 4K export + 30 GB uploads.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "Where video files are processed",
+            "Local Whisper / SenseVoice transcription, speaker reframing, captions and FFmpeg rendering run on your computer—no uploading 15–30 GB source recordings. Cloud LLM analysis sends only relevant transcript text; local Ollama keeps analysis on-device too.",
+            "Cloud upload and cloud rendering: 1 GB max upload / 3-day storage on Free, 30 GB upload / 100 GB storage on Creator, and 30 GB upload / unlimited storage on Business—convenient for cross-device cloud access.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "Setup & hardware trade-offs",
+            "Requires desktop installation (macOS 13+ Apple Silicon is signed with Apple Developer ID and notarized by Apple in v1.7.3+ to open directly; Windows 10/11 x64 installer is not code-signed yet and triggers a one-time SmartScreen prompt; no Intel Mac support yet) plus your own API key or local model.",
+            "Browser-based with zero installation—works on any laptop regardless of local CPU/GPU or disk space.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "NLE timeline export & templates",
+            "Free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro; includes 36 free templates plus local AI Style Cloner (.zip portable packs).",
+            "Browser timeline editor, Brand Kits and 4K export designed for an all-in-one cloud-to-social workflow rather than local NLE project handoff.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "Social scheduling, teams & Chinese platforms",
+            "Packages Shorts, TikTok, Reels, YouTube, Douyin, Xiaohongshu and Bilibili (optional Upload-Post for global scheduling, local cookie for Bilibili, zero-risk export kits for Douyin/XHS). No hosted multi-seat cloud workspace yet.",
+            "Creator connects 6 social accounts with scheduling; Business connects 20 social accounts with team invitations and Brand Kits—built primarily for global social teams.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ],
+          [
+            "API, CLI & Agent MCP",
+            "Both offer MCP: AutoClip ships an auditable MIT open-source CLI, local MCP server (Claude, Cursor, opencode) and self-hosted Docker stack—bring any LLM provider or local Ollama with zero vendor lock-in.",
+            "Both offer MCP: Vizard offers a cloud API and Vizard Agent (connects to Claude Code, Codex or OpenCode by signing in—no API key needed), billed against shared Vizard credits.",
+            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+          ]
+        ],
+        "note": "Accuracy note: Because Vizard renders regional/promotional USD prices dynamically on its checkout toggle, this table cites only the explicit quotas, resolution caps, watermark rules, storage limits and account counts published on vizard.ai/pricing on 2026-12-15."
+      },
+      "sections": [
+        {
+          "h": "Who should pick AutoClip vs Vizard?",
+          "p": "Pick the architecture that matches your real bottleneck rather than hype:",
+          "items": [
+            "Pick AutoClip if you clip long podcasts, courses or multi-hour OBS/Twitch VODs (15–30 GB), want zero watermarks and zero monthly credit limits, need free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports, want Chinese + global templates in one tool, or want an open-source local CLI / MCP workflow.",
+            "Pick Vizard if you want a browser editor with zero local install, work on a thin laptop without spare disk or GPU headroom, rely on cloud storage plus 6–20 connected social scheduling accounts and team workspaces, or prefer a hosted cloud MCP agent without managing API keys.",
+            "AutoClip's honest limitations: desktop install required (no Intel Mac yet; Windows x64 still shows a one-time SmartScreen warning while code signing is pending), initial setup requires your own API key or local Ollama/LM Studio, rendering uses local compute/disk, and there is no hosted multi-seat cloud workspace yet."
+          ]
+        },
+        {
+          "h": "How to test switching from Vizard to AutoClip in 4 steps",
+          "p": "Run one 10–30 minute captioned video side-by-side before changing any paid subscription:",
+          "ordered": true,
+          "items": [
+            "Install the desktop app: download macOS (Apple Silicon .dmg — signed with Apple Developer ID and notarized by Apple in v1.7.3+, drag to Applications and open directly) or Windows x64 (.exe — one-time SmartScreen 'More info -> Run anyway').",
+            "Connect your model: open Settings -> Providers & models, enter your API key (OpenAI, Gemini, DeepSeek, Qwen, OpenRouter, etc.) and test the connection—or point to local Ollama / LM Studio for $0 cloud API cost.",
+            "Match your visual look: pick from 36 free templates and save your Brand Kit colors, or drop an existing Vizard clip into AI Style Cloner to generate a reusable local .zip template in ~60 seconds.",
+            "Compare real outputs side-by-side: process the same episode in both tools and compare clip completeness, caption accuracy, export speed and NLE handoff before canceling your subscription."
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Vizard FAQ",
+      "faq": [
+        [
+          "How does AutoClip's free open-source version compare to Vizard's Free plan?",
+          "On Vizard's Free plan (checked 2026-12-15 at vizard.ai/pricing), you get 60 credits/month, 720p exports, a 10-minute max export length, 1 GB upload cap, 3-day storage and a watermark on every exported video. AutoClip is MIT open-source software with no watermarks, no monthly minute caps and full local export resolution; you only pay your chosen cloud LLM provider directly if you use cloud models (or $0 with local Ollama)."
+        ],
+        [
+          "Both AutoClip and Vizard support MCP for coding agents—what is the difference?",
+          "Vizard Agent connects Claude Code, Codex or OpenCode to Vizard's cloud workspace by signing in (no API key required, but it consumes Vizard subscription credits and uploads media to the cloud). AutoClip's CLI and MCP server are open source and run entirely on your machine with any model provider or local Ollama."
+        ],
+        [
+          "Does AutoClip have a 1 GB or 30 GB file-upload limit?",
+          "No. Because AutoClip reads local files directly and renders on your own machine with FFmpeg and local Whisper / SenseVoice, there is no browser upload limit and no per-minute cloud credit drain on multi-hour podcasts or Twitch VODs."
+        ],
+        [
+          "Do I need a paid tier to export timelines to Premiere Pro, DaVinci Resolve or CapCut?",
+          "No. AutoClip's free open-source edition (v1.6.8+) natively exports timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro alongside finished MP4s, covers and post copy."
+        ]
+      ],
+      "sources_heading": "Verified official sources (checked 2026-12-15)",
+      "sources": [
+        {"label": "Vizard official pricing & plan limits — https://vizard.ai/pricing", "url": "https://vizard.ai/pricing"},
+        {"label": "AutoClip GitHub repository & releases — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"},
+        {"label": "AutoClip vs OpusClip comparison — https://autoclip.tv/en/alternatives/opusclip/", "url": "https://autoclip.tv/en/alternatives/opusclip/"}
       ]
     }
   }
