@@ -13,7 +13,7 @@ test('all static entry points keep local release data and load Folio before cons
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
     const html = read(file);
     let last = 0;
-    for (const src of ['folio/translations.js', 'folio/folio.js', 'analytics-config.js', 'analytics.js']) {
+    for (const src of ['folio/translations.js', 'folio/folio.js?v=20261215-2', 'analytics-config.js', 'analytics.js']) {
       const next = html.indexOf('assets/'+src+'"></script>');
       assert.ok(next > last, file+' '+src);
       last = next;
@@ -42,4 +42,18 @@ test('Folio movie references and CSS assets resolve in the published directory',
   const css = read('assets/folio/folio.css');
   for (const [,file] of css.matchAll(/url\((media\/[^)]+)\)/g)) files.push('assets/folio/'+file);
   for (const f of files) assert.ok(fs.statSync(path.join(root,f)).size, f);
+});
+
+test('the four featured stories have posters and videos, including both source excerpts', () => {
+  const media = path.join(root, 'assets/folio/media');
+  for (const name of ['lauren', 'elon', 'yeoh', 'marques']) {
+    const pair = ['lauren', 'elon'].includes(name);
+    const assets = pair ? ['.mp4', '-src.mp4', '-start.jpg', '-src-start.jpg'] : ['.mp4', '.jpg', '-b.jpg'];
+    for (const suffix of assets) {
+      const file = path.join(media, name+suffix);
+      assert.ok(fs.statSync(file).size > 1000, file);
+    }
+  }
+  assert.ok(fs.existsSync(path.join(media, 'lauren-en.jpg')));
+  assert.match(script, /preload="none" src="\/assets\/folio\/media\/lauren-src\.mp4/);
 });

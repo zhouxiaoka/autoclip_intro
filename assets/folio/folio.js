@@ -47,7 +47,11 @@
   "magazine_issue": "/assets/folio/media/magazine_issue.mp4",
   "editorial_pairing": "/assets/folio/media/editorial_pairing.mp4",
   "highlight_note": "/assets/folio/media/highlight_note.mp4",
-  "streamer_split": "/assets/folio/media/streamer_split.mp4"
+  "streamer_split": "/assets/folio/media/streamer_split.mp4",
+  "lauren": "/assets/folio/media/lauren.mp4",
+  "elon": "/assets/folio/media/elon.mp4",
+  "yeoh": "/assets/folio/media/yeoh.mp4",
+  "marques": "/assets/folio/media/marques.mp4"
 }
 ;
 // locale
@@ -483,7 +487,7 @@ const resources=(()=>{
 // data
 const cases=[{"key": "rick", "name": "Rick Rubin", "id": "rubin-doac", "cat": 1, "source": {"title": "Rick Rubin: The Only Skill That Matters Now Is The One Thing AI Can Never Steal!", "channel": "The Diary Of A CEO", "url": "https://www.youtube.com/watch?v=a_GiFiHXJ6g", "duration_sec": 9989, "language": "en"}, "duration": 59, "post": {"title": "Rick Rubin: Creating Music as an Offering to God, Not for Hits or Metrics", "description": "Rick Rubin shares an approach to music driven by the creative process rather than hits or metrics. From The Diary Of A CEO.", "tags": []}, "platform": "youtube_shorts"}, {"key": "amy", "name": "Amy Poehler", "id": "garfield-poehler", "cat": 2, "source": {"title": "Andrew Garfield | Good Hang with Amy Poehler", "channel": "Good Hang with Amy Poehler", "url": "https://www.youtube.com/watch?v=OJV8AaWCxQQ", "duration_sec": null, "language": "en"}, "duration": 60, "post": {"title": "I Love Competition—but Hate Fake Casualness", "description": "Andrew Garfield and Amy Poehler talk about loving games and taking competition seriously.", "tags": []}, "platform": "youtube_shorts"}, {"key": "jimmy", "name": "MrBeast", "id": "mrbeast-colin-samir", "cat": 1, "source": {"title": "A Brutally Honest Conversation with MrBeast", "channel": "Colin and Samir", "url": "https://www.youtube.com/watch?v=9IQ_ldV9z_A", "duration_sec": 7574, "language": "en"}, "duration": 102, "post": {"title": "YouTube’s first 5 seconds matter more than thumbnails", "description": "MrBeast’s team explains how autoplay changes thumbnail strategy and why the opening five seconds matter. From Colin and Samir.", "tags": []}, "platform": "tiktok"}, {"key": "willem", "name": "Willem Dafoe", "id": "dafoe-hot-ones", "cat": 2, "source": {"title": "Willem Dafoe Comes Alive While Eating Spicy Wings | Hot Ones", "channel": "First We Feast", "url": "https://www.youtube.com/watch?v=YqugY2zTIoI", "duration_sec": 1403, "language": "en"}, "duration": 67, "post": {"title": "Fake teeth made him feel lascivious and instantly become the character", "description": "Willem Dafoe describes how a pair of fake teeth changed his body language and helped him find a character. From Hot Ones.", "tags": []}, "platform": "tiktok"}, {"key": "altman", "name": "Sam Altman", "id": "openai-devday-2026", "cat": 0, "source": {"title": "OpenAI DevDay 2026 Keynote (FULL)", "channel": "OpenAI", "url": "https://www.youtube.com/watch?v=Fls_onRviPM", "duration_sec": 3214, "language": "en"}, "duration": 92, "post": {"title": "ChatGPT Space: A new workspace for humans and AI to collaborate", "description": "A presentation of ChatGPT Space, showing people and AI Dots working together across pages and product demos. From OpenAI DevDay.", "tags": []}, "platform": "tiktok"}, {"key": "adam", "name": "Adam Neumann", "id": "neumann-doac", "cat": 0, "source": {"title": "WeWork Founder: His $47 Billion Empire Collapsed! | Adam Neumann", "channel": "The Diary Of A CEO", "url": "https://www.youtube.com/watch?v=IQ4JVWdj4Q0", "duration_sec": 8104, "language": "en"}, "duration": 59, "post": {"title": "What does success really feel like one minute before you die?", "description": "Adam Neumann reflects on success, love, and what matters at the end of life. From The Diary Of A CEO.", "tags": []}, "platform": "tiktok"}, {"key": "druski", "name": "Druski", "id": "druski-doac", "cat": 1, "source": {"title": "Druski: They're Lying To You About Overnight Success!", "channel": "The Diary Of A CEO", "url": "https://www.youtube.com/watch?v=UhzI1fg8rCA", "duration_sec": 6522, "language": "en"}, "duration": 129, "post": {"title": "Netflix & Amazon said NO... so I bet on myself instead", "description": "Druski explains how rejections from major platforms led him to self-fund his shows. From The Diary Of A CEO.", "tags": []}, "platform": "tiktok"}, {"key": "debate", "name": "AI Labs Debate", "id": "ai-labs-debate", "cat": 0, "source": {"title": "AI Experts Debate: The AI Labs Are Lying To Everyone, Is There A 99% Chance Of Human Extinction?", "channel": "AI Experts Debate", "url": "https://www.youtube.com/watch?v=OhOmLqR5nN4", "duration_sec": null, "language": "en"}, "duration": 85, "post": {"title": "We're Driving Toward a Cliff in the Fog", "description": "A discussion about uncertainty in AI development, told through the image of driving toward a cliff in the fog.", "tags": []}, "platform": "youtube_shorts"}]
 const episode=[{"key": "keynote", "name": "Sam Altman", "id": "openai-devday-2026", "cat": 0, "source": {"title": "OpenAI DevDay 2026 Keynote (FULL)", "channel": "OpenAI", "url": "https://www.youtube.com/watch?v=Fls_onRviPM", "duration_sec": 3214, "language": "en"}, "duration": 98, "post": {"title": "AI that just gets you—no commands needed 🤯", "description": "An introduction to Dots and the idea of AI assistants that understand context and act proactively. From OpenAI DevDay.", "tags": []}, "platform": "tiktok"}, {"key": "dafoe03", "name": "Willem Dafoe", "source": {"title": "Willem Dafoe Comes Alive While Eating Spicy Wings | Hot Ones", "channel": "First We Feast", "url": "https://www.youtube.com/watch?v=YqugY2zTIoI", "duration_sec": 1403, "language": "en"}, "post": {"title": "Action breeds inspiration—not the other way around.", "description": "Willem Dafoe on why action, listening, and unexpected moments shape the creative process. From Hot Ones.", "tags": []}, "duration": 40, "platform": "tiktok"}, {"key": "dafoe04", "name": "Willem Dafoe", "source": {"title": "Willem Dafoe Comes Alive While Eating Spicy Wings | Hot Ones", "channel": "First We Feast", "url": "https://www.youtube.com/watch?v=YqugY2zTIoI", "duration_sec": 1403, "language": "en"}, "post": {"title": "What makes you feel alive? Willem Dafoe’s answer melted me.", "description": "Willem Dafoe reflects on feeling alive by being fully present in the moment. From Hot Ones.", "tags": []}, "duration": 45, "platform": "tiktok"}]
-const additions=[{"key": "garfield", "name": "Andrew Garfield", "id": "garfield-poehler", "cat": 2, "source": {"title": "Andrew Garfield | Good Hang with Amy Poehler", "channel": "Good Hang with Amy Poehler", "url": "https://www.youtube.com/watch?v=OJV8AaWCxQQ", "duration_sec": null, "language": "en"}, "duration": 136, "post": {"title": "Not a Method Actor—an Actor With a Method", "description": "Andrew Garfield reflects on acting technique and the difference between a label and a personal creative process.", "tags": []}, "platform": "youtube_shorts"}]
+const additions=[{"key": "garfield", "name": "Andrew Garfield", "id": "garfield-poehler", "cat": 2, "source": {"title": "Andrew Garfield | Good Hang with Amy Poehler", "channel": "Good Hang with Amy Poehler", "url": "https://www.youtube.com/watch?v=OJV8AaWCxQQ", "duration_sec": null, "language": "en"}, "duration": 136, "post": {"title": "Not a Method Actor—an Actor With a Method", "description": "Andrew Garfield reflects on acting technique and the difference between a label and a personal creative process.", "tags": []}, "platform": "youtube_shorts"}, {"key": "yeoh", "name": "Michelle Yeoh", "id": "hot-ones-yeoh", "cat": 2, "source": {"channel": "First We Feast · Hot Ones", "url": "https://www.youtube.com/watch?v=kNfy6S10Tfw"}, "duration": 40, "trial": true}, {"key": "marques", "name": "MKBHD", "id": "mkbhd", "cat": 0, "source": {"channel": "Marques Brownlee", "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q&t=807s"}, "duration": 36, "trial": true}]
 const extras=[{"key": "rubinArt", "name": "Rick Rubin", "id": "rubin-doac", "cat": 1, "source": {"title": "Rick Rubin: The Only Skill That Matters Now Is The One Thing AI Can Never Steal!", "channel": "The Diary Of A CEO", "url": "https://www.youtube.com/watch?v=a_GiFiHXJ6g", "duration_sec": 9989, "language": "en"}, "duration": 93, "post": {"title": "‘Indefensible’ is the highest standard for art", "description": "Rick Rubin discusses intuition in art and why creative choices do not always need a logical defense. From The Diary Of A CEO.", "tags": []}, "platform": "youtube_shorts"}, {"key": "neumann", "name": "Adam Neumann", "id": "neumann-doac", "cat": 0, "source": {"title": "WeWork Founder: His $47 Billion Empire Collapsed! | Adam Neumann", "channel": "The Diary Of A CEO", "url": "https://www.youtube.com/watch?v=IQ4JVWdj4Q0", "duration_sec": 8104, "language": "en"}, "duration": 37, "post": {"title": "WeWork is a factory of dreams, not just office space", "description": "Adam Neumann explains the ambition behind WeWork and why he saw it as a place for people to build their dreams.", "tags": []}, "platform": "tiktok"}]
 const chineseKits=[{"key": "jensen", "name": "黄仁勋", "id": "jensen-dwarkesh", "cat": 0, "source": {"title": "Jensen Huang – Will Nvidia’s moat persist?", "channel": "Dwarkesh Patel", "url": "https://www.youtube.com/watch?v=Hrbq66XqtCo", "duration_sec": 6192, "language": "en"}, "duration": 70, "post": {"title": "AI是五层蛋糕：能源才是底层", "description": "黄仁勋用“五层蛋糕”比喻 AI 产业，讨论能源在整个体系中的基础作用。", "tags": []}, "platform": "xiaohongshu"}, {"key": "tim", "name": "罗永浩 × TIM", "id": "tim-luoyonghao", "cat": 1, "source": {"title": "【正片】影视飓风TIM×罗永浩！用影像打开世界的梦想家", "channel": "罗永浩的十字路口", "url": "https://www.bilibili.com/video/BV1B5xkzPEhx/", "duration_sec": 10347, "language": "zh"}, "duration": 65, "post": {"title": "不要飘！红得快的网红，糊得更快", "description": "影视飓风 TIM 与罗永浩讨论快速走红后的心态，分享创作者保持清醒与长期创作的看法。", "tags": []}, "platform": "douyin"}, {"key": "luyu", "name": "佟丽娅 × 鲁豫", "id": "luyu-tongliya", "cat": 2, "source": {"title": "陈鲁豫对话佟丽娅丨EP04正片", "channel": "陈鲁豫", "url": "https://www.bilibili.com/video/BV1qheu6kEFV/", "duration_sec": null, "language": "zh"}, "duration": 101, "post": {"title": "舞蹈是我骨子里的东西", "description": "佟丽娅回忆童年跳舞的经历，聊起舞蹈如何成为她身体和生活的一部分。", "tags": []}, "platform": "bilibili"}]
 const testsData=[{"id": "mrbeast-old", "pipeline": "old", "subtitles": "none", "video": {"zh": "MrBeast", "en": "MrBeast"}, "route": {"zh": "英文 → TikTok", "en": "English → TikTok"}, "duration_sec": 7560, "minutes": 65, "found": 33, "rendered": 33, "model_calls": 194, "tokens_in": 531000, "tokens_out": 106000, "cost_cny": 0.64, "stages": {"download": 1, "asr": 9.3, "pick": 35, "package": 6, "render": 14}}, {"id": "karpathy-mid", "pipeline": "mid", "subtitles": "none", "video": {"zh": "Karpathy", "en": "Karpathy"}, "route": {"zh": "英文 → 抖音", "en": "English → Douyin"}, "duration_sec": 8760, "minutes": 34, "found": 25, "rendered": 25, "model_calls": 53, "tokens_in": 143000, "tokens_out": 25000, "cost_cny": 0.16, "stages": null}, {"id": "jensen-new", "pipeline": "new", "subtitles": "creator", "video": {"zh": "Jensen Huang", "en": "Jensen Huang"}, "route": {"zh": "英文 → 小红书", "en": "English → Xiaohongshu"}, "duration_sec": 6193, "minutes": 7.5, "found": 21, "rendered": 10, "model_calls": 34, "tokens_in": 77000, "tokens_out": 12000, "cost_cny": 0.09, "stages": {"download": 1, "asr": 0, "pick": 0.42, "package": 2.5, "render": 3}}, {"id": "tim-new", "pipeline": "new", "subtitles": "none", "video": {"zh": "TIM × 罗永浩", "en": "TIM × Luo Yonghao"}, "route": {"zh": "中文 → 抖音", "en": "Chinese → Douyin"}, "duration_sec": 10347, "minutes": 29.5, "found": 18, "rendered": 10, "model_calls": 32, "tokens_in": 222000, "tokens_out": 11000, "cost_cny": 0.2, "stages": {"download": 1, "asr": 23, "pick": 0.67, "package": 3, "render": 2.8}}]
@@ -499,7 +503,7 @@ const link=([name,url])=>'<a href="'+url+'">'+name+'</a>'
 const download=t('Free download','免费下载'), nav='<header id="top">'+logo+'<nav>'+navlinks.map(link).join('')+'</nav><div class="navend"><a class="gh" href="'+gh+'">GitHub ↗</a><button type="button" class="lang" aria-label="'+Languages.label+'" aria-haspopup="dialog" aria-expanded="false">'+globe+'<span dir="ltr">'+Languages.abbr+'</span></button><a class="btn small" href="#download">'+t('Download','下载')+down+'</a><button class="menu" aria-label="Menu">'+svg('<path d="M3 8h18M3 16h18"/>')+'</button></div></header>'
 const cta='<div class="cta"><a class="btn main" href="'+(win?exe:mac?dmg:'#download')+'">'+down+(mac||win?t('Download for ','免费下载 ')+(win?'Windows':'macOS'):download)+'</a><button class="btn outline" data-case="11">'+play+t('See a publish kit','看完整发布包')+'</button></div><div class="note">'+t('Free & open source · Local rendering','免费开源 · 本机渲染')+' <b>·</b> <a href="#download">'+(mac?'Apple Silicon · Windows ↗':win?'Windows x64 · macOS ↗':'macOS & Windows ↗')+'</a></div>'
 const h=(en,cn)=>'<h2>'+t(en,cn)+'</h2>', lead=(en,cn)=>'<p>'+t(en,cn)+'</p>', tag=(en,cn)=>'<div class="tag">'+t(en,cn)+'</div>', head=(en,cn,e,c)=>tag(en,cn)+h(e,c)
-const film='<section id="film"><button data-film aria-haspopup="dialog" class="featureTour"><span class="tourIntro"><small>'+t('AUTOCLIP','AutoClip 宣传片')+' &nbsp; / &nbsp; 00:30</small><span>'+t('See it <em>in action.</em>','看它<em>如何剪辑。</em>')+'</span><b>'+play+t('Watch the launch video','播放宣传片')+'</b></span><span class="prints">'+['amy','keynote','garfield-cover'].map(s=>'<img src="/assets/folio/media/'+s+'.jpg" alt="">').join('')+'</span></button></section>'
+const film='<section id="film"><button data-film aria-haspopup="dialog" class="featureTour"><span class="tourIntro"><small>'+t('AUTOCLIP','AutoClip 宣传片')+' &nbsp; / &nbsp; 00:30</small><span>'+t('See it <em>in action.</em>','看它<em>如何剪辑。</em>')+'</span><b>'+play+t('Watch the launch video','播放宣传片')+'</b></span><span class="prints">'+['lauren-en','elon','garfield-cover'].map(s=>'<img src="/assets/folio/media/'+s+'.jpg" alt="">').join('')+'</span></button></section>'
 const library='<section id="cases">'+head('Selected work','成片案例','The clip <em>collection.</em>','打开一个<em>完整的发布包。</em>')+lead('Open any clip for its video, cover, post and original source.','任选一条，查看视频、封面、发布文案和节目来源。')+'<div class="filters">'+[t('All','全部'),t('Tech & business','科技商业'),t('Creators','创作者'),t('Film & TV','影视娱乐')].map((a,i)=>'<button data-filter="'+(i-1)+'" class="'+(i?'':'on')+'">'+a+'</button>').join('')+'</div><div class="grid">'+[2,0,1,4,6,3,5,7].map(i=>cases[i]).map(c=>'<article data-cat="'+c.cat+'">'+card(cases.indexOf(c))+'<p>'+c.source.channel+'</p></article>').join('')+'</div><aside>'+t('Examples from public programs. No affiliation or endorsement implied.','素材来自公开节目，仅作剪辑示例，与出镜人物无合作或代言关系。')+'</aside><a class="more" href="'+home+'cases/">'+t('Explore all cases','探索完整案例库')+arrow+'</a></section>'
 const how='<section id="how">'+head('Workflow','工作流程','From source to <em>series.</em>','从视频链接，到<em>排期发布。</em>')+'<div class="steps">'+[
 [t('Choose a destination','选好发布平台'),t('Drop in a file or paste a supported link. Choose a platform and language.','导入文件或粘贴支持的视频链接，选择目标平台和语言。')],
@@ -559,12 +563,25 @@ document.addEventListener('click',async e=>{
  try{await navigator.clipboard.writeText(text);el.textContent=t('Copied ✓','已复制 ✓');setTimeout(()=>el.textContent=old,1600)}catch{prompt(t('Copy this text','请复制以下内容'),text)}
  }
 })
-cases.push(...episode,...additions,...extras)
+cases.push(...episode,...additions,
+ {key:'lauren',name:t('Lauren Tan','土豆姐 · Lauren Tan'),duration:51.83,study:true,trial:true},
+ {key:'elon',name:t('Elon Musk','马斯克 · Elon Musk'),duration:119.266,study:true,trial:true},...extras)
 if(zh)cases.push(...chineseKits)
-const photos=[11,2,8,3,0,7,1,5,6]
-const kitOrder=zh?[14,15,16,11,1,0,12,2,3,9,10,4,8,5,13,6,7]:[11,1,0,12,2,3,9,10,4,8,5,13,6,7]
-const cardOrder=kitOrder
+const photos=[14,12,11,13,0,1,3,2,15]
+const kitOrder=zh?[18,19,20,11,1,0,16,2,3,9,10,4,8,5,17,6,7]:[11,1,0,16,2,3,9,10,4,8,5,17,6,7]
+const cardOrder=[14,15,12,13,...kitOrder]
 const serialFor=i=>String(cardOrder.indexOf(i)+1).padStart(3,'0')
+const art={
+ yeoh:{
+ title:t('Michelle Yeoh has a message from her body','吃完辣翅，杨紫琼的身体会怎么吐槽她？'),
+ desc:t('After all those motorcycle rides and roundhouse kicks, Sean Evans asks Michelle Yeoh what her body would say back. She answers in character.','骑摩托、回旋踢，再加一盘辣翅。主持人问杨紫琼，如果身体能开口会说什么？她直接演给他看。'),
+ line:t('Too<br><em>hot?</em>','辣到<br><em>会说话。</em>'),show:'HOT ONES'},
+ marques:{
+ title:t('What makes you upgrade a perfectly good MacBook?','MacBook 还很好用，为什么要换？'),
+ desc:t('MKBHD explains why a faster chip can be a tough sell to M1 owners, and how a glowing Apple logo gets their attention.','MKBHD 从老款 MacBook 用户的角度聊换机。更快的芯片未必打动人，一枚会发光的苹果标志却可能让人在意。'),
+ line:t('Time to<br><em>upgrade?</em>','该换<br><em>新机了？</em>'),show:'MKBHD'}
+}
+const editorialCover=c=>'<div class="edcover '+c.key+'"><img src="/assets/folio/media/'+c.key+'-b.jpg" alt="'+c.name+'"><div><small>'+art[c.key].show+'</small>'+art[c.key].line+'</div></div>'
 function seriesSection(){
  return '<section id="double"><div class="folio"><span>'+t('One conversation, two stories','一场对谈，两条故事')+'</span><a href="'+cases[11].source.url+'">'+t('Watch original','看原节目')+' ↗</a></div><div class="pair"><div class="paircopy">'+tag('Good Hang with Amy Poehler','Good Hang with Amy Poehler')+h('Andrew Garfield<br><em>on playing.</em>','安德鲁·加菲尔德<br><em>聊玩，也聊演。</em>')+lead('First, why he takes games so seriously. Then, how he gets into character. Each short has its own cover and post.','玩游戏为什么要较真？演戏又该怎样进入角色？同一期访谈里的两个话题，各剪成一条短片，配上各自的封面和文案。')+'<a class="more" href="#cases">'+t('Browse publish kits','浏览完整发布包')+arrow+'</a></div><div class="paircards">'+[1,11].map((id,n)=>{
  const c=cases[id]
@@ -580,16 +597,16 @@ const intro='<div class="hero">'+nav+'<div class="lead"><div class="intro"><a cl
 $('main').innerHTML=intro+seriesSection()+film+how+styles+library+stats+compare+dev+faq+research+bottom+foot
 function kit(i){
  if(matchMedia("(max-width: 700px), (max-height: 540px) and (pointer: coarse)").matches) return phoneCase(i)
-
+ if(cases[i].study)return projection(i)
  const c=cases[i],p=c.post,platform=({tiktok:'TikTok',youtube_shorts:'YouTube Shorts',xiaohongshu:t('Xiaohongshu','小红书'),douyin:t('Douyin','抖音'),bilibili:'Bilibili'})[c.platform]||c.platform
- const ids=kitOrder,position=ids.indexOf(i),serial=serialFor(i)
- const entry=p
- postText=[entry.title,p.description,...p.tags].join('\n')
+ const ids=c.trial?[12,13]:kitOrder,position=ids.indexOf(i),serial=serialFor(i)
+ const entry=c.trial?art[c.key]:p
+ postText=[entry.title,c.trial?entry.desc:p.description,...(c.trial?[]:p.tags)].join('\n')
  const item=(k,caption,child)=>'<figure><figcaption><code>0'+k+'</code>'+caption+'</figcaption>'+child+'</figure>'
  const vid=item(1,t('Short','竖屏成片')+' · '+time(c.duration),'<video src="'+films[c.key]+'" controls playsinline preload="metadata" poster="/assets/folio/media/'+c.key+'.jpg"></video>')
- const cover=item(2,t('Cover','封面'),'<img alt="'+t('Published cover','成片封面')+'" src="/assets/folio/media/'+c.key+'-cover.jpg">')
- const post=item(3,t('Post','发布文案')+' · '+platform,'<div class="postpage"><h3>'+entry.title+'</h3><p>'+(p.description+' '+p.tags.join(' '))+'</p><button class="more" data-copy="post">'+t('Copy post','复制文案')+' ↗</button></div>')
- openDialog('<div class="edition"><div class="redtab"><span>AutoClip</span>'+(t('Publish kit','发布包'))+' &nbsp; AC — '+serial+'</div><div class="kithead"><h2>'+c.name+'</h2><a target="_blank" rel="noopener" href="'+c.source.url+'">'+c.source.channel+' ↗</a></div><div class="sheets">'+vid+cover+post+'</div>'+ '<div class="contact"><div><button data-case="'+ids[(position+ids.length-1)%ids.length]+'" aria-label="Previous">←</button> '+String(position+1).padStart(2,'0')+' / '+String(ids.length).padStart(2,'0')+' <button data-case="'+ids[(position+1)%ids.length]+'" aria-label="Next">→</button></div><a href="#download" class="btn">'+down+t('Get AutoClip','下载 AutoClip')+'</a></div></div>')
+ const cover=c.trial?item(2,t('Editorial cover','编辑配图'),editorialCover(c)):item(2,t('Cover','封面'),'<img alt="'+t('Published cover','成片封面')+'" src="/assets/folio/media/'+c.key+'-cover.jpg">')
+ const post=item(3,c.trial?t('Editorial copy','编辑文案'):t('Post','发布文案')+' · '+platform,'<div class="postpage"><h3>'+entry.title+'</h3><p>'+(c.trial?entry.desc:p.description+' '+p.tags.join(' '))+'</p><button class="more" data-copy="post">'+t('Copy post','复制文案')+' ↗</button></div>')
+ openDialog('<div class="edition"><div class="redtab"><span>AutoClip</span>'+(c.trial?t('Video study','视频样片'):t('Publish kit','发布包'))+' &nbsp; AC — '+serial+'</div><div class="kithead"><h2>'+c.name+'</h2><a target="_blank" rel="noopener" href="'+c.source.url+'">'+c.source.channel+' ↗</a></div><div class="sheets">'+vid+cover+post+'</div>'+(c.trial?'<div class="disclose">'+t('Project sample. Cover and post are editorial mockups.','项目视频样片。封面与文案为本轮编辑示意。')+' <button data-case="11">'+t('View an original publish kit','查看原始发布包')+' ↗</button></div>':'')+'<div class="contact"><div><button data-case="'+ids[(position+ids.length-1)%ids.length]+'" aria-label="Previous">←</button> '+String(position+1).padStart(2,'0')+' / '+String(ids.length).padStart(2,'0')+' <button data-case="'+ids[(position+1)%ids.length]+'" aria-label="Next">→</button></div><a href="#download" class="btn">'+down+t('Get AutoClip','下载 AutoClip')+'</a></div></div>')
  dialog.querySelector('video').play().catch(()=>{})
 }
 
@@ -612,6 +629,49 @@ addShelf()
 ;
 // pocket
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'), clamp=(v,a,b)=>Math.min(b,Math.max(a,v))
+function projection(i){
+ const c=cases[i], isTan=i===14
+ const title=isTan?t('What is a “software factory”?','「软件工厂」到底是什么？'):t('When AI meets the physical world','当 AI 走进物理世界')
+ const chapters=isTan?[[0,'Opening','开场'],[4,'Two speakers','双人同框'],[31,'Close-up','单人近景']]:[[0,'Split screen','分屏对谈'],[9,'Host','主持人'],[17,'Musk','马斯克']]
+ const other=cases[isTan?15:14]
+ const player=(src,isWide)=>'<video playsinline preload="auto" poster="/assets/folio/media/'+src+'-start.jpg" '+(isWide?'muted aria-label="'+t('Original','原片')+'"':'controls aria-label="'+t('AutoClip short','竖屏成片')+'"')+' src="/assets/folio/media/'+src+'.mp4"></video>'
+ openDialog('<div class="edition studybook"><div class="redtab"><span>AutoClip</span>'+t('Original vs. short','构图对照')+' &nbsp; AC — '+serialFor(i)+'</div>'+
+ '<div class="projector"><div class="source"><div class="byline">'+c.name+'</div><h2>'+title+'</h2>'+
+ '<div class="caption">'+t('Source excerpt','原片选段')+' <span>16:9</span></div>'+player(c.key+'-src',true)+
+ '<div class="marks">'+chapters.map(([sec,en,cn])=>'<button data-seek="'+sec+'"><code>'+time(sec)+'</code>'+t(en,cn)+'</button>').join('')+'</div></div>'+
+ '<div class="result"><div class="caption">'+t('AutoClip short','竖屏成片')+' <span>9:16</span></div>'+player(c.key,false)+'</div></div>'+
+ '<div class="contact"><button data-case="'+(isTan?15:14)+'">'+t('Next','下一张')+' · '+other.name+' →</button><a href="#download" class="btn">' +down+t('Get AutoClip','下载 AutoClip')+'</a></div></div>')
+ const [wide,short]=dialog.querySelectorAll('video')
+ wide.muted=true
+ const marks=[...dialog.querySelectorAll('[data-seek]')]
+ function align(force=false){
+  if(!short.isConnected||wide.readyState<1)return
+  const lag=short.currentTime-wide.currentTime
+  if(Math.abs(lag)>(force ? .032 : .42)&&(!wide.seeking||force))wide.currentTime=short.currentTime
+  const rate=short.playbackRate*(1+(short.paused||Math.abs(lag)<.035?0:clamp(lag*2,-.27,.34)))
+  if(Math.abs(wide.playbackRate-rate)>.012)wide.playbackRate=rate
+  const at=marks.filter(btn=>+btn.dataset.seek<=short.currentTime+.05).pop()
+  for(const btn of marks)btn.classList.toggle('at',btn===at)
+ }
+ wide.onloadedmetadata=()=>align(true)
+ short.ontimeupdate=()=>align()
+ let frame=0
+ const follow=()=>{
+  if(!short.isConnected||short.paused)return
+  if(!short.seeking)align()
+  frame=requestAnimationFrame(follow)
+ }
+ short.onplay=()=>{cancelAnimationFrame(frame);follow()}
+ short.onseeking=()=>{wide.pause();align(true)}
+ short.onratechange=()=>align()
+ short.onseeked=()=>{align();if(!short.paused)wide.play().catch(()=>{})}
+ short.onwaiting=short.onpause=()=>{wide.pause();align(true)}
+ short.onplaying=()=>{align();wide.play().catch(()=>{})}
+ wide.onclick=()=>short.paused?short.play().catch(()=>{}):short.pause()
+ marks.forEach(btn=>btn.onclick=()=>{short.currentTime=+btn.dataset.seek;align(true);short.play().catch(()=>{})})
+ short.play().catch(()=>{})
+}
+
 function showLaunchFilm(){
  const title=t('AutoClip launch video','AutoClip 宣传片')
  openDialog('<div class="launchfilm"><div class="filmcredit"><span>'+title+'</span><small>00:30</small></div><video playsinline controls preload="metadata" aria-label="'+title+'" poster="/assets/video/autoclip-promo-en-poster.jpg" src="/assets/video/autoclip-promo-en-1080p.mp4"></video><a hidden class="filmfallback" href="/assets/video/autoclip-promo-en-1080p.mp4" target="_blank" rel="noopener">'+t('Open the launch video (MP4)','打开宣传片（MP4）')+' ↗</a></div>')
@@ -628,7 +688,9 @@ function showLaunchFilm(){
 // mobile
 // Handheld viewer. Only the visible movie is played or decoded.
 function phoneCase(i){
- const c=cases[i],compare=false,key=c.key,englishName=c.name
+ const c=cases[i],compare=c.study, key=c.key, englishName=key==='lauren'?'Lauren Tan':key==='elon'?'Elon Musk':c.name
+ const title=i===14?t('What is a “software factory”?','「软件工厂」到底是什么？'):t('When AI meets the physical world','当 AI 走进物理世界')
+ const chapters=i===14?[[0,'Opening','开场'],[4,'Two speakers','双人同框'],[31,'Close-up','单人近景']]:[[0,'Split screen','分屏对谈'],[9,'Host','主持人'],[17,'Musk','马斯克']]
  const order=cardOrder
  const next=order[(order.indexOf(i)+1)%order.length], prev=order[(order.indexOf(i)+order.length-1)%order.length]
  const url='/assets/folio/media/'+key
@@ -638,12 +700,14 @@ function phoneCase(i){
  const media=(wide=false)=>'<video playsinline preload="'+(wide?'none':'metadata')+'" poster="'+url+(wide?'-src':'')+(compare?'-start':'')+'.jpg" aria-label="'+(wide?t('Source video','原片'):t('Short','成片'))+'" src="'+(wide?url+'-src.mp4':films[key])+'"></video>'
  const controls='<div class="filmstripbar"><button class="pp">'+play+'</button><output>0:00</output><input type="range" min="0" max="'+c.duration+'" value="0" step=".05" aria-label="'+t('Playback position','播放位置')+'"><span></span><button class="volume">'+sound+'</button></div>'
  let detail
- {
-  const p=c.post
-  const body=p.description+' '+p.tags.join(' ')
+ if(compare){
+  detail='<div class="original" hidden><h2>'+title+'</h2><div class="wideprint">'+media(true)+'</div><div class="chapters">'+chapters.map(([sec,en,cn])=>'<button data-at="'+sec+'"><code>'+time(sec)+'</code><span>'+t(en,cn)+'</span>'+play+'</button>').join('')+'</div></div>'
+ }else{
+  const p=c.trial?art[key]:c.post
+  const body=c.trial?p.desc:p.description+' '+p.tags.join(' ')
   postText=p.title+'\n'+body
-  const credit=({tiktok:'TikTok',youtube_shorts:'YouTube Shorts',douyin:'抖音',xiaohongshu:'小红书',bilibili:'Bilibili'})[c.platform]
-  detail='<div class="proof" hidden>'+('<img src="'+url+'-cover.jpg" alt="'+englishName+'">')+'</div>'+
+  const credit=c.trial?t('Editorial mockup','编辑示意'):({tiktok:'TikTok',youtube_shorts:'YouTube Shorts',douyin:'抖音',xiaohongshu:'小红书',bilibili:'Bilibili'})[c.platform]
+  detail='<div class="proof" hidden>'+(c.trial?editorialCover(c)+'<small>'+credit+'</small>':'<img src="'+url+'-cover.jpg" alt="'+englishName+'">')+'</div>'+
   '<div class="copyprint" hidden><small>'+credit+'</small><h2>'+p.title+'</h2><p>'+body+'</p><button data-copy="post">'+t('Copy post','复制文案')+' ↗</button><a target="_blank" rel="noopener" href="'+c.source.url+'">'+c.source.channel+' ↗</a></div>'
  }
  openDialog('<div class="phoneprint"><div class="printhead"><span class="serial">AC '+serialFor(i)+'</span><h2>'+englishName+'</h2><a href="#download" title="Get AutoClip" aria-label="Get AutoClip">'+down+' App</a></div>'+
@@ -740,7 +804,7 @@ function phoneCase(i){
   shell.tabIndex=-1; shell.focus({preventScroll:true}); video.currentTime=49.62
  }else start()
 }
-if(location.hash==='#viewer')phoneCase(photos[0])
+if(location.hash==='#viewer')phoneCase(14)
 
 
 ;
@@ -759,7 +823,7 @@ strip.innerHTML='<div class="deckbar"><button data-turn="-1" aria-label="'+label
 const grid=$('.contactSheet'),note=$('.guide'), defaultNote=note.textContent
 const steps=Array.from(strip.querySelectorAll('[data-turn]'))
 const prints=photos.map((id,i)=>{
- const c=cases[id],k=id===0?'rick-print':c.key
+ const c=cases[id],k=c.key==='lauren'?'lauren-en':id===0?'rick-print':c.key
  const b=document.createElement('button')
  b.className='snapshot'
  b.dataset.key=c.key
@@ -849,7 +913,7 @@ function step(now){
   $('.who span').textContent=name(id)
   $('.who code').textContent=String(mid+1).padStart(2,'0')+' / 09'
   $('.ticket small').textContent='AC — '+serialFor(id)
-  $('.ticket span').textContent=t('PUBLISH KIT','发布包')
+  $('.ticket span').textContent=cases[id].study?'16:9 → 9:16':cases[id].trial?t('CLIP STUDY','案例预览'):t('PUBLISH KIT','发布包')
  }
  if(running)raf=requestAnimationFrame(step)
 }
@@ -986,7 +1050,7 @@ if(mobile){$('.cta .main').href='#download';$('.cta .main').innerHTML=down+t('Ge
 const shows=[
  ['Good Hang','Amy Poehler × Andrew Garfield',[1,11],['Playing to win','Playing a part']],
  ['Hot Ones','Willem Dafoe × Sean Evans',[3,9,10],['The power of fake teeth','Action comes first','Feeling alive']],
- ['The Diary Of A CEO','Rick Rubin × Steven Bartlett',[0,12],['Music as an offering','Defending the indefensible']]
+ ['The Diary Of A CEO','Rick Rubin × Steven Bartlett',[0,16],['Music as an offering','Defending the indefensible']]
 ]
 const labels=arr('.steps>div').map(el=>[el.querySelector('h3').textContent,el.querySelector('p').textContent])
 labels[0][0]=t('Start with one video','导入一条视频')
@@ -1030,8 +1094,8 @@ $('.bench').onclick=e=>{
  else if(btn.matches('.next')&&phase<3)stage(phase+1)
 }
 draw(false)
-const cuts=[[4.44,6.12,'What kind of game player are you?'],[6.33,8.18,'Do you get too intense?'],[8.18,9.57,'Yes. Yeah, me too.']]
-$('.lines').innerHTML='<div class="audition"><video playsinline preload="none" src="/cases/garfield-poehler/01.mp4" poster="/assets/folio/media/amy.jpg"></video><button aria-label="Play edit">'+play+'</button><code>00:00</code></div><b>'+t('Tap a line to move it up. Tap the first to send it last.','点一句置顶，点第一句移到末尾。')+'</b>'+cuts.map((c,i)=>'<button class="phrase" data-cut="'+i+'"><code>'+time(c[0])+'</code>'+c[2]+'<span>↑</span></button>').join('')+'<div class="audfoot"><button class="listen">'+play+t('Play this edit','按顺序试听')+'</button><button class="undo">'+t('Reset','还原')+' ↺</button></div>'
+const cuts=[[23.16,30.24,'…how do I build a factory?'],[30.24,33.32,'Do I have to buy it from someone?'],[33.32,43.04,'…you can build one of your own, right?']]
+$('.lines').innerHTML='<div class="audition"><video playsinline preload="none" src="/assets/folio/media/lauren-src.mp4#t=23.16" poster="/assets/folio/media/lauren-src-start.jpg"></video><button aria-label="Play edit">'+play+'</button><code>00:00</code></div><b>'+t('Tap a line to move it up. Tap the first to send it last.','点一句置顶，点第一句移到末尾。')+'</b>'+cuts.map((c,i)=>'<button class="phrase" data-cut="'+i+'"><code>'+time(c[0])+'</code>'+c[2]+'<span>↑</span></button>').join('')+'<div class="audfoot"><button class="listen">'+play+t('Play this edit','按顺序试听')+'</button><button class="undo">'+t('Reset','还原')+' ↺</button></div>'
 const sound=$('.audition video'), cue=$('.audition button'),listen=$('.listen'),phrases=arr('.phrase')
 let playing=false,line=0,frame=0
 const ordered=()=>arr('.phrase').map(el=>cuts[+el.dataset.cut])
@@ -1087,7 +1151,7 @@ function template(i){
  openDialog('<div class="samplebook"><div class="redtab">AutoClip &nbsp; / &nbsp; '+t('Templates','模板')+' &nbsp; 0'+(i+1)+'</div><h3>'+name+'</h3><video controls autoplay muted playsinline loop src="'+films[k]+'"></video><div><button aria-label="Previous" data-template="'+((i+5)%6)+'">←</button><a href="'+home+'templates/'+k+'/" target="_blank" rel="noopener">'+name+' ↗</a><button aria-label="Next" data-template="'+((i+1)%6)+'">→</button></div></div>')
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-template]');if(b)template(+b.dataset.template)})
-const wall=$('#cases .grid'),filters=$('#cases .filters'),filtersOrder=zh?[14,15,16,11,0,3,4,2,1,6,7,5,9,10,12,13,8]:[2,0,1,4,6,3,5,7,11,9,10,12,13,8]
+const wall=$('#cases .grid'),filters=$('#cases .filters'),filtersOrder=zh?[18,19,20,11,0,3,4,2,1,6,7,5,9,10,16,17,8]:[2,0,1,4,6,3,5,7,11,9,10,16,17,8]
 let topic=-1,full=false
 filters.insertAdjacentHTML('afterend','<div class="lookup"><input type="search" aria-label="Search" placeholder="'+t('Find a guest or show…','搜索嘉宾、节目…')+'"><select aria-label="Platform"><option value="">'+t('All platforms','全部平台')+'</option>'+[...new Set(kitOrder.map(id=>platform(cases[id])))].map(a=>'<option>'+a+'</option>').join('')+'</select></div>')
 wall.insertAdjacentHTML('afterend','<button class="unfold btn"></button>')
@@ -1264,9 +1328,9 @@ for(const a of document.querySelectorAll('.cols a,.case-records a')){
 }
 entry(privacy,t('Privacy','隐私'),'posthog consent cookies tracking 统计 偏好','settings')
 for(const id of cardOrder){
- const c=cases[id],key=c.key
+ const c=cases[id],key=c.key==='lauren'?'lauren-en':c.key
  const show=c.source?.channel||t('Original vs. short','原片与成片')
- entry(c.name,showcase+' · '+show,[c.post?.title,c.platform,c.key,id===11?'加菲尔德':'',c.source?.channel==='First We Feast'?'hot ones':''].join(' '),id,'/assets/folio/media/'+key+'.jpg')
+ entry(c.name,c.trial?show:showcase+' · '+show,[c.post?.title,c.platform,c.key,id===14?'土豆姐 lauren tan':id===15?'马斯克 elon musk':id===12?'杨紫琼':id===11?'加菲尔德':'',c.source?.channel==='First We Feast'?'hot ones':''].join(' '),id,'/assets/folio/media/'+key+'.jpg')
 }
 Array.from(document.querySelectorAll('[data-template]')).forEach((b,i)=>entry(b.textContent.trim(),t('Template','模板'),'template 样式 模板','template'+i,b.querySelector('img').getAttribute('src')))
 let chosen=0,hits=[],box
