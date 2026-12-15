@@ -88,6 +88,8 @@ class Render(HTMLParser):
         self.canonical = SITE + (f'{language}/' if language != 'zh' else '') + self.page
 
     def link(self, value, tag, key):
+        if value == 'https://docs.autoclip.tv/cn/introduction' and self.language in ('en', 'es'):
+            return f'https://docs.autoclip.tv/{self.language}/introduction'
         return relocate(value, self.source, self.destination, self.language, tag)
 
     def handle_starttag(self, tag, attrs):

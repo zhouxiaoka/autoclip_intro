@@ -21,7 +21,8 @@ class CommittedRelease(unittest.TestCase):
         publish = (ROOT / "guides/publish/index.html").read_text(encoding="utf-8")
         brief = (ROOT / "llms.txt").read_text(encoding="utf-8")
         full = (ROOT / "llms-full.txt").read_text(encoding="utf-8")
-        for page in (index, english):
+        spanish = (ROOT / "es/index.html").read_text(encoding="utf-8")
+        for page in (index, english, spanish):
             self.assertIn(f'"softwareVersion": "{version}"', page)
             self.assertIn(f"当前版本 {version}", page)
             self.assertIn(f"v{version} for Windows", page)

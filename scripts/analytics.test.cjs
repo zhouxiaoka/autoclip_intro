@@ -22,7 +22,7 @@ function boot(options = {}) {
   const settings = node('div'); nodes.set('site-analytics-settings', settings);
   const document = {
     currentScript: {src: root + 'assets/analytics.js'},
-    documentElement: {lang: 'zh'}, referrer: options.referrer || '', body: node('body'), head: node('head'),
+    documentElement: {lang: 'zh', dataset: options.dataset || {}}, referrer: options.referrer || '', body: node('body'), head: node('head'),
     getElementById: id => nodes.get(id), createElement: node,
     querySelector: s => s === 'footer' ? footer : null,
     addEventListener: (type, fn) => { listeners[type] = fn; },
@@ -213,4 +213,20 @@ test('all marketing pages load config then analytics once, using existing local 
     }
     assert.ok(html.indexOf('assets/analytics-config.js')<html.indexOf('assets/analytics.js'));
   }
+});
+
+test('Folio shares existing consent and respects language and Spanish page routing', () => {
+  const dataset = {folio:'ready', locale:'es'};
+  const b = boot({url:'https://autoclip.tv/es/', dataset});
+  assert.equal(b.nodes.has('site-analytics-preferences'), false);
+  assert.deepEqual(b.events(), []);
+  b.api.setConsent(true);
+  assert.deepEqual(b.events(), ['website_pageview']);
+  assert.equal(b.requests[0].payload.properties.language, 'es');
+  assert.equal(b.requests[0].payload.properties.page, '/');
+  b.api.setConsent(false);
+  assert.equal(b.memory.get('autoclip.website.analytics.consent'), 'no');
+  assert.equal(b.memory.has('autoclip.website.analytics.visitor'), false);
+  const rtl = boot({url:'https://autoclip.tv/en/?lang=fa', dataset:{folio:'ready',locale:'fa'},consent:'yes'});
+  assert.equal(rtl.requests[0].payload.properties.language, 'fa');
 });

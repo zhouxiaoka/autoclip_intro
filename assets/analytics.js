@@ -6,7 +6,7 @@
   const root = new URL('../', document.currentScript.src);
   const prefix = 'autoclip.website.analytics.';
   const pages = new Set(['', 'cases/', 'use-cases/podcast/', 'use-cases/course/', 'features/game-streams/', 'features/publish/', 'features/auto-cover/', 'guides/publish/', 'guides/first-clips/', 'guides/podcast-to-shorts/', 'guides/local-vs-cloud/', 'cases/jensen-dwarkesh/', 'cases/tim-luoyonghao/', 'cases/autoclip-first-run/']);
-  const languages = ['zh', 'en', 'ja', 'ko', 'es', 'pt', 'ru', 'fr'];
+  const languages = ["zh", "zh-TW", "en", "ja", "ko", "es", "pt", "ru", "fr", "id", "tr", "vi", "de", "it", "pl", "th", "nl", "uk", "hi", "ar", "fa"];
   const read = key => { try { return localStorage.getItem(prefix + key); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem(prefix + key, value); } catch {} };
   const remove = key => { try { localStorage.removeItem(prefix + key); } catch {} };
@@ -17,10 +17,10 @@
   const production = location.origin === 'https://autoclip.tv' || (location.origin === 'https://zhouxiaoka.github.io' && location.pathname.startsWith('/autoclip_intro/'));
   const configured = /^phc_[A-Za-z0-9]+$/.test(config.key || '') && /^https:\/\/(us|eu)\.i\.posthog\.com$/.test(config.host || '');
   const enabled = () => production && configured && consent === 'yes' && !blocked();
-  const language = () => { const l = document.documentElement.lang.split('-')[0]; return languages.includes(l) ? l : 'en'; };
+  const language = () => { const l = document.documentElement.dataset?.locale || document.documentElement.lang.split('-')[0]; return languages.includes(l) ? l : 'en'; };
   function pagePath(url) {
     if (url.origin !== root.origin || !url.pathname.startsWith(root.pathname)) return null;
-    const p = url.pathname.slice(root.pathname.length).replace(/index\.html$/, '').replace(/^en\//, '');
+    const p = url.pathname.slice(root.pathname.length).replace(/index\.html$/, '').replace(/^(?:en|es)\//, '');
     return pages.has(p) ? '/' + p : null;
   }
   const slug = value => /^[a-zA-Z0-9_-]{1,64}$/.test(value || '') ? value : undefined;
@@ -158,6 +158,7 @@
   document.head.append(stylesheet);
   const settingsPage = location.pathname.replace(/index\.html$/, '') === new URL('analytics/', root).pathname;
   function renderPreferences() {
+    if (document.documentElement.dataset?.folio === 'ready') return;
     document.getElementById('site-analytics-preferences')?.remove();
     // Show the first-visit choice in the viewport. Saved choices live on the privacy page.
     if (!settingsPage && (consent !== null || blocked())) return;
@@ -167,8 +168,8 @@
     panel.id = 'site-analytics-preferences';
     panel.className = settingsPage ? 'analytics-settings' : 'analytics-banner';
     panel.setAttribute('aria-labelledby', 'site-analytics-title');
-    const c = copy[language()];
-    const b = bannerCopy[language()];
+    const c = copy[language()] || copy.en;
+    const b = bannerCopy[language()] || bannerCopy.en;
     const content = document.createElement('div');
     content.className = 'analytics-copy';
     const title = document.createElement('h2');
