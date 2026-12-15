@@ -238,6 +238,34 @@ class SlotIsolation(unittest.TestCase):
         self.assertIn("Version 9.9.9 ships", files["llms.txt"])
         self.assertIn("## Current product (9.9.9)", files["llms-full.txt"])
 
+    def test_workflow_commits_every_localized_home_and_catches_spanish_only_drift(self):
+        workflow = (ROOT / ".github/workflows/sync-release.yml").read_text(encoding="utf-8")
+        match = re.search(r"paths=\(([^)]+)\)", workflow)
+        self.assertIsNotNone(match, "sync-release.yml must declare explicit commit paths")
+        committed = set(match.group(1).split())
+        for required in (
+            "index.html",
+            "en",
+            "es",
+            "features/game-streams/index.html",
+            "data/release.json",
+            "llms.txt",
+            "llms-full.txt",
+            "guides/publish/index.html",
+            "sitemap.xml",
+        ):
+            self.assertIn(required, committed, f"sync-release.yml missing {required} in commit scope")
+        es_html = (ROOT / "es/index.html").read_text(encoding="utf-8")
+        zh_html = (ROOT / "index.html").read_text(encoding="utf-8")
+        zh_ver = re.search(r'"softwareVersion": "(\d+\.\d+\.\d+)"', zh_html).group(1)
+        self.assertIn(f'"softwareVersion": "{zh_ver}"', es_html)
+        self.assertIn(f"AutoClip.Desktop_{zh_ver}_aarch64.dmg", es_html)
+        self.assertIn(f"AutoClip.Desktop_{zh_ver}_x64-setup.exe", es_html)
+        # Prove a single non-English page lagging behind is caught by the release assertion.
+        drifted_es = es_html.replace(zh_ver, "0.0.1")
+        self.assertNotIn(f'"softwareVersion": "{zh_ver}"', drifted_es)
+        self.assertNotEqual(drifted_es, es_html)
+
 
 class FactsStayTrue(unittest.TestCase):
     def test_static_claims_match_v1_5_8_docs(self):

@@ -1184,7 +1184,7 @@ $('#compare').innerHTML='<div>'+head('Local rendering  /  MIT','本机渲染  / 
  [t('With a cloud model','选择云模型时'),t('Text models receive transcripts and copy. Optional vision tools use sampled frames. Cloud transcription sends audio. Your provider may charge for usage.','文本分析会发送字幕和文案，视觉服务使用抽样画面，云转写会发送音频。服务商可能按量收费。')],
  [t('When you publish','确认发布时'),t('Export a kit to disk, or upload a finished video to a connected platform. Check visibility and scheduling for each account.','可以导出发布包到本地，也可以上传成片至已连接的平台。请逐个核对账号可见性与发布时间。')]].map(([a,b])=>'<div><b>'+a+'</b><p>'+b+'</p></div>').join('')+'</div>'
 $('#compare').className='split'
-$('#download').insertAdjacentHTML('beforeend','<p>'+t('For your first cut, try a captioned 10–30 minute interview and choose one platform.','第一次出片，建议选择一份带字幕的 10–30 分钟访谈，先试一个平台。')+'</p><a class="more" href="'+home+'guides/first-clips/">'+t('Make your first short','第一次出片指南')+arrow+'</a>')
+$('#download').insertAdjacentHTML('beforeend','<p>'+t('For your first cut, try a captioned 10–30 minute interview and choose one platform.','第一次出片，建议选择一份带字幕的 10–30 分钟访谈，先试一个平台。')+'</p><a class="more" href="'+resources.website('guides/first-clips/')+'">'+t('Make your first short','第一次出片指南')+arrow+'</a>')
 $('#faq>div').insertAdjacentHTML('beforeend','<a class="more" href="'+gh+'/issues">'+t('Known issues & feedback','已知问题与反馈')+arrow+'</a>')
 $('.cols>div:nth-child(4)').insertAdjacentHTML('beforeend','<a href="https://autoclip.tv/llms.txt">llms.txt</a><a href="https://autoclip.tv/llms-full.txt">llms-full.txt</a>')
 $('.cols>div:nth-child(3)').insertAdjacentHTML('beforeend','<a href="#compare">'+t('Privacy & data','隐私与数据')+'</a>')
@@ -1201,7 +1201,7 @@ if(location.hash)document.fonts.ready.then(()=>{
  hash()
 })
 $('a[href="#publish-loop"]').addEventListener('click',()=>stage(3))
-arr('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})
+arr('a[href^="https"]').forEach(a=>{if(!a.href.startsWith('https://autoclip.tv/')){a.target='_blank';a.rel='noopener'}})
 })()
 
 ;
