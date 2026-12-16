@@ -146,7 +146,7 @@ class SearchPages(unittest.TestCase):
         from xml.etree import ElementTree
         from build_search_pages import ES_ROUTES
         es_pages = sorted(str(p.relative_to(ROOT)) for p in (ROOT/'es').rglob('index.html'))
-        self.assertEqual(es_pages, ['es/guides/first-clips/index.html', 'es/index.html', 'es/use-cases/podcast/index.html'])
+        self.assertEqual(es_pages, ['es/alternatives/opusclip/index.html', 'es/guides/first-clips/index.html', 'es/index.html', 'es/use-cases/podcast/index.html'])
         urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
         for path in ES_ROUTES:
             url = f'https://autoclip.tv/es/{path}'

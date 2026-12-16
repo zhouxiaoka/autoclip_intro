@@ -93,6 +93,14 @@
     <lastmod>2026-10-02</lastmod>
   </url>
   <url>
+    <loc>https://autoclip.tv/alternatives/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/alternatives/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://autoclip.tv/alternatives/opusclip/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -194,6 +202,22 @@
   </url>
   <url>
     <loc>https://autoclip.tv/en/guides/obs-auto-clip/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/guides/ollama-local-ai-video-clipper/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/guides/ollama-local-ai-video-clipper/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/guides/mcp-ai-agent-video-clipping/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/guides/mcp-ai-agent-video-clipping/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
@@ -536,11 +560,15 @@
   </url>
   <url>
     <loc>https://autoclip.tv/es/guides/first-clips/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/es/use-cases/podcast/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/es/alternatives/opusclip/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>

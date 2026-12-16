@@ -4,19 +4,38 @@
 
 AutoClip is not a hosted clipper and not a chat-based editor. Version 1.7.7 ships a desktop app (Windows x64, macOS Apple Silicon), plus CLI and MCP that share the same pipeline. The software is free (MIT). Cloud models are billed by the provider you choose; an October 1, 2026 Apple Silicon Mac run of a 1h43m interview with creator captions and qwen-plus estimated about ¥0.09 for text-model tokens only, excluding cloud transcription, image generation and publishing-service fees. Local Ollama / LM Studio has no model fee.
 
-Each finished clip is a publish kit: video, cover, title, description, tags, and a ZIP. Douyin and Xiaohongshu use an interview layout; TikTok, Reels and Shorts use a full-frame podcast layout; Bilibili and YouTube stay landscape.
+Each finished clip is a publish kit: video, cover, title, description, tags, and a ZIP, plus free native NLE timeline exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro). AutoClip also includes AI Style Cloner, 36 built-in visual templates, sentence-level remixing, batch scheduling on supported connected accounts, and Homebrew Cask installation (`brew install --cask autoclip`) for signed & notarized Apple Silicon macOS builds. Douyin and Xiaohongshu use an interview layout; TikTok, Reels and Shorts use a full-frame podcast layout; Bilibili and YouTube stay landscape.
+
+## Comparisons and alternatives
+
+- [All cloud AI video clipper comparisons (2026 hub)](https://autoclip.tv/en/alternatives/)
+- [AutoClip vs OpusClip (open-source local alternative)](https://autoclip.tv/en/alternatives/opusclip/)
+- [AutoClip vs OpusClip en Español](https://autoclip.tv/es/alternatives/opusclip/)
+- [AutoClip vs Vizard](https://autoclip.tv/en/alternatives/vizard/)
+- [AutoClip vs Submagic](https://autoclip.tv/en/alternatives/submagic/)
+- [AutoClip vs Descript](https://autoclip.tv/en/alternatives/descript/)
+- [AutoClip vs Klap](https://autoclip.tv/en/alternatives/klap/)
+- [AutoClip vs CapCut](https://autoclip.tv/en/alternatives/capcut/)
+- [AutoClip vs GetMunch](https://autoclip.tv/en/alternatives/getmunch/)
 
 ## Guides and recorded cases
 
 - [English website](https://autoclip.tv/en/)
 - [Spanish landing pages (Español)](https://autoclip.tv/es/)
 - [AI Style Cloner](https://autoclip.tv/en/features/style-cloner/)
-- [Template Gallery](https://autoclip.tv/en/templates/)
+- [Template Gallery (36 templates)](https://autoclip.tv/en/templates/)
 - [Game stream clipping](https://autoclip.tv/en/features/game-streams/)
 - [First clips](https://autoclip.tv/en/guides/first-clips/)
+- [Free AI video clipper for Windows & Mac](https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/)
+- [YouTube to Shorts offline](https://autoclip.tv/en/guides/youtube-to-shorts-offline/)
+- [Local Whisper auto captions](https://autoclip.tv/en/guides/local-whisper-auto-captions/)
+- [Ollama 100% offline local AI video clipper](https://autoclip.tv/en/guides/ollama-local-ai-video-clipper/)
+- [MCP & CLI AI agent video clipping](https://autoclip.tv/en/guides/mcp-ai-agent-video-clipping/)
+- [Clone creator caption styles](https://autoclip.tv/en/guides/clone-creator-caption-styles/)
+- [Batch schedule Shorts locally](https://autoclip.tv/en/guides/batch-schedule-shorts-local/)
+- [OBS auto-clip local recordings](https://autoclip.tv/en/guides/obs-auto-clip/)
 - [Podcast to Shorts](https://autoclip.tv/en/guides/podcast-to-shorts/)
 - [Local vs cloud](https://autoclip.tv/en/guides/local-vs-cloud/)
-- [AutoClip vs OpusClip (open-source local alternative)](https://autoclip.tv/en/alternatives/opusclip/)
 - [Turn Twitch VOD into Shorts locally](https://autoclip.tv/en/guides/twitch-vod-to-shorts/)
 - [Blog](https://autoclip.tv/en/blog/)
 - [Research: what drives views](https://autoclip.tv/en/blog/what-drives-views/)
@@ -29,7 +48,7 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 - [Case library](https://autoclip.tv/cases/): real untouched outputs
 - [Interviews & podcasts](https://autoclip.tv/use-cases/podcast/)
 - [Courses](https://autoclip.tv/use-cases/course/)
-- [Game stream clipping (v1.6.0 preview)](https://autoclip.tv/features/game-streams/)
+- [Game stream clipping](https://autoclip.tv/features/game-streams/)
 - [Publish guide](https://autoclip.tv/guides/publish/)
 - [GitHub repository](https://github.com/zhouxiaoka/autoclip): source, issues, latest release
 - [CLI / MCP](https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md)

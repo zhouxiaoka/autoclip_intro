@@ -25,8 +25,8 @@ SOURCES = ['index.html', 'cases/index.html', 'use-cases/podcast/index.html',
            'features/style-cloner/index.html', 'templates/index.html',
            'features/game-streams/index.html']
 SOURCES += [p+'index.html' for p in json.loads((ROOT/'data/growth-content.json').read_text())]
-ES_SOURCES = {'index.html', 'guides/first-clips/index.html', 'use-cases/podcast/index.html'}
-ES_ROUTES = {'', 'guides/first-clips/', 'use-cases/podcast/'}
+ES_SOURCES = {'index.html', 'guides/first-clips/index.html', 'use-cases/podcast/index.html', 'alternatives/opusclip/index.html'}
+ES_ROUTES = {'', 'guides/first-clips/', 'use-cases/podcast/', 'alternatives/opusclip/'}
 ROUTES = {str(Path(p).parent).replace('.', '') + ('/' if Path(p).parent != Path('.') else '') for p in SOURCES}
 ROUTES.update({'blog/'})
 VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}

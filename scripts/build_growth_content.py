@@ -14,11 +14,13 @@ def e(value):
 
 
 def render(path, item, contents, base_lang='zh'):
+    depth = '../' * len([p for p in path.split('/') if p])
     shell = (ROOT/'use-cases/podcast/index.html').read_text()
-    header = re.search(r'<header[\s\S]*?</header>', shell)[0]
+    header = re.search(r'<header[\s\S]*?</header>', shell)[0].replace('../../', depth)
     footer = re.search(r'<footer[\s\S]*?</footer>', shell)[0]
     for old,new in [('href="./"','href="../../use-cases/podcast/"'),('href="../course/"','href="../../use-cases/course/"')]:
         footer=footer.replace(old,new)
+    footer = footer.replace('../../', depth)
     copies = {}
     is_paper = item['kind'] == 'alternative' or item.get('surface') == 'paper' or base_lang == 'es'
     updated = item.get('updated', '2026-12-04' if base_lang == 'es' else '2026-10-02')
@@ -97,7 +99,7 @@ def render(path, item, contents, base_lang='zh'):
         copies[lang]=c
     b = item[base_lang]
     c = copies[base_lang]
-    main = f'<a class="back" href="../../" data-copy="back">{e(c["back"])}</a><span class="eyebrow" data-copy="eyebrow">{c["eyebrow"]}</span><h1 data-copy="h1">{e(c["h1"])}</h1>'
+    main = f'<a class="back" href="{depth}" data-copy="back">{e(c["back"])}</a><span class="eyebrow" data-copy="eyebrow">{c["eyebrow"]}</span><h1 data-copy="h1">{e(c["h1"])}</h1>'
     release_ver = json.loads((ROOT/'data/release.json').read_text())['version']
     graph=[{'@type':'Article','headline':c['h1'],'description':c['lede'],'inLanguage':'zh-CN',
             'datePublished':updated,'dateModified':updated,'url':SITE+path,
@@ -186,26 +188,26 @@ def render(path, item, contents, base_lang='zh'):
     main+=f'<nav class="article-related"><h2 data-copy="related">{c["related"]}</h2>'
     for i,link in enumerate(item['links']):
         href = link['href'] if isinstance(link, dict) else link
-        main+=f'<a href="../../{href}" data-copy="link{i}">{e(c[f"link{i}"])}</a>'
+        main+=f'<a href="{depth}{href}" data-copy="link{i}">{e(c[f"link{i}"])}</a>'
     main+='</nav><div class="article-resources">'
     if item.get('original'):
         for key,file in [('srt','source.srt'),('receipt','run-receipt.json'),('workflow','workflow-55s.mp4')]:
             main+=f'<a href="{e(media+file)}" data-copy="{key}">{c[key]}</a>'
-        main+=f'<a href="../../cases/" data-copy="library">{c["library"]}</a>'
+        main+=f'<a href="{depth}cases/" data-copy="library">{c["library"]}</a>'
     for key,file in [('install','USER_INSTALLATION_GUIDE.md'),('models','MULTI_LLM_PROVIDER_GUIDE.md'),('cli','CLI_AND_MCP.md')]:
         main+=f'<a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/{file}" target="_blank" rel="noopener" data-copy="{key}">{c[key]}</a>'
-    main+='</div><div class="inner-cta"><a class="btn btn-primary" href="../../#download" data-copy="download">下载</a></div>'
+    main+=f'</div><div class="inner-cta"><a class="btn btn-primary" href="{depth}#download" data-copy="download">下载</a></div>'
     body_cls = 'paper-article' if is_paper else 'cases-page'
     main_cls = 'article-main paper-main' if is_paper else 'stage article-main'
     return f'''<!DOCTYPE html>
 <html lang="zh-CN" data-media-origin="https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(c['title'])}</title><meta name="description" content="{e(c['lede'])}">
 <link rel="canonical" href="{SITE+path}"><meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['lede'])}"><meta property="og:url" content="{SITE+path}"><meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="{SITE}img/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(c['title'])}"><meta name="twitter:description" content="{e(c['lede'])}"><meta name="twitter:image" content="{SITE}img/og.png">
-<link rel="icon" href="../../logo.svg"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../../assets/home.css?v=2026-10-02-player"><link rel="stylesheet" href="../../assets/article.css">
+<link rel="icon" href="{depth}logo.svg"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Noto+Sans+SC:wght@400;500&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="{depth}tokens.css"><link rel="stylesheet" href="{depth}assets/home.css?v=2026-10-02-player"><link rel="stylesheet" href="{depth}assets/article.css">
 <script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False)}</script>
 </head><body class="{body_cls}"><div class="site-flow">{header}<main class="{main_cls}"><article class="container article-content">{main}</article></main>{footer}<div class="footer-reveal-end" aria-hidden="true"></div></div>
 <script>window.INNER_COPY = {json.dumps(copies,ensure_ascii=False)};</script>
-<script src="../../assets/inner-page.js"></script><script src="../../assets/footer.js"></script><script src="../../assets/analytics-config.js"></script><script src="../../assets/analytics.js"></script>
+<script src="{depth}assets/inner-page.js"></script><script src="{depth}assets/footer.js"></script><script src="{depth}assets/analytics-config.js"></script><script src="{depth}assets/analytics.js"></script>
 </body></html>
 '''
 

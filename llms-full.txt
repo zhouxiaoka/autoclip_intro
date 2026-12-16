@@ -33,11 +33,12 @@ You do not need a timeline editor. You do not need to chat with an AI to get the
 | License | MIT, open source |
 | Desktop | macOS 13+ Apple Silicon; Windows 10/11 x64 |
 | Not yet | Intel Mac; Windows code signing (one-time SmartScreen warning; macOS Apple Silicon v1.7.3+ is signed with Apple Developer ID and notarized by Apple) |
-| Installers | Self-contained (Python + FFmpeg bundled). macOS ~211 MB, Windows ~218 MB |
-| Other surfaces | CLI, MCP, Docker |
-| Sources | YouTube, Bilibili, local files |
+| Installers | Self-contained (Python + FFmpeg bundled). macOS ~211 MB, Windows ~218 MB (Homebrew Cask `brew install --cask autoclip` supported) |
+| Other surfaces | CLI (`autoclip produce ... --json`), MCP (`uvx autoclip-mcp`), Claude Code plugin, Docker |
+| Sources | YouTube, Bilibili, local files (OBS MP4/MKV, podcasts, courses) |
 | Transcripts | Creator subtitles first; else local Whisper / SenseVoice or a configured cloud STT |
-| Models | Bring your own key (Qwen, DeepSeek, GPT, Gemini, …) or local Ollama / LM Studio |
+| Models | Bring your own key (Qwen, DeepSeek, GPT, Gemini, …) or local Ollama / LM Studio (100% offline option) |
+| Styling & Editing | AI Style Cloner, 36 built-in visual templates, sentence-level remixing, free native NLE exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro) |
 | Default yield | Top 10 scored moments are produced automatically; more stay one click away |
 | Layouts | Interview (Douyin / Xiaohongshu); full-frame podcast (TikTok / Reels / Shorts); landscape (Bilibili / YouTube) |
 
@@ -78,14 +79,31 @@ Cases: https://autoclip.tv/cases/
 
 AutoClip 是开源免费的本地一键出片工具，不是按月订阅的云端切片 SaaS，也不是只能 Docker 部署的旧版 Web 演示。贴 YouTube / B 站链接或本地文件，选抖音、小红书、B 站、TikTok、Reels、Shorts、YouTube，按一次即可。剪辑和渲染在本机。云端分析会发送相关字幕与文案；可选的画面理解或参考帧生图会发送抽样画面，云端转写会发送音频。1.7.7 提供 Windows x64 与 macOS Apple Silicon 桌面版，以及同一条链路的 CLI / MCP。每条成片含视频、封面、标题、简介、话题和 ZIP。实测 1 小时 43 分钟访谈、有作者字幕时约 7.5 分钟出 10 条，文字模型约 ¥0.09。
 
-## Guides and case evidence
+## Comparisons, guides and case evidence
 
-The English website has a separate static URL at https://autoclip.tv/en/.
+The English website has a separate static URL at https://autoclip.tv/en/ and Spanish landing pages at https://autoclip.tv/es/.
+
+All cloud clipper comparisons (2026 hub): https://autoclip.tv/en/alternatives/
+OpusClip alternative comparison: https://autoclip.tv/en/alternatives/opusclip/
+OpusClip alternative (Español): https://autoclip.tv/es/alternatives/opusclip/
+Vizard alternative comparison: https://autoclip.tv/en/alternatives/vizard/
+Submagic alternative comparison: https://autoclip.tv/en/alternatives/submagic/
+Descript alternative comparison: https://autoclip.tv/en/alternatives/descript/
+Klap alternative comparison: https://autoclip.tv/en/alternatives/klap/
+CapCut alternative comparison: https://autoclip.tv/en/alternatives/capcut/
+GetMunch alternative comparison: https://autoclip.tv/en/alternatives/getmunch/
 
 First-run guide: https://autoclip.tv/en/guides/first-clips/
+Free AI video clipper for Windows & Mac: https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/
+YouTube to Shorts offline: https://autoclip.tv/en/guides/youtube-to-shorts-offline/
+Local Whisper auto captions: https://autoclip.tv/en/guides/local-whisper-auto-captions/
+Ollama 100% offline local AI video clipper: https://autoclip.tv/en/guides/ollama-local-ai-video-clipper/
+MCP & CLI AI agent video clipping: https://autoclip.tv/en/guides/mcp-ai-agent-video-clipping/
+Clone creator caption styles: https://autoclip.tv/en/guides/clone-creator-caption-styles/
+Batch schedule Shorts locally: https://autoclip.tv/en/guides/batch-schedule-shorts-local/
+OBS auto-clip local recordings: https://autoclip.tv/en/guides/obs-auto-clip/
 Podcast-to-Shorts guide: https://autoclip.tv/en/guides/podcast-to-shorts/
 Local vs hosted workflow: https://autoclip.tv/en/guides/local-vs-cloud/
-OpusClip alternative comparison: https://autoclip.tv/en/alternatives/opusclip/
 Twitch VOD to Shorts guide: https://autoclip.tv/en/guides/twitch-vod-to-shorts/
 Blog: https://autoclip.tv/en/blog/
 Research note, what drives views: https://autoclip.tv/en/blog/what-drives-views/
