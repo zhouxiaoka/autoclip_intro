@@ -865,6 +865,7 @@
         "zh": "游戏直播切片 · OBS 自动接管与 6 种回放来源",
         "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"
       },
+      "guides/obs-auto-clip/",
       "alternatives/opusclip/",
       "guides/first-clips/",
       "guides/local-vs-cloud/"
@@ -2177,6 +2178,7 @@
     "updated": "2026-12-16",
     "links": [
       "guides/first-clips/",
+      "guides/youtube-to-shorts-offline/",
       "guides/clone-creator-caption-styles/",
       "alternatives/opusclip/",
       "alternatives/vizard/",
@@ -3524,6 +3526,450 @@
         {
           "label": "AutoClip GitHub repository & v1.7.7 release — https://github.com/zhouxiaoka/autoclip",
           "url": "https://github.com/zhouxiaoka/autoclip"
+        }
+      ]
+    }
+  },
+  "guides/youtube-to-shorts-offline/": {
+    "kind": "guide",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      "guides/free-ai-video-clipper-windows-mac/",
+      "guides/local-whisper-auto-captions/",
+      "guides/clone-creator-caption-styles/",
+      "guides/batch-schedule-shorts-local/",
+      "alternatives/opusclip/",
+      "alternatives/klap/"
+    ],
+    "zh": {
+      "title": "YouTube 长视频本地离线剪成 Shorts / TikTok / Reels 教程（零云端上传、免费开源无水印）| AutoClip",
+      "lede": "想把自己的 YouTube 长视频、访谈或频道直播录像拉回本机，在不把几十 GB 原片上传到云端切片网站、也不买月度积分套餐的情况下批量剪成竖屏 Shorts？AutoClip v1.7.7 采用 MIT 开源协议，支持 Apple 公证 macOS（brew install --cask autoclip）与 Windows x64，优先复用现成作者字幕或跑本地 Whisper 离线转写，用本机 FFmpeg 免费渲染无水印成片。",
+      "meta_note": "适用版本：AutoClip v1.7.7 · 本地优先渲染 · 零云端上传 · 支持 Homebrew Cask 与 Windows x64",
+      "verdict": [
+        "一句话流程",
+        "贴入你有权处理的 YouTube 链接或直接导入本机原片文件 → AutoClip 优先读取现成字幕（无字幕时自动走本地 Whisper / SenseVoice 离线转写）→ 由你自选的云端 API Key 或 $0 本地 Ollama 挑出高能片段 → 套用 36 款免费模板或 AI 风格克隆，用本机 FFmpeg 渲染无水印 9:16 Shorts、封面与发布文案。"
+      ],
+      "table": {
+        "heading": "本地离线剪辑 YouTube 转 Shorts vs 云端网页切片对比",
+        "intro": "把重计算与大文件留在自己电脑上，省掉反复上传排队和月度分钟计费：",
+        "columns": [
+          "环节",
+          "AutoClip v1.7.7 本地工作流",
+          "常见云端网页切片 SaaS"
+        ],
+        "rows": [
+          [
+            "素材拉取与大文件上传",
+            "支持贴入有权处理的 YouTube / B 站链接拉取到本机，或直接拖入已保存的本地 MP4/MKV 原片；零第三方云端上传，也无 1 GB / 3 小时上限。",
+            "需把整条原片交由云端服务器拉取或上传，热门时段易排队，且常有 60 分钟/月或 3 小时单条上限。"
+          ],
+          [
+            "字幕获取与转写成本",
+            "优先复用作者已有字幕或本地 SRT（省时且专有名词更准）；无字幕时运行本机 Whisper / SenseVoice 离线转写，云端转写费 ¥0。",
+            "按原片分钟数扣减月度订阅积分，1–3 小时视频一次消耗 60–180 积分。"
+          ],
+          [
+            "本地 FFmpeg 渲染与水印",
+            "安装包内置便携 FFmpeg（Apple Silicon 支持 VideoToolbox 硬件加速），导出 1080p/4K 原画质永久无水印、无月度条数上限。",
+            "免费档通常限制 720p 并强制打水印，部分工具甚至禁止免费试用用户下载成片。"
+          ],
+          [
+            "逐句精剪与 NLE 工程",
+            "内置「逐句重剪（Edit by sentence）」跨草稿抽句重排并保留原稿，且免费导出剪映 / CapCut、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 原生工程。",
+            "NLE 工程导出通常锁在 Pro 以上付费档，甚至仅限网页端封闭编辑。"
+          ],
+          [
+            "安装与隐私边界",
+            "Apple Silicon macOS 已通过 Apple 公证并入库官方 Homebrew（brew install --cask autoclip）；Windows x64 可用（首次 SmartScreen 放行）；搭 Ollama 可实现整条链路离线不联网分析。",
+            "免安装浏览器即用，但原片、字幕与成片全部托管在第三方服务器。"
+          ]
+        ],
+        "note": "版权与实测提示：请仅拉取和剪辑你自己拥有版权或已获明确授权的 YouTube 视频。在 2026-10-01 实测中，1h43m 带作者字幕访谈在 Apple Silicon Mac 上本地生成 10 条成片耗时约 7.5 分钟（文本模型估算约 ¥0.09）。"
+      },
+      "sections": [
+        {
+          "h": "5 步在本地把 YouTube 长视频免费剪成 Shorts（零水印）",
+          "p": "先拿自己频道里一条 15–30 分钟、带字幕的视频验证整条本地流水线：",
+          "ordered": true,
+          "items": [
+            "安装 AutoClip v1.7.7：Apple Silicon Mac 终端执行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe（已内置 Python 与 FFmpeg）。",
+            "配置模型（支持全离线）：填入自有 LLM API Key 并测试连通，或指向本机 Ollama / LM Studio，让挑片分析也在本地完成（零云端 API 费用）。",
+            "导入 YouTube 链接或本地原片：粘贴有权处理的 YouTube 链接拉回本机，或直接拖入本地导出的成片原档；有作者字幕时自动复用，无字幕时自动启用本机 Whisper / SenseVoice 离线转写。",
+            "选模板与逐句重剪：勾选 YouTube Shorts / TikTok / Reels（及抖音 / 小红书 / B 站），从 36 款免费模板挑一套或用 AI 风格克隆提取心仪样式；用 Edit by sentence 精调开场 3 秒钩子。",
+            "本机渲染并导出发布包：FFmpeg 本地输出无水印竖屏成片、匹配封面与平台文案，可直接在受支持账号批量排期，或免费导出原生剪映 / Premiere / 达芬奇时间轴。"
+          ]
+        },
+        {
+          "h": "本地离线剪辑前需要确认的 3 个真实边界",
+          "p": "清楚硬件与使用前提，能少走 90% 弯路：",
+          "items": [
+            "网络与完全离线区分：通过 YouTube 链接拉取视频本身需要网络连接；视频落盘（或导入已有本地文件）后，配合已下载的本地 Whisper 模型 + 本地 Ollama + 内置 FFmpeg，即可在完全断网状态下完成转写、选段与渲染。",
+            "系统要求：桌面端支持 Apple Silicon macOS 13+（暂不支持 Intel Mac）与 Windows 10/11 x64（安装包暂未代码签名，首次有一次 SmartScreen 提示）。",
+            "磁盘空间：2 小时 1080p 原片连同转写缓存与 10 条竖屏成片，建议本机预留至少 15–30 GB 可用磁盘空间。"
+          ]
+        }
+      ],
+      "faq_heading": "YouTube 本地转 Shorts 常见问题（FAQ）",
+      "faq": [
+        [
+          "把 YouTube 视频拉到本机再剪，真的不需要把视频上传给第三方 AI 网站吗？",
+          "是的。视频下载、本地 Whisper / SenseVoice 转写、说话人居中重取景与 FFmpeg 渲染全部在你的电脑上完成。若使用云端 LLM 挑片，仅发送字幕文本；若使用本地 Ollama，则连字幕文本也不离开本机。"
+        ],
+        [
+          "支持直接用命令行批量把多个 YouTube 视频转成 Shorts 吗？",
+          "支持。AutoClip 桌面端、CLI 与 MCP Server 共享同一套引擎与目录，执行 autoclip produce <url_or_file> --platform youtube_shorts --json 即可脚本批处理，或接入 Claude Code / Cursor。"
+        ],
+        [
+          "剪出来的 YouTube Shorts 支持 1080p / 4K 原画质且无水印吗？",
+          "支持。AutoClip 是 MIT 免费开源本地软件，输出分辨率跟随原片与本机 FFmpeg 参数，永久无水印、无 60 分钟/月或 720p 限制。"
+        ]
+      ],
+      "sources_heading": "下载与官方文档",
+      "sources": [
+        {
+          "label": "AutoClip GitHub 官方 Releases（v1.7.7）— https://github.com/zhouxiaoka/autoclip/releases/latest",
+          "url": "https://github.com/zhouxiaoka/autoclip/releases/latest"
+        },
+        {
+          "label": "AutoClip 快速上手文档 — https://docs.autoclip.tv/cn/quickstart",
+          "url": "https://docs.autoclip.tv/cn/quickstart"
+        },
+        {
+          "label": "Windows / Mac 免费开源 AI 切片指南 — https://autoclip.tv/guides/free-ai-video-clipper-windows-mac/",
+          "url": "https://autoclip.tv/guides/free-ai-video-clipper-windows-mac/"
+        }
+      ]
+    },
+    "en": {
+      "title": "YouTube to Shorts Offline: Download & Clip YouTube Videos Locally Free (No Watermark) | AutoClip",
+      "lede": "Want to pull your own long YouTube videos locally and batch-cut them into vertical Shorts, TikToks and Reels without uploading gigabytes to cloud clippers or paying per-minute credits? AutoClip v1.7.7 is MIT open-source—Apple-notarized on macOS (brew install --cask autoclip) and Windows x64, with local Whisper transcription and bundled FFmpeg local rendering.",
+      "meta_note": "Built for AutoClip v1.7.7 · Local-first FFmpeg rendering · Zero cloud video uploads · Homebrew Cask & Windows x64",
+      "verdict": [
+        "Bottom line",
+        "Paste a YouTube link you have rights to repurpose (or drop a local master file) -> AutoClip reuses existing creator captions or runs offline local Whisper / SenseVoice -> picks standout moments via your own LLM key or $0 local Ollama -> renders watermark-free 9:16 Shorts, covers and post copy locally with bundled FFmpeg."
+      ],
+      "table": {
+        "heading": "Local YouTube-to-Shorts clipping vs cloud web clippers",
+        "intro": "Keep large source files and rendering on your own computer instead of paying recurring cloud credit bills:",
+        "columns": [
+          "Stage",
+          "AutoClip v1.7.7 Local Pipeline",
+          "Typical Cloud Web Clippers"
+        ],
+        "rows": [
+          [
+            "Ingestion & upload limits",
+            "Fetches supported YouTube / Bilibili URLs directly to your machine—or opens local MP4/MKV files instantly with zero third-party uploads and no 1 GB / 3-hour caps.",
+            "Requires cloud fetch or multi-GB browser uploads, peak-hour queues, and 60 min/mo or 3-hour source limits."
+          ],
+          [
+            "Captions & transcription cost",
+            "Reuses creator captions or local .srt first (faster & cleaner jargon); falls back to unlimited offline local Whisper / SenseVoice at $0 cloud STT cost.",
+            "Meters every minute of uploaded source video against monthly paid credits (60–180 credits per 1–3h video)."
+          ],
+          [
+            "Local FFmpeg rendering & watermarks",
+            "Bundles portable FFmpeg (with Apple VideoToolbox hardware acceleration on Mac) for unlimited, watermark-free 1080p/4K local exports.",
+            "Free tiers typically cap resolution at 720p with forced watermarks—or block downloads completely until you subscribe."
+          ],
+          [
+            "Sentence remixing & NLE export",
+            "Built-in Edit by sentence remixing across drafts plus free native timeline exports to CapCut / Jianying, Premiere Pro, DaVinci Resolve and Final Cut Pro.",
+            "NLE timeline exports are commonly locked behind Pro subscriptions or unavailable."
+          ],
+          [
+            "Install & privacy",
+            "Apple Silicon macOS is Apple-notarized and on official Homebrew Cask (brew install --cask autoclip); Windows 10/11 x64 supported (one-time SmartScreen prompt); pair with local Ollama for 100% offline analysis.",
+            "Zero-install web editor, but source recordings, transcripts and exports live on vendor cloud servers."
+          ]
+        ],
+        "note": "Rights & benchmark note: Process only YouTube videos you own or have permission to repurpose. In our 2026-10-01 benchmark on Apple Silicon, a 1h43m captioned interview rendered 10 vertical clips in ~7.5 minutes (~CNY 0.09 estimated text-model cost)."
+      },
+      "sections": [
+        {
+          "h": "5 steps to convert a YouTube video to Shorts locally (free & watermark-free)",
+          "p": "Test with one 15–30 minute captioned video from your own channel first:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe (Python and FFmpeg are bundled).",
+            "Connect local or BYO AI: point to local Ollama / LM Studio for a 100% offline $0-API workflow, or paste your own OpenAI, Gemini, DeepSeek or Qwen API key.",
+            "Import your YouTube link or local master file: paste a YouTube URL you have rights to process—or drop an already-downloaded MP4/MKV. Existing creator captions are reused automatically; uncaptioned footage falls back to local Whisper / SenseVoice.",
+            "Pick a template & refine hooks: select YouTube Shorts, TikTok or Reels, choose from 36 free templates (or clone a look with AI Style Cloner), and tighten pacing with Edit by sentence while keeping originals intact.",
+            "Render locally & publish: FFmpeg exports watermark-free clips, covers and platform copy locally—batch-schedule on supported connected accounts or open native timelines in CapCut / Premiere Pro / DaVinci Resolve."
+          ]
+        },
+        {
+          "h": "3 honest boundaries to know before running offline",
+          "p": "Clear expectations save setup time:",
+          "items": [
+            "Fetching vs offline processing: pulling a YouTube link obviously needs internet access; once the file is on disk (or when importing local recordings), pre-downloaded local Whisper + local Ollama + bundled FFmpeg run 100% offline.",
+            "OS compatibility: desktop builds support Apple Silicon macOS 13+ (no Intel Mac yet) and Windows 10/11 x64 (unsigned installer; one-time SmartScreen approval).",
+            "Disk space: keep 15–30 GB free when batch-clipping 2-hour 1080p videos plus caches and rendered Shorts."
+          ]
+        }
+      ],
+      "faq_heading": "YouTube to Shorts Offline FAQ",
+      "faq": [
+        [
+          "Does AutoClip upload my YouTube video to a cloud server to make Shorts?",
+          "No. Video fetching, local Whisper / SenseVoice transcription, active-speaker reframing and FFmpeg rendering all run locally on your computer. Cloud LLM mode sends only relevant transcript text; local Ollama keeps everything offline."
+        ],
+        [
+          "Can I batch-clip multiple YouTube videos from the command line?",
+          "Yes. The desktop app, CLI (autoclip produce <url_or_file> --platform youtube_shorts --json) and local MCP server (uvx autoclip-mcp) share the exact same local pipeline."
+        ],
+        [
+          "Are exported Shorts watermark-free and full resolution?",
+          "Yes. Under the MIT license, AutoClip renders watermark-free clips at your local source quality (1080p/4K) with zero monthly minute caps."
+        ]
+      ],
+      "sources_heading": "Downloads & official docs",
+      "sources": [
+        {
+          "label": "AutoClip GitHub Releases (v1.7.7) — https://github.com/zhouxiaoka/autoclip/releases/latest",
+          "url": "https://github.com/zhouxiaoka/autoclip/releases/latest"
+        },
+        {
+          "label": "AutoClip Quickstart Docs — https://docs.autoclip.tv/en/quickstart",
+          "url": "https://docs.autoclip.tv/en/quickstart"
+        },
+        {
+          "label": "Free AI Video Clipper for Windows & Mac — https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/",
+          "url": "https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/"
+        }
+      ]
+    }
+  },
+  "guides/obs-auto-clip/": {
+    "kind": "guide",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      {
+        "href": "features/game-streams/",
+        "zh": "游戏直播切片专题 · OBS 下播自动接管与 6 大来源",
+        "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"
+      },
+      {
+        "href": "templates/streamer_split/",
+        "zh": "双屏高能（streamer_split）主播竖屏分屏模板",
+        "en": "Dual Arena (streamer_split) Vertical Streamer Template"
+      },
+      {
+        "href": "templates/streamer_pip/",
+        "zh": "主播画中画（streamer_pip）竖屏高光模板",
+        "en": "Streamer PiP (streamer_pip) Vertical Highlight Template"
+      },
+      "guides/twitch-vod-to-shorts/",
+      "guides/local-whisper-auto-captions/",
+      "guides/free-ai-video-clipper-windows-mac/"
+    ],
+    "zh": {
+      "title": "OBS 下播自动切片教程：15–30 GB 长录屏本地秒裁私人桌面并生成 TikTok / Shorts / 抖音高光 | AutoClip",
+      "lede": "用 OBS 播完 4 小时游戏或直播后，电脑里躺着 15–30 GB 的 MKV/MP4 录像，既不想熬夜手动拉进度条找高光，也不想排队上传云端按分钟扣费？AutoClip v1.7.7 原生支持连接 OBS 下播自动接管、秒级无损裁掉开播前后私人桌面、本机高光检测 + streamer_split / streamer_pip 主播分屏模板，全部在本机 FFmpeg 免费无水印渲染。",
+      "meta_note": "适用版本：AutoClip v1.7.7 · OBS 自动接管 + 无损隐私裁切 + streamer_split / streamer_pip 主播模板",
+      "verdict": [
+        "核心优势",
+        "开播前花 3 分钟在 AutoClip 绑定 OBS 录制目录、设好首尾隐私裁切与单场 AI 调用上限，下播停止录制后电脑自动接管 15–30 GB 本地录像：先用 FFmpeg 流拷贝秒裁私人桌面，再用本地 Whisper / SenseVoice 与模型挑出 8–45 秒团战操作和第一反应，直接套用 streamer_split / streamer_pip 渲染竖屏高光或导出剪映 / Premiere / 达芬奇工程。"
+      ],
+      "table": {
+        "heading": "OBS 长录屏本地自动切片 5 大核心环节",
+        "intro": "专为高码率、多小时 OBS 录屏与游戏直播场景设计，全部在 AutoClip v1.7.7 本机运行：",
+        "columns": [
+          "环节",
+          "AutoClip 本地处理方式",
+          "解决的主播痛点"
+        ],
+        "rows": [
+          [
+            "OBS 下播自动接管",
+            "绑定 OBS 录像输出目录（或手动拖入 MKV/MP4 / 采集卡文件），监听到录制完成后自动进入切片流水线，并可设单场 AI 调用预算上限。",
+            "下播直接去睡，无需守着电脑手动转码、搬文件或上传 20 GB 原片。"
+          ],
+          [
+            "秒级无损私人桌面裁切",
+            "分析前按你设定的首尾分钟数（或手动区间）通过 FFmpeg 流拷贝无损裁掉「即将开播」画面与下播切屏桌面，不重编码、不损画质。",
+            "防止 Discord 聊天、浏览器标签页与系统通知进入转写或成片，同时减少无效分析时长。"
+          ],
+          [
+            "游戏高光与第一反应检测",
+            "结合本地 Whisper / SenseVoice 离线转写与你配置的 LLM（或本地 Ollama）保留 8–45 秒短操作高光与队友尖叫/爆笑第一反应。",
+            "避免黑盒切片把精彩瞬间切丢，或把队友第一反应截断在半句话。"
+          ],
+          [
+            "主播专属竖屏分屏模板",
+            "内置 streamer_split（双屏高能：上 38% 主播摄像头 + 下 62% 游戏实况 + 中缝动态字幕）与 streamer_pip（主播画中画）等 9:16 模板，并支持 AI 风格克隆。",
+            "16:9 横屏实况一键转为适合 TikTok、YouTube Shorts、Reels、抖音与 B 站的竖屏高光。"
+          ],
+          [
+            "本地 FFmpeg 渲染 + NLE 导出",
+            "本机无水印批量输出 9:16 / 16:9 成片、封面与文案；同时免费导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+            "想给名场面加慢动作、缩放特写或梗图音效时，无缝导入剪辑软件精修。"
+          ]
+        ],
+        "note": "OBS 录音强烈建议：在 OBS「输出 → 录像」中开启多音轨录制（音轨 1 混音、音轨 2 单独人声麦、音轨 3 游戏音效），能显著提升高爆发战斗场景下的字幕与高光识别准确度。"
+      },
+      "sections": [
+        {
+          "h": "5 步配置 OBS 自动切片（开播前设一次，下播自动出高光）",
+          "p": "建议先用一段 20–30 分钟的 OBS 测试录像确认摄像头裁切位置与字幕安全区：",
+          "ordered": true,
+          "items": [
+            "安装 AutoClip v1.7.7：Apple Silicon Mac 运行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe（内置便携 Python 与 FFmpeg）。",
+            "在 OBS 检查录制格式与路径：建议使用 MKV 或碎片化 MP4 录制（防意外断电损坏文件），记下 OBS 录像保存文件夹，并尽量分离人声与游戏音轨。",
+            "在 AutoClip 绑定 OBS 与隐私裁切：开启游戏直播 / OBS 监听，选中 OBS 输出目录，设定开播前与下播后自动无损裁掉的分钟数以及单场费用上限。",
+            "选好主播竖屏模板与本地转写：在模板库中选用 streamer_split（上下双屏高能）或 streamer_pip（画中画），启用本机 Whisper / SenseVoice 离线转写，并配置自有 LLM Key 或 $0 本地 Ollama。",
+            "睡醒 5 分钟集中审片与发布：按高光主题快速回看候选切片，用 Edit by sentence 微调节奏，直接导出无水印交付包，在受支持平台批量排期，或导出剪映 / PR / 达芬奇工程加特效。"
+          ]
+        },
+        {
+          "h": "OBS 本地长录屏处理的真实硬件与磁盘边界",
+          "p": "处理几十 GB 高帧率录屏时请留出合理的本机资源：",
+          "items": [
+            "磁盘空间：一场 4 小时 1080p60 OBS 录像（约 15–30 GB）加上处理缓存和成片，建议预留 30–50 GB 可用磁盘空间。",
+            "离线转写耗时：无字幕的 3–4 小时录屏主要耗时在本地 Whisper / SenseVoice 语音识别，先无损裁掉开播前后空档能直接省下大量时间。",
+            "游戏 UI 遮挡适配：不同游戏（FPS / 动作 / MOBA）的摄像头与小地图位置不同，首次建议抽查 1 条成片并在微调器或导出的 NLE 工程中微调裁切框。",
+            "系统限制：桌面端支持 Apple Silicon macOS 13+（暂不支持 Intel Mac）与 Windows 10/11 x64（首次运行需在 SmartScreen 放行一次）。"
+          ]
+        }
+      ],
+      "faq_heading": "OBS 自动切片常见问题（FAQ）",
+      "faq": [
+        [
+          "OBS 录制的 .mkv 文件需要先手动封装转成 .mp4 再导入 AutoClip 吗？",
+          "不需要。AutoClip 内置 FFmpeg，可以直接读取 OBS 输出的 .mkv 与 .mp4 录像，并以流拷贝方式秒级无损裁掉开播前后私人桌面。"
+        ],
+        [
+          "streamer_split 和 streamer_pip 两款主播模板有什么区别？",
+          "streamer_split（双屏高能）采用上 38% 主播摄像头特写 + 下 62% 游戏核心画面的经典竖屏分屏并在中缝叠加动态字幕，适合反应密集的团战/翻车名场面；streamer_pip（主播画中画）保留更大比例游戏主画面并以画中画叠加主播反应，适合需要看清游戏视野的攻略或精彩操作。"
+        ],
+        [
+          "处理 4 小时 20 GB 的 OBS 录像需要向 AutoClip 付费吗？",
+          "不需要。AutoClip 软件本体采用 MIT 开源协议永久免费、无水印、无文件大小或分钟上限；使用本地 Whisper + 本地 Ollama 时云端 API 费用为 ¥0，使用自带云端 LLM Key 时仅按文本 token 实耗向服务商付费（还可设单场上限）。"
+        ]
+      ],
+      "sources_heading": "相关模板与游戏直播文档",
+      "sources": [
+        {
+          "label": "AutoClip 游戏直播切片功能专题 — https://autoclip.tv/features/game-streams/",
+          "url": "https://autoclip.tv/features/game-streams/"
+        },
+        {
+          "label": "双屏高能模板（streamer_split）详情 — https://autoclip.tv/templates/streamer_split/",
+          "url": "https://autoclip.tv/templates/streamer_split/"
+        },
+        {
+          "label": "主播画中画模板（streamer_pip）详情 — https://autoclip.tv/templates/streamer_pip/",
+          "url": "https://autoclip.tv/templates/streamer_pip/"
+        },
+        {
+          "label": "AutoClip 官方文档：游戏直播工作流 — https://docs.autoclip.tv/cn/workflows/game-streams",
+          "url": "https://docs.autoclip.tv/cn/workflows/game-streams"
+        }
+      ]
+    },
+    "en": {
+      "title": "OBS Auto Clip: Turn Long OBS Recordings into TikToks & Shorts Locally (Free, Open Source) | AutoClip",
+      "lede": "Finished a 4-hour OBS stream with a 15–30 GB MKV/MP4 sitting on your drive? Don't scrub timelines at 3 AM or wait hours uploading to metered cloud clippers. Free MIT open-source AutoClip v1.7.7 connects to your OBS folder for post-stream auto-capture, losslessly trims private pre/post desktop footage, detects highlights locally, and renders vertical streamer_split & streamer_pip clips via bundled FFmpeg.",
+      "meta_note": "Built for AutoClip v1.7.7 · OBS auto-capture + lossless desktop trim + streamer_split & streamer_pip vertical templates",
+      "verdict": [
+        "Bottom line",
+        "Spend 3 minutes linking your OBS output folder, setting head/tail privacy trim and a per-session AI cap before you go live. When OBS stops recording, AutoClip locally trims private desktop footage via instant FFmpeg stream-copy, runs offline Whisper / SenseVoice + highlight detection for 8–45s plays and reactions, and renders watermark-free streamer_split / streamer_pip clips or exports native NLE timelines."
+      ],
+      "table": {
+        "heading": "5 stages of local OBS auto-clipping (v1.7.7)",
+        "intro": "Engineered for multi-hour, high-bitrate OBS recordings without uploading a single gigabyte to the cloud:",
+        "columns": [
+          "Stage",
+          "How AutoClip handles it locally",
+          "Streamer problem solved"
+        ],
+        "rows": [
+          [
+            "OBS post-stream auto-capture",
+            "Watches your OBS recording folder (or accepts manual MKV/MP4 & Elgato capture files), auto-starting once the stream finishes with a configurable per-session AI budget cap.",
+            "Go straight to sleep after streaming—no manual file shuffling or 20 GB browser upload queues."
+          ],
+          [
+            "Instant lossless privacy trim",
+            "Uses FFmpeg stream-copy to snip your pre-stream setup and post-stream alt-tabs in seconds without re-encoding or losing quality.",
+            "Keeps Discord DMs, browser tabs and OS popups out of transcription and final clips."
+          ],
+          [
+            "Gameplay highlights & reaction peaks",
+            "Combines offline local Whisper / SenseVoice transcription with your chosen LLM (or $0 local Ollama) to preserve 8–45s clutch plays and squad first reactions.",
+            "Stops black-box clippers from chopping off short plays or cutting mid-laugh."
+          ],
+          [
+            "Vertical streamer templates",
+            "Ships dedicated 9:16 layouts including streamer_split (Dual Arena: 38% top facecam + 62% bottom gameplay with seam captions) and streamer_pip (Streamer PiP), plus AI Style Cloner.",
+            "Converts 16:9 OBS gameplay + facecam into TikTok, YouTube Shorts and Reels without rebuilding layouts."
+          ],
+          [
+            "Local FFmpeg render + NLE handoff",
+            "Exports watermark-free 9:16 & 16:9 clips, covers and post copy locally—plus free native timelines for CapCut / Jianying, Premiere Pro, DaVinci Resolve and Final Cut Pro.",
+            "Jump straight into your NLE whenever a clutch moment deserves custom SFX, zoom-ins or slow-mo."
+          ]
+        ],
+        "note": "Pro OBS setup tip: Enable multi-track audio recording in OBS (Track 1 mixed, Track 2 isolated commentary mic, Track 3 game audio) for noticeably cleaner captions and highlight detection during loud firefights."
+      },
+      "sections": [
+        {
+          "h": "5 steps to set up OBS auto-clipping to TikTok & Shorts",
+          "p": "Dial in your facecam crop on a 20–30 minute test recording before your next marathon stream:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe (portable Python and FFmpeg bundled).",
+            "Check OBS output settings: record in MKV or fragmented MP4 (crash-safe), note your OBS recording directory, and put your commentary mic on a clean audio track if possible.",
+            "Link OBS & privacy trim in AutoClip: enable OBS recording folder capture, set how many minutes to losslessly trim from the start and end, and configure a per-session AI call budget cap.",
+            "Choose streamer_split or streamer_pip & local ASR: pick your preferred 9:16 gaming template, enable offline local Whisper / SenseVoice transcription, and connect your own LLM API key or $0 local Ollama.",
+            "Review & post in 5 minutes the next morning: skim grouped highlight candidates, tighten any clip with Edit by sentence, export watermark-free publish kits (or batch-schedule on supported accounts), or open native timelines in Premiere / DaVinci / CapCut."
+          ]
+        },
+        {
+          "h": "Honest local disk, CPU & framing expectations",
+          "p": "Multi-hour high-bitrate recordings demand local headroom:",
+          "items": [
+            "Disk space: a 4-hour 1080p60 OBS recording (~15–30 GB) plus working caches and rendered clips typically needs 30–50 GB of free local storage.",
+            "Offline transcription time: uncaptioned 3–4 hour VODs spend most of their runtime in local Whisper / SenseVoice transcription—trimming pre/post dead air first saves significant time.",
+            "HUD & facecam placement: because HUD layouts differ across FPS, RPG and MOBA games, preview one clip first and fine-tune framing in the tweak panel or exported NLE project.",
+            "OS compatibility: supports Apple Silicon macOS 13+ (no Intel Mac yet) and Windows 10/11 x64 (unsigned installer; one-time SmartScreen approval)."
+          ]
+        }
+      ],
+      "faq_heading": "OBS Auto Clip FAQ",
+      "faq": [
+        [
+          "Do I need to remux OBS .mkv recordings to .mp4 before clipping?",
+          "No. AutoClip bundles FFmpeg and reads OBS .mkv and .mp4 recordings directly—including lossless stream-copy trimming of pre/post desktop footage."
+        ],
+        [
+          "When should I use streamer_split vs streamer_pip?",
+          "Use streamer_split (Dual Arena: 38% top facecam + 62% bottom gameplay with kinetic seam captions) for reaction-heavy clutches, jumpscares and squad fails. Use streamer_pip (Streamer PiP) when wider gameplay visibility matters more and you want a clean picture-in-picture facecam overlay."
+        ],
+        [
+          "Is there any file-size limit or monthly subscription for 20 GB OBS recordings?",
+          "None. AutoClip is MIT open-source desktop software with zero file-size caps, zero minute quotas and zero watermarks. Local Whisper + local Ollama incurs $0 cloud fees; BYO cloud LLM keys bill only direct text token usage with your configured per-session cap."
+        ]
+      ],
+      "sources_heading": "Templates & game-stream documentation",
+      "sources": [
+        {
+          "label": "AutoClip Game Stream Clipping — https://autoclip.tv/en/features/game-streams/",
+          "url": "https://autoclip.tv/en/features/game-streams/"
+        },
+        {
+          "label": "Dual Arena Template (streamer_split) — https://autoclip.tv/en/templates/streamer_split/",
+          "url": "https://autoclip.tv/en/templates/streamer_split/"
+        },
+        {
+          "label": "Streamer PiP Template (streamer_pip) — https://autoclip.tv/en/templates/streamer_pip/",
+          "url": "https://autoclip.tv/en/templates/streamer_pip/"
+        },
+        {
+          "label": "AutoClip Docs: Game Streams Workflow — https://docs.autoclip.tv/en/workflows/game-streams",
+          "url": "https://docs.autoclip.tv/en/workflows/game-streams"
         }
       ]
     }
