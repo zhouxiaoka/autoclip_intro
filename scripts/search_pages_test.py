@@ -166,5 +166,23 @@ class SearchPages(unittest.TestCase):
             self.assertNotIn('href="./${', text, f'{rel} must not expose literal template interpolation in href')
             self.assertNotIn('href="${', text, f'{rel} must not expose literal template interpolation in href')
 
+    def test_alternatives_and_guides_emit_software_application_and_faq_schema(self):
+        entries = json.loads((ROOT / 'data/growth-content.json').read_text(encoding='utf-8'))
+        live_ver = json.loads((ROOT / 'data/release.json').read_text(encoding='utf-8'))['version']
+        for path, item in entries.items():
+            if item['kind'] not in ('alternative', 'guide'):
+                continue
+            for lang in ('zh', 'en'):
+                prefix = 'en/' if lang == 'en' else ''
+                text = (ROOT / (prefix + path + 'index.html')).read_text(encoding='utf-8')
+                graph = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', text)[1])['@graph']
+                types = {node['@type'] for node in graph}
+                self.assertIn('Article', types, f'{prefix}{path} missing Article schema')
+                self.assertIn('SoftwareApplication', types, f'{prefix}{path} missing SoftwareApplication schema')
+                app = next(n for n in graph if n['@type'] == 'SoftwareApplication')
+                self.assertEqual(app['softwareVersion'], live_ver)
+                if item[lang].get('faq'):
+                    self.assertIn('FAQPage', types, f'{prefix}{path} missing FAQPage schema')
+
 
 if __name__=='__main__':unittest.main()

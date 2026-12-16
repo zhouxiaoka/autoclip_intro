@@ -462,80 +462,113 @@
   "alternatives/opusclip/": {
     "kind": "alternative",
     "surface": "paper",
-    "updated": "2026-12-04",
+    "updated": "2026-12-16",
     "links": [
       "alternatives/vizard/",
-      "guides/local-vs-cloud/",
-      "guides/twitch-vod-to-shorts/",
-      "guides/first-clips/",
-      "cases/jensen-dwarkesh/"
+      "alternatives/submagic/",
+      "alternatives/descript/",
+      "alternatives/klap/",
+      "guides/free-ai-video-clipper-windows-mac/",
+      "guides/local-vs-cloud/"
     ],
     "zh": {
       "title": "AutoClip vs OpusClip（2026）：开源本地剪辑替代方案客观对比 | AutoClip",
       "lede": "如果你不想按分钟买云端额度、不想把十几 GB 访谈或直播原片上传到第三方服务器，或者需要开源与 CLI / MCP 自动化，AutoClip 是 OpusClip 的免费本地替代方案；但如果你要浏览器即开即用、内置 AI B-Roll 素材库或团队云端协作，OpusClip 依然更合适。",
-      "meta_note": "数据核证日期：2026-12-04 · 对应 AutoClip v1.6.8 与 OpusClip 公开定价页",
+      "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7（含 Homebrew Cask 与 macOS Apple 公证）与 OpusClip 公开定价页",
       "verdict": [
         "一句话结论",
-        "AutoClip 胜在免费 MIT 开源、无水印、无分钟额度上限、原片留在本机，且免费开源版即支持剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 原生时间轴导出、CLI / MCP 与中文平台模板；OpusClip 胜在免安装浏览器即用、云端多席位协作以及内置 AI / 图库 B-Roll。"
+        "AutoClip（v1.7.7）胜在免费 MIT 开源、无水印、无分钟额度上限、原片留在本机，支持 macOS Apple 公证与官方 Homebrew Cask 一键安装（brew install --cask autoclip），并自带 AI 风格克隆、逐句文本重剪（Edit by sentence）、免费剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 原生工程导出、CLI / MCP 与中文平台模板；OpusClip 胜在免安装浏览器即用、云端多席位协作以及内置 AI / 图库 B-Roll。"
       ],
       "table": {
         "heading": "核心维度客观对比（附官方来源）",
-        "intro": "下表每一项 OpusClip 价格与功能均核对自 2026-12-04 的 OpusClip 官方公开页面，未查证项不作臆测；AutoClip 仅列当前正式版（v1.6.8）已上线能力。",
-        "columns": ["对比维度", "AutoClip（v1.6.8）", "OpusClip（云端 SaaS）", "官方来源与查证日期"],
+        "intro": "下表 OpusClip 价格与功能核对自 OpusClip 官方公开页面，未查证项不作臆测；AutoClip 仅列当前正式版（v1.7.7）已上线能力。",
+        "columns": [
+          "对比维度",
+          "AutoClip（v1.7.7 开源本地）",
+          "OpusClip（云端 SaaS）",
+          "官方来源与查证日期"
+        ],
         "rows": [
           [
             "定价与额度",
             "软件免费（MIT 开源），无月费、无分钟上限。云端模型按自有 API Key 实耗计费（2026-10-01 实测 1h43m 有字幕访谈出 10 条成片约 ¥0.09 文本模型费）；本地 Ollama / LM Studio 无云端模型费。",
             "Free：$0（60 积分/月，1 积分 = 1 分钟上传原片）；Starter：$15/月（仅月付，150 积分/月）；Pro：$29/月或年付 $174/年（$14.50/月，300 积分/月，未用积分可结转）；Business：定制报价。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "水印与导出保留期",
             "全免费版本无水印，所有成片与项目永久保存在你自己的本地硬盘，无云端过期清理。",
             "Free 版导出带 OpusClip 水印且项目 3 天后过期；Starter 去水印但保留 29 天；Pro 去水印并支持更长保留与多画幅导出。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "运行方式与原片隐私",
             "本地 Whisper / SenseVoice 转写、人物重取景与 FFmpeg 渲染全部在桌面端本机完成，原片视频不离开电脑。选用云端 LLM 时发送相关字幕文本；可选视觉理解/生图发送抽样帧，可选云端转写发送音频；配合本地 Whisper + Ollama 可全离线。",
             "全托管云端 Web 服务，原片需上传或由云端拉取到 OpusClip 服务器完成转写与渲染，隐私与数据条款以官方隐私政策为准。",
-            {"label": "opus.pro/privacy-policy（2026-12-04）", "url": "https://www.opus.pro/privacy-policy"}
+            {
+              "label": "opus.pro/privacy-policy（2026-12-04）",
+              "url": "https://www.opus.pro/privacy-policy"
+            }
           ],
           [
             "部署门槛与系统要求",
-            "需要安装桌面应用（macOS 13+ Apple Silicon 或 Windows 10/11 x64，暂不支持 Intel Mac）；v1.7.3+ macOS Apple Silicon 版已通过 Apple Developer ID 签名与官方公证可直接打开，Windows 版仍待代码签名（首次需 SmartScreen 放行）；需自备 API Key 或本地模型。",
+            "需要安装桌面应用（macOS 13+ Apple Silicon 已通过 Apple Developer ID 签名与官方公证，支持 brew install --cask autoclip 或 .dmg 开箱即用；Windows 10/11 x64 安装包仍待代码签名，首次需 SmartScreen 放行；暂不支持 Intel Mac）；需自备 API Key 或本地模型。",
             "纯浏览器即开即用，无需安装软件，不挑本机 CPU/GPU 与硬盘空间，注册即可开始（Free 版无需绑卡）。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "画幅、模板与 B-Roll",
-            "支持 9:16 竖屏与 16:9 横屏；内置 + 热更新共 36 款模板（涵盖杂志衬线、影院遮幅、游戏主播分屏与 14 款品牌变量旗舰）及 AI 风格克隆（.zip 导出分享）；暂无内置付费图库/AI B-Roll。",
+            "支持 9:16 竖屏与 16:9 横屏；内置 + 热更新 36 款模板、AI 风格克隆（约 60 秒提取参考短片字幕风格为 .zip）与逐句文本重剪（Edit by sentence，跨草稿选句重排保留原稿）；暂无内置付费图库/AI B-Roll。",
             "Starter 主打 9:16，Pro 起支持 9:16 / 1:1 / 16:9 多画幅、品牌套件，以及内置 AI 图片/视频 B-Roll 与图库 B-Roll。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "剪辑软件工程导出（NLE）",
             "双方均支持：AutoClip 免费开源版（v1.6.8+）即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程，同时输出成片 MP4、封面图、文案与 ZIP 发布包。",
             "双方均支持，但 OpusClip 需升级到 Pro（$29/月或 $174/年）及以上付费档位才支持导出 Adobe Premiere Pro 与 DaVinci Resolve 工程。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "游戏直播与长录像",
             "原生支持 OBS 下播自动接管、秒级无损裁掉开播前后私人桌面、Twitch 后台拉取及采集卡大文件本地直剪，无需上传十几 GB 录像。",
             "按原片分钟数扣减积分（1 积分 = 1 分钟），4 小时直播原片单次即消耗 240 积分，且需等待云端上传/拉取。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "平台发布与中文支持",
             "同时适配 TikTok / Shorts / Reels / YouTube 与抖音 / 小红书 / B 站专属版式及中英双语字幕；海外直发支持 Upload-Post，B 站支持本机 Cookie；抖音与小红书采用零风控导出交付包方式（非自动爬虫）。",
             "主打海外社媒工作流，Pro 起内置社媒排期发布器与多账号连接；对抖音、小红书、B 站无原生专属模板。",
-            {"label": "opus.pro/pricing（2026-12-04）", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing（2026-12-04）",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "团队协作与开发者自动化",
             "MIT 开源可审计可自部署；内置免费 CLI、MCP Server（直接接入 Claude / Cursor / opencode）与 Docker；暂无云端多席位团队空间。",
             "Pro 含多席位团队空间与有限 API 权限，Business 提供完整 Video Editing / Scheduler API、定制席位与专属支持。",
-            {"label": "opus.pro/api（2026-12-04）", "url": "https://www.opus.pro/api"}
+            {
+              "label": "opus.pro/api（2026-12-04）",
+              "url": "https://www.opus.pro/api"
+            }
           ]
         ],
         "note": "声明：OpusClip 定价与功能以 opus.pro 官网实时条款为准；AutoClip 文本模型估算费用（约 ¥0.09）来自 2026-10-01 单次有作者字幕的 1h43m 访谈实测，不含云端转写、生图、硬件与时间成本。"
@@ -555,7 +588,7 @@
           "h": "必须诚实说明：AutoClip 当前的短处",
           "p": "我们不把 AutoClip 包装成“全方位碾压”。在决定迁移前，请先确认你能接受以下真实限制：",
           "items": [
-            "需要本地安装桌面端且挑硬件：目前仅支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64（暂不支持 Intel Mac，也无官方托管浏览器版）。本地渲染与本地转写会占用本机算力与磁盘空间。",
+            "下载并安装桌面版：macOS Apple Silicon 支持官方 Homebrew（brew install --cask autoclip）或 .dmg 直接下载（v1.7.3+ 已通过 Apple Developer ID 签名与官方公证，开箱即用）；Windows x64 下载 .exe 安装包（首次运行在 SmartScreen 选「更多信息 → 仍要运行」）。",
             "Windows 首次安装仍有安全提示：v1.7.3+ macOS Apple Silicon 版已通过 Apple Developer ID 签名与官方公证，拖入应用程序即可直接双击打开；但 Windows x64 安装包的代码签名仍在签发中，首次运行需在 SmartScreen 点「更多信息 → 仍要运行」。",
             "需要自备模型 API Key 或配置本地模型：下载软件后需填入自己的模型 Key（如 Qwen、DeepSeek、OpenAI、Gemini、OpenRouter）或连接 Ollama / LM Studio，没有“交一份月费零配置全包”的托管订阅。",
             "暂缺云端团队协作与素材库 B-Roll：目前没有云端多席位审核空间、内置版权图库/AI B-Roll，也没有托管式社媒定时排期器。"
@@ -607,79 +640,126 @@
       ],
       "sources_heading": "参考官方来源（查证日期：2026-12-04）",
       "sources": [
-        {"label": "OpusClip 官方定价与套餐明细 — https://www.opus.pro/pricing", "url": "https://www.opus.pro/pricing"},
-        {"label": "OpusClip API 与集成说明 — https://www.opus.pro/api", "url": "https://www.opus.pro/api"},
-        {"label": "OpusClip 隐私政策 — https://www.opus.pro/privacy-policy", "url": "https://www.opus.pro/privacy-policy"},
-        {"label": "OpusClip 官方帮助中心 — https://help.opus.pro/docs/article/introduction-to-opusclip", "url": "https://help.opus.pro/docs/article/introduction-to-opusclip"},
-        {"label": "AutoClip 开源仓库与正式版发布 — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"}
+        {
+          "label": "OpusClip 官方定价与套餐明细 — https://www.opus.pro/pricing",
+          "url": "https://www.opus.pro/pricing"
+        },
+        {
+          "label": "OpusClip API 与集成说明 — https://www.opus.pro/api",
+          "url": "https://www.opus.pro/api"
+        },
+        {
+          "label": "OpusClip 隐私政策 — https://www.opus.pro/privacy-policy",
+          "url": "https://www.opus.pro/privacy-policy"
+        },
+        {
+          "label": "OpusClip 官方帮助中心 — https://help.opus.pro/docs/article/introduction-to-opusclip",
+          "url": "https://help.opus.pro/docs/article/introduction-to-opusclip"
+        },
+        {
+          "label": "AutoClip 开源仓库与正式版发布 — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        }
       ]
     },
     "en": {
       "title": "AutoClip vs OpusClip (2026): Free Open-Source Local Alternative | AutoClip",
       "lede": "If you want to skip per-minute cloud credits, avoid uploading multi-gigabyte podcasts or Twitch VODs, or automate clipping via CLI and MCP, AutoClip is a free, MIT open-source local alternative to OpusClip. If you need a browser-only editor, built-in AI B-Roll, or multi-seat cloud collaboration, OpusClip remains the better fit.",
-      "meta_note": "Fact-checked on 2026-12-04 · Compares AutoClip v1.6.8 against public OpusClip pricing & docs",
+      "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 (Homebrew Cask + Apple notarized macOS) against OpusClip's public pricing page",
       "verdict": [
         "Bottom line",
-        "Choose AutoClip for zero subscription fees, no watermarks, no minute caps, local desktop processing, free native NLE timeline export (CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro), AI Style Cloning, Chinese + global platform templates, and CLI/MCP automation. Choose OpusClip if you want a zero-install browser workflow, multi-seat cloud collaboration, or built-in AI/stock B-Roll."
+        "Choose AutoClip (v1.7.7) for free MIT open-source local clipping with zero watermarks, zero minute caps, Apple-notarized macOS + official Homebrew Cask install (brew install --cask autoclip), AI Style Cloner, Edit by sentence remixing, free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro timeline export, CLI / MCP automation, and Chinese + global templates. Choose OpusClip for a zero-install browser workflow, hosted multi-seat team collaboration, and built-in stock/AI B-Roll."
       ],
       "table": {
         "heading": "Objective feature & pricing comparison (with official sources)",
-        "intro": "Every OpusClip price and capability below was verified directly against OpusClip's public pages on 2026-12-04. AutoClip entries reflect only shipped v1.6.8 capabilities.",
-        "columns": ["Dimension", "AutoClip (v1.6.8)", "OpusClip (Cloud SaaS)", "Source & Date"],
+        "intro": "Every OpusClip fact below is verified from OpusClip's public pages rather than guessed; AutoClip lists only shipped v1.7.7 features.",
+        "columns": [
+          "Dimension",
+          "AutoClip (v1.7.7 Local Open Source)",
+          "OpusClip (Cloud SaaS)",
+          "Source & Date"
+        ],
         "rows": [
           [
             "Pricing & minute caps",
             "Free, MIT open-source app with zero monthly subscription and no minute caps. Bring your own LLM API key (Oct 1, 2026 run of a 1h43m interview with creator captions using qwen-plus estimated ~¥0.09 in text tokens only) or run $0 local Ollama / LM Studio.",
             "Free: $0 (60 credits/mo; 1 credit = 1 min of processed source video); Starter: $15/mo (monthly only, 150 credits/mo); Pro: $29/mo or $174/yr ($14.50/mo, 300 credits/mo with rollover); Business: custom pricing.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "Watermark & clip expiration",
             "Zero watermarks on all exports. Finished clips and projects stay permanently on your own local drive with no cloud expiration.",
             "Free plan exports carry an OpusClip watermark and expire after 3 days; Starter removes watermarks with 29-day project retention; Pro removes watermarks with extended retention.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "Processing & raw video privacy",
             "Local Whisper / SenseVoice transcription, speaker reframing, and FFmpeg rendering—raw footage never leaves your machine. Cloud LLM receives relevant captions; optional vision/covers send sampled frames; optional cloud STT sends audio. Fully offline mode available with local Whisper + Ollama.",
             "Hosted cloud web service: source videos are uploaded to or fetched by OpusClip's servers for cloud processing under OpusClip's privacy policy.",
-            {"label": "opus.pro/privacy-policy (2026-12-04)", "url": "https://www.opus.pro/privacy-policy"}
+            {
+              "label": "opus.pro/privacy-policy (2026-12-04)",
+              "url": "https://www.opus.pro/privacy-policy"
+            }
           ],
           [
             "Setup & system requirements",
-            "Requires desktop installation on macOS 13+ (Apple Silicon only; no Intel Mac support yet) or Windows 10/11 x64. macOS Apple Silicon builds (v1.7.3+) are signed with Apple Developer ID and notarized by Apple to open directly; the Windows installer is not code-signed yet (one-time SmartScreen prompt). Requires your own API key or local model setup.",
+            "Requires desktop install (Apple Silicon macOS 13+ is signed with Apple Developer ID and notarized by Apple to open directly—also installable via brew install --cask autoclip; Windows 10/11 x64 is not code-signed yet and triggers a one-time SmartScreen prompt; no Intel Mac yet) plus your own API key or local model.",
             "Runs completely in the browser with zero local install or GPU/CPU requirements; Free tier starts without a credit card.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "Templates, styling & B-Roll",
-            "9:16 and 16:9 exports; 36 visual templates (5 built-in + 31 hot-updatable, including editorial serifs, cinema letterbox, streamer splits & 14 Brand-Variable flagships) plus AI Style Cloner (.zip template packs). No built-in stock or AI B-Roll library.",
+            "9:16 vertical and 16:9 landscape; 36 free templates, local AI Style Cloner (clone any reference clip's caption look into a reusable .zip in ~60s), and Edit by sentence remixing across drafts; no built-in stock/AI B-Roll library.",
             "Starter focuses on 9:16 with 1 brand kit; Pro adds 9:16 / 1:1 / 16:9 aspect ratios, multiple brand kits, and built-in AI image/video B-Roll plus stock B-Roll.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "NLE timeline export (CapCut / Premiere / DaVinci / FCP)",
             "Both support NLE export: AutoClip's free open-source edition (v1.6.8+) exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro, alongside finished MP4 clips, covers, post copy and ZIP publish kits.",
             "Both support NLE export, but OpusClip gates Adobe Premiere Pro and DaVinci Resolve project export behind the paid Pro ($29/mo or $174/yr) and Business tiers.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "Long gaming streams & VODs",
             "Built-in OBS auto-capture after stream ends, instant lossless pre/post private desktop trim, Twitch VOD background fetch, and direct local capture-card clipping—zero multi-GB uploads.",
             "Billed by source video minutes (1 credit = 1 min): a 4-hour gaming VOD uses 240 credits in one run and requires cloud ingestion.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "Publishing & multilingual platforms",
             "Packages for TikTok, YouTube Shorts, Reels, YouTube, Douyin, Xiaohongshu and Bilibili with bilingual captions. Direct global posting via optional Upload-Post and Bilibili via local cookie; Douyin & Xiaohongshu use zero-risk export publish kits (not automated scraping bots).",
             "Built for Western social platforms with a built-in social media scheduler and multi-account connections on Pro+; no native Douyin / Xiaohongshu / Bilibili templates.",
-            {"label": "opus.pro/pricing (2026-12-04)", "url": "https://www.opus.pro/pricing"}
+            {
+              "label": "opus.pro/pricing (2026-12-04)",
+              "url": "https://www.opus.pro/pricing"
+            }
           ],
           [
             "Teams, open source & automation",
             "MIT open-source, self-hostable via Docker, with free CLI, MCP server (Claude, Cursor, opencode) and Agent Skills sharing the desktop pipeline. No hosted multi-seat team workspace.",
             "Pro includes team workspace seats and Limited API Access; Business adds full Video Editing & Scheduler APIs, custom seats and priority support.",
-            {"label": "opus.pro/api (2026-12-04)", "url": "https://www.opus.pro/api"}
+            {
+              "label": "opus.pro/api (2026-12-04)",
+              "url": "https://www.opus.pro/api"
+            }
           ]
         ],
         "note": "Note: Always check opus.pro/pricing for the latest OpusClip terms. AutoClip's ~¥0.09 text-model estimate comes from a documented Oct 1, 2026 run of a 1h43m interview with creator subtitles on qwen-plus and excludes cloud transcription, image generation, hardware and operator time."
@@ -699,7 +779,7 @@
           "h": "Honest limitations: where AutoClip falls short today",
           "p": "AutoClip is not a drop-in replacement for every cloud workflow. Before switching, make sure these real trade-offs work for you:",
           "items": [
-            "Desktop install and hardware required: there is no official hosted web app. Desktop builds currently require Apple Silicon macOS 13+ (Intel Macs are not supported yet) or Windows 10/11 x64, and rendering speed depends on your own machine.",
+            "Install the desktop app: on Apple Silicon macOS, run brew install --cask autoclip or download the Apple-notarized .dmg; on Windows x64, run the .exe installer (approve the one-time SmartScreen 'More info -> Run anyway' prompt).",
             "Windows first-launch SmartScreen prompt: macOS Apple Silicon builds (v1.7.3+) are signed with Apple Developer ID and notarized by Apple—drag to Applications and double-click to open directly. Windows x64 code signing is still pending, so SmartScreen requires a one-time \"More info → Run anyway\" approval.",
             "Bring-your-own-model setup: you need to enter your own LLM API key (Qwen, DeepSeek, OpenAI, Gemini, OpenRouter, etc.) or configure local Ollama / LM Studio—there is no single zero-config cloud subscription.",
             "No cloud team workspace or built-in B-Roll library yet: AutoClip does not include multi-seat cloud review links, built-in stock/AI B-Roll generation, or a hosted social media scheduler."
@@ -751,11 +831,26 @@
       ],
       "sources_heading": "Verified official sources (checked 2026-12-04)",
       "sources": [
-        {"label": "OpusClip official pricing & plan tiers — https://www.opus.pro/pricing", "url": "https://www.opus.pro/pricing"},
-        {"label": "OpusClip API & integrations — https://www.opus.pro/api", "url": "https://www.opus.pro/api"},
-        {"label": "OpusClip Privacy Policy — https://www.opus.pro/privacy-policy", "url": "https://www.opus.pro/privacy-policy"},
-        {"label": "OpusClip Help Center — https://help.opus.pro/docs/article/introduction-to-opusclip", "url": "https://help.opus.pro/docs/article/introduction-to-opusclip"},
-        {"label": "AutoClip GitHub repository & releases — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"}
+        {
+          "label": "OpusClip official pricing & plan tiers — https://www.opus.pro/pricing",
+          "url": "https://www.opus.pro/pricing"
+        },
+        {
+          "label": "OpusClip API & integrations — https://www.opus.pro/api",
+          "url": "https://www.opus.pro/api"
+        },
+        {
+          "label": "OpusClip Privacy Policy — https://www.opus.pro/privacy-policy",
+          "url": "https://www.opus.pro/privacy-policy"
+        },
+        {
+          "label": "OpusClip Help Center — https://help.opus.pro/docs/article/introduction-to-opusclip",
+          "url": "https://help.opus.pro/docs/article/introduction-to-opusclip"
+        },
+        {
+          "label": "AutoClip GitHub repository & releases — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        }
       ]
     }
   },
@@ -764,7 +859,11 @@
     "surface": "paper",
     "updated": "2026-12-04",
     "links": [
-      {"href": "features/game-streams/", "zh": "游戏直播切片 · OBS 自动接管与 6 种回放来源", "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"},
+      {
+        "href": "features/game-streams/",
+        "zh": "游戏直播切片 · OBS 自动接管与 6 种回放来源",
+        "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"
+      },
       "alternatives/opusclip/",
       "guides/first-clips/",
       "guides/local-vs-cloud/"
@@ -780,7 +879,11 @@
       "table": {
         "heading": "游戏直播切片本地流水线关键能力",
         "intro": "以下是 AutoClip v1.6.8 已上线的游戏直播切片核心环节，全部运行在你自己的电脑上：",
-        "columns": ["环节", "AutoClip 本地处理方式", "解决的主播痛点"],
+        "columns": [
+          "环节",
+          "AutoClip 本地处理方式",
+          "解决的主播痛点"
+        ],
         "rows": [
           [
             "片源接入",
@@ -869,7 +972,11 @@
       "table": {
         "heading": "What runs locally on a 4-hour Twitch VOD or OBS capture",
         "intro": "Every step below is shipped in AutoClip v1.6.8 and runs directly on your own Mac or Windows PC:",
-        "columns": ["Stage", "How AutoClip handles it locally", "Streamer problem solved"],
+        "columns": [
+          "Stage",
+          "How AutoClip handles it locally",
+          "Streamer problem solved"
+        ],
         "rows": [
           [
             "Replay ingestion",
@@ -950,70 +1057,97 @@
     }
   },
   "alternatives/vizard/": {
-    "kind": "guide",
+    "kind": "alternative",
     "surface": "paper",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "links": [
       "alternatives/opusclip/",
-      "guides/local-vs-cloud/",
-      "guides/twitch-vod-to-shorts/",
-      "guides/podcast-to-shorts/",
-      "guides/first-clips/"
+      "alternatives/submagic/",
+      "alternatives/descript/",
+      "alternatives/klap/",
+      "guides/free-ai-video-clipper-windows-mac/",
+      "guides/local-vs-cloud/"
     ],
     "zh": {
       "title": "AutoClip vs Vizard（2026）：免费开源本地剪辑替代方案客观对比 | AutoClip",
       "lede": "如果你不想受限于 Vizard 免费版的 60 积分/月、720p 与水印限制，不想把十几 GB 播客或直播录像传到云端，或希望在开源本地环境免费导出剪映 / Premiere / 达芬奇时间轴，AutoClip 是 Vizard.ai 的免费本地替代方案；但如果你需要浏览器即开即用、云端存储与最多 20 个社媒账号协作排期，Vizard 依然更省心。",
-      "meta_note": "数据核证日期：2026-12-15 · 对应 AutoClip v1.7.6 与 Vizard 官方公开定价页（vizard.ai/pricing）",
+      "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7（含 Homebrew Cask 与 macOS Apple 公证）与 Vizard 官方定价页（vizard.ai/pricing）",
       "verdict": [
         "一句话结论",
-        "AutoClip 胜在免费 MIT 开源、无水印、无月度分钟/积分上限、原片留在本机，且免费开源版即支持最高原始画质导出、原生剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 时间轴、本机 CLI / MCP 与中文平台模板；Vizard 胜在免安装浏览器即用、云端 100 GB 至无限存储、最多 20 个社媒账号排期协作，以及免自备 API Key 的云端 Vizard Agent。"
+        "AutoClip（v1.7.7）胜在免费 MIT 开源、无水印、无月度分钟/积分上限、原片留在本机，支持 macOS Apple 公证与官方 Homebrew（brew install --cask autoclip），并自带 AI 风格克隆、逐句重剪（Edit by sentence）、免费原生剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 工程导出、本机 CLI / MCP 与中文平台模板；Vizard 胜在免安装浏览器即用、云端 100 GB 至无限存储、最多 20 个社媒账号排期协作，以及免自备 API Key 的云端 Vizard Agent。"
       ],
       "table": {
         "heading": "核心维度客观对比（逐条附官方来源）",
         "intro": "下表 Vizard 档位与限制均于 2026-12-15 核对自 vizard.ai 官方定价页；涉及地区促销或动态阶梯单价的项目均以官方实时页为准，不作臆测；AutoClip 仅列当前正式版（v1.7.6）已上线能力。",
-        "columns": ["对比维度", "AutoClip（v1.7.6 开源本地）", "Vizard.ai（云端 SaaS）", "官方来源与查证日期"],
+        "columns": [
+          "对比维度",
+          "AutoClip（v1.7.7 开源本地）",
+          "Vizard.ai（云端 SaaS）",
+          "官方来源与查证日期"
+        ],
         "rows": [
           [
             "免费版额度、画质与水印",
             "软件本体 MIT 开源永久免费：无水印、无月度分钟/积分上限、无导出时长限制、保持本机原画质（1080p/4K 视原片与硬件而定）。使用云端 LLM 时按自有 API Key 实耗向服务商付费；使用本地 Ollama / LM Studio 时零云端 API 费用。",
             "Free 档 $0/月：每月 60 积分（Vizard Clipping 与 Vizard Agent 共用）、最高 720p 导出、单条最长 10 分钟导出、单文件上限 1 GB、3 天云存储、1 个社媒账号，且每条视频均带水印。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "付费订阅与用量计费",
             "无订阅月费或年费；不锁积分清零。若用开源模型或本地 Ollama，仅消耗本机算力；若用云端文本模型（如 Qwen、DeepSeek、OpenAI、Gemini），在 2026-10-01 实测中 1h43m 带字幕访谈出 10 条成片文本模型估算约 ¥0.09。",
             "Creator 与 Business 均为按积分/时长计费的订阅制（年付档位从 7,200 积分/年起按档递增，实时美元单价以官网结账页为准）；付费后去水印、解锁 4K 导出与 30 GB 单文件上传。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "数据处理与隐私边界",
             "本地 Whisper / SenseVoice 离线转写、人物重取景、字幕与 FFmpeg 渲染全部在本机完成，不上传十几 GB 原片视频。启用云端 LLM 分析时仅发相关字幕文本；全本地 Ollama 模式可完全离线。",
             "基于云端上传与渲染：Free 档单文件 1 GB（存 3 天），Creator 档单文件 30 GB（100 GB 存储），Business 档单文件 30 GB（无限存储）。适合依赖云端随时跨设备访问的团队。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "安装门槛与设备要求",
-            "需要下载安装桌面客户端（macOS 13+ Apple Silicon 已通过 v1.7.3+ Apple Developer ID 签名与官方公证，可直接打开；Windows 10/11 x64 安装包暂未代码签名，首次需 SmartScreen 放行；暂不支持 Intel Mac）；需自备 API Key 或本地模型。",
+            "需要下载安装桌面客户端（macOS 13+ Apple Silicon 已通过 Apple Developer ID 签名与官方公证，支持 brew install --cask autoclip 或 .dmg 直接打开；Windows 10/11 x64 安装包暂未代码签名，首次需 SmartScreen 放行；暂不支持 Intel Mac）；需自备 API Key 或本地模型。",
             "纯浏览器即开即用，无需下载软件、不挑本机 CPU/GPU 与硬盘空间，注册即可开始处理。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "剪辑软件工程导出（NLE）与模板",
-            "免费开源版即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程；内置 + 热更新 36 款模板与 AI 风格克隆（可导出 .zip 共享）。",
+            "免费开源版即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程；内置 + 热更新 36 款模板、AI 风格克隆（.zip 共享）与逐句文本重剪（Edit by sentence）。",
             "提供在线浏览器剪辑器、Brand Kit、自定义模板与最高 4K 成片导出，主打云端一站式剪完即排期发布，不以本地 NLE 工程文件交互为主。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "社媒排期、团队协作与中文平台",
             "支持 TikTok / Shorts / Reels（可接 Upload-Post 直发或排期）、B 站（本机 Cookie）及抖音 / 小红书专属版式与零风控交付包；暂无云端多席位协作空间。",
             "Creator 档支持 6 个社媒账号与定时排期；Business 档支持 20 个社媒账号、邀请团队成员协作与 Brand Kit；主要面向海外社媒生态。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "开发者 API 与 Agent MCP",
             "双方均支持 MCP：AutoClip 提供 MIT 开源可审计的本地 CLI、MCP Server（直接接入 Claude / Cursor / opencode）与 Docker 自部署，可自由换模型且不绑定单家云额度。",
             "双方均支持 MCP：Vizard 提供云端 API 与 Vizard Agent（支持接入 Claude Code / Codex / OpenCode，登录账号即可用、免配 API Key），但消耗 Vizard 订阅积分。",
-            {"label": "vizard.ai/pricing（2026-12-15）", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing（2026-12-15）",
+              "url": "https://vizard.ai/pricing"
+            }
           ]
         ],
         "note": "诚实提示：Vizard 的月度/年度美元促销价会随地区和活动页面动态变化，本文仅引用 2026-12-15 其官方定价页明确写出的免费档限制、积分共享规则、画质、存储与账号配额，具体付费金额请直接以 vizard.ai/pricing 实时页面为准。"
@@ -1061,65 +1195,100 @@
       ],
       "sources_heading": "官方查证来源（核证日期：2026-12-15）",
       "sources": [
-        {"label": "Vizard 官方定价与各档位配额 — https://vizard.ai/pricing", "url": "https://vizard.ai/pricing"},
-        {"label": "AutoClip GitHub 开源仓库与正式版发布 — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"},
-        {"label": "AutoClip vs OpusClip 客观对比 — https://autoclip.tv/alternatives/opusclip/", "url": "https://autoclip.tv/alternatives/opusclip/"}
+        {
+          "label": "Vizard 官方定价与各档位配额 — https://vizard.ai/pricing",
+          "url": "https://vizard.ai/pricing"
+        },
+        {
+          "label": "AutoClip GitHub 开源仓库与正式版发布 — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "AutoClip vs OpusClip 客观对比 — https://autoclip.tv/alternatives/opusclip/",
+          "url": "https://autoclip.tv/alternatives/opusclip/"
+        }
       ]
     },
     "en": {
       "title": "AutoClip vs Vizard (2026): Free Open-Source Local Alternative | AutoClip",
       "lede": "If you want to skip Vizard's free-tier watermark, 720p cap and 60 credits/month limit—or keep multi-gigabyte podcasts and VODs off cloud servers—AutoClip is a free, MIT open-source local alternative. If you prefer a zero-install browser editor with hosted storage and 20-account social scheduling, Vizard may still fit better.",
-      "meta_note": "Fact-checked 2026-12-15 · Compares AutoClip v1.7.6 against Vizard's public pricing page (vizard.ai/pricing)",
+      "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 (Homebrew Cask + Apple notarized macOS) against Vizard's public pricing page (vizard.ai/pricing)",
       "verdict": [
         "Bottom line",
-        "Choose AutoClip for free MIT open-source local clipping with zero watermarks, zero monthly credit caps, local rendering on your own machine, free native timeline exports to CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro, and local CLI / MCP automation. Choose Vizard for a zero-install browser workspace, 100 GB to unlimited cloud storage, multi-account social scheduling (up to 20 accounts), team seats, and a hosted Vizard Agent that needs no API-key setup."
+        "Choose AutoClip (v1.7.7) for free MIT open-source local clipping with zero watermarks, zero monthly credit caps, Apple-notarized macOS + official Homebrew Cask install (brew install --cask autoclip), AI Style Cloner, Edit by sentence remixing, free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports, and local CLI / MCP automation. Choose Vizard for a zero-install browser workspace, 100 GB to unlimited cloud storage, multi-account scheduling (up to 20 accounts), team seats, and a hosted Vizard Agent."
       ],
       "table": {
         "heading": "Side-by-side comparison with verified official sources",
         "intro": "Every Vizard tier limit below was verified on 2026-12-15 from Vizard's public pricing page (vizard.ai/pricing). Dynamic promotional USD rates vary by billing cycle and region, so check Vizard's live checkout page for exact pricing. AutoClip lists only shipped v1.7.6 features.",
-        "columns": ["Dimension", "AutoClip (v1.7.6 Local Open Source)", "Vizard.ai (Cloud SaaS)", "Verified source & date"],
+        "columns": [
+          "Dimension",
+          "AutoClip (v1.7.7 Local Open Source)",
+          "Vizard.ai (Cloud SaaS)",
+          "Verified source & date"
+        ],
         "rows": [
           [
             "Free tier limits, resolution & watermark",
             "MIT open-source desktop app is free forever: no watermarks, no monthly credit/minute caps, no 10-minute export limit, full local source quality (1080p/4K). Cloud LLM calls bill directly to your own API key—or $0 in cloud fees with local Ollama / LM Studio.",
             "Free plan ($0/mo): 60 credits/month (shared between Vizard Clipping and Vizard Agent), 720p export max, 10-minute export length cap, 1 GB upload limit, 3-day storage, 1 social account, and a watermark on every exported video.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "Paid plans & usage billing",
             "No monthly or annual subscription and no expiring cloud credits. In our 2026-10-01 published benchmark (1h43m captioned interview -> 10 clips via qwen-plus on Apple Silicon), estimated text-model cost was ~CNY 0.09 (excluding hardware and optional cloud STT/image tools).",
             "Creator and Business are credit-capped subscriptions (annual tiers start at 7,200 credits/year and scale upward; check live checkout page for current monthly/annual USD rate). Paid plans remove watermarks and unlock 4K export + 30 GB uploads.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "Where video files are processed",
             "Local Whisper / SenseVoice transcription, speaker reframing, captions and FFmpeg rendering run on your computer—no uploading 15–30 GB source recordings. Cloud LLM analysis sends only relevant transcript text; local Ollama keeps analysis on-device too.",
             "Cloud upload and cloud rendering: 1 GB max upload / 3-day storage on Free, 30 GB upload / 100 GB storage on Creator, and 30 GB upload / unlimited storage on Business—convenient for cross-device cloud access.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "Setup & hardware trade-offs",
-            "Requires desktop installation (macOS 13+ Apple Silicon is signed with Apple Developer ID and notarized by Apple in v1.7.3+ to open directly; Windows 10/11 x64 installer is not code-signed yet and triggers a one-time SmartScreen prompt; no Intel Mac support yet) plus your own API key or local model.",
+            "Requires desktop installation (macOS 13+ Apple Silicon is signed with Apple Developer ID and notarized by Apple—install via brew install --cask autoclip or .dmg; Windows 10/11 x64 installer triggers a one-time SmartScreen prompt; no Intel Mac yet) plus your own API key or local model.",
             "Browser-based with zero installation—works on any laptop regardless of local CPU/GPU or disk space.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "NLE timeline export & templates",
-            "Free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro; includes 36 free templates plus local AI Style Cloner (.zip portable packs).",
+            "Free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro; includes 36 free templates, local AI Style Cloner (.zip packs), and Edit by sentence remixing.",
             "Browser timeline editor, Brand Kits and 4K export designed for an all-in-one cloud-to-social workflow rather than local NLE project handoff.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "Social scheduling, teams & Chinese platforms",
             "Packages Shorts, TikTok, Reels, YouTube, Douyin, Xiaohongshu and Bilibili (optional Upload-Post for global scheduling, local cookie for Bilibili, zero-risk export kits for Douyin/XHS). No hosted multi-seat cloud workspace yet.",
             "Creator connects 6 social accounts with scheduling; Business connects 20 social accounts with team invitations and Brand Kits—built primarily for global social teams.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ],
           [
             "API, CLI & Agent MCP",
             "Both offer MCP: AutoClip ships an auditable MIT open-source CLI, local MCP server (Claude, Cursor, opencode) and self-hosted Docker stack—bring any LLM provider or local Ollama with zero vendor lock-in.",
             "Both offer MCP: Vizard offers a cloud API and Vizard Agent (connects to Claude Code, Codex or OpenCode by signing in—no API key needed), billed against shared Vizard credits.",
-            {"label": "vizard.ai/pricing (2026-12-15)", "url": "https://vizard.ai/pricing"}
+            {
+              "label": "vizard.ai/pricing (2026-12-15)",
+              "url": "https://vizard.ai/pricing"
+            }
           ]
         ],
         "note": "Accuracy note: Because Vizard renders regional/promotional USD prices dynamically on its checkout toggle, this table cites only the explicit quotas, resolution caps, watermark rules, storage limits and account counts published on vizard.ai/pricing on 2026-12-15."
@@ -1167,9 +1336,1265 @@
       ],
       "sources_heading": "Verified official sources (checked 2026-12-15)",
       "sources": [
-        {"label": "Vizard official pricing & plan limits — https://vizard.ai/pricing", "url": "https://vizard.ai/pricing"},
-        {"label": "AutoClip GitHub repository & releases — https://github.com/zhouxiaoka/autoclip", "url": "https://github.com/zhouxiaoka/autoclip"},
-        {"label": "AutoClip vs OpusClip comparison — https://autoclip.tv/en/alternatives/opusclip/", "url": "https://autoclip.tv/en/alternatives/opusclip/"}
+        {
+          "label": "Vizard official pricing & plan limits — https://vizard.ai/pricing",
+          "url": "https://vizard.ai/pricing"
+        },
+        {
+          "label": "AutoClip GitHub repository & releases — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "AutoClip vs OpusClip comparison — https://autoclip.tv/en/alternatives/opusclip/",
+          "url": "https://autoclip.tv/en/alternatives/opusclip/"
+        }
+      ]
+    }
+  },
+  "alternatives/submagic/": {
+    "kind": "alternative",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      "guides/clone-creator-caption-styles/",
+      "alternatives/opusclip/",
+      "alternatives/vizard/",
+      "alternatives/klap/",
+      "guides/free-ai-video-clipper-windows-mac/"
+    ],
+    "zh": {
+      "title": "AutoClip vs Submagic（2026）：免费开源字幕风格克隆与长视频切片替代方案 | AutoClip",
+      "lede": "如果你喜欢 Submagic 的动态高光字幕模板，但不想为 2–5 分钟短视频按月付 $19–$69 订阅费，也不想把 1–3 小时播客先裁短再上传云端，开源本地工具 AutoClip（v1.7.7）提供 AI 风格克隆、36 款免费模板与零水印本地渲染；如果你更看重免安装浏览器剪辑、内置 Storyblocks B-Roll 和 AI 声音降噪，Submagic 依然更省事。",
+      "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7 与 Submagic 官方定价页（submagic.co/pricing）",
+      "verdict": [
+        "一句话结论",
+        "AutoClip（v1.7.7）胜在免费 MIT 开源、无水印、不限视频时长与月度条数，支持用 AI 风格克隆（Style Cloner）从任意爆款参考短片一键提取可复用字幕模板，同时从 1–6 小时播客/直播本地切片并免费导出剪映 / Premiere / 达芬奇时间轴；Submagic 胜在纯浏览器即开即用、内置 Storyblocks 正版 B-Roll/音效库以及一键 AI 音频降噪。"
+      ],
+      "table": {
+        "heading": "AutoClip vs Submagic 核心维度客观对比（附官方来源）",
+        "intro": "下表 Submagic 各档位价格、月度额度、单条时长上限与画质均于 2026-12-16 直接核对自 submagic.co/pricing；AutoClip 仅列 v1.7.7 正式版已上线能力。",
+        "columns": [
+          "对比维度",
+          "AutoClip（v1.7.7 开源本地）",
+          "Submagic（云端 SaaS）",
+          "官方来源与查证日期"
+        ],
+        "rows": [
+          [
+            "定价与免费额度",
+            "软件本体 MIT 开源永久免费：无水印、无月度条数上限、无订阅费。使用云端 LLM 仅向自有 API 服务商按量付费（实测 1h43m 访谈出 10 条成片文本模型约 ¥0.09）；接本地 Ollama / LM Studio 时零云端 API 费。",
+            "免费试用仅含一次性少量额度且导出带 Submagic 水印。Starter $19/月（年付 $12/月，$144/年）含 45 积分（约 15 条加字幕视频）；Pro $39/月（年付 $23/月，$276/年）含 120 积分（约 40 条）；Business $69/月（年付 $41/月，$492/年）含 300 积分（约 100 条）。",
+            {
+              "label": "submagic.co/pricing（2026-12-16）",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "单条视频时长与长视频切片",
+            "直接本地处理 1–6 小时播客、访谈、课程和 15–30 GB Twitch/OBS 直播录像，自动挑出多条高光成片，不受 2 分钟或 30 分钟时长上限约束。",
+            "Starter 单条上限 2 分钟（1080p 30 FPS）；Pro 单条上限 5 分钟（2K 30 FPS）；Business 单条上限 30 分钟（4K 60 FPS），更偏重已有短片二次加字幕包装。",
+            {
+              "label": "submagic.co/pricing（2026-12-16）",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "爆款字幕样式与风格克隆",
+            "内置 + 热更新 36 款免费模板（涵盖杂志衬线、影院遮幅、3D 人像穿背与主播分屏）+ 本地 AI 风格克隆（拖入参考短片约 60 秒提取字体、高亮色、动效与安全区为可共享 .zip 模板）+ Brand Kit 品牌色。",
+            "内置热门创作者同款动态字幕预设、表情符号与自动缩放，Pro/Business 起开放 Brand Kit 与最多 30 套自定义模板（Business）。",
+            {
+              "label": "submagic.co/pricing（2026-12-16）",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "语音转写与文本重剪",
+            "支持作者字幕 / SRT 或本机 Whisper / SenseVoice 离线转写（不上传原片），并内置 v1.7.6+ 逐句文本重剪（Edit by sentence），跨草稿选句重排试听且保留原稿。",
+            "云端自动语音识别与文本裁切，Pro 起含 AI 去气口/停顿与 AI 音频降噪。",
+            {
+              "label": "submagic.co/pricing（2026-12-16）",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "B-Roll 素材库与 NLE 工程导出",
+            "免费开源版即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程；暂无内置版权 B-Roll 图库/音效库。",
+            "Starter 含免费 B-Roll 与音效，Pro 起内置 Storyblocks B-Roll 与音频库，适合不想切剪辑软件的纯云端用户。",
+            {
+              "label": "submagic.co/pricing（2026-12-16）",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "安装方式、隐私与自动化",
+            "桌面端本地渲染，不上传原片；Apple Silicon macOS 已通过 Apple 公证并支持官方 Homebrew（brew install --cask autoclip）；Windows 10/11 x64 暂未代码签名（首次 SmartScreen 放行）；暂不支持 Intel Mac；自带开源 CLI 与 MCP Server。",
+            "纯浏览器云端处理，免安装、不挑电脑配置；Business 档含 100 分钟/月 API 与集成额度。",
+            {
+              "label": "submagic.co/pricing（2026-12-16）",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ]
+        ],
+        "note": "说明：Submagic 价格与积分规则核证自 2026-12-16 官网，不同时间可能有促销调整；AutoClip 为 MIT 开源本地软件，不含云端托管空间与付费图库。"
+      },
+      "sections": [
+        {
+          "h": "什么时候选 AutoClip，什么时候继续用 Submagic？",
+          "p": "把工具放回各自最擅长的环节，比盲目替换更重要：",
+          "items": [
+            "优先选 AutoClip：你的源素材是 30 分钟到 4 小时的播客、访谈、网课或直播回放，想免费无水印批量切出几十条短片；想用 AI 风格克隆把参考博主的字幕排版沉淀为本机 .zip 模板反复复用；或需要免费导出剪映 / Premiere / 达芬奇工程以及接入 CLI / MCP 自动化。",
+            "优先选 Submagic：你手头大多是已经拍好的 1–3 分钟口播短片，希望零安装打开浏览器一键加动态字幕、Emoji、Storyblocks B-Roll 和 AI 声音降噪，并且预算可接受 $12–$41/月年付订阅。",
+            "AutoClip 的诚实局限：必须安装本地桌面应用（不支持 Intel Mac，Windows 首次有 SmartScreen 提示），需自备 API Key 或运行本地 Ollama，且没有内置 Storyblocks 等付费 B-Roll 素材库。"
+          ]
+        },
+        {
+          "h": "4 步把你的爆款字幕风格迁移到 AutoClip（免费无水印）",
+          "p": "用一条你最满意的过往短片，5 分钟即可把视觉风格迁到本机：",
+          "ordered": true,
+          "items": [
+            "安装 AutoClip v1.7.7：macOS Apple Silicon 可直接终端运行 brew install --cask autoclip 或下载已公证 .dmg；Windows x64 下载官方 .exe 安装包。",
+            "配置本地或云端模型：在设置中填入自有 API Key 或连接本机 Ollama / LM Studio，开启本机 Whisper / SenseVoice 离线转写。",
+            "用 AI 风格克隆复刻字幕样式：将你喜欢的参考短片拖入 Style Cloner，约 60 秒生成本机字幕与排版模板，微调字号与高亮色后导出 .zip 永久复用。",
+            "批量出片或导出到剪映 / PR：导入整期长视频批量渲染无水印 9:16 成片，或一键导出原生时间轴工程继续叠加自己的 B-Roll 与音效。"
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Submagic 常见问题（FAQ）",
+      "faq": [
+        [
+          "AutoClip 可以免费做出类似 Alex Hormozi / Submagic 的逐词高亮动态字幕吗？",
+          "可以。AutoClip 内置与热更新 36 款免费模板，支持逐词高亮、双语字幕、安全区控制与 Brand Kit 配色；更进一步，你还可以把任意参考短片拖进 AI Style Cloner，约 60 秒自动提取其字幕样式为可复用本机模板，无水印也无月度条数限制。"
+        ],
+        [
+          "Submagic 和 AutoClip 在处理长视频时有什么本质区别？",
+          "根据 2026-12-16 的 Submagic 官方定价页，Starter 档单条上限 2 分钟、Pro 档 5 分钟、Business 档 30 分钟；而 AutoClip 是专为长视频转短片设计的本地流水线，可直接吃下 1–6 小时播客、访谈或十几 GB OBS/Twitch 录像，在本机自动选段、逐句重剪并批量出片。"
+        ],
+        [
+          "macOS 上怎么最快安装并验证 AutoClip？",
+          "Apple Silicon Mac（M 系列，macOS 13+）已通过 Apple Developer ID 签名与 Apple 官方公证，并且已正式入库 Homebrew 官方 Cask：终端执行 brew install --cask autoclip 即可安装，开箱直接打开。"
+        ],
+        [
+          "AutoClip 有内置 Storyblocks 版权 B-Roll 素材库吗？",
+          "目前没有内置版权图库 B-Roll。如果你需要精细叠加 B-Roll，可以用 AutoClip 免费导出原生剪映 / CapCut、Premiere Pro、DaVinci Resolve 或 Final Cut Pro 时间轴工程，保留全部剪辑点与字幕轨道后再补 B-Roll。"
+        ]
+      ],
+      "sources_heading": "官方查证来源（核证日期：2026-12-16）",
+      "sources": [
+        {
+          "label": "Submagic 官方定价与各档位限制 — https://www.submagic.co/pricing",
+          "url": "https://www.submagic.co/pricing"
+        },
+        {
+          "label": "AutoClip GitHub 仓库与 v1.7.7 发布 — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "AutoClip AI 风格克隆专题 — https://autoclip.tv/features/style-cloner/",
+          "url": "https://autoclip.tv/features/style-cloner/"
+        }
+      ]
+    },
+    "en": {
+      "title": "AutoClip vs Submagic (2026): Free Open-Source Style Cloner & Clipper Alternative | AutoClip",
+      "lede": "Love Submagic's viral dynamic captions but don't want $19–$69/month credit caps or 2–5 minute duration limits? AutoClip (v1.7.7) is a free MIT open-source local alternative with AI Style Cloner (clone any creator's caption look in ~60s), 36 templates, and full 1–6 hour long-video clipping—while Submagic still wins if you want a browser app with built-in Storyblocks B-Roll.",
+      "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 against Submagic's official pricing page (submagic.co/pricing)",
+      "verdict": [
+        "Bottom line",
+        "Choose AutoClip (v1.7.7) for free MIT open-source local rendering with zero watermarks, zero monthly video caps, full 1–6 hour podcast/VOD clipping, AI Style Cloner + 36 free templates, Edit by sentence remixing, official Homebrew Cask install (brew install --cask autoclip), and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Submagic for a zero-install browser workflow with built-in Storyblocks B-Roll and one-click AI audio cleanup."
+      ],
+      "table": {
+        "heading": "Side-by-side comparison with verified official sources",
+        "intro": "Every Submagic tier price, credit limit, duration cap and resolution below was verified on 2026-12-16 directly from submagic.co/pricing. AutoClip lists only shipped v1.7.7 features.",
+        "columns": [
+          "Dimension",
+          "AutoClip (v1.7.7 Local Open Source)",
+          "Submagic (Cloud SaaS)",
+          "Verified source & date"
+        ],
+        "rows": [
+          [
+            "Pricing & monthly limits",
+            "Free forever under MIT license: zero watermarks, unlimited local renders, no subscription. Cloud LLM calls bill directly to your own API key (~CNY 0.09 text-model cost in our 1h43m -> 10 clips benchmark), or $0 in cloud fees with local Ollama / LM Studio.",
+            "Free trial includes watermarked exports. Starter: $19/mo ($12/mo billed yearly at $144) for 45 credits (~15 captioned videos). Pro: $39/mo ($23/mo yearly at $276) for 120 credits (~40 videos). Business: $69/mo ($41/mo yearly at $492) for 300 credits (~100 videos).",
+            {
+              "label": "submagic.co/pricing (2026-12-16)",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "Video duration & long-form clipping",
+            "Handles full 1–6 hour podcasts, lectures and 15–30 GB OBS/Twitch VODs locally—finds highlights, reframes speakers, and batch-renders clips with zero minute caps.",
+            "Starter caps at 2-minute duration (1080p 30 FPS); Pro caps at 5 minutes (2K 30 FPS); Business caps at 30 minutes (4K 60 FPS)—geared primarily toward short-form styling.",
+            {
+              "label": "submagic.co/pricing (2026-12-16)",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "Caption templates & Style Cloner",
+            "36 free built-in & hot-updatable templates plus local AI Style Cloner: drop any reference short and clone its typography, highlight colors, layout and safe zones into a reusable .zip template in ~60 seconds.",
+            "Curated creator-style animated caption presets and auto-emojis; Brand Kit on Pro+ and up to 30 custom templates on Business.",
+            {
+              "label": "submagic.co/pricing (2026-12-16)",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "Transcription & text editing",
+            "Uses creator captions / SRT or offline local Whisper / SenseVoice transcription (zero media upload), plus Edit by sentence remixing to reorder and audition lines across drafts.",
+            "Cloud speech recognition, text-based trimming, plus AI silence/bad-take removal and AI audio cleanup on Pro+.",
+            {
+              "label": "submagic.co/pricing (2026-12-16)",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "B-Roll library & NLE export",
+            "Free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro; no built-in paid stock B-Roll library.",
+            "Includes free B-Roll/audio on Starter and Storyblocks B-Roll/audio library on Pro+ for all-in-one browser editing.",
+            {
+              "label": "submagic.co/pricing (2026-12-16)",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ],
+          [
+            "Install, privacy & automation",
+            "Local desktop rendering (raw footage stays on disk); Apple Silicon macOS is Apple-notarized and on official Homebrew Cask (brew install --cask autoclip); Windows x64 has a one-time SmartScreen prompt; no Intel Mac yet; ships open-source CLI + MCP server.",
+            "Zero-install cloud web app on any device; Business plan includes 100 min/mo API & integrations.",
+            {
+              "label": "submagic.co/pricing (2026-12-16)",
+              "url": "https://www.submagic.co/pricing"
+            }
+          ]
+        ],
+        "note": "Accuracy note: Submagic prices and credit caps were checked on submagic.co/pricing on 2026-12-16; check live billing terms before subscribing."
+      },
+      "sections": [
+        {
+          "h": "Who should choose AutoClip vs Submagic?",
+          "p": "Pick the tool built for your actual bottleneck:",
+          "items": [
+            "Choose AutoClip if you start from 30-minute to 4-hour podcasts, interviews, courses or game VODs, want watermark-free unlimited local clips, want to clone any creator's caption aesthetic into a portable .zip template with AI Style Cloner, or need native CapCut / Premiere Pro / DaVinci Resolve / FCP timelines and CLI/MCP automation.",
+            "Choose Submagic if you primarily upload already-short 1–3 minute talking-head videos, want zero local setup in a browser, and rely on built-in Storyblocks B-Roll and cloud AI audio cleanup.",
+            "AutoClip's honest trade-offs: requires local desktop installation (no Intel Mac yet; Windows x64 shows a one-time SmartScreen prompt while code signing is pending), requires your own LLM API key or local Ollama/LM Studio, and does not bundle a stock B-Roll library."
+          ]
+        },
+        {
+          "h": "Switch from Submagic to AutoClip in 4 steps",
+          "p": "Clone your existing visual look locally in about 5 minutes before changing any subscription:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (or download the Apple-notarized .dmg); on Windows x64 run the official .exe installer.",
+            "Connect your model: paste your own API key in Settings -> Providers & models, or connect local Ollama / LM Studio for $0 cloud API fees, with offline Whisper / SenseVoice transcription.",
+            "Clone your caption look with Style Cloner: drop one of your favorite short clips into AI Style Cloner to extract its typography, highlight colors and framing into a reusable local .zip template in ~60 seconds.",
+            "Batch-clip long videos or export to your NLE: render watermark-free 9:16 clips locally with covers and post copy, or export native CapCut / Premiere / DaVinci timelines whenever you want custom B-Roll."
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Submagic FAQ",
+      "faq": [
+        [
+          "Can AutoClip clone Hormozi-style or Submagic-style word-by-word captions for free?",
+          "Yes. AutoClip ships 36 free templates with word-level emphasis, safe-zone framing and Brand Kit colors—and includes local AI Style Cloner so you can drop any reference short clip and extract its caption style into a reusable .zip template with zero watermarks or monthly caps."
+        ],
+        [
+          "What is the main workflow difference between Submagic and AutoClip?",
+          "Submagic focuses primarily on styling short clips in the browser (Starter caps videos at 2 minutes, Pro at 5 minutes, Business at 30 minutes per submagic.co/pricing on 2026-12-16). AutoClip is an end-to-end local desktop clipper built to turn 1–6 hour podcasts, interviews and OBS/Twitch VODs into full batches of Shorts, covers and post copy."
+        ],
+        [
+          "Can I install AutoClip via Homebrew on macOS?",
+          "Yes. AutoClip is in the official Homebrew Cask repository—run brew install --cask autoclip on Apple Silicon macOS 13+. Builds from v1.7.3+ are signed with Apple Developer ID and notarized by Apple to open directly."
+        ],
+        [
+          "Does AutoClip include Storyblocks stock B-Roll like Submagic?",
+          "No. AutoClip does not bundle paid stock B-Roll libraries. Instead, the free MIT edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro so you can layer your own B-Roll without losing cuts or captions."
+        ]
+      ],
+      "sources_heading": "Verified official sources (checked 2026-12-16)",
+      "sources": [
+        {
+          "label": "Submagic official pricing & plan limits — https://www.submagic.co/pricing",
+          "url": "https://www.submagic.co/pricing"
+        },
+        {
+          "label": "AutoClip GitHub repository & v1.7.7 release — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "AutoClip AI Style Cloner — https://autoclip.tv/en/features/style-cloner/",
+          "url": "https://autoclip.tv/en/features/style-cloner/"
+        }
+      ]
+    }
+  },
+  "alternatives/descript/": {
+    "kind": "alternative",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      "alternatives/opusclip/",
+      "alternatives/vizard/",
+      "alternatives/submagic/",
+      "guides/free-ai-video-clipper-windows-mac/",
+      "guides/podcast-to-shorts/"
+    ],
+    "zh": {
+      "title": "AutoClip vs Descript（2026）：免费开源本地「逐句文本剪辑」与切片替代方案 | AutoClip",
+      "lede": "如果你用 Descript 主要是为了按文字稿逐句删改、从长播客切出短视频，但不想按席位每月付 $16–$65 且受 10–40 小时转写时长限制，开源本地桌面工具 AutoClip（v1.7.7）内置「逐句重剪（Edit by sentence）」、本地 Whisper / SenseVoice 离线转写与一键竖屏切片；但如果你需要全功能云端多轨剪辑台、AI 声音克隆（Overdub）、AI 虚拟主播与团队在线批注，Descript 仍是更完整的云端工作室。",
+      "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7 与 Descript 官方定价页（descript.com/pricing）",
+      "verdict": [
+        "一句话结论",
+        "AutoClip（v1.7.7）胜在 MIT 免费开源、无水印、无每月 10–40 小时媒体/转写时长限制、全部在本地渲染，内置「逐句重剪（Edit by sentence）」与批量长转短出片、36 款模板 + AI 风格克隆、Homebrew 一键安装与免费剪映 / Premiere / 达芬奇时间轴导出；Descript 胜在成熟的多轨文档式全能剪辑体验、Underlord AI 助手、Studio Sound 声音修复、Overdub 语音克隆与多人云端审片协作。"
+      ],
+      "table": {
+        "heading": "AutoClip vs Descript 核心维度客观对比（附官方来源）",
+        "intro": "下表 Descript 各档位价格、每月媒体小时数、AI 积分与导出画质均于 2026-12-16 直接核对自 descript.com/pricing；AutoClip 仅列 v1.7.7 正式版已上线能力。",
+        "columns": [
+          "对比维度",
+          "AutoClip（v1.7.7 开源本地）",
+          "Descript（云端订阅剪辑室）",
+          "官方来源与查证日期"
+        ],
+        "rows": [
+          [
+            "免费版与付费席位定价",
+            "MIT 开源永久免费：无席位费、无水印、无每月媒体小时上限。云端 LLM 仅按自有 API Key 实耗向服务商付费；接本地 Ollama / LM Studio 时零云端费用。",
+            "Free $0（带水印/基础额度）；Hobbyist $24/人/月（年付 $16/月，10 媒体小时/月，400 AI 积分，1080p 去水印，1 席位）；Creator $35/人/月（年付 $24/月，30 媒体小时/月，800 AI 积分，4K 去水印，最多 3 席位）；Business $65/人/月（年付 $50/月，40 媒体小时/月，1,500 AI 积分，最多 5 席位）。",
+            {
+              "label": "descript.com/pricing（2026-12-16）",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "文本剪辑能力边界",
+            "v1.7.6+ / v1.7.7 内置「逐句重剪（Edit by sentence）」：从同一项目同语种不同草稿中挑选句子、拖拽重排、即时试听并另存新剪辑（保留原稿），专为长视频提炼高光短片打造。",
+            "完整的文档式多轨音视频编辑器：支持像改 Word 一样删改整期播客、多轨混音、Underlord AI 协同剪辑、自动去口癖与长篇精剪。",
+            {
+              "label": "descript.com/pricing（2026-12-16）",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "转写时长与本地隐私",
+            "支持作者字幕 / SRT 与本机 Whisper / SenseVoice 离线转写，无每月 10/30/40 小时配额限制，十几 GB 原片全程不离开本机磁盘。",
+            "按档位限制每月 10 / 30 / 40 媒体小时，素材需同步至 Descript 云端工程进行转写与协作。",
+            {
+              "label": "descript.com/pricing（2026-12-16）",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "批量长转短与视觉包装",
+            "贴一个链接或导入原片，自动批产 10+ 条竖屏成片 + 36 款模板 / AI 风格克隆 + 封面图 + 各平台发布文案，同时适配抖音 / 小红书 / B 站 / TikTok / Shorts / Reels。",
+            "内置 Create Clips 功能与模板，但核心定位仍是全流程长片与播客剪辑，中文平台模板与零风控交付包并非重点。",
+            {
+              "label": "descript.com/pricing（2026-12-16）",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "音频克隆、配音与团队协作",
+            "暂无 AI 声音克隆、虚拟人像或云端多人实时批注；提供便携 .zip 模板分享与免费原生剪映 / Premiere / DaVinci / FCP 时间轴工程导出。",
+            "内置 Underlord、30+ 语种视频翻译配音、Brand Studio（Business）与多席位团队云端批注协作。",
+            {
+              "label": "descript.com/pricing（2026-12-16）",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "安装与开发者工作流",
+            "Apple Silicon macOS 已通过 Apple 公证并入库官方 Homebrew（brew install --cask autoclip）；Windows 10/11 x64 可用（首次 SmartScreen 放行）；暂不支持 Intel Mac；自带开源 CLI、MCP Server 与 Docker。",
+            "桌面端 + 浏览器云端协同，闭源 SaaS 订阅制，面向内容团队而非开源本地 CLI/MCP 流水线。",
+            {
+              "label": "descript.com/pricing（2026-12-16）",
+              "url": "https://www.descript.com/pricing"
+            }
+          ]
+        ],
+        "note": "诚实对比说明：AutoClip 不是要替代 Descript 的完整多轨播客后期工作室；如果你的核心痛点是「把长视频高效切短、逐句重排金句、免月费本地离线跑」，AutoClip 是更轻量且零订阅成本的开源选择。"
+      },
+      "sections": [
+        {
+          "h": "什么场景适合用 AutoClip 替代 Descript？",
+          "p": "按真实工作流分工最不容易踩坑：",
+          "items": [
+            "优先选 AutoClip：你的核心需求是从 1–4 小时访谈、播客、网课或直播里批量切短视频、按句子重排高光金句（Edit by sentence）、本机离线转写不限小时数、免费导出 4K/原画质与剪映/PR/达芬奇时间轴，或用 CLI / MCP 接入 AI Agent 批处理。",
+            "继续留用 Descript：你需要完整的长片多轨文档式精剪、AI 语音克隆补录（Overdub）、30+ 语种自动配音、AI 虚拟人或 3–5 人团队云端实时审片批注。",
+            "二者组合用法：很多播客团队用 Descript 剪完 1 小时完整长片，再用免费的 AutoClip 在本地批量切出 10–20 条竖屏 Shorts / 抖音 / 小红书，省去额外购买 OpusClip / Vizard 订阅的费用。"
+          ]
+        },
+        {
+          "h": "在 AutoClip 中 4 步上手「逐句重剪 + 批量出片」",
+          "p": "先拿一段 15–30 分钟访谈素材实测一次：",
+          "ordered": true,
+          "items": [
+            "安装正式版 v1.7.7：Apple Silicon Mac 运行 brew install --cask autoclip 或下载已公证 .dmg；Windows x64 下载 .exe 安装包。",
+            "接入本地或云端模型：填写自有 LLM API Key 或本地 Ollama / LM Studio，开启本机 Whisper / SenseVoice 离线转写（不限小时数）。",
+            "一键生成候选草稿并逐句重剪：查看 AI 挑出的候选高光，用「Edit by sentence（逐句重剪）」跨草稿挑选最强金句、调整语序、点击试听并另存为新剪辑，原稿自动保留。",
+            "渲染交付包或导出 NLE 工程：套用 36 款免费模板或 AI 风格克隆，批量输出无水印竖屏成片、封面与文案，或在已连接支持的平台上批量排期发布。"
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Descript 常见问题（FAQ）",
+      "faq": [
+        [
+          "AutoClip 的「逐句重剪」和 Descript 的文本剪辑有什么区别？",
+          "Descript 是全功能多轨文档式音视频编辑器，适合从头到尾精修整期 1 小时节目；AutoClip v1.7.6+ 的「逐句重剪（Edit by sentence）」聚焦短视频高光重组——允许你从同一项目同语种的不同草稿中抽句、重排顺序、试听节奏并另存新剪辑，同时自动产出竖屏字幕、封面与发布文案。"
+        ],
+        [
+          "AutoClip 有每月 10 小时或 30 小时的转写时长限制吗？",
+          "没有。AutoClip 使用本机 Whisper / SenseVoice 离线转写或直接复用作者自带字幕/SRT，没有每席位每月的媒体小时配额，也没有 720p 水印限制。"
+        ],
+        [
+          "AutoClip 支持像 Descript 一样把剪好的片段导出到 Premiere Pro 或 DaVinci Resolve 吗？",
+          "支持，且免费开源版即内置原生剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve 和 Final Cut Pro 时间轴工程导出。"
+        ],
+        [
+          "AutoClip 的局限是什么？",
+          "AutoClip 需要本机安装桌面端（支持 Apple Silicon macOS 13+ 与 Windows 10/11 x64，暂不支持 Intel Mac，Windows 首次仍有 SmartScreen 提示），需自备 API Key 或本地 Ollama，且不含 AI 语音克隆（Overdub）、虚拟人或云端多席位审片协作。"
+        ]
+      ],
+      "sources_heading": "官方查证来源（核证日期：2026-12-16）",
+      "sources": [
+        {
+          "label": "Descript 官方定价与媒体小时配额 — https://www.descript.com/pricing",
+          "url": "https://www.descript.com/pricing"
+        },
+        {
+          "label": "AutoClip GitHub 仓库与 v1.7.7 发布 — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "AutoClip vs OpusClip 对比 — https://autoclip.tv/alternatives/opusclip/",
+          "url": "https://autoclip.tv/alternatives/opusclip/"
+        }
+      ]
+    },
+    "en": {
+      "title": "AutoClip vs Descript (2026): Free Open-Source Local Alternative for Text-Based Clipping | AutoClip",
+      "lede": "Using Descript mainly to cut podcasts by text and export vertical shorts, but tired of $16–$65/seat/month plans and 10–40 media-hour caps? AutoClip (v1.7.7) is a free MIT open-source local alternative with Edit by sentence remixing, unlimited offline Whisper transcription, and batch Shorts rendering—while Descript remains better for full multitrack cloud podcast production and AI dubbing.",
+      "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 against Descript's official pricing page (descript.com/pricing)",
+      "verdict": [
+        "Bottom line",
+        "Choose AutoClip (v1.7.7) for free MIT open-source local clipping with Edit by sentence remixing across drafts, unlimited offline Whisper / SenseVoice transcription (zero monthly media-hour caps), 36 templates + AI Style Cloner, official Homebrew Cask install (brew install --cask autoclip), and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Descript if you need a full multitrack document-style cloud studio with Underlord AI, Overdub voice cloning, 30+ language dubbing, and multi-seat team review."
+      ],
+      "table": {
+        "heading": "Side-by-side comparison with verified official sources",
+        "intro": "Every Descript tier price, media-hour cap, AI credit pool and resolution limit below was verified on 2026-12-16 directly from descript.com/pricing. AutoClip lists only shipped v1.7.7 features.",
+        "columns": [
+          "Dimension",
+          "AutoClip (v1.7.7 Local Open Source)",
+          "Descript (Cloud Subscription Studio)",
+          "Verified source & date"
+        ],
+        "rows": [
+          [
+            "Pricing & per-seat tiers",
+            "MIT open-source and free forever: no per-seat fees, no watermarks, no monthly media-hour caps. Pay only your own cloud LLM API usage—or $0 in cloud fees with local Ollama / LM Studio.",
+            "Free ($0, watermarked); Hobbyist $24/seat/mo ($16/mo yearly, 1 seat, 10 media hrs/mo, 400 AI credits, 1080p watermark-free); Creator $35/seat/mo ($24/mo yearly, up to 3 seats billed separately, 30 media hrs/mo, 800 AI credits, 4K); Business $65/seat/mo ($50/mo yearly, up to 5 seats, 40 media hrs/mo, 1,500 AI credits).",
+            {
+              "label": "descript.com/pricing (2026-12-16)",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "Text-based editing scope",
+            "Edit by sentence (v1.7.6+ / v1.7.7): pull lines from different drafts in the same project and language, reorder, audition and save a new cut while keeping originals—purpose-built for punchy short clips.",
+            "Full document-style multitrack audio/video editor for editing entire long-form episodes like a doc, paired with Underlord AI co-editor.",
+            {
+              "label": "descript.com/pricing (2026-12-16)",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "Transcription hours & privacy",
+            "Uses creator captions / SRT or unlimited offline local Whisper / SenseVoice transcription—multi-GB raw recordings never leave your computer.",
+            "Metered at 10 / 30 / 40 media hours per month depending on tier; projects sync through Descript's cloud workspace.",
+            {
+              "label": "descript.com/pricing (2026-12-16)",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "Long-to-short batch clipping",
+            "Paste a link or drop a file to batch-generate 10+ vertical Shorts with 36 templates, AI Style Cloner, covers and platform-native post copy for YouTube Shorts, TikTok, Reels, Douyin, Xiaohongshu & Bilibili.",
+            "Includes Create Clips and templates inside its broader podcast/video studio; less specialized for multi-platform short packaging + Chinese platforms.",
+            {
+              "label": "descript.com/pricing (2026-12-16)",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "Voice cloning, dubbing & team seats",
+            "No AI voice cloning, avatars, or hosted multi-seat commenting; offers portable .zip template sharing and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro timeline export.",
+            "Includes Underlord AI, 30+ language video translation/dubbing, Brand Studio (Business), and multi-seat cloud collaboration.",
+            {
+              "label": "descript.com/pricing (2026-12-16)",
+              "url": "https://www.descript.com/pricing"
+            }
+          ],
+          [
+            "Install & developer automation",
+            "Apple Silicon macOS is signed & Apple notarized and available via official Homebrew (brew install --cask autoclip); Windows 10/11 x64 supported (one-time SmartScreen prompt); no Intel Mac yet; open-source CLI, MCP server & Docker.",
+            "Closed-source desktop + cloud SaaS aimed at creative teams rather than open-source local CLI/MCP automation.",
+            {
+              "label": "descript.com/pricing (2026-12-16)",
+              "url": "https://www.descript.com/pricing"
+            }
+          ]
+        ],
+        "note": "Honest positioning: AutoClip does not try to replace Descript as a full multitrack cloud podcast DAW. If your real goal is turning long interviews into Shorts locally with sentence-level remixing and zero subscription caps, AutoClip removes the recurring seat tax."
+      },
+      "sections": [
+        {
+          "h": "When to pick AutoClip vs Descript",
+          "p": "Match the tool to the job—or combine them:",
+          "items": [
+            "Pick AutoClip if you want to turn 1–4 hour podcasts, lectures or streams into batches of vertical Shorts locally, remix standout sentences across drafts (Edit by sentence), transcribe unlimited hours offline with Whisper/SenseVoice, export native NLE timelines for free, or automate via CLI / MCP.",
+            "Keep Descript if you need full multitrack long-form editing in a doc interface, Studio Sound / Overdub voice cloning, 30+ language AI dubbing, AI avatars, or hosted team commenting across 3–5 seats.",
+            "Popular hybrid workflow: edit the master long-form episode in Descript (or your NLE), then feed the final video into free local AutoClip to generate 10–20 styled Shorts, covers and post kits without paying a second clipping subscription."
+          ]
+        },
+        {
+          "h": "Try sentence-based remixing & local clipping in 4 steps",
+          "p": "Test on one 15–30 minute interview before changing your workflow:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon macOS run brew install --cask autoclip (or download the Apple-notarized .dmg); on Windows x64 download the .exe installer.",
+            "Connect a model: add your own LLM API key in Settings or connect local Ollama / LM Studio, and enable offline Whisper / SenseVoice transcription with zero monthly hour caps.",
+            "Generate highlights and Edit by sentence: inspect AI picks, pull the strongest lines across drafts, reorder and audition your new cut while preserving the originals.",
+            "Render or export to your NLE: apply one of 36 templates or AI Style Cloner, export watermark-free clips + covers + post copy (or batch-schedule on supported platforms), or open the native timeline in Premiere / DaVinci / CapCut."
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Descript FAQ",
+      "faq": [
+        [
+          "How does AutoClip's Edit by sentence compare to Descript's text-based editor?",
+          "Descript is a full multitrack document-style editor for mastering entire long-form podcasts and videos. AutoClip's Edit by sentence (v1.7.6+) focuses on short-form remixing: pull lines from different drafts in the same project and language, reorder, audition, and save a new short cut with captions, covers and post copy—all locally and free."
+        ],
+        [
+          "Does AutoClip cap monthly transcription or media hours like Descript?",
+          "No. AutoClip runs offline Whisper / SenseVoice locally (or reuses creator captions / SRT files) with zero monthly media-hour caps and zero watermarks."
+        ],
+        [
+          "Can AutoClip export rough cuts to Premiere Pro, DaVinci Resolve or Final Cut Pro?",
+          "Yes. The free MIT open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro."
+        ],
+        [
+          "What are AutoClip's honest limitations compared to Descript?",
+          "AutoClip requires desktop installation (Apple Silicon macOS 13+ signed & notarized; Windows 10/11 x64 unsigned SmartScreen prompt; no Intel Mac yet), needs your own API key or local Ollama/LM Studio, and does not include AI voice cloning (Overdub), avatars or hosted multi-seat cloud collaboration."
+        ]
+      ],
+      "sources_heading": "Verified official sources (checked 2026-12-16)",
+      "sources": [
+        {
+          "label": "Descript official pricing & media-hour limits — https://www.descript.com/pricing",
+          "url": "https://www.descript.com/pricing"
+        },
+        {
+          "label": "AutoClip GitHub repository & v1.7.7 release — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "AutoClip vs OpusClip comparison — https://autoclip.tv/en/alternatives/opusclip/",
+          "url": "https://autoclip.tv/en/alternatives/opusclip/"
+        }
+      ]
+    }
+  },
+  "alternatives/klap/": {
+    "kind": "alternative",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      "alternatives/opusclip/",
+      "alternatives/vizard/",
+      "alternatives/submagic/",
+      "guides/twitch-vod-to-shorts/",
+      "guides/free-ai-video-clipper-windows-mac/"
+    ],
+    "zh": {
+      "title": "AutoClip vs Klap（2026）：真正免费可下载无水印的开源本地替代方案 | AutoClip",
+      "lede": "Klap.app 免费试用只能在线预览 1 条视频，下载或发布必须升级 $29–$189/月（年付 $14.50–$94.50/月）付费档，且原片最长限 3 小时；开源桌面工具 AutoClip（v1.7.7）在本地免费无限导出无水印成片，支持 4–6 小时 Twitch/OBS 大录像、AI 风格克隆、逐句重剪与原生剪映 / Premiere / 达芬奇时间轴导出。",
+      "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7 与 Klap 官方定价页（klap.app/pricing）",
+      "verdict": [
+        "一句话结论",
+        "AutoClip（v1.7.7）胜在真正免费可下载导出、MIT 开源无水印、无每月 100/300/1,000 条额度限制与 3 小时原片上限，原片留在本机并自带 Homebrew 安装、AI 风格克隆、逐句重剪与免费 NLE 工程导出；Klap 胜在纯浏览器免安装、所有付费档不限绑定社媒账号数且自带帖子数据分析面板与云端 B-Roll 编辑器。"
+      ],
+      "table": {
+        "heading": "AutoClip vs Klap 核心维度客观对比（附官方来源）",
+        "intro": "下表 Klap 价格、免费试用规则、每月条数与 3 小时时长上限均于 2026-12-16 直接核对自 klap.app/pricing（官方标明价格更新于 2026-12-07）；AutoClip 仅列 v1.7.7 已上线能力。",
+        "columns": [
+          "对比维度",
+          "AutoClip（v1.7.7 开源本地）",
+          "Klap.app（云端 SaaS）",
+          "官方来源与查证日期"
+        ],
+        "rows": [
+          [
+            "免费下载与定价",
+            "MIT 开源永久免费下载与导出，无水印、无每月条数上限。云端 LLM 按自有 API Key 实耗向服务商付费（实测 1h43m 访谈 10 条成片文本模型估算约 ¥0.09）；接本地 Ollama 时零云端费用。",
+            "免费试用仅支持 1 条视频在线预览与编辑，下载或发布必须付费。Basic $29/月（年付 $14.50/月，$174/年）含 100 条/月；Pro $59/月（年付 $29.50/月，$354/年）含 300 条/月；Pro+ $189/月（年付 $94.50/月，$1,134/年）含 1,000 条/月。",
+            {
+              "label": "klap.app/pricing（2026-12-16）",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "原片时长与大录像处理",
+            "无 3 小时上限：可在本地直接处理 4–6 小时 Twitch VOD / OBS 15–30 GB 游戏直播录像，支持秒级无损裁掉开播前后私人桌面，零上传等待。",
+            "官方标明单条源视频最长支持 3 小时，通过云端拉取/处理并按生成条数扣减额度。",
+            {
+              "label": "klap.app/pricing（2026-12-16）",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "模板、风格克隆与逐句重剪",
+            "内置 + 热更新 36 款免费模板、本地 AI 风格克隆（约 60 秒提取参考短片样式为 .zip）与逐句重剪（Edit by sentence，跨草稿选句重排保留原稿）。",
+            "内置爆款评分、说话人自动居中、99+ 语种动态字幕，以及含 B-Roll 与开头钩子标题的在线编辑器。",
+            {
+              "label": "klap.app/pricing（2026-12-16）",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "剪辑软件导出（NLE）",
+            "免费开源版原生支持导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程及完整发布包。",
+            "主打云端在线编辑与直接导出/发布成片，不主打本地专业剪辑软件时间轴工程交互。",
+            {
+              "label": "klap.app/pricing（2026-12-16）",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "社媒排期、数据面板与中文平台",
+            "支持 TikTok / Shorts / Reels（可接 Upload-Post 批量排期）、B 站（本机 Cookie）及抖音 / 小红书专属版式与零风控导出交付包；不含跨平台播放量分析后台。",
+            "所有付费档均包含不限数量社媒账号绑定、TikTok / YouTube / Instagram / LinkedIn / Facebook 定时发布与帖子数据统计面板。",
+            {
+              "label": "klap.app/pricing（2026-12-16）",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "安装要求、隐私与开源自动化",
+            "需安装本地桌面端（Apple Silicon macOS 已公证并支持 brew install --cask autoclip；Windows x64 首次有 SmartScreen 提示；暂不支持 Intel Mac）；原片留在本机；自带开源 CLI 与 MCP Server。",
+            "纯浏览器免安装，适合不愿配置桌面环境或 API Key 的纯云端运营团队。",
+            {
+              "label": "klap.app/pricing（2026-12-16）",
+              "url": "https://klap.app/pricing"
+            }
+          ]
+        ],
+        "note": "核证说明：Klap 定价页标注价格更新于 2026-12-07，本文于 2026-12-16 完整核对；其年付方案一次性发放全年条数额度（1,200 / 3,600 / 12,000 条）。"
+      },
+      "sections": [
+        {
+          "h": "选 AutoClip 还是选 Klap？",
+          "p": "按预算、原片长度与运营形态直接做决定：",
+          "items": [
+            "优先选 AutoClip：你需要真正免费且可无水印下载导出成片、经常处理超过 3 小时的播客或游戏直播录像、希望原片留在本机、需要 AI 风格克隆 / 逐句重剪 / 免费 NLE 工程导出，或同时运营中文与海外短视频账号。",
+            "优先选 Klap：你是多账号海外社媒运营团队或代理商，非常看重浏览器零安装、无限社媒账号定时发布 + 内置发布数据面板，且 $14.50–$94.50/月年付预算完全可覆盖。",
+            "AutoClip 的诚实短处：需要本地安装客户端（不支持 Intel Mac，Windows 首次有 SmartScreen 提示）、需自备 API Key 或运行本地 Ollama，且暂无内置社媒播放量数据统计面板。"
+          ]
+        },
+        {
+          "h": "3 分钟开始用 AutoClip 免费无水印出片",
+          "p": "无需绑卡，直接用一条自有长视频验证效果：",
+          "ordered": true,
+          "items": [
+            "安装 v1.7.7 桌面端：Apple Silicon Mac 执行 brew install --cask autoclip 或下载已公证 .dmg；Windows x64 下载官方 .exe。",
+            "配置分析模型：填入自己的 LLM API Key（Qwen、DeepSeek、OpenAI、Gemini 等）或连接本地 Ollama / LM Studio。",
+            "贴链接或拖入本地文件一键出片：选好目标平台与模板，本机渲染无水印成片、封面和文案包，直接下载发布或导出到剪映 / PR / 达芬奇精修。"
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Klap 常见问题（FAQ）",
+      "faq": [
+        [
+          "Klap 免费版可以下载无水印视频吗？AutoClip 呢？",
+          "根据 2026-12-16 的 klap.app/pricing 说明，Klap 免费试用允许在网页预览和编辑 1 条视频的切片，但下载或发布必须购买付费方案（Basic 月付 $29 / 年付 $14.50/月起）。AutoClip 是 MIT 开源软件，下载和本地渲染导出全部免费且无水印。"
+        ],
+        [
+          "超过 3 小时的播客或 Twitch 直播录像 AutoClip 能处理吗？",
+          "可以。Klap 官方标明源视频上限为 3 小时；AutoClip 直接在你的电脑本地运行 FFmpeg 与本地 Whisper / SenseVoice，没有 3 小时源片限制，并支持 OBS 下播自动接管与秒级无损裁掉开播前后私人桌面。"
+        ],
+        [
+          "AutoClip 支持批量定时发布吗？",
+          "支持在已连接且支持定时的海外平台（通过 Upload-Post 等配置）进行批量排期发布，B 站支持本机 Cookie 投稿，抖音与小红书采用零风控导出交付包手动确认发布。"
+        ]
+      ],
+      "sources_heading": "官方查证来源（核证日期：2026-12-16）",
+      "sources": [
+        {
+          "label": "Klap 官方定价与免费试用说明 — https://klap.app/pricing",
+          "url": "https://klap.app/pricing"
+        },
+        {
+          "label": "AutoClip GitHub 仓库与 v1.7.7 发布 — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "Twitch / OBS 直播录像本地切片教程 — https://autoclip.tv/guides/twitch-vod-to-shorts/",
+          "url": "https://autoclip.tv/guides/twitch-vod-to-shorts/"
+        }
+      ]
+    },
+    "en": {
+      "title": "AutoClip vs Klap (2026): Free Open-Source Local Alternative (Download Free, No Watermark) | AutoClip",
+      "lede": "Klap's free trial lets you preview 1 video online, but downloading or posting requires a $29–$189/month ($14.50–$94.50/mo billed yearly) plan and caps source videos at 3 hours. AutoClip (v1.7.7) is a free MIT open-source local alternative with unlimited watermark-free downloads, >3-hour VOD support, AI Style Cloner, Edit by sentence, and native NLE export.",
+      "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 against Klap's official pricing page (klap.app/pricing)",
+      "verdict": [
+        "Bottom line",
+        "Choose AutoClip (v1.7.7) for genuinely free watermark-free downloads under the MIT license, unlimited local clips, no 3-hour source video limit, Apple-notarized macOS + Homebrew Cask install (brew install --cask autoclip), AI Style Cloner, Edit by sentence, and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Klap if you want a zero-install browser workflow with unlimited connected social accounts, built-in post analytics, and cloud B-Roll editing."
+      ],
+      "table": {
+        "heading": "Side-by-side comparison with verified official sources",
+        "intro": "Every Klap plan price, free-trial rule, clip quota and 3-hour source limit below was verified on 2026-12-16 directly from klap.app/pricing (noted as updated December 7, 2026). AutoClip lists only shipped v1.7.7 features.",
+        "columns": [
+          "Dimension",
+          "AutoClip (v1.7.7 Local Open Source)",
+          "Klap.app (Cloud SaaS)",
+          "Verified source & date"
+        ],
+        "rows": [
+          [
+            "Free exports & subscription pricing",
+            "MIT open-source and free to download/render locally forever—zero watermarks, no monthly clip quotas. Pay only your own cloud LLM API usage (~CNY 0.09 text tokens in our 1h43m -> 10 clips benchmark), or $0 with local Ollama.",
+            "Free trial previews/edits 1 video with no card, but downloading or posting requires a paid plan. Basic: $29/mo ($14.50/mo yearly, $174/yr) for 100 clips/mo. Pro: $59/mo ($29.50/mo yearly, $354/yr) for 300 clips/mo. Pro+: $189/mo ($94.50/mo yearly, $1,134/yr) for 1,000 clips/mo.",
+            {
+              "label": "klap.app/pricing (2026-12-16)",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "Max source video length & VODs",
+            "No 3-hour cap: processes 4–6 hour Twitch VODs and 15–30 GB OBS captures locally with instant lossless pre/post desktop trimming and zero upload wait.",
+            "Source videos can run up to 3 hours max on cloud plans; billed by number of generated clips.",
+            {
+              "label": "klap.app/pricing (2026-12-16)",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "Templates, Style Cloner & remixing",
+            "36 free templates, local AI Style Cloner (clone any reference clip's caption style into a portable .zip in ~60s), and Edit by sentence remixing across drafts.",
+            "AI clipping with virality score, active-speaker reframing, 99+ language animated captions, and browser editor with B-Roll & hook titles.",
+            {
+              "label": "klap.app/pricing (2026-12-16)",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "NLE timeline export",
+            "Free open-source edition natively exports CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro timelines plus finished MP4s, covers and copy.",
+            "Focused on browser-based editing and direct social export rather than local NLE project handoff.",
+            {
+              "label": "klap.app/pricing (2026-12-16)",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "Social scheduling, analytics & Chinese platforms",
+            "Supports batch scheduling on supported connected global platforms (via Upload-Post), local cookie for Bilibili, and zero-risk export kits for Douyin/Xiaohongshu; no built-in post-performance analytics dashboard.",
+            "Every paid plan includes unlimited social accounts, scheduling/publishing to TikTok, YouTube, Instagram, LinkedIn and Facebook, plus built-in post analytics.",
+            {
+              "label": "klap.app/pricing (2026-12-16)",
+              "url": "https://klap.app/pricing"
+            }
+          ],
+          [
+            "Setup, privacy & automation",
+            "Local desktop app (Apple Silicon macOS signed & notarized, install via brew install --cask autoclip; Windows x64 has a one-time SmartScreen prompt; no Intel Mac yet); footage stays local; open-source CLI & MCP server.",
+            "Zero-install cloud web app ideal for teams that don't want desktop installs or API keys.",
+            {
+              "label": "klap.app/pricing (2026-12-16)",
+              "url": "https://klap.app/pricing"
+            }
+          ]
+        ],
+        "note": "Accuracy note: Klap pricing and trial terms were checked directly at klap.app/pricing on 2026-12-16. Yearly plans grant the full annual clip pool upfront (1,200 / 3,600 / 12,000 clips)."
+      },
+      "sections": [
+        {
+          "h": "Who should pick AutoClip vs Klap?",
+          "p": "Compare your real monthly clip volume, source video length, and hosting preference:",
+          "items": [
+            "Pick AutoClip if you want free watermark-free downloads without paying $174–$1,134/year, process 3–6 hour podcasts or Twitch/OBS streams locally, want AI Style Cloner + Edit by sentence + free native NLE exports, or want an open-source CLI/MCP pipeline.",
+            "Pick Klap if you manage many global social accounts in the browser, want built-in post analytics + unlimited social connections + cloud B-Roll, and prefer a zero-install subscription.",
+            "AutoClip's honest trade-offs: requires desktop installation (no Intel Mac yet; Windows x64 still shows a one-time SmartScreen prompt), requires your own API key or local Ollama/LM Studio, and does not include a hosted social analytics dashboard."
+          ]
+        },
+        {
+          "h": "Get started with AutoClip in 3 minutes (no credit card)",
+          "p": "Test on any 10–30 minute video locally:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (or download the Apple-notarized .dmg); on Windows x64 download the .exe installer.",
+            "Configure your model: add your own LLM API key (OpenAI, Gemini, DeepSeek, Qwen, OpenRouter) or local Ollama / LM Studio.",
+            "Clip & export locally: paste a link or drop a file, pick your platform and template, and export watermark-free clips, covers, post copy, or native CapCut / Premiere / DaVinci timelines."
+          ]
+        }
+      ],
+      "faq_heading": "AutoClip vs Klap FAQ",
+      "faq": [
+        [
+          "Can I download watermark-free clips for free on Klap vs AutoClip?",
+          "Per klap.app/pricing (checked 2026-12-16), Klap's free trial lets you preview and edit clips from 1 video, but downloading or posting requires a paid plan starting at $14.50/mo billed yearly ($29 month-to-month). AutoClip is MIT open source—downloading and rendering locally is free and watermark-free."
+        ],
+        [
+          "Does AutoClip support source videos longer than 3 hours?",
+          "Yes. Klap caps source videos at 3 hours on its cloud plans; AutoClip runs locally with FFmpeg and offline Whisper / SenseVoice, handling 4–6 hour podcasts and multi-GB Twitch/OBS VODs with lossless pre/post desktop trimming."
+        ],
+        [
+          "Does AutoClip support batch scheduling?",
+          "Yes. AutoClip supports batch scheduling on supported connected global platforms (via Upload-Post), local cookie publishing for Bilibili, and zero-risk export publish kits for Douyin and Xiaohongshu."
+        ]
+      ],
+      "sources_heading": "Verified official sources (checked 2026-12-16)",
+      "sources": [
+        {
+          "label": "Klap official pricing & free trial terms — https://klap.app/pricing",
+          "url": "https://klap.app/pricing"
+        },
+        {
+          "label": "AutoClip GitHub repository & v1.7.7 release — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "label": "Twitch VOD to Shorts local guide — https://autoclip.tv/en/guides/twitch-vod-to-shorts/",
+          "url": "https://autoclip.tv/en/guides/twitch-vod-to-shorts/"
+        }
+      ]
+    }
+  },
+  "guides/free-ai-video-clipper-windows-mac/": {
+    "kind": "guide",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      "guides/first-clips/",
+      "guides/clone-creator-caption-styles/",
+      "alternatives/opusclip/",
+      "alternatives/vizard/",
+      "alternatives/descript/",
+      "guides/local-vs-cloud/"
+    ],
+    "zh": {
+      "title": "Windows 与 Mac 免费开源 AI 视频切片桌面软件（离线本地剪辑 YouTube / 播客转 Shorts）| AutoClip",
+      "lede": "寻找 Windows 10/11 和 Apple Silicon Mac 上真正免费、无水印、无需把几十 GB 原片上传云端的 AI 视频剪辑与切片工具？AutoClip v1.7.7 采用 MIT 开源协议，macOS 已通过 Apple 公证并入库 Homebrew 官方 Cask（brew install --cask autoclip），内置 FFmpeg、本地 Whisper / SenseVoice 离线转写、AI 风格克隆、逐句文本重剪与原生 NLE 工程导出。",
+      "meta_note": "适用版本：AutoClip v1.7.7 · MIT 免费开源 · macOS Apple Silicon（已公证 + Homebrew）与 Windows 10/11 x64",
+      "verdict": [
+        "一句话选型结论",
+        "如果你想要一套安装在 Windows 或 Mac 本机、不收月费、无水印、可离线转写并用本机硬件加速渲染的 AI 长转短工具，AutoClip v1.7.7 开箱即自带 Python 与 FFmpeg，无需折腾命令行依赖，且同时提供桌面端、CLI 与 MCP Server。"
+      ],
+      "table": {
+        "heading": "Windows 与 macOS 桌面安装与本地能力一览（v1.7.7）",
+        "intro": "安装前先核对系统架构、签名公证状态与本机硬件边界，全部为 v1.7.7 实测状态：",
+        "columns": [
+          "项目",
+          "macOS（Apple Silicon）",
+          "Windows（x64）"
+        ],
+        "rows": [
+          [
+            "支持系统",
+            "macOS 13+，Apple Silicon（M1 / M2 / M3 / M4 系列）；暂不支持 Intel Mac。",
+            "Windows 10 / 11（64 位 x64）；支持免管理员权限单用户安装。"
+          ],
+          [
+            "最快安装方式",
+            "官方 Homebrew Cask 一键安装：brew install --cask autoclip；或在官网 / GitHub Releases 下载官方 .dmg 拖入应用程序。",
+            "在官网或 GitHub Releases 下载官方 .exe 安装包直接运行（未安装 WebView2 时自动拉取）。"
+          ],
+          [
+            "系统签名与首次打开",
+            "v1.7.3+ 已通过 Apple Developer ID 签名与 Apple 官方公证，下载后可直接双击打开，无 Gatekeeper 拦截。",
+            "安装包目前尚未完成代码签名，首次启动会触发一次 SmartScreen 提示，核对官方来源后点「更多信息 → 仍要运行」即可。"
+          ],
+          [
+            "内置便携环境",
+            "内置便携 Python 与 FFmpeg（支持 VideoToolbox 硬件加速），无需单独装环境。",
+            "内置便携 Python 与 FFmpeg，下载即用，无需手动配置环境变量。"
+          ],
+          [
+            "离线与 $0 云费方案",
+            "本地 Whisper / SenseVoice 离线转写 + 本地 Ollama / LM Studio 推理，全链路无需向第三方上传视频或支付云端 API 费（视本机内存与算力而定）。",
+            "本地 Whisper / SenseVoice 离线转写 + 本地 Ollama / LM Studio 推理，或自备 Qwen / DeepSeek / OpenAI / Gemini API Key 按量实耗。"
+          ],
+          [
+            "核心出片与导出能力",
+            "长视频一键出片、36 款模板 + AI 风格克隆、逐句重剪（Edit by sentence）、支持平台批量排期，以及免费导出剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 原生工程。",
+            "与 macOS 完全一致的流水线、模板库、风格克隆、逐句重剪、批量排期及原生 NLE 工程导出，另有 CLI 与 MCP Server。"
+          ]
+        ],
+        "note": "透明说明：本机渲染速度受原片时长、是否已有作者字幕以及本机芯片/显存影响；在 2026-10-01 实测中，Apple Silicon Mac 处理 1h43m 带字幕访谈出 10 条成片耗时约 7.5 分钟（文本模型估算约 ¥0.09）。"
+      },
+      "sections": [
+        {
+          "h": "5 步在 Windows / Mac 本机把 YouTube 或本地长视频离线剪成 Shorts",
+          "p": "无需购买任何云端月度套餐，按以下顺序即可跑通首条无水印竖屏短片：",
+          "ordered": true,
+          "items": [
+            "安装 AutoClip v1.7.7：macOS 用户推荐直接执行 brew install --cask autoclip（或下载已公证 .dmg）；Windows x64 用户下载 .exe 安装包。",
+            "选择你的分析模型：想零云端费用且保护隐私，可连接本机 Ollama / LM Studio；追求更高挑片精度与极低单次成本，填入 Qwen、DeepSeek、OpenAI 或 Gemini 自有 API Key 并测试连通。",
+            "导入片源（链接或本地文件）：粘贴有权处理的 YouTube / B 站 / Twitch 链接，或直接拖入本地 MP4 / MKV 播客、网课或 OBS 录像（无字幕时自动启用本机 Whisper / SenseVoice 离线转写）。",
+            "挑选模板与逐句精调：从 36 款模板中选一套或用 AI 风格克隆复刻心仪样式；需要重排金句节奏时，用「逐句重剪（Edit by sentence）」跨草稿抽句试听并保留原稿。",
+            "导出成片、NLE 工程或批量排期：一键保存无水印 9:16/16:9 成片、封面图与发布文案包；也可免费导出到剪映 / PR / 达芬奇精修，或在已连接支持的平台批量排期发布。"
+          ]
+        },
+        {
+          "h": "安装前务必了解的 4 个真实边界（不夸大）",
+          "p": "本地开源软件和云端 SaaS 的取舍非常明确，请按自身设备判断：",
+          "items": [
+            "架构限制：macOS 仅支持 Apple Silicon（M 系列），暂不支持老款 Intel Mac；目前不提供官方云端网页版。",
+            "磁盘空间：处理 2–4 小时 1080p60 播客或游戏直播录像时，建议本机预留 20–40 GB 空间用于缓存与渲染输出。",
+            "Windows 签名状态：Windows x64 安装包的代码签名仍在推进中，首次运行会出现一次 SmartScreen 提醒，请始终从 autoclip.tv 或 github.com/zhouxiaoka/autoclip/releases 下载。",
+            "平台发布边界：YouTube Shorts / TikTok / Reels 等海外平台支持配置后批量排期，B 站支持本机 Cookie 投稿，抖音与小红书采用零风控导出交付包方式而非自动爬虫。"
+          ]
+        }
+      ],
+      "faq_heading": "Windows / Mac 本地 AI 视频切片常见问题（FAQ）",
+      "faq": [
+        [
+          "macOS 可以用 Homebrew 直接安装和升级 AutoClip 吗？",
+          "可以。AutoClip 已正式入库 Homebrew 官方 Cask：安装只需运行 brew install --cask autoclip，后续升级执行 brew upgrade --cask autoclip，且应用已通过 Apple Developer ID 签名与官方公证。"
+        ],
+        [
+          "完全断网/离线状态能把长视频剪成 Shorts 吗？",
+          "导入本地视频文件时，配合本机已下载的 Whisper / SenseVoice 转写模型 + 本地 Ollama / LM Studio 大模型 + 本机 FFmpeg 渲染，整个转写、挑片与渲染过程均可在本机离线运行，无需向任何云端上传视频或字幕。"
+        ],
+        [
+          "为什么其他免费 AI 切片工具都要加水印或限制 60 分钟，AutoClip 不用？",
+          "云端工具需要承担服务器 GPU 渲染与带宽成本，因此用 60 分钟限额、720p 或强制水印引导付费；AutoClip 是 MIT 开源桌面软件，使用你自己的电脑算力完成转写和渲染，所以软件本身永久免费、无水印也不限分钟数。"
+        ],
+        [
+          "支持命令行批处理或让 Claude / Cursor 自动帮我剪视频吗？",
+          "支持。AutoClip 桌面端、CLI 与 MCP Server 共用同一条流水线与数据目录，支持 autoclip produce 命令行批处理，也可通过 uvx autoclip-mcp 或 Agent Skill 让 Claude Code、Cursor、opencode 直接调用。"
+        ]
+      ],
+      "sources_heading": "官方下载与技术文档",
+      "sources": [
+        {
+          "label": "AutoClip GitHub 官方仓库与 v1.7.7 Releases — https://github.com/zhouxiaoka/autoclip/releases/latest",
+          "url": "https://github.com/zhouxiaoka/autoclip/releases/latest"
+        },
+        {
+          "label": "AutoClip 官方文档（安装、模型配置与 CLI/MCP）— https://docs.autoclip.tv/cn/installation",
+          "url": "https://docs.autoclip.tv/cn/installation"
+        }
+      ]
+    },
+    "en": {
+      "title": "Free Open-Source AI Video Clipper for Windows & Mac (Offline YouTube to Shorts) | AutoClip",
+      "lede": "Looking for a genuinely free, watermark-free AI video clipper for Windows 10/11 and Apple Silicon Mac that edits and renders locally without cloud minute limits? AutoClip v1.7.7 is MIT open-source—Apple-notarized on macOS with official Homebrew Cask (brew install --cask autoclip), bundled FFmpeg, offline Whisper / SenseVoice, AI Style Cloner, Edit by sentence, and free native NLE exports.",
+      "meta_note": "Built for AutoClip v1.7.7 · MIT open source · Apple-notarized macOS (Homebrew Cask + .dmg) & Windows 10/11 x64",
+      "verdict": [
+        "Bottom line",
+        "If you want an AI long-to-short clipper installed on your own Windows PC or Mac with zero monthly subscriptions, zero watermarks, offline transcription, and hardware-accelerated local rendering, AutoClip v1.7.7 bundles Python and FFmpeg out of the box—plus a matching CLI and MCP server."
+      ],
+      "table": {
+        "heading": "Windows & macOS desktop install and local specs (v1.7.7)",
+        "intro": "Check OS compatibility, signing status and local workflow specs before installing—every item reflects shipped v1.7.7:",
+        "columns": [
+          "Spec",
+          "macOS (Apple Silicon)",
+          "Windows (x64)"
+        ],
+        "rows": [
+          [
+            "Supported OS",
+            "macOS 13+ on Apple Silicon (M1 / M2 / M3 / M4); no Intel Mac support yet.",
+            "Windows 10 / 11 (64-bit x64); per-user install with no admin rights required."
+          ],
+          [
+            "Fastest install",
+            "Official Homebrew Cask: brew install --cask autoclip — or download the signed .dmg from autoclip.tv / GitHub Releases.",
+            "Download the official .exe installer from autoclip.tv or GitHub Releases (auto-fetches WebView2 if missing)."
+          ],
+          [
+            "Code signing & first launch",
+            "Signed with Apple Developer ID and notarized by Apple (v1.7.3+): drag to Applications and open directly with no Gatekeeper block.",
+            "Windows installer is not code-signed yet; approve the one-time SmartScreen 'More info -> Run anyway' prompt after checking the official source."
+          ],
+          [
+            "Bundled runtime",
+            "Self-contained portable Python + FFmpeg (with Apple VideoToolbox hardware acceleration).",
+            "Self-contained portable Python + FFmpeg—ready out of the box with no PATH setup."
+          ],
+          [
+            "Offline & $0 cloud mode",
+            "Local Whisper / SenseVoice offline transcription + local Ollama / LM Studio analysis for $0 cloud API cost (hardware-dependent).",
+            "Local Whisper / SenseVoice offline transcription + local Ollama / LM Studio, or bring your own OpenAI / Gemini / DeepSeek / Qwen API key."
+          ],
+          [
+            "Core clipping & exports",
+            "Batch long-to-short clipping, 36 templates + AI Style Cloner, Edit by sentence remixing, batch scheduling on supported platforms, and free native CapCut / Premiere Pro / DaVinci Resolve / FCP timeline exports.",
+            "Identical pipeline, 36 templates, Style Cloner, Edit by sentence, batch scheduling, native NLE exports, plus CLI & MCP server."
+          ]
+        ],
+        "note": "Honest benchmark note: Local runtime depends on video length, existing captions, and hardware. In our 2026-10-01 published run on Apple Silicon, a 1h43m captioned interview produced 10 rendered shorts in ~7.5 minutes (~CNY 0.09 estimated text-model cost)."
+      },
+      "sections": [
+        {
+          "h": "5 steps to turn YouTube or local videos into Shorts offline on Windows & Mac",
+          "p": "No credit card or monthly cloud quota required:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (or open the Apple-notarized .dmg); on Windows x64 run the official .exe installer.",
+            "Choose local or BYO cloud AI: point to local Ollama / LM Studio for a 100% offline $0-API setup, or add your own OpenAI, Gemini, DeepSeek or Qwen API key and click Test connection.",
+            "Import a local file or supported link: drop an MP4/MKV podcast, lecture or OBS recording—or paste a YouTube, Bilibili or Twitch link you have rights to process. Missing captions automatically fall back to local Whisper / SenseVoice.",
+            "Style captions & Edit by sentence: pick one of 36 templates or clone a creator's style in ~60s with AI Style Cloner; use Edit by sentence to pull and reorder standout quotes across drafts while keeping originals.",
+            "Export watermark-free clips, NLE timelines or schedule posts: save finished 9:16/16:9 clips, covers and post copy locally, export native CapCut / Premiere Pro / DaVinci Resolve / FCP timelines, or batch-schedule on supported connected platforms."
+          ]
+        },
+        {
+          "h": "4 honest trade-offs to check before installing",
+          "p": "Local open-source tools trade cloud convenience for privacy and zero monthly bills:",
+          "items": [
+            "No Intel Mac or hosted browser version yet: desktop builds target Apple Silicon macOS 13+ and Windows 10/11 x64 (Linux/NAS users can self-host via Docker or CLI).",
+            "Local disk headroom: plan for 20–40 GB free space when working with 2–4 hour 1080p60 podcasts or Twitch/OBS VODs.",
+            "Windows SmartScreen prompt: Windows x64 code signing is still pending, so SmartScreen warns once on first launch—always verify downloads come from autoclip.tv or github.com/zhouxiaoka/autoclip/releases.",
+            "Publishing scope: supported global accounts can batch-schedule via Upload-Post, Bilibili uses local cookies, and Douyin/Xiaohongshu use zero-risk export kits."
+          ]
+        }
+      ],
+      "faq_heading": "Windows & Mac Local AI Clipper FAQ",
+      "faq": [
+        [
+          "Can I install and update AutoClip with Homebrew on macOS?",
+          "Yes. AutoClip is in the official Homebrew Cask registry—install with brew install --cask autoclip and update with brew upgrade --cask autoclip. Apple Silicon builds (v1.7.3+) are signed with Apple Developer ID and notarized by Apple."
+        ],
+        [
+          "Can AutoClip convert a local video into Shorts completely offline?",
+          "Yes. With a local MP4/MKV file, pre-downloaded local Whisper / SenseVoice weights, local Ollama / LM Studio, and bundled FFmpeg, transcription, highlight selection and rendering all run on your computer with zero cloud uploads."
+        ],
+        [
+          "Why is AutoClip free without watermarks or 60-minute caps?",
+          "Hosted cloud clippers pay recurring server GPU and bandwidth bills, so free tiers add watermarks, 720p caps or 60-minute limits. AutoClip is MIT open-source desktop software running on your own machine—no cloud compute markup."
+        ],
+        [
+          "Does it work from the command line or with Claude Code / Cursor?",
+          "Yes. The desktop app, CLI (autoclip produce) and local MCP server (uvx autoclip-mcp) share the exact same pipeline and project directory."
+        ]
+      ],
+      "sources_heading": "Official downloads & documentation",
+      "sources": [
+        {
+          "label": "AutoClip GitHub Releases (v1.7.7) — https://github.com/zhouxiaoka/autoclip/releases/latest",
+          "url": "https://github.com/zhouxiaoka/autoclip/releases/latest"
+        },
+        {
+          "label": "AutoClip Documentation (Installation, Providers, CLI & MCP) — https://docs.autoclip.tv/en/installation",
+          "url": "https://docs.autoclip.tv/en/installation"
+        }
+      ]
+    }
+  },
+  "guides/clone-creator-caption-styles/": {
+    "kind": "guide",
+    "surface": "paper",
+    "updated": "2026-12-16",
+    "links": [
+      {
+        "href": "features/style-cloner/",
+        "zh": "AI 风格克隆专题 · 约 60 秒克隆参考短片样式",
+        "en": "AI Style Cloner · Clone Any Reference Look in ~60s"
+      },
+      {
+        "href": "templates/",
+        "zh": "模板广场 · 浏览 36 款免费开源短视频模板",
+        "en": "Template Gallery · Browse 36 Free Open-Source Templates"
+      },
+      "alternatives/submagic/",
+      "guides/free-ai-video-clipper-windows-mac/",
+      "guides/podcast-to-shorts/"
+    ],
+    "zh": {
+      "title": "如何免费克隆爆款博主字幕风格（本地 Whisper 自动字幕 + AI 风格克隆教程）| AutoClip",
+      "lede": "想做出 Alex Hormozi 式逐词高亮、杂志衬线或影院遮幅等爆款竖屏字幕，但不想每个月为云端字幕软件付订阅费？本文教你用免费开源的 AutoClip v1.7.7：在本地用 Whisper / SenseVoice 免费生成逐词时间轴字幕，并用 AI 风格克隆（Style Cloner）约 60 秒把任意参考短片的字幕排版导出为可复用的 .zip 模板。",
+      "meta_note": "适用版本：AutoClip v1.7.7 · 本地 Whisper / SenseVoice 自动字幕 + AI 风格克隆 + 36 款免费模板",
+      "verdict": [
+        "核心工作流",
+        "不用逐帧手调字号、描边和位置，也不用为每条短片按积分付费。把一条你喜欢的参考短片拖进 AutoClip 的 AI Style Cloner，约 60 秒生成本机可编辑模板（含高亮色、字重、位置安全区与 Brand Kit），再结合本地 Whisper / SenseVoice 离线逐词字幕批量渲染无水印 9:16 成片。"
+      ],
+      "table": {
+        "heading": "本地自动字幕与风格克隆 4 大核心环节",
+        "intro": "从原始长视频到统一品牌视觉的竖屏成片，全链路均可在 AutoClip v1.7.7 本机完成：",
+        "columns": [
+          "环节",
+          "AutoClip 本地能力",
+          "创作者收益"
+        ],
+        "rows": [
+          [
+            "本地离线自动字幕",
+            "有作者字幕或 SRT 时直接复用；无字幕时调用本机 Whisper / SenseVoice 离线语音转写并生成逐词时间轴（也可选配云端转写）。",
+            "零云端转写按分钟账单，十几 GB 原始视频无需上传第三方服务器。"
+          ],
+          [
+            "AI 风格克隆（Style Cloner）",
+            "拖入任意参考短片，自动分析字幕字体气质、关键词高亮配色、行宽排版与安全边距，约 60 秒生成本机可调模板并支持导出 .zip 包。",
+            "一次克隆，团队成员或后续几十期播客一键复用同一套爆款视觉规范。"
+          ],
+          [
+            "36 款内置与热更新模板",
+            "开箱提供 36 款免费模板（杂志衬线、3D 人像景深穿背、影院遮幅、红号清单、数据战绩卡、游戏主播分屏等），支持保存 Brand Kit 品牌主色。",
+            "不想从零克隆时，直接挑一套贴合题材的模板微调即可出片。"
+          ],
+          [
+            "逐句重剪 + NLE 工程导出",
+            "渲染前可用 Edit by sentence 跨草稿调整金句顺序，渲染后可同时导出无水印 MP4 与原生剪映 / Premiere Pro / DaVinci Resolve / FCP 时间轴工程。",
+            "保留完整字幕轨与剪辑点，需要精修动效时无缝衔接专业剪辑软件。"
+          ]
+        ],
+        "note": "版权与合规提示：AI 风格克隆仅学习排版、配色与字号比例等通用视觉结构，请仅对拥有使用权的原片进行剪辑与发布，并遵守各平台原创规范。"
+      },
+      "sections": [
+        {
+          "h": "4 步免费克隆字幕风格并用本地 Whisper 批量出片",
+          "p": "准备好 1 条参考短片和 1 段 10–30 分钟自有长视频即可开跑：",
+          "ordered": true,
+          "items": [
+            "安装 AutoClip v1.7.7：Apple Silicon Mac 执行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe。",
+            "打开「AI 风格克隆（Style Cloner）」：拖入参考短片，等待约 60 秒生成初始样式预览；在微调面板里检查字体大小、高亮关键词颜色、描边阴影与底部防遮挡安全区。",
+            "保存为品牌模板（.zip）：确认预览满意后存为 Brand Kit 或导出 .zip 模板包，后续任意项目或同事电脑均可直接导入复用。",
+            "启用本地 Whisper / SenseVoice 批量渲染：导入你的播客、访谈或课程视频，勾选刚保存的模板和目标平台（Shorts / TikTok / Reels / 抖音 / 小红书），本机渲染无水印竖屏成片。"
+          ]
+        },
+        {
+          "h": "提升本地自动字幕准确度的 3 个实战技巧",
+          "p": "本地转写虽免费无上限，但做好以下 3 点能大幅减少人工改错字时间：",
+          "items": [
+            "优先复用干净原字幕：如果视频已有高质量作者字幕或配套 .srt，直接导入比重新语音识别更快、专有名词更准。",
+            "人声与背景音乐分轨：录制播客或 OBS 游戏直播时尽量把麦克风单独录一轨，避免爆炸音效或 BGM 干扰 Whisper / SenseVoice 识别。",
+            "发布前必查专有名词与安全区：专业术语、人名和英文缩写容易出现同音误字；在导出前快速扫一眼字幕并确认未被平台右侧按钮或底部标题栏遮挡。"
+          ]
+        }
+      ],
+      "faq_heading": "字幕风格克隆与本地 Whisper 常见问题（FAQ）",
+      "faq": [
+        [
+          "克隆出来的字幕模板可以发给剪辑师或同事一起用吗？",
+          "可以。AutoClip 的 AI Style Cloner 支持把调好的模板直接导出为便携 .zip 文件，同事在本机导入后即可保持完全一致的字体配色与排版规范。"
+        ],
+        [
+          "本地 Whisper / SenseVoice 自动字幕支持中英双语吗？",
+          "支持。AutoClip 原生支持中文、英文以及外语原片自动翻译生成双语字幕，并按抖音 / 小红书与 TikTok / Shorts / Reels 的不同阅读习惯分别排版。"
+        ],
+        [
+          "导出后的成片会像免费云端字幕工具一样带水印吗？",
+          "不会。AutoClip 采用 MIT 开源协议，本地渲染输出的成片和导出的剪映 / Premiere / 达芬奇 / Final Cut Pro 工程全部无水印、无条数限制。"
+        ]
+      ],
+      "sources_heading": "相关功能与模板入口",
+      "sources": [
+        {
+          "label": "AutoClip AI 风格克隆功能页 — https://autoclip.tv/features/style-cloner/",
+          "url": "https://autoclip.tv/features/style-cloner/"
+        },
+        {
+          "label": "AutoClip 36 款免费开源模板广场 — https://autoclip.tv/templates/",
+          "url": "https://autoclip.tv/templates/"
+        },
+        {
+          "label": "AutoClip GitHub 开源仓库 — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        }
+      ]
+    },
+    "en": {
+      "title": "How to Clone Creator Caption Styles Free (Local Whisper Auto Captions + AI Style Cloner) | AutoClip",
+      "lede": "Want Hormozi-style word-by-word animated captions, editorial serif headers, or clean podcast subtitles without paying monthly cloud fees? Learn how to generate offline local Whisper / SenseVoice auto captions and clone any reference short's caption layout into a reusable local .zip template in ~60 seconds with free, MIT open-source AutoClip v1.7.7.",
+      "meta_note": "Built for AutoClip v1.7.7 · Local Whisper / SenseVoice auto captions + AI Style Cloner + 36 free templates",
+      "verdict": [
+        "Core workflow",
+        "Skip rebuilding font weights, highlight colors and safe margins by hand—and skip per-video cloud caption credits. Drop a reference clip into AutoClip's AI Style Cloner to extract a reusable .zip caption template in ~60 seconds, pair it with offline local Whisper / SenseVoice word-level timestamps, and batch-render watermark-free 9:16 Shorts locally."
+      ],
+      "table": {
+        "heading": "4 stages of local auto captions & style cloning (v1.7.7)",
+        "intro": "Every stage runs directly on your Mac or Windows PC with zero watermarks or monthly limits:",
+        "columns": [
+          "Stage",
+          "How AutoClip handles it locally",
+          "Creator benefit"
+        ],
+        "rows": [
+          [
+            "Local Whisper / SenseVoice captions",
+            "Reuses creator captions or .srt when available; otherwise transcribes offline on your computer using local Whisper or SenseVoice (cloud STT remains optional).",
+            "Zero per-minute cloud transcription bills and zero uploading multi-GB footage."
+          ],
+          [
+            "AI Style Cloner (~60s)",
+            "Drop any reference short clip; AutoClip extracts typography feel, active-word highlight colors, line wrapping and safe zones into an editable local template exportable as a .zip pack.",
+            "Clone a proven visual identity once and reuse it across every episode or share the .zip with editors."
+          ],
+          [
+            "36 free templates + Brand Kit",
+            "Ships 36 built-in & hot-updatable layouts (kinetic word emphasis, editorial serif, cinema letterbox, 3D depth subject-behind-text, gaming split-screen) with saved Brand Kit colors.",
+            "Start immediately from a battle-tested template whenever you don't have a reference clip."
+          ],
+          [
+            "Edit by sentence + NLE handoff",
+            "Reorder standout lines across drafts with Edit by sentence before rendering, and export both watermark-free MP4s and native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro timelines.",
+            "Keep cuts and subtitle tracks editable whenever you want extra motion polish or B-Roll."
+          ]
+        ],
+        "note": "Creative & rights note: AI Style Cloner captures general visual styling (layout, typography proportions, palette) so you can build consistent brand templates. Always clip and publish only footage you have rights to use."
+      },
+      "sections": [
+        {
+          "h": "4 steps to clone a caption style & render local Whisper captions free",
+          "p": "Grab one reference short clip and a 10–30 minute source video:",
+          "ordered": true,
+          "items": [
+            "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe installer.",
+            "Open AI Style Cloner: drop your reference short clip and let AutoClip extract its caption layout, highlight palette and framing in ~60 seconds, then tweak font size, stroke and safe margins live.",
+            "Save your reusable .zip template: lock your Brand Kit colors or export the .zip pack so future episodes—and teammates—stay visually consistent.",
+            "Batch-render with local Whisper / SenseVoice: import your podcast, interview or stream, select your cloned template and target platforms (YouTube Shorts, TikTok, Reels), and render watermark-free vertical clips locally."
+          ]
+        },
+        {
+          "h": "3 practical tips for cleaner local Whisper auto captions",
+          "p": "Offline transcription is free and unlimited; these three habits cut proofreading time sharply:",
+          "items": [
+            "Use clean creator captions or SRT when available: importing an accurate SRT skips ASR errors on niche jargon and speeds up runs.",
+            "Isolate vocal tracks in OBS or podcast recorders: separating commentary audio from loud music or game explosions noticeably boosts word-level timing accuracy.",
+            "Spot-check proper nouns and platform safe zones: skim names, product terms and acronyms before posting, and make sure bottom captions clear TikTok/Shorts UI overlays."
+          ]
+        }
+      ],
+      "faq_heading": "Caption Style Cloning & Local Whisper FAQ",
+      "faq": [
+        [
+          "Can I share a cloned caption template with my editor or team?",
+          "Yes. AI Style Cloner exports any customized template as a portable .zip file that teammates can import locally into their own AutoClip install."
+        ],
+        [
+          "Do local Whisper / SenseVoice captions support multilingual or bilingual subtitles?",
+          "Yes. AutoClip supports English, Chinese and multilingual transcription, plus automatic translation for bilingual subtitle layouts across Shorts, TikTok, Reels, Douyin and Xiaohongshu."
+        ],
+        [
+          "Are exported videos watermarked like free cloud caption tools?",
+          "No. AutoClip is MIT open-source desktop software—every locally rendered MP4 and exported CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro timeline is completely watermark-free."
+        ]
+      ],
+      "sources_heading": "Explore templates & Style Cloner",
+      "sources": [
+        {
+          "label": "AutoClip AI Style Cloner — https://autoclip.tv/en/features/style-cloner/",
+          "url": "https://autoclip.tv/en/features/style-cloner/"
+        },
+        {
+          "label": "AutoClip 36 Free Open-Source Templates — https://autoclip.tv/en/templates/",
+          "url": "https://autoclip.tv/en/templates/"
+        },
+        {
+          "label": "AutoClip GitHub repository — https://github.com/zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        }
       ]
     }
   }

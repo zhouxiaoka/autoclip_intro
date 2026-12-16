@@ -200,8 +200,9 @@ def schema(text, language, copy, source='index.html'):
                     for key in ('contentUrl', 'thumbnailUrl'):
                         if item.get(key): item[key] = relocate(item[key], source, dest, language, 'video')
             if item['@type'] == 'SoftwareApplication':
-                item['description'] = copy['meta.desc']
-                item['softwareVersion'] = re.search(r"var REL = .*?v([\d.]+)/",text).group(1)
+                item['description'] = copy.get('meta.desc') or copy.get('lede', item.get('description', ''))
+                rel_match = re.search(r"var REL = .*?v([\d.]+)/", text)
+                item['softwareVersion'] = rel_match.group(1) if rel_match else json.loads((ROOT/'data/release.json').read_text())['version']
                 if item.get('screenshot') in (SOCIAL_IMAGE_ZH, SOCIAL_IMAGE_EN):
                     item['screenshot'] = SOCIAL_IMAGE_EN if language != 'zh' else SOCIAL_IMAGE_ZH
             if item['@type'] == 'FAQPage':

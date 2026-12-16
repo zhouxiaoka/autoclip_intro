@@ -98,10 +98,24 @@ def render(path, item, contents, base_lang='zh'):
     b = item[base_lang]
     c = copies[base_lang]
     main = f'<a class="back" href="../../" data-copy="back">{e(c["back"])}</a><span class="eyebrow" data-copy="eyebrow">{c["eyebrow"]}</span><h1 data-copy="h1">{e(c["h1"])}</h1>'
+    release_ver = json.loads((ROOT/'data/release.json').read_text())['version']
     graph=[{'@type':'Article','headline':c['h1'],'description':c['lede'],'inLanguage':'zh-CN',
             'datePublished':updated,'dateModified':updated,'url':SITE+path,
             'author':{'@type':'Organization','name':'AutoClip','url':SITE},
             'mainEntityOfPage':SITE+path}]
+    if item['kind'] in ('alternative', 'guide'):
+        graph.append({
+            '@type': 'SoftwareApplication',
+            'name': 'AutoClip',
+            'applicationCategory': 'MultimediaApplication',
+            'operatingSystem': 'macOS 13+ (Apple Silicon), Windows 10/11 (x64)',
+            'softwareVersion': release_ver,
+            'license': 'https://opensource.org/licenses/MIT',
+            'url': SITE,
+            'downloadUrl': 'https://github.com/zhouxiaoka/autoclip/releases/latest',
+            'description': c['lede'],
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+        })
     if item['kind']=='case':
         case=json.loads((ROOT/'cases'/item['case_id']/'case.json').read_text())
         out=case['outputs'][0]
