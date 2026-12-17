@@ -184,5 +184,28 @@ class SearchPages(unittest.TestCase):
                 if item[lang].get('faq'):
                     self.assertIn('FAQPage', types, f'{prefix}{path} missing FAQPage schema')
 
+    def test_templates_hub_emits_software_application_itemlist_and_faq_schema(self):
+        live_ver = json.loads((ROOT / 'data/release.json').read_text(encoding='utf-8'))['version']
+        for rel, prefix, in_lang in (
+            ('templates/index.html', '', 'zh-CN'),
+            ('en/templates/index.html', 'en/', 'en'),
+        ):
+            text = (ROOT / rel).read_text(encoding='utf-8')
+            ld_match = re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', text)
+            self.assertIsNotNone(ld_match, f'{rel} missing JSON-LD')
+            graph = json.loads(ld_match.group(1))['@graph']
+            app = next(x for x in graph if x['@type'] == 'SoftwareApplication')
+            self.assertEqual(app['softwareVersion'], live_ver)
+            self.assertEqual(app['offers']['price'], '0')
+            item_list = next(x for x in graph if x['@type'] == 'ItemList')
+            self.assertEqual(item_list['url'], f'https://autoclip.tv/{prefix}templates/')
+            self.assertEqual(item_list['numberOfItems'], 36)
+            self.assertEqual(len(item_list['itemListElement']), 36)
+            self.assertTrue(all(el['url'].startswith(f'https://autoclip.tv/{prefix}templates/') for el in item_list['itemListElement']))
+            faq = next(x for x in graph if x['@type'] == 'FAQPage')
+            self.assertEqual(faq['inLanguage'], in_lang)
+            self.assertEqual(faq['url'], f'https://autoclip.tv/{prefix}templates/#faq')
+            self.assertEqual(len(faq['mainEntity']), 6)
+
 
 if __name__=='__main__':unittest.main()
