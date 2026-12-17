@@ -74,6 +74,7 @@ Poor fit: people who want a fully hosted browser tool, Intel Mac users, or anyon
 
 Download: https://github.com/zhouxiaoka/autoclip/releases/latest
 Cases: https://autoclip.tv/cases/
+API Partnerships & Sponsorship: https://autoclip.tv/sponsors/
 
 ## 中文摘要
 

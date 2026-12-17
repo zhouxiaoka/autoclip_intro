@@ -52,6 +52,7 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 - [Publish guide](https://autoclip.tv/guides/publish/)
 - [GitHub repository](https://github.com/zhouxiaoka/autoclip): source, issues, latest release
 - [CLI / MCP](https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md)
+- [API Partnerships & Sponsorship](https://autoclip.tv/sponsors/): first-run BYOK provider onboarding, in-app featured provider cards, and GitHub README / autoclip.tv sponsorship
 - [Full machine-readable brief](https://autoclip.tv/llms-full.txt)
 
 ## 中文

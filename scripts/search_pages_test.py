@@ -207,5 +207,27 @@ class SearchPages(unittest.TestCase):
             self.assertEqual(faq['url'], f'https://autoclip.tv/{prefix}templates/#faq')
             self.assertEqual(len(faq['mainEntity']), 6)
 
+    def test_sponsors_page_has_required_metrics_tiers_schema_and_sitemap(self):
+        from xml.etree import ElementTree
+        p = ROOT / 'sponsors/index.html'
+        self.assertTrue(p.is_file())
+        text = p.read_text(encoding='utf-8')
+        self.assertIn('rel="canonical" href="https://autoclip.tv/sponsors/"', text)
+        for token in (
+            '24,400+', '3,100+', '14,600+', '62%+', '1,100+',
+            'First-Run Onboarding Provider Slot',
+            'In-App Featured Provider Card',
+            'GitHub README (24.4k+ Stars)',
+            'mailto:christine_zhouye@163.com?subject=AutoClip%20API%20Partnership%20%2F%20Sponsorship',
+        ):
+            self.assertIn(token, text)
+        ld_match = re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', text)
+        self.assertIsNotNone(ld_match)
+        graph = json.loads(ld_match.group(1))['@graph']
+        types = {node['@type'] for node in graph}
+        self.assertTrue({'WebPage', 'Organization', 'SoftwareApplication', 'FAQPage'}.issubset(types))
+        urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+        self.assertIn('https://autoclip.tv/sponsors/', urls)
+
 
 if __name__=='__main__':unittest.main()
