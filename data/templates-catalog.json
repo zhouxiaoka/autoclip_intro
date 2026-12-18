@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:44:37.005132+00:00",
+  "updated_at": "2026-12-18T18:31:36.706743+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -4294,6 +4294,186 @@
       "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.poster.webp",
       "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.preview.mp4",
       "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.preview.webm"
+    },
+    {
+      "id": "gilded_eve",
+      "version": "1.0.0",
+      "name": {
+        "zh": "炉火平安夜",
+        "en": "Gilded Eve",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖琥珀漏光与奶油色手写题字，适合圣诞家书和团聚片段",
+        "en": "Amber light and a handwritten title for Christmas letters and family reunions",
+        "locales": {}
+      },
+      "tags": [
+        "christmas",
+        "holiday",
+        "greeting",
+        "family"
+      ],
+      "category": "general",
+      "order": 143,
+      "sha256": "53272831c26bcb2342e9aff6b12771c98bd89f358e3d85f810791232bf2a843b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilded_eve-1.0.0.zip",
+      "size_bytes": 356123,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilded_eve-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilded_eve-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilded_eve-1.0.0.preview.webm"
+    },
+    {
+      "id": "winter_crumb",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞烘焙志",
+        "en": "Winter Crumb",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖调厨房特写配大幅窄体刊头，左下角按节奏呈现步骤",
+        "en": "A bold condensed masthead and left-aligned instructions for holiday recipes",
+        "locales": {}
+      },
+      "tags": [
+        "christmas",
+        "holiday",
+        "baking",
+        "recipes"
+      ],
+      "category": "general",
+      "order": 144,
+      "sha256": "3f79fe9020a6ef547a99b48b78945a3c7c530b2e222d1cf8739eb2d6ddde5399",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_crumb-1.0.0.zip",
+      "size_bytes": 299984,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_crumb-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_crumb-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_crumb-1.0.0.preview.webm"
+    },
+    {
+      "id": "snow_letter",
+      "version": "1.0.0",
+      "name": {
+        "zh": "初雪来信",
+        "en": "Snow Letter",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "淡蓝色雪光和逐字浮现的打字机标题，适合冬日随笔和年终感想",
+        "en": "A typewritten title and pale winter light for quiet reflections and year-end journals",
+        "locales": {}
+      },
+      "tags": [
+        "winter",
+        "snow",
+        "diary",
+        "new year"
+      ],
+      "category": "general",
+      "order": 145,
+      "sha256": "c83786edd0783331cdad419b5d72f9f055a95bb792413edd0b988de0793ef838",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_letter-1.0.0.zip",
+      "size_bytes": 299338,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_letter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_letter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_letter-1.0.0.preview.webm"
+    },
+    {
+      "id": "city_noel",
+      "version": "1.0.0",
+      "name": {
+        "zh": "霓虹圣诞漫步",
+        "en": "City Noel",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "荧光绿标题错位入场，适合圣诞夜游和城市观察",
+        "en": "Staggered electric green type for evening walks and Christmas light tours",
+        "locales": {}
+      },
+      "tags": [
+        "christmas",
+        "city",
+        "nightlife",
+        "holiday"
+      ],
+      "category": "general",
+      "order": 146,
+      "sha256": "28ceea4035131733cfb86a9401bfacf1df4cf2fee243bd9403d5847686b67761",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_noel-1.0.0.zip",
+      "size_bytes": 319506,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_noel-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_noel-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_noel-1.0.0.preview.webm"
+    },
+    {
+      "id": "last_glow",
+      "version": "1.0.0",
+      "name": {
+        "zh": "岁末余晖",
+        "en": "Last Glow",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暗调夜景衬出柔光朱红衬线字，适合年终回顾与城市散记",
+        "en": "A soft red glow on dark film for a year in review or a city diary",
+        "locales": {}
+      },
+      "tags": [
+        "recap",
+        "holiday",
+        "new year",
+        "city"
+      ],
+      "category": "general",
+      "order": 147,
+      "sha256": "4e96639befe1c26c13fa45862367f58950a9fbc6677e221b0d8601618b14f0e3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/last_glow-1.0.0.zip",
+      "size_bytes": 311644,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/last_glow-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/last_glow-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/last_glow-1.0.0.preview.webm"
+    },
+    {
+      "id": "first_minute",
+      "version": "1.0.0",
+      "name": {
+        "zh": "跨年第一分钟",
+        "en": "First Minute",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "金色衬线片名从中间展开，为烟火与新年寄语留出夜空",
+        "en": "A golden title opens onto the night sky for fireworks and New Year wishes",
+        "locales": {}
+      },
+      "tags": [
+        "new year",
+        "fireworks",
+        "celebration",
+        "countdown"
+      ],
+      "category": "general",
+      "order": 148,
+      "sha256": "1368c885ddf84307c1f6f27e0747a32ff9074dd4af8a3812eb4dca39ed548c6b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.zip",
+      "size_bytes": 289841,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.preview.webm"
     }
   ]
 }
