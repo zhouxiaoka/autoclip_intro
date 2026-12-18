@@ -1,7 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": null,
-  "updated_at": "2026-12-18T15:02:01.792313+00:00",
+  "updated_at": "2026-12-18T16:51:33.361198+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -3425,8 +3424,528 @@
       "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/shoji_moon-1.0.0.poster.webp",
       "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/shoji_moon-1.0.0.preview.mp4",
       "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/shoji_moon-1.0.0.preview.webm"
+    },
+    {
+      "id": "ink_margin",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蓝墨页边",
+        "en": "Ink Margin",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "象牙纸边与蓝墨标题从下方展开，保留人物和手部动作",
+        "en": "A ruled ivory margin and an ink flourish below the speaker",
+        "locales": {}
+      },
+      "tags": [
+        "journal",
+        "memory",
+        "craft"
+      ],
+      "category": "interview",
+      "order": 113,
+      "sha256": "871c438e8259793158832b71db38699cb63ed9c5c471cd3720a4fe8c977083fe",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.zip",
+      "size_bytes": 287501,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.preview.webm"
+    },
+    {
+      "id": "velvet_hour",
+      "version": "1.0.0",
+      "name": {
+        "zh": "丝绒夜曲",
+        "en": "Velvet Hour",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "紫罗兰暮光沿弧线缓慢展开，适合安静口述与夜景",
+        "en": "A soft violet horizon opens beneath a reflective portrait",
+        "locales": {}
+      },
+      "tags": [
+        "night",
+        "reflection",
+        "sleep"
+      ],
+      "category": "interview",
+      "order": 114,
+      "sha256": "d0ae6fda94ab507d7c8ed51b2f2229218dce679ba10e9aae2a20206f42f05184",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.zip",
+      "size_bytes": 252093,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.preview.webm"
+    },
+    {
+      "id": "slipstream",
+      "version": "1.0.0",
+      "name": {
+        "zh": "破风飞翼",
+        "en": "Slipstream",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "朱红飞翼沿斜切标题掠过，速度感集中在转场",
+        "en": "A swept vermilion wing and a banked headline for stories about speed",
+        "locales": {}
+      },
+      "tags": [
+        "aviation",
+        "speed",
+        "science"
+      ],
+      "category": "knowledge",
+      "order": 115,
+      "sha256": "d5c2bb333a86ec29784dde4bde3c59fcc35c138a82e82df205cd62a693ec327e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.zip",
+      "size_bytes": 260933,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.preview.webm"
+    },
+    {
+      "id": "spectral_focus",
+      "version": "1.0.0",
+      "name": {
+        "zh": "光谱棱镜",
+        "en": "Spectral Focus",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "一束白光在标题旁折成彩色光谱，中心留给微小变化",
+        "en": "A white beam opens into a spectrum beside a fine condensed title",
+        "locales": {}
+      },
+      "tags": [
+        "science",
+        "optics",
+        "macro"
+      ],
+      "category": "knowledge",
+      "order": 116,
+      "sha256": "f11c93747fee85879ad1bdc535b4d6f520d129fad10c8583a2ff276e34e984e9",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.zip",
+      "size_bytes": 298537,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.preview.webm"
+    },
+    {
+      "id": "fault_line",
+      "version": "1.0.0",
+      "name": {
+        "zh": "岩层图志",
+        "en": "Fault Line",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖色岩层沿断面逐层落位，字幕落在浅色地层上",
+        "en": "A terraced strata illustration with a sandstone reading surface",
+        "locales": {}
+      },
+      "tags": [
+        "geology",
+        "earth",
+        "fieldwork"
+      ],
+      "category": "knowledge",
+      "order": 117,
+      "sha256": "9f756f622e968d5cc9f163330a02a3995fc65355d0586ff5e1fcdae349944d54",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.zip",
+      "size_bytes": 351115,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.preview.webm"
+    },
+    {
+      "id": "open_question",
+      "version": "1.0.0",
+      "name": {
+        "zh": "问号登场",
+        "en": "Open Question",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "珊瑚红问号跃入边角，题签和回答沿左边线对齐",
+        "en": "A springy coral question mark introduces a left-aligned prompt",
+        "locales": {}
+      },
+      "tags": [
+        "questions",
+        "interview",
+        "curiosity"
+      ],
+      "category": "interview",
+      "order": 118,
+      "sha256": "5c9620335aa478a803738cf69f4808b436ae3d5b65a7a79b8dd57bd9ea12861a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.zip",
+      "size_bytes": 327697,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.preview.webm"
+    },
+    {
+      "id": "soda_counter",
+      "version": "1.0.0",
+      "name": {
+        "zh": "樱桃餐吧",
+        "en": "Soda Counter",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "樱桃红棋盘格和薄荷色餐牌，给翻炒动作留足空间",
+        "en": "A mint diner sign and a checked edge frame hands at work",
+        "locales": {}
+      },
+      "tags": [
+        "kitchen",
+        "recipes",
+        "retro"
+      ],
+      "category": "general",
+      "order": 119,
+      "sha256": "12a5039dfb6ac97ff033de3b28078bb2fff36a3029a67205edfe7077d0a208a6",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.zip",
+      "size_bytes": 324916,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.preview.webm"
+    },
+    {
+      "id": "gilt_arch",
+      "version": "1.0.0",
+      "name": {
+        "zh": "鎏金天幕",
+        "en": "Gilt Arch",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "金线扇面沿夜色展开，细衬线标题衔接城市夜景与人物独白",
+        "en": "Fine gold rays unfold beneath a skyline or a late evening monologue",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "city",
+        "evening"
+      ],
+      "category": "general",
+      "order": 120,
+      "sha256": "e71778e52e3f0e86a57c1bc66e9d7088c5ecdb65a47601f9c159e6e5fb8ee34c",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.zip",
+      "size_bytes": 262617,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.preview.webm"
+    },
+    {
+      "id": "breakbeat",
+      "version": "1.0.0",
+      "name": {
+        "zh": "切分声场",
+        "en": "Breakbeat",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "酸橙绿的音箱网格跟随字幕换拍，保留演奏者的手势",
+        "en": "A lime speaker grille pulses on caption changes below the performance",
+        "locales": {}
+      },
+      "tags": [
+        "percussion",
+        "live",
+        "street"
+      ],
+      "category": "general",
+      "order": 121,
+      "sha256": "c4ba6f0caa3b5330c337e26d287779f75b5d4d491cac157ef5e30fce7adc0475",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.zip",
+      "size_bytes": 312063,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.preview.webm"
+    },
+    {
+      "id": "petal_study",
+      "version": "1.0.0",
+      "name": {
+        "zh": "花冠手记",
+        "en": "Petal Study",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "用花瓣舒展的节奏引出微距观察，深梅色字幕承接细节",
+        "en": "An unfolding flower introduces a close study in plum and lilac",
+        "locales": {}
+      },
+      "tags": [
+        "nature",
+        "macro",
+        "botany"
+      ],
+      "category": "knowledge",
+      "order": 122,
+      "sha256": "17fe128d0b9a06c0fe64a9441bffb1b28b6cd27e456474b39fad3edd5caf1813",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.zip",
+      "size_bytes": 289623,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.preview.webm"
+    },
+    {
+      "id": "signal_flags",
+      "version": "1.0.0",
+      "name": {
+        "zh": "海湾旗语",
+        "en": "Signal Flags",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "彩色信号旗沿弧线依次升起，船身与尾浪留在画面中央",
+        "en": "Signal pennants unfurl above the wake with a low navy caption rail",
+        "locales": {}
+      },
+      "tags": [
+        "sea",
+        "travel",
+        "sailing"
+      ],
+      "category": "general",
+      "order": 123,
+      "sha256": "9b27611a93d533d1e8b2b68d0770756bd365abd545be32e1d85fb7ccfde4f4ac",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.zip",
+      "size_bytes": 295846,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.preview.webm"
+    },
+    {
+      "id": "trail_badge",
+      "version": "1.0.0",
+      "name": {
+        "zh": "松径路标",
+        "en": "Trail Badge",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "随镜头展开的复古山径徽章，配上琥珀色步道虚线",
+        "en": "A trail badge opens over the landscape with an amber route beneath the words",
+        "locales": {}
+      },
+      "tags": [
+        "outdoors",
+        "parks",
+        "hiking"
+      ],
+      "category": "general",
+      "order": 124,
+      "sha256": "ce9364400af7465867807b08aea1fdd7357de16ade54e6433f2371281ad07ff4",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.zip",
+      "size_bytes": 295803,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.preview.webm"
+    },
+    {
+      "id": "crema_note",
+      "version": "1.0.0",
+      "name": {
+        "zh": "榛果晨曲",
+        "en": "Crema Note",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "咖啡油脂色的衬线标题和逐层舒展的拉花，适合手作与风味讲解",
+        "en": "A copper serif and a slowly poured rosetta for tasting notes and craft",
+        "locales": {}
+      },
+      "tags": [
+        "food",
+        "coffee",
+        "craft"
+      ],
+      "category": "general",
+      "order": 125,
+      "sha256": "ff0efe44f41ea38dbe95468ba95a9c977af7cd26659d5dc46f35bcfb5e8788df",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.zip",
+      "size_bytes": 260638,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.preview.webm"
+    },
+    {
+      "id": "platform_clock",
+      "version": "1.0.0",
+      "name": {
+        "zh": "月台翻牌",
+        "en": "Platform Clock",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "机械翻牌、琥珀色站钟与移动的线路节点，适合旅行和知识问答",
+        "en": "A split-flap board and a working station dial for journeys and explainers",
+        "locales": {}
+      },
+      "tags": [
+        "rail",
+        "transit",
+        "guides"
+      ],
+      "category": "general",
+      "order": 126,
+      "sha256": "f049301a2e8698a24d4432588cd7726ef301b5880376e804034fe9e01b3b85e3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.zip",
+      "size_bytes": 300384,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.preview.webm"
+    },
+    {
+      "id": "blown_glass",
+      "version": "1.0.0",
+      "name": {
+        "zh": "琉璃呼吸",
+        "en": "Blown Glass",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "以浮动的玻璃高光和冷蓝弧线托住细衬线标题，留出反光细节",
+        "en": "Fine lettering floats among cool curved reflections for art and material studies",
+        "locales": {}
+      },
+      "tags": [
+        "design",
+        "luxury",
+        "glass"
+      ],
+      "category": "general",
+      "order": 127,
+      "sha256": "6385776aad160d97a0fd9926cf95c7043b1e177b50f8a084a1468119f7d2ea60",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.zip",
+      "size_bytes": 267272,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.preview.webm"
+    },
+    {
+      "id": "honey_route",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蜂巢航线",
+        "en": "Honey Route",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "六角网格里藏着振翅的小蜜蜂，飞行轨迹显示进度，适合微距和原理解说",
+        "en": "A small bee traces an amber flight path below a macro shot or science demo",
+        "locales": {}
+      },
+      "tags": [
+        "science",
+        "motion",
+        "insects"
+      ],
+      "category": "knowledge",
+      "order": 128,
+      "sha256": "9af882fb2b9fe2e660d8f3154c41bfa96c058ecc9baca5ae06668fb6c4ea4de6",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.zip",
+      "size_bytes": 288038,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.preview.webm"
+    },
+    {
+      "id": "evening_lift",
+      "version": "1.0.0",
+      "name": {
+        "zh": "暮色升空",
+        "en": "Evening Lift",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "复古手写片名与暮色山脊围出宽景窗口，星光跟随镜头缓慢亮起",
+        "en": "Hand lettering and a twilight ridgeline frame a wide view as the stars come out",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "sky",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 129,
+      "sha256": "881c1a12f9a3ac0f62d061eb51034fa49034c00c1c08540864ac5de6fc6474a3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.zip",
+      "size_bytes": 283514,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.preview.webm"
+    },
+    {
+      "id": "ring_tail",
+      "version": "1.0.0",
+      "name": {
+        "zh": "栗尾来信",
+        "en": "Ring Tail",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "小熊猫从边角探头，红栗色环尾轻轻摇摆，适合动物观察和趣味问答",
+        "en": "A curious red panda peeks over a swinging striped tail in a wildlife short",
+        "locales": {}
+      },
+      "tags": [
+        "wildlife",
+        "family",
+        "animals"
+      ],
+      "category": "general",
+      "order": 130,
+      "sha256": "5bf9a1d30707086360810ad444f85d0bbf10b33a5bd675ddb9515213739fe9d0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.zip",
+      "size_bytes": 275751,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.preview.webm"
     }
-  ],
-  "overrides": {},
-  "removed_ids": []
+  ]
 }

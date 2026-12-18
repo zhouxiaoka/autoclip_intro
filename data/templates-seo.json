@@ -12883,6 +12883,2130 @@
         ]
       },
       "size_bytes": 227722
+    },
+    {
+      "id": "ink_margin",
+      "source": "catalog",
+      "name": {
+        "zh": "蓝墨页边",
+        "en": "Ink Margin"
+      },
+      "short_desc": {
+        "zh": "象牙纸边与蓝墨标题从下方展开，保留人物和手部动作",
+        "en": "A ruled ivory margin and an ink flourish below the speaker"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "interview",
+      "tags": [
+        "journal",
+        "memory",
+        "craft"
+      ],
+      "order": 113,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ink_margin-1.0.0.zip",
+      "size_bytes": 287501,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Instrument Serif",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "backchat",
+        "interview_card",
+        "news_desk",
+        "xhs_note"
+      ],
+      "use_case_link": "use-cases/podcast/",
+      "zh": {
+        "seo_title": "蓝墨页边（Ink Margin / ink_margin）免费人物对谈模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源人物对谈模板「蓝墨页边（ink_margin）」：象牙纸边与蓝墨标题从下方展开，保留人物和手部动作。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "蓝墨页边（Ink Margin）· 人物对谈模板",
+        "lede": "象牙纸边与蓝墨标题从下方展开，保留人物和手部动作。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「蓝墨页边（ink_margin）」面向人物对谈场景（标签：journal、memory、craft），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：象牙纸边与蓝墨标题从下方展开，保留人物和手部动作。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "播客对谈、人物专访与观点拆解短视频（突出「蓝墨页边」版式气质）",
+          "中英双语播客搬运、跨语言知识分享与圆桌讨论片段",
+          "重视信息层次与字幕可读性、希望一键出片并可导出 NLE 精剪的创作者"
+        ],
+        "avoid_when": [
+          "高密度游戏操作或夸张恶搞反转短片（建议改用 streamer_pip 或 meme_setup）",
+          "需要超大跳动字幕主导全屏的快节奏街采（建议改用 yellow_sans_hook 或 red_white_kinetic）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template ink_margin，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「蓝墨页边（ink_margin）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 ink_margin？",
+            "在 AutoClip 桌面端风格库搜索「蓝墨页边」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template ink_margin。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Ink Margin (ink_margin) Free Interview & dialogue Video Template | AutoClip",
+        "meta_desc": "Free open-source interview & dialogue style Ink Margin (ink_margin) for AutoClip: A ruled ivory margin and an ink flourish below the speaker. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Ink Margin — Interview & dialogue Video Template",
+        "lede": "A ruled ivory margin and an ink flourish below the speaker. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Ink Margin (ink_margin) is built for interview & dialogue clips (journal, memory, craft). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A ruled ivory margin and an ink flourish below the speaker. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Podcast episodes, founder interviews, and commentary clips framed with Ink Margin",
+          "Bilingual clips pairing original speech with synced translated subtitles",
+          "Creators who want clean local renders plus native CapCut, Premiere Pro, or DaVinci exports"
+        ],
+        "avoid_when": [
+          "High-chaos gaming highlights or meme edits (try streamer_pip or meme_setup)",
+          "Ultra-loud street-interview hooks where oversized kinetic words dominate (try yellow_sans_hook)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template ink_margin.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Ink Margin (ink_margin) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply ink_margin in AutoClip Desktop or CLI?",
+            "Pick Ink Margin directly inside AutoClip Desktop's template gallery, or pass --template ink_margin when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "velvet_hour",
+      "source": "catalog",
+      "name": {
+        "zh": "丝绒夜曲",
+        "en": "Velvet Hour"
+      },
+      "short_desc": {
+        "zh": "紫罗兰暮光沿弧线缓慢展开，适合安静口述与夜景",
+        "en": "A soft violet horizon opens beneath a reflective portrait"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "interview",
+      "tags": [
+        "night",
+        "reflection",
+        "sleep"
+      ],
+      "order": 114,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/velvet_hour-1.0.0.zip",
+      "size_bytes": 252093,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Instrument Serif",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "backchat",
+        "interview_card",
+        "news_desk",
+        "xhs_note"
+      ],
+      "use_case_link": "use-cases/podcast/",
+      "zh": {
+        "seo_title": "丝绒夜曲（Velvet Hour / velvet_hour）免费人物对谈模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源人物对谈模板「丝绒夜曲（velvet_hour）」：紫罗兰暮光沿弧线缓慢展开，适合安静口述与夜景。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "丝绒夜曲（Velvet Hour）· 人物对谈模板",
+        "lede": "紫罗兰暮光沿弧线缓慢展开，适合安静口述与夜景。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「丝绒夜曲（velvet_hour）」面向人物对谈场景（标签：night、reflection、sleep），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：紫罗兰暮光沿弧线缓慢展开，适合安静口述与夜景。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "播客对谈、人物专访与观点拆解短视频（突出「丝绒夜曲」版式气质）",
+          "中英双语播客搬运、跨语言知识分享与圆桌讨论片段",
+          "重视信息层次与字幕可读性、希望一键出片并可导出 NLE 精剪的创作者"
+        ],
+        "avoid_when": [
+          "高密度游戏操作或夸张恶搞反转短片（建议改用 streamer_pip 或 meme_setup）",
+          "需要超大跳动字幕主导全屏的快节奏街采（建议改用 yellow_sans_hook 或 red_white_kinetic）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template velvet_hour，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「丝绒夜曲（velvet_hour）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 velvet_hour？",
+            "在 AutoClip 桌面端风格库搜索「丝绒夜曲」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template velvet_hour。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Velvet Hour (velvet_hour) Free Interview & dialogue Video Template | AutoClip",
+        "meta_desc": "Free open-source interview & dialogue style Velvet Hour (velvet_hour) for AutoClip: A soft violet horizon opens beneath a reflective portrait. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Velvet Hour — Interview & dialogue Video Template",
+        "lede": "A soft violet horizon opens beneath a reflective portrait. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Velvet Hour (velvet_hour) is built for interview & dialogue clips (night, reflection, sleep). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A soft violet horizon opens beneath a reflective portrait. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Podcast episodes, founder interviews, and commentary clips framed with Velvet Hour",
+          "Bilingual clips pairing original speech with synced translated subtitles",
+          "Creators who want clean local renders plus native CapCut, Premiere Pro, or DaVinci exports"
+        ],
+        "avoid_when": [
+          "High-chaos gaming highlights or meme edits (try streamer_pip or meme_setup)",
+          "Ultra-loud street-interview hooks where oversized kinetic words dominate (try yellow_sans_hook)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template velvet_hour.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Velvet Hour (velvet_hour) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply velvet_hour in AutoClip Desktop or CLI?",
+            "Pick Velvet Hour directly inside AutoClip Desktop's template gallery, or pass --template velvet_hour when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slipstream",
+      "source": "catalog",
+      "name": {
+        "zh": "破风飞翼",
+        "en": "Slipstream"
+      },
+      "short_desc": {
+        "zh": "朱红飞翼沿斜切标题掠过，速度感集中在转场",
+        "en": "A swept vermilion wing and a banked headline for stories about speed"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "aviation",
+        "speed",
+        "science"
+      ],
+      "order": 115,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/slipstream-1.0.0.zip",
+      "size_bytes": 260933,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "burst_index",
+        "launch_window",
+        "sky_scan",
+        "paper_circuit"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "破风飞翼（Slipstream / slipstream）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「破风飞翼（slipstream）」：朱红飞翼沿斜切标题掠过，速度感集中在转场。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "破风飞翼（Slipstream）· 知识科普与演示模板",
+        "lede": "朱红飞翼沿斜切标题掠过，速度感集中在转场。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「破风飞翼（slipstream）」面向知识科普与演示场景（标签：aviation、speed、science），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：朱红飞翼沿斜切标题掠过，速度感集中在转场。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（朱红飞翼沿斜切标题掠过，速度感集中在转场）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template slipstream，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「破风飞翼（slipstream）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 slipstream？",
+            "在 AutoClip 桌面端风格库搜索「破风飞翼」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template slipstream。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Slipstream (slipstream) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Slipstream (slipstream) for AutoClip: A swept vermilion wing and a banked headline for stories about speed. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Slipstream — Knowledge & tutorial Video Template",
+        "lede": "A swept vermilion wing and a banked headline for stories about speed. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Slipstream (slipstream) is built for knowledge & tutorial clips (aviation, speed, science). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A swept vermilion wing and a banked headline for stories about speed. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A swept vermilion wing and a banked headline for stories about speed)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template slipstream.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Slipstream (slipstream) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply slipstream in AutoClip Desktop or CLI?",
+            "Pick Slipstream directly inside AutoClip Desktop's template gallery, or pass --template slipstream when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "spectral_focus",
+      "source": "catalog",
+      "name": {
+        "zh": "光谱棱镜",
+        "en": "Spectral Focus"
+      },
+      "short_desc": {
+        "zh": "一束白光在标题旁折成彩色光谱，中心留给微小变化",
+        "en": "A white beam opens into a spectrum beside a fine condensed title"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "science",
+        "optics",
+        "macro"
+      ],
+      "order": 116,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/spectral_focus-1.0.0.zip",
+      "size_bytes": 298537,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "understory",
+        "launch_window",
+        "field_glass",
+        "burst_index"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "光谱棱镜（Spectral Focus / spectral_focus）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「光谱棱镜（spectral_focus）」：一束白光在标题旁折成彩色光谱，中心留给微小变化。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "光谱棱镜（Spectral Focus）· 知识科普与演示模板",
+        "lede": "一束白光在标题旁折成彩色光谱，中心留给微小变化。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「光谱棱镜（spectral_focus）」面向知识科普与演示场景（标签：science、optics、macro），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：一束白光在标题旁折成彩色光谱，中心留给微小变化。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（一束白光在标题旁折成彩色光谱，中心留给微小变化）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template spectral_focus，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「光谱棱镜（spectral_focus）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 spectral_focus？",
+            "在 AutoClip 桌面端风格库搜索「光谱棱镜」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template spectral_focus。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Spectral Focus (spectral_focus) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Spectral Focus (spectral_focus) for AutoClip: A white beam opens into a spectrum beside a fine condensed title. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Spectral Focus — Knowledge & tutorial Video Template",
+        "lede": "A white beam opens into a spectrum beside a fine condensed title. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Spectral Focus (spectral_focus) is built for knowledge & tutorial clips (science, optics, macro). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A white beam opens into a spectrum beside a fine condensed title. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A white beam opens into a spectrum beside a fine condensed title)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template spectral_focus.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Spectral Focus (spectral_focus) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply spectral_focus in AutoClip Desktop or CLI?",
+            "Pick Spectral Focus directly inside AutoClip Desktop's template gallery, or pass --template spectral_focus when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fault_line",
+      "source": "catalog",
+      "name": {
+        "zh": "岩层图志",
+        "en": "Fault Line"
+      },
+      "short_desc": {
+        "zh": "暖色岩层沿断面逐层落位，字幕落在浅色地层上",
+        "en": "A terraced strata illustration with a sandstone reading surface"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "geology",
+        "earth",
+        "fieldwork"
+      ],
+      "order": 117,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/fault_line-1.0.0.zip",
+      "size_bytes": 351115,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "highlight_note",
+        "bilingual_focus",
+        "blueprint_demo",
+        "ink_loop"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "岩层图志（Fault Line / fault_line）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「岩层图志（fault_line）」：暖色岩层沿断面逐层落位，字幕落在浅色地层上。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "岩层图志（Fault Line）· 知识科普与演示模板",
+        "lede": "暖色岩层沿断面逐层落位，字幕落在浅色地层上。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「岩层图志（fault_line）」面向知识科普与演示场景（标签：geology、earth、fieldwork），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：暖色岩层沿断面逐层落位，字幕落在浅色地层上。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（暖色岩层沿断面逐层落位，字幕落在浅色地层上）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template fault_line，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「岩层图志（fault_line）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 fault_line？",
+            "在 AutoClip 桌面端风格库搜索「岩层图志」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template fault_line。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Fault Line (fault_line) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Fault Line (fault_line) for AutoClip: A terraced strata illustration with a sandstone reading surface. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Fault Line — Knowledge & tutorial Video Template",
+        "lede": "A terraced strata illustration with a sandstone reading surface. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Fault Line (fault_line) is built for knowledge & tutorial clips (geology, earth, fieldwork). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A terraced strata illustration with a sandstone reading surface. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A terraced strata illustration with a sandstone reading surface)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template fault_line.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Fault Line (fault_line) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply fault_line in AutoClip Desktop or CLI?",
+            "Pick Fault Line directly inside AutoClip Desktop's template gallery, or pass --template fault_line when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "open_question",
+      "source": "catalog",
+      "name": {
+        "zh": "问号登场",
+        "en": "Open Question"
+      },
+      "short_desc": {
+        "zh": "珊瑚红问号跃入边角，题签和回答沿左边线对齐",
+        "en": "A springy coral question mark introduces a left-aligned prompt"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "interview",
+      "tags": [
+        "questions",
+        "interview",
+        "curiosity"
+      ],
+      "order": 118,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_question-1.0.0.zip",
+      "size_bytes": 327697,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Instrument Serif",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "backchat",
+        "interview_card",
+        "news_desk",
+        "anchor_type"
+      ],
+      "use_case_link": "use-cases/podcast/",
+      "zh": {
+        "seo_title": "问号登场（Open Question / open_question）免费人物对谈模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源人物对谈模板「问号登场（open_question）」：珊瑚红问号跃入边角，题签和回答沿左边线对齐。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "问号登场（Open Question）· 人物对谈模板",
+        "lede": "珊瑚红问号跃入边角，题签和回答沿左边线对齐。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「问号登场（open_question）」面向人物对谈场景（标签：questions、interview、curiosity），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：珊瑚红问号跃入边角，题签和回答沿左边线对齐。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "播客对谈、人物专访与观点拆解短视频（突出「问号登场」版式气质）",
+          "中英双语播客搬运、跨语言知识分享与圆桌讨论片段",
+          "重视信息层次与字幕可读性、希望一键出片并可导出 NLE 精剪的创作者"
+        ],
+        "avoid_when": [
+          "高密度游戏操作或夸张恶搞反转短片（建议改用 streamer_pip 或 meme_setup）",
+          "需要超大跳动字幕主导全屏的快节奏街采（建议改用 yellow_sans_hook 或 red_white_kinetic）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template open_question，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「问号登场（open_question）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 open_question？",
+            "在 AutoClip 桌面端风格库搜索「问号登场」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template open_question。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Open Question (open_question) Free Interview & dialogue Video Template | AutoClip",
+        "meta_desc": "Free open-source interview & dialogue style Open Question (open_question) for AutoClip: A springy coral question mark introduces a left-aligned prompt. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Open Question — Interview & dialogue Video Template",
+        "lede": "A springy coral question mark introduces a left-aligned prompt. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Open Question (open_question) is built for interview & dialogue clips (questions, interview, curiosity). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A springy coral question mark introduces a left-aligned prompt. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Podcast episodes, founder interviews, and commentary clips framed with Open Question",
+          "Bilingual clips pairing original speech with synced translated subtitles",
+          "Creators who want clean local renders plus native CapCut, Premiere Pro, or DaVinci exports"
+        ],
+        "avoid_when": [
+          "High-chaos gaming highlights or meme edits (try streamer_pip or meme_setup)",
+          "Ultra-loud street-interview hooks where oversized kinetic words dominate (try yellow_sans_hook)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template open_question.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Open Question (open_question) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply open_question in AutoClip Desktop or CLI?",
+            "Pick Open Question directly inside AutoClip Desktop's template gallery, or pass --template open_question when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soda_counter",
+      "source": "catalog",
+      "name": {
+        "zh": "樱桃餐吧",
+        "en": "Soda Counter"
+      },
+      "short_desc": {
+        "zh": "樱桃红棋盘格和薄荷色餐牌，给翻炒动作留足空间",
+        "en": "A mint diner sign and a checked edge frame hands at work"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "kitchen",
+        "recipes",
+        "retro"
+      ],
+      "order": 119,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/soda_counter-1.0.0.zip",
+      "size_bytes": 324916,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "depth_billboard",
+        "magazine_issue",
+        "depth_zen",
+        "object_study"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "樱桃餐吧（Soda Counter / soda_counter）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「樱桃餐吧（soda_counter）」：樱桃红棋盘格和薄荷色餐牌，给翻炒动作留足空间。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "樱桃餐吧（Soda Counter）· 通用短视频模板",
+        "lede": "樱桃红棋盘格和薄荷色餐牌，给翻炒动作留足空间。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「樱桃餐吧（soda_counter）」面向通用短视频场景（标签：kitchen、recipes、retro），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：樱桃红棋盘格和薄荷色餐牌，给翻炒动作留足空间。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「樱桃餐吧」风格的个人观点、主题叙事与短视频切片（樱桃红棋盘格和薄荷色餐牌，给翻炒动作留足空间）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template soda_counter，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「樱桃餐吧（soda_counter）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 soda_counter？",
+            "在 AutoClip 桌面端风格库搜索「樱桃餐吧」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template soda_counter。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Soda Counter (soda_counter) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Soda Counter (soda_counter) for AutoClip: A mint diner sign and a checked edge frame hands at work. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Soda Counter — Editorial & creator short Video Template",
+        "lede": "A mint diner sign and a checked edge frame hands at work. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Soda Counter (soda_counter) is built for editorial & creator short clips (kitchen, recipes, retro). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A mint diner sign and a checked edge frame hands at work. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Soda Counter (A mint diner sign and a checked edge frame hands at work)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template soda_counter.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Soda Counter (soda_counter) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply soda_counter in AutoClip Desktop or CLI?",
+            "Pick Soda Counter directly inside AutoClip Desktop's template gallery, or pass --template soda_counter when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gilt_arch",
+      "source": "catalog",
+      "name": {
+        "zh": "鎏金天幕",
+        "en": "Gilt Arch"
+      },
+      "short_desc": {
+        "zh": "金线扇面沿夜色展开，细衬线标题衔接城市夜景与人物独白",
+        "en": "Fine gold rays unfold beneath a skyline or a late evening monologue"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "travel",
+        "city",
+        "evening"
+      ],
+      "order": 120,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/gilt_arch-1.0.0.zip",
+      "size_bytes": 262617,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "city_blocks",
+        "postmarked",
+        "next_stop",
+        "sumi"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "鎏金天幕（Gilt Arch / gilt_arch）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「鎏金天幕（gilt_arch）」：金线扇面沿夜色展开，细衬线标题衔接城市夜景与人物独白。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "鎏金天幕（Gilt Arch）· 通用短视频模板",
+        "lede": "金线扇面沿夜色展开，细衬线标题衔接城市夜景与人物独白。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「鎏金天幕（gilt_arch）」面向通用短视频场景（标签：travel、city、evening），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：金线扇面沿夜色展开，细衬线标题衔接城市夜景与人物独白。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「鎏金天幕」风格的个人观点、主题叙事与短视频切片（金线扇面沿夜色展开，细衬线标题衔接城市夜景与人物独白）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template gilt_arch，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「鎏金天幕（gilt_arch）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 gilt_arch？",
+            "在 AutoClip 桌面端风格库搜索「鎏金天幕」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template gilt_arch。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Gilt Arch (gilt_arch) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Gilt Arch (gilt_arch) for AutoClip: Fine gold rays unfold beneath a skyline or a late evening monologue. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Gilt Arch — Editorial & creator short Video Template",
+        "lede": "Fine gold rays unfold beneath a skyline or a late evening monologue. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Gilt Arch (gilt_arch) is built for editorial & creator short clips (travel, city, evening). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Fine gold rays unfold beneath a skyline or a late evening monologue. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Gilt Arch (Fine gold rays unfold beneath a skyline or a late evening monologue)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template gilt_arch.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Gilt Arch (gilt_arch) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply gilt_arch in AutoClip Desktop or CLI?",
+            "Pick Gilt Arch directly inside AutoClip Desktop's template gallery, or pass --template gilt_arch when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "breakbeat",
+      "source": "catalog",
+      "name": {
+        "zh": "切分声场",
+        "en": "Breakbeat"
+      },
+      "short_desc": {
+        "zh": "酸橙绿的音箱网格跟随字幕换拍，保留演奏者的手势",
+        "en": "A lime speaker grille pulses on caption changes below the performance"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "percussion",
+        "live",
+        "street"
+      ],
+      "order": 121,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/breakbeat-1.0.0.zip",
+      "size_bytes": 312063,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "offset_press",
+        "ghost_staff",
+        "depth_billboard",
+        "magazine_issue"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "切分声场（Breakbeat / breakbeat）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「切分声场（breakbeat）」：酸橙绿的音箱网格跟随字幕换拍，保留演奏者的手势。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "切分声场（Breakbeat）· 通用短视频模板",
+        "lede": "酸橙绿的音箱网格跟随字幕换拍，保留演奏者的手势。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「切分声场（breakbeat）」面向通用短视频场景（标签：percussion、live、street），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：酸橙绿的音箱网格跟随字幕换拍，保留演奏者的手势。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「切分声场」风格的个人观点、主题叙事与短视频切片（酸橙绿的音箱网格跟随字幕换拍，保留演奏者的手势）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template breakbeat，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「切分声场（breakbeat）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 breakbeat？",
+            "在 AutoClip 桌面端风格库搜索「切分声场」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template breakbeat。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Breakbeat (breakbeat) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Breakbeat (breakbeat) for AutoClip: A lime speaker grille pulses on caption changes below the performance. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Breakbeat — Editorial & creator short Video Template",
+        "lede": "A lime speaker grille pulses on caption changes below the performance. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Breakbeat (breakbeat) is built for editorial & creator short clips (percussion, live, street). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A lime speaker grille pulses on caption changes below the performance. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Breakbeat (A lime speaker grille pulses on caption changes below the performance)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template breakbeat.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Breakbeat (breakbeat) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply breakbeat in AutoClip Desktop or CLI?",
+            "Pick Breakbeat directly inside AutoClip Desktop's template gallery, or pass --template breakbeat when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "petal_study",
+      "source": "catalog",
+      "name": {
+        "zh": "花冠手记",
+        "en": "Petal Study"
+      },
+      "short_desc": {
+        "zh": "用花瓣舒展的节奏引出微距观察，深梅色字幕承接细节",
+        "en": "An unfolding flower introduces a close study in plum and lilac"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "nature",
+        "macro",
+        "botany"
+      ],
+      "order": 122,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_study-1.0.0.zip",
+      "size_bytes": 289623,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "field_glass",
+        "understory",
+        "spectral_focus",
+        "highlight_note"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "花冠手记（Petal Study / petal_study）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「花冠手记（petal_study）」：用花瓣舒展的节奏引出微距观察，深梅色字幕承接细节。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "花冠手记（Petal Study）· 知识科普与演示模板",
+        "lede": "用花瓣舒展的节奏引出微距观察，深梅色字幕承接细节。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「花冠手记（petal_study）」面向知识科普与演示场景（标签：nature、macro、botany），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：用花瓣舒展的节奏引出微距观察，深梅色字幕承接细节。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（用花瓣舒展的节奏引出微距观察，深梅色字幕承接细节）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template petal_study，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「花冠手记（petal_study）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 petal_study？",
+            "在 AutoClip 桌面端风格库搜索「花冠手记」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template petal_study。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Petal Study (petal_study) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Petal Study (petal_study) for AutoClip: An unfolding flower introduces a close study in plum and lilac. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Petal Study — Knowledge & tutorial Video Template",
+        "lede": "An unfolding flower introduces a close study in plum and lilac. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Petal Study (petal_study) is built for knowledge & tutorial clips (nature, macro, botany). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: An unfolding flower introduces a close study in plum and lilac. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (An unfolding flower introduces a close study in plum and lilac)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template petal_study.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Petal Study (petal_study) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply petal_study in AutoClip Desktop or CLI?",
+            "Pick Petal Study directly inside AutoClip Desktop's template gallery, or pass --template petal_study when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "signal_flags",
+      "source": "catalog",
+      "name": {
+        "zh": "海湾旗语",
+        "en": "Signal Flags"
+      },
+      "short_desc": {
+        "zh": "彩色信号旗沿弧线依次升起，船身与尾浪留在画面中央",
+        "en": "Signal pennants unfurl above the wake with a low navy caption rail"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "sea",
+        "travel",
+        "sailing"
+      ],
+      "order": 123,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/signal_flags-1.0.0.zip",
+      "size_bytes": 295846,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "sun_chaser",
+        "postmarked",
+        "next_stop",
+        "sumi"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "海湾旗语（Signal Flags / signal_flags）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「海湾旗语（signal_flags）」：彩色信号旗沿弧线依次升起，船身与尾浪留在画面中央。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "海湾旗语（Signal Flags）· 通用短视频模板",
+        "lede": "彩色信号旗沿弧线依次升起，船身与尾浪留在画面中央。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「海湾旗语（signal_flags）」面向通用短视频场景（标签：sea、travel、sailing），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：彩色信号旗沿弧线依次升起，船身与尾浪留在画面中央。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「海湾旗语」风格的个人观点、主题叙事与短视频切片（彩色信号旗沿弧线依次升起，船身与尾浪留在画面中央）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template signal_flags，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「海湾旗语（signal_flags）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 signal_flags？",
+            "在 AutoClip 桌面端风格库搜索「海湾旗语」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template signal_flags。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Signal Flags (signal_flags) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Signal Flags (signal_flags) for AutoClip: Signal pennants unfurl above the wake with a low navy caption rail. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Signal Flags — Editorial & creator short Video Template",
+        "lede": "Signal pennants unfurl above the wake with a low navy caption rail. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Signal Flags (signal_flags) is built for editorial & creator short clips (sea, travel, sailing). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Signal pennants unfurl above the wake with a low navy caption rail. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Signal Flags (Signal pennants unfurl above the wake with a low navy caption rail)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template signal_flags.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Signal Flags (signal_flags) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply signal_flags in AutoClip Desktop or CLI?",
+            "Pick Signal Flags directly inside AutoClip Desktop's template gallery, or pass --template signal_flags when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trail_badge",
+      "source": "catalog",
+      "name": {
+        "zh": "松径路标",
+        "en": "Trail Badge"
+      },
+      "short_desc": {
+        "zh": "随镜头展开的复古山径徽章，配上琥珀色步道虚线",
+        "en": "A trail badge opens over the landscape with an amber route beneath the words"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "outdoors",
+        "parks",
+        "hiking"
+      ],
+      "order": 124,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/trail_badge-1.0.0.zip",
+      "size_bytes": 295803,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "woodcut",
+        "depth_billboard",
+        "magazine_issue",
+        "depth_zen"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "松径路标（Trail Badge / trail_badge）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「松径路标（trail_badge）」：随镜头展开的复古山径徽章，配上琥珀色步道虚线。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "松径路标（Trail Badge）· 通用短视频模板",
+        "lede": "随镜头展开的复古山径徽章，配上琥珀色步道虚线。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「松径路标（trail_badge）」面向通用短视频场景（标签：outdoors、parks、hiking），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：随镜头展开的复古山径徽章，配上琥珀色步道虚线。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「松径路标」风格的个人观点、主题叙事与短视频切片（随镜头展开的复古山径徽章，配上琥珀色步道虚线）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template trail_badge，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「松径路标（trail_badge）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 trail_badge？",
+            "在 AutoClip 桌面端风格库搜索「松径路标」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template trail_badge。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Trail Badge (trail_badge) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Trail Badge (trail_badge) for AutoClip: A trail badge opens over the landscape with an amber route beneath the words. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Trail Badge — Editorial & creator short Video Template",
+        "lede": "A trail badge opens over the landscape with an amber route beneath the words. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Trail Badge (trail_badge) is built for editorial & creator short clips (outdoors, parks, hiking). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A trail badge opens over the landscape with an amber route beneath the words. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Trail Badge (A trail badge opens over the landscape with an amber route beneath the words)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template trail_badge.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Trail Badge (trail_badge) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply trail_badge in AutoClip Desktop or CLI?",
+            "Pick Trail Badge directly inside AutoClip Desktop's template gallery, or pass --template trail_badge when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "crema_note",
+      "source": "catalog",
+      "name": {
+        "zh": "榛果晨曲",
+        "en": "Crema Note"
+      },
+      "short_desc": {
+        "zh": "咖啡油脂色的衬线标题和逐层舒展的拉花，适合手作与风味讲解",
+        "en": "A copper serif and a slowly poured rosetta for tasting notes and craft"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "food",
+        "coffee",
+        "craft"
+      ],
+      "order": 125,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/crema_note-1.0.0.zip",
+      "size_bytes": 260638,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "orangery",
+        "buttercream",
+        "threadwork",
+        "cherry_tile"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "榛果晨曲（Crema Note / crema_note）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「榛果晨曲（crema_note）」：咖啡油脂色的衬线标题和逐层舒展的拉花，适合手作与风味讲解。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "榛果晨曲（Crema Note）· 通用短视频模板",
+        "lede": "咖啡油脂色的衬线标题和逐层舒展的拉花，适合手作与风味讲解。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「榛果晨曲（crema_note）」面向通用短视频场景（标签：food、coffee、craft），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：咖啡油脂色的衬线标题和逐层舒展的拉花，适合手作与风味讲解。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「榛果晨曲」风格的个人观点、主题叙事与短视频切片（咖啡油脂色的衬线标题和逐层舒展的拉花，适合手作与风味讲解）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template crema_note，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「榛果晨曲（crema_note）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 crema_note？",
+            "在 AutoClip 桌面端风格库搜索「榛果晨曲」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template crema_note。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Crema Note (crema_note) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Crema Note (crema_note) for AutoClip: A copper serif and a slowly poured rosetta for tasting notes and craft. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Crema Note — Editorial & creator short Video Template",
+        "lede": "A copper serif and a slowly poured rosetta for tasting notes and craft. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Crema Note (crema_note) is built for editorial & creator short clips (food, coffee, craft). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A copper serif and a slowly poured rosetta for tasting notes and craft. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Crema Note (A copper serif and a slowly poured rosetta for tasting notes and craft)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template crema_note.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Crema Note (crema_note) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply crema_note in AutoClip Desktop or CLI?",
+            "Pick Crema Note directly inside AutoClip Desktop's template gallery, or pass --template crema_note when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "platform_clock",
+      "source": "catalog",
+      "name": {
+        "zh": "月台翻牌",
+        "en": "Platform Clock"
+      },
+      "short_desc": {
+        "zh": "机械翻牌、琥珀色站钟与移动的线路节点，适合旅行和知识问答",
+        "en": "A split-flap board and a working station dial for journeys and explainers"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "rail",
+        "transit",
+        "guides"
+      ],
+      "order": 126,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/platform_clock-1.0.0.zip",
+      "size_bytes": 300384,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "depth_billboard",
+        "magazine_issue",
+        "depth_zen",
+        "object_study"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "月台翻牌（Platform Clock / platform_clock）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「月台翻牌（platform_clock）」：机械翻牌、琥珀色站钟与移动的线路节点，适合旅行和知识问答。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "月台翻牌（Platform Clock）· 通用短视频模板",
+        "lede": "机械翻牌、琥珀色站钟与移动的线路节点，适合旅行和知识问答。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「月台翻牌（platform_clock）」面向通用短视频场景（标签：rail、transit、guides），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：机械翻牌、琥珀色站钟与移动的线路节点，适合旅行和知识问答。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「月台翻牌」风格的个人观点、主题叙事与短视频切片（机械翻牌、琥珀色站钟与移动的线路节点，适合旅行和知识问答）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template platform_clock，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「月台翻牌（platform_clock）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 platform_clock？",
+            "在 AutoClip 桌面端风格库搜索「月台翻牌」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template platform_clock。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Platform Clock (platform_clock) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Platform Clock (platform_clock) for AutoClip: A split-flap board and a working station dial for journeys and explainers. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Platform Clock — Editorial & creator short Video Template",
+        "lede": "A split-flap board and a working station dial for journeys and explainers. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Platform Clock (platform_clock) is built for editorial & creator short clips (rail, transit, guides). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A split-flap board and a working station dial for journeys and explainers. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Platform Clock (A split-flap board and a working station dial for journeys and explainers)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template platform_clock.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Platform Clock (platform_clock) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply platform_clock in AutoClip Desktop or CLI?",
+            "Pick Platform Clock directly inside AutoClip Desktop's template gallery, or pass --template platform_clock when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blown_glass",
+      "source": "catalog",
+      "name": {
+        "zh": "琉璃呼吸",
+        "en": "Blown Glass"
+      },
+      "short_desc": {
+        "zh": "以浮动的玻璃高光和冷蓝弧线托住细衬线标题，留出反光细节",
+        "en": "Fine lettering floats among cool curved reflections for art and material studies"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "design",
+        "luxury",
+        "glass"
+      ],
+      "order": 127,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blown_glass-1.0.0.zip",
+      "size_bytes": 267272,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "depth_billboard",
+        "magazine_issue",
+        "depth_zen",
+        "object_study"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "琉璃呼吸（Blown Glass / blown_glass）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「琉璃呼吸（blown_glass）」：以浮动的玻璃高光和冷蓝弧线托住细衬线标题，留出反光细节。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "琉璃呼吸（Blown Glass）· 通用短视频模板",
+        "lede": "以浮动的玻璃高光和冷蓝弧线托住细衬线标题，留出反光细节。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「琉璃呼吸（blown_glass）」面向通用短视频场景（标签：design、luxury、glass），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：以浮动的玻璃高光和冷蓝弧线托住细衬线标题，留出反光细节。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「琉璃呼吸」风格的个人观点、主题叙事与短视频切片（以浮动的玻璃高光和冷蓝弧线托住细衬线标题，留出反光细节）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template blown_glass，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「琉璃呼吸（blown_glass）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 blown_glass？",
+            "在 AutoClip 桌面端风格库搜索「琉璃呼吸」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template blown_glass。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Blown Glass (blown_glass) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Blown Glass (blown_glass) for AutoClip: Fine lettering floats among cool curved reflections for art and material studies. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Blown Glass — Editorial & creator short Video Template",
+        "lede": "Fine lettering floats among cool curved reflections for art and material studies. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Blown Glass (blown_glass) is built for editorial & creator short clips (design, luxury, glass). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Fine lettering floats among cool curved reflections for art and material studies. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Blown Glass (Fine lettering floats among cool curved reflections for art and material studies)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template blown_glass.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Blown Glass (blown_glass) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply blown_glass in AutoClip Desktop or CLI?",
+            "Pick Blown Glass directly inside AutoClip Desktop's template gallery, or pass --template blown_glass when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "honey_route",
+      "source": "catalog",
+      "name": {
+        "zh": "蜂巢航线",
+        "en": "Honey Route"
+      },
+      "short_desc": {
+        "zh": "六角网格里藏着振翅的小蜜蜂，飞行轨迹显示进度，适合微距和原理解说",
+        "en": "A small bee traces an amber flight path below a macro shot or science demo"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "science",
+        "motion",
+        "insects"
+      ],
+      "order": 128,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_route-1.0.0.zip",
+      "size_bytes": 288038,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "launch_window",
+        "burst_index",
+        "understory",
+        "slipstream"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "蜂巢航线（Honey Route / honey_route）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「蜂巢航线（honey_route）」：六角网格里藏着振翅的小蜜蜂，飞行轨迹显示进度，适合微距和原理解说。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "蜂巢航线（Honey Route）· 知识科普与演示模板",
+        "lede": "六角网格里藏着振翅的小蜜蜂，飞行轨迹显示进度，适合微距和原理解说。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「蜂巢航线（honey_route）」面向知识科普与演示场景（标签：science、motion、insects），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：六角网格里藏着振翅的小蜜蜂，飞行轨迹显示进度，适合微距和原理解说。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（六角网格里藏着振翅的小蜜蜂，飞行轨迹显示进度，适合微距和原理解说）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template honey_route，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「蜂巢航线（honey_route）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 honey_route？",
+            "在 AutoClip 桌面端风格库搜索「蜂巢航线」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template honey_route。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Honey Route (honey_route) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Honey Route (honey_route) for AutoClip: A small bee traces an amber flight path below a macro shot or science demo. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Honey Route — Knowledge & tutorial Video Template",
+        "lede": "A small bee traces an amber flight path below a macro shot or science demo. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Honey Route (honey_route) is built for knowledge & tutorial clips (science, motion, insects). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A small bee traces an amber flight path below a macro shot or science demo. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A small bee traces an amber flight path below a macro shot or science demo)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template honey_route.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Honey Route (honey_route) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply honey_route in AutoClip Desktop or CLI?",
+            "Pick Honey Route directly inside AutoClip Desktop's template gallery, or pass --template honey_route when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evening_lift",
+      "source": "catalog",
+      "name": {
+        "zh": "暮色升空",
+        "en": "Evening Lift"
+      },
+      "short_desc": {
+        "zh": "复古手写片名与暮色山脊围出宽景窗口，星光跟随镜头缓慢亮起",
+        "en": "Hand lettering and a twilight ridgeline frame a wide view as the stars come out"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "travel",
+        "sky",
+        "sunset"
+      ],
+      "order": 129,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/evening_lift-1.0.0.zip",
+      "size_bytes": 283514,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "postmarked",
+        "next_stop",
+        "sumi",
+        "city_blocks"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "暮色升空（Evening Lift / evening_lift）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「暮色升空（evening_lift）」：复古手写片名与暮色山脊围出宽景窗口，星光跟随镜头缓慢亮起。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "暮色升空（Evening Lift）· 通用短视频模板",
+        "lede": "复古手写片名与暮色山脊围出宽景窗口，星光跟随镜头缓慢亮起。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「暮色升空（evening_lift）」面向通用短视频场景（标签：travel、sky、sunset），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：复古手写片名与暮色山脊围出宽景窗口，星光跟随镜头缓慢亮起。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「暮色升空」风格的个人观点、主题叙事与短视频切片（复古手写片名与暮色山脊围出宽景窗口，星光跟随镜头缓慢亮起）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template evening_lift，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「暮色升空（evening_lift）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 evening_lift？",
+            "在 AutoClip 桌面端风格库搜索「暮色升空」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template evening_lift。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Evening Lift (evening_lift) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Evening Lift (evening_lift) for AutoClip: Hand lettering and a twilight ridgeline frame a wide view as the stars come out. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Evening Lift — Editorial & creator short Video Template",
+        "lede": "Hand lettering and a twilight ridgeline frame a wide view as the stars come out. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Evening Lift (evening_lift) is built for editorial & creator short clips (travel, sky, sunset). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: Hand lettering and a twilight ridgeline frame a wide view as the stars come out. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Evening Lift (Hand lettering and a twilight ridgeline frame a wide view as the stars come out)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template evening_lift.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Evening Lift (evening_lift) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply evening_lift in AutoClip Desktop or CLI?",
+            "Pick Evening Lift directly inside AutoClip Desktop's template gallery, or pass --template evening_lift when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ring_tail",
+      "source": "catalog",
+      "name": {
+        "zh": "栗尾来信",
+        "en": "Ring Tail"
+      },
+      "short_desc": {
+        "zh": "小熊猫从边角探头，红栗色环尾轻轻摇摆，适合动物观察和趣味问答",
+        "en": "A curious red panda peeks over a swinging striped tail in a wildlife short"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "wildlife",
+        "family",
+        "animals"
+      ],
+      "order": 130,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.zip",
+      "size_bytes": 275751,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "paw_pals",
+        "drift",
+        "paper_fold",
+        "sea_level"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "栗尾来信（Ring Tail / ring_tail）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「栗尾来信（ring_tail）」：小熊猫从边角探头，红栗色环尾轻轻摇摆，适合动物观察和趣味问答。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "栗尾来信（Ring Tail）· 通用短视频模板",
+        "lede": "小熊猫从边角探头，红栗色环尾轻轻摇摆，适合动物观察和趣味问答。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「栗尾来信（ring_tail）」面向通用短视频场景（标签：wildlife、family、animals），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：小熊猫从边角探头，红栗色环尾轻轻摇摆，适合动物观察和趣味问答。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「栗尾来信」风格的个人观点、主题叙事与短视频切片（小熊猫从边角探头，红栗色环尾轻轻摇摆，适合动物观察和趣味问答）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template ring_tail，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「栗尾来信（ring_tail）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 ring_tail？",
+            "在 AutoClip 桌面端风格库搜索「栗尾来信」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template ring_tail。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Ring Tail (ring_tail) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Ring Tail (ring_tail) for AutoClip: A curious red panda peeks over a swinging striped tail in a wildlife short. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Ring Tail — Editorial & creator short Video Template",
+        "lede": "A curious red panda peeks over a swinging striped tail in a wildlife short. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Ring Tail (ring_tail) is built for editorial & creator short clips (wildlife, family, animals). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A curious red panda peeks over a swinging striped tail in a wildlife short. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Ring Tail (A curious red panda peeks over a swinging striped tail in a wildlife short)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template ring_tail.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Ring Tail (ring_tail) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply ring_tail in AutoClip Desktop or CLI?",
+            "Pick Ring Tail directly inside AutoClip Desktop's template gallery, or pass --template ring_tail when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
     }
   ]
 }
