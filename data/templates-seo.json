@@ -15715,6 +15715,714 @@
           ]
         ]
       }
+    },
+    {
+      "id": "lantern_rain",
+      "source": "catalog",
+      "name": {
+        "zh": "灯雨夜宴",
+        "en": "Lantern Rain"
+      },
+      "short_desc": {
+        "zh": "灯笼在画面两侧轻摆，金色手写片名托住夜景与烟花",
+        "en": "Swaying lanterns and a gold brush title frame festivals and night scenes"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "festival",
+        "night",
+        "celebration"
+      ],
+      "order": 137,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.zip",
+      "size_bytes": 348776,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "sound_clash",
+        "cobalt_gate",
+        "depth_billboard",
+        "magazine_issue"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "灯雨夜宴（Lantern Rain / lantern_rain）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「灯雨夜宴（lantern_rain）」：灯笼在画面两侧轻摆，金色手写片名托住夜景与烟花。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "灯雨夜宴（Lantern Rain）· 通用短视频模板",
+        "lede": "灯笼在画面两侧轻摆，金色手写片名托住夜景与烟花。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「灯雨夜宴（lantern_rain）」面向通用短视频场景（标签：festival、night、celebration），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：灯笼在画面两侧轻摆，金色手写片名托住夜景与烟花。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「灯雨夜宴」风格的个人观点、主题叙事与短视频切片（灯笼在画面两侧轻摆，金色手写片名托住夜景与烟花）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template lantern_rain，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「灯雨夜宴（lantern_rain）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 lantern_rain？",
+            "在 AutoClip 桌面端风格库搜索「灯雨夜宴」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template lantern_rain。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Lantern Rain (lantern_rain) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Lantern Rain (lantern_rain) for AutoClip: Swaying lanterns and a gold brush title frame festivals and night scenes. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Lantern Rain — Editorial & creator short Video Template",
+        "lede": "Swaying lanterns and a gold brush title frame festivals and night scenes. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Lantern Rain (lantern_rain) is built for editorial & creator short clips (festival, night, celebration). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Swaying lanterns and a gold brush title frame festivals and night scenes. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Lantern Rain (Swaying lanterns and a gold brush title frame festivals and night scenes)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template lantern_rain.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Lantern Rain (lantern_rain) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply lantern_rain in AutoClip Desktop or CLI?",
+            "Pick Lantern Rain directly inside AutoClip Desktop's template gallery, or pass --template lantern_rain when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flour_house",
+      "source": "catalog",
+      "name": {
+        "zh": "蓝纹面包房",
+        "en": "Flour House"
+      },
+      "short_desc": {
+        "zh": "蓝白条纹遮篷与金黄麦穗，适合烘焙教学和手作过程",
+        "en": "A striped awning and golden wheat frame baking lessons and handmade details"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "baking",
+        "recipes",
+        "kitchen"
+      ],
+      "order": 138,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.zip",
+      "size_bytes": 362540,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "soda_counter",
+        "depth_billboard",
+        "magazine_issue",
+        "depth_zen"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "蓝纹面包房（Flour House / flour_house）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「蓝纹面包房（flour_house）」：蓝白条纹遮篷与金黄麦穗，适合烘焙教学和手作过程。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "蓝纹面包房（Flour House）· 通用短视频模板",
+        "lede": "蓝白条纹遮篷与金黄麦穗，适合烘焙教学和手作过程。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「蓝纹面包房（flour_house）」面向通用短视频场景（标签：baking、recipes、kitchen），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：蓝白条纹遮篷与金黄麦穗，适合烘焙教学和手作过程。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「蓝纹面包房」风格的个人观点、主题叙事与短视频切片（蓝白条纹遮篷与金黄麦穗，适合烘焙教学和手作过程）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template flour_house，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「蓝纹面包房（flour_house）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 flour_house？",
+            "在 AutoClip 桌面端风格库搜索「蓝纹面包房」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template flour_house。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Flour House (flour_house) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Flour House (flour_house) for AutoClip: A striped awning and golden wheat frame baking lessons and handmade details. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Flour House — Editorial & creator short Video Template",
+        "lede": "A striped awning and golden wheat frame baking lessons and handmade details. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Flour House (flour_house) is built for editorial & creator short clips (baking, recipes, kitchen). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A striped awning and golden wheat frame baking lessons and handmade details. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Flour House (A striped awning and golden wheat frame baking lessons and handmade details)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template flour_house.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Flour House (flour_house) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply flour_house in AutoClip Desktop or CLI?",
+            "Pick Flour House directly inside AutoClip Desktop's template gallery, or pass --template flour_house when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "night_transfer",
+      "source": "catalog",
+      "name": {
+        "zh": "夜班换乘",
+        "en": "Night Transfer"
+      },
+      "short_desc": {
+        "zh": "琥珀点阵站牌配合移动线路图，适合通勤实录和城市观察",
+        "en": "An amber dot matrix and a moving route diagram for commutes and city stories"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "transit",
+        "city",
+        "commute"
+      ],
+      "order": 139,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.zip",
+      "size_bytes": 307285,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "city_blocks",
+        "offset_press",
+        "cobalt_gate",
+        "gilt_arch"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "夜班换乘（Night Transfer / night_transfer）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「夜班换乘（night_transfer）」：琥珀点阵站牌配合移动线路图，适合通勤实录和城市观察。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "夜班换乘（Night Transfer）· 通用短视频模板",
+        "lede": "琥珀点阵站牌配合移动线路图，适合通勤实录和城市观察。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「夜班换乘（night_transfer）」面向通用短视频场景（标签：transit、city、commute），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：琥珀点阵站牌配合移动线路图，适合通勤实录和城市观察。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「夜班换乘」风格的个人观点、主题叙事与短视频切片（琥珀点阵站牌配合移动线路图，适合通勤实录和城市观察）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template night_transfer，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「夜班换乘（night_transfer）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 night_transfer？",
+            "在 AutoClip 桌面端风格库搜索「夜班换乘」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template night_transfer。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Night Transfer (night_transfer) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Night Transfer (night_transfer) for AutoClip: An amber dot matrix and a moving route diagram for commutes and city stories. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Night Transfer — Editorial & creator short Video Template",
+        "lede": "An amber dot matrix and a moving route diagram for commutes and city stories. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Night Transfer (night_transfer) is built for editorial & creator short clips (transit, city, commute). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: An amber dot matrix and a moving route diagram for commutes and city stories. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Night Transfer (An amber dot matrix and a moving route diagram for commutes and city stories)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template night_transfer.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Night Transfer (night_transfer) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply night_transfer in AutoClip Desktop or CLI?",
+            "Pick Night Transfer directly inside AutoClip Desktop's template gallery, or pass --template night_transfer when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bamboo_bite",
+      "source": "catalog",
+      "name": {
+        "zh": "竹叶对白",
+        "en": "Bamboo Bite"
+      },
+      "short_desc": {
+        "zh": "竹青色剪纸和弹出的对白框，为萌宠反应与轻松旁白留出空间",
+        "en": "Bamboo cutouts and a bouncing speech balloon for pet reactions and playful asides"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "pets",
+        "wildlife",
+        "lighthearted"
+      ],
+      "order": 140,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.zip",
+      "size_bytes": 284952,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "drift",
+        "paw_pals",
+        "paper_fold",
+        "horizon_pair"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "竹叶对白（Bamboo Bite / bamboo_bite）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「竹叶对白（bamboo_bite）」：竹青色剪纸和弹出的对白框，为萌宠反应与轻松旁白留出空间。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "竹叶对白（Bamboo Bite）· 通用短视频模板",
+        "lede": "竹青色剪纸和弹出的对白框，为萌宠反应与轻松旁白留出空间。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「竹叶对白（bamboo_bite）」面向通用短视频场景（标签：pets、wildlife、lighthearted），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：竹青色剪纸和弹出的对白框，为萌宠反应与轻松旁白留出空间。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「竹叶对白」风格的个人观点、主题叙事与短视频切片（竹青色剪纸和弹出的对白框，为萌宠反应与轻松旁白留出空间）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template bamboo_bite，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「竹叶对白（bamboo_bite）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 bamboo_bite？",
+            "在 AutoClip 桌面端风格库搜索「竹叶对白」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template bamboo_bite。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Bamboo Bite (bamboo_bite) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Bamboo Bite (bamboo_bite) for AutoClip: Bamboo cutouts and a bouncing speech balloon for pet reactions and playful asides. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Bamboo Bite — Editorial & creator short Video Template",
+        "lede": "Bamboo cutouts and a bouncing speech balloon for pet reactions and playful asides. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Bamboo Bite (bamboo_bite) is built for editorial & creator short clips (pets, wildlife, lighthearted). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Bamboo cutouts and a bouncing speech balloon for pet reactions and playful asides. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Bamboo Bite (Bamboo cutouts and a bouncing speech balloon for pet reactions and playful asides)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template bamboo_bite.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Bamboo Bite (bamboo_bite) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply bamboo_bite in AutoClip Desktop or CLI?",
+            "Pick Bamboo Bite directly inside AutoClip Desktop's template gallery, or pass --template bamboo_bite when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blue_crossing",
+      "source": "catalog",
+      "name": {
+        "zh": "蓝岸航程",
+        "en": "Blue Crossing"
+      },
+      "short_desc": {
+        "zh": "海蓝色船窗、折纸小艇与轻盈斜体，适合海岸游记和旅途独白",
+        "en": "A paper sail glides across a marine blue window for coastal diaries and travel stories"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "coast",
+        "travel",
+        "sailing"
+      ],
+      "order": 141,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.zip",
+      "size_bytes": 299580,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "drypoint",
+        "signal_flags",
+        "postmarked",
+        "next_stop"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "蓝岸航程（Blue Crossing / blue_crossing）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「蓝岸航程（blue_crossing）」：海蓝色船窗、折纸小艇与轻盈斜体，适合海岸游记和旅途独白。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "蓝岸航程（Blue Crossing）· 通用短视频模板",
+        "lede": "海蓝色船窗、折纸小艇与轻盈斜体，适合海岸游记和旅途独白。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「蓝岸航程（blue_crossing）」面向通用短视频场景（标签：coast、travel、sailing），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：海蓝色船窗、折纸小艇与轻盈斜体，适合海岸游记和旅途独白。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「蓝岸航程」风格的个人观点、主题叙事与短视频切片（海蓝色船窗、折纸小艇与轻盈斜体，适合海岸游记和旅途独白）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template blue_crossing，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「蓝岸航程（blue_crossing）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 blue_crossing？",
+            "在 AutoClip 桌面端风格库搜索「蓝岸航程」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template blue_crossing。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Blue Crossing (blue_crossing) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Blue Crossing (blue_crossing) for AutoClip: A paper sail glides across a marine blue window for coastal diaries and travel stories. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Blue Crossing — Editorial & creator short Video Template",
+        "lede": "A paper sail glides across a marine blue window for coastal diaries and travel stories. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Blue Crossing (blue_crossing) is built for editorial & creator short clips (coast, travel, sailing). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A paper sail glides across a marine blue window for coastal diaries and travel stories. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Blue Crossing (A paper sail glides across a marine blue window for coastal diaries and travel stories)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template blue_crossing.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Blue Crossing (blue_crossing) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply blue_crossing in AutoClip Desktop or CLI?",
+            "Pick Blue Crossing directly inside AutoClip Desktop's template gallery, or pass --template blue_crossing when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wok_rhythm",
+      "source": "catalog",
+      "name": {
+        "zh": "热锅节拍",
+        "en": "Wok Rhythm"
+      },
+      "short_desc": {
+        "zh": "朱红招牌上热气升腾，斜切边框衬托夜市摊位与翻炒特写",
+        "en": "Steam curls above a vermilion sign for street food and close-up cooking"
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "general",
+      "tags": [
+        "food",
+        "market",
+        "cooking"
+      ],
+      "order": 142,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.zip",
+      "size_bytes": 250131,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "cherry_tile",
+        "orangery",
+        "buttercream",
+        "order_up"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "热锅节拍（Wok Rhythm / wok_rhythm）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「热锅节拍（wok_rhythm）」：朱红招牌上热气升腾，斜切边框衬托夜市摊位与翻炒特写。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "热锅节拍（Wok Rhythm）· 通用短视频模板",
+        "lede": "朱红招牌上热气升腾，斜切边框衬托夜市摊位与翻炒特写。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「热锅节拍（wok_rhythm）」面向通用短视频场景（标签：food、market、cooking），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：朱红招牌上热气升腾，斜切边框衬托夜市摊位与翻炒特写。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「热锅节拍」风格的个人观点、主题叙事与短视频切片（朱红招牌上热气升腾，斜切边框衬托夜市摊位与翻炒特写）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template wok_rhythm，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「热锅节拍（wok_rhythm）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 wok_rhythm？",
+            "在 AutoClip 桌面端风格库搜索「热锅节拍」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template wok_rhythm。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Wok Rhythm (wok_rhythm) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Wok Rhythm (wok_rhythm) for AutoClip: Steam curls above a vermilion sign for street food and close-up cooking. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Wok Rhythm — Editorial & creator short Video Template",
+        "lede": "Steam curls above a vermilion sign for street food and close-up cooking. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Wok Rhythm (wok_rhythm) is built for editorial & creator short clips (food, market, cooking). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Steam curls above a vermilion sign for street food and close-up cooking. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Wok Rhythm (Steam curls above a vermilion sign for street food and close-up cooking)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template wok_rhythm.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Wok Rhythm (wok_rhythm) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply wok_rhythm in AutoClip Desktop or CLI?",
+            "Pick Wok Rhythm directly inside AutoClip Desktop's template gallery, or pass --template wok_rhythm when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
     }
   ]
 }

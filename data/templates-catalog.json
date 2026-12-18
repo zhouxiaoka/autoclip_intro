@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:15:56.672894+00:00",
+  "updated_at": "2026-12-18T17:44:37.005132+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -4120,6 +4120,180 @@
       "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.poster.webp",
       "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.preview.mp4",
       "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.preview.webm"
+    },
+    {
+      "id": "lantern_rain",
+      "version": "1.0.0",
+      "name": {
+        "zh": "灯雨夜宴",
+        "en": "Lantern Rain",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "灯笼在画面两侧轻摆，金色手写片名托住夜景与烟花",
+        "en": "Swaying lanterns and a gold brush title frame festivals and night scenes",
+        "locales": {}
+      },
+      "tags": [
+        "festival",
+        "night",
+        "celebration"
+      ],
+      "category": "general",
+      "order": 137,
+      "sha256": "76775e7f4c3b3ed61b035b29ec0b46be6556a1a6530dae53f1c2f61c2231c261",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.zip",
+      "size_bytes": 348776,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/lantern_rain-1.0.0.preview.webm"
+    },
+    {
+      "id": "flour_house",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蓝纹面包房",
+        "en": "Flour House",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "蓝白条纹遮篷与金黄麦穗，适合烘焙教学和手作过程",
+        "en": "A striped awning and golden wheat frame baking lessons and handmade details",
+        "locales": {}
+      },
+      "tags": [
+        "baking",
+        "recipes",
+        "kitchen"
+      ],
+      "category": "general",
+      "order": 138,
+      "sha256": "fc77cbf30191499f6d29cb9f184950a8487be0abc50a88abcf0143de0565eb71",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.zip",
+      "size_bytes": 362540,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flour_house-1.0.0.preview.webm"
+    },
+    {
+      "id": "night_transfer",
+      "version": "1.0.0",
+      "name": {
+        "zh": "夜班换乘",
+        "en": "Night Transfer",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "琥珀点阵站牌配合移动线路图，适合通勤实录和城市观察",
+        "en": "An amber dot matrix and a moving route diagram for commutes and city stories",
+        "locales": {}
+      },
+      "tags": [
+        "transit",
+        "city",
+        "commute"
+      ],
+      "category": "general",
+      "order": 139,
+      "sha256": "61afc51c42608e4e6374bbde054879628300699cef681d66f7f69be6ee27c146",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.zip",
+      "size_bytes": 307285,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_transfer-1.0.0.preview.webm"
+    },
+    {
+      "id": "bamboo_bite",
+      "version": "1.0.0",
+      "name": {
+        "zh": "竹叶对白",
+        "en": "Bamboo Bite",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "竹青色剪纸和弹出的对白框，为萌宠反应与轻松旁白留出空间",
+        "en": "Bamboo cutouts and a bouncing speech balloon for pet reactions and playful asides",
+        "locales": {}
+      },
+      "tags": [
+        "pets",
+        "wildlife",
+        "lighthearted"
+      ],
+      "category": "general",
+      "order": 140,
+      "sha256": "e789c146174253133fb3dfc00dcd4fa9a0999a0064e17cdde51dcc29025bbe0f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.zip",
+      "size_bytes": 284952,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bamboo_bite-1.0.0.preview.webm"
+    },
+    {
+      "id": "blue_crossing",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蓝岸航程",
+        "en": "Blue Crossing",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "海蓝色船窗、折纸小艇与轻盈斜体，适合海岸游记和旅途独白",
+        "en": "A paper sail glides across a marine blue window for coastal diaries and travel stories",
+        "locales": {}
+      },
+      "tags": [
+        "coast",
+        "travel",
+        "sailing"
+      ],
+      "category": "general",
+      "order": 141,
+      "sha256": "6116d61d092a66a91463b3035fee1ffb47616f6c9e5c5f2ca461bdc2ef95e164",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.zip",
+      "size_bytes": 299580,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_crossing-1.0.0.preview.webm"
+    },
+    {
+      "id": "wok_rhythm",
+      "version": "1.0.0",
+      "name": {
+        "zh": "热锅节拍",
+        "en": "Wok Rhythm",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "朱红招牌上热气升腾，斜切边框衬托夜市摊位与翻炒特写",
+        "en": "Steam curls above a vermilion sign for street food and close-up cooking",
+        "locales": {}
+      },
+      "tags": [
+        "food",
+        "market",
+        "cooking"
+      ],
+      "category": "general",
+      "order": 142,
+      "sha256": "5418fe09d7fe2f5cb8f9669dd97d2cf161a8068bcf88f660a144089162e64785",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.zip",
+      "size_bytes": 250131,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wok_rhythm-1.0.0.preview.webm"
     }
   ]
 }
