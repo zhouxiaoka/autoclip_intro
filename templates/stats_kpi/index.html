@@ -21,7 +21,7 @@
 <link rel="icon" type="image/svg+xml" href="../../logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../assets/folio/subpage.css?v=2026-12-18">
+<link rel="stylesheet" href="../../assets/folio/subpage.css?v=2026-12-18b">
 <link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/templates/stats_kpi/">
 <link rel="alternate" hreflang="en" href="https://autoclip.tv/en/templates/stats_kpi/">
 <link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/templates/stats_kpi/">
@@ -106,6 +106,18 @@
 </header>
 <main class="f-article-main">
   <article class="f-article f-article-wide">
+    <aside class="f-ref-banner" id="tplRefBanner" hidden aria-live="polite" data-template-id="stats_kpi" data-eb-card="来自成片分享卡 · 同款风格直通车" data-eb-wrapped="来自创作者战报 · 高频风格 DNA" data-sub-card="已安装 AutoClip 可一键拉起并自动装配同款风格；未安装可免费下载开源桌面端，拖入视频即刻本地复刻。" data-sub-wrapped="创作者常用高频风格。已安装 AutoClip 可直接唤起装配，或免费下载开源桌面端本地零水印复刻。">
+      <div class="f-ref-copy">
+        <span class="f-ref-eyebrow" id="tplRefEyebrow">来自成片分享卡 · 同款风格直通车</span>
+        <p class="f-ref-title">想做出同款「战绩大屏」效果？</p>
+        <p class="f-ref-sub" id="tplRefSub">已安装 AutoClip 可一键拉起并自动装配同款风格；未安装可免费下载开源桌面端，拖入视频即刻本地复刻。</p>
+      </div>
+      <div class="f-ref-actions">
+        <a class="f-btn f-btn-sm" id="tplRefOpenBtn" href="autoclip://style/stats_kpi" data-share-channel="deep_link" data-share-ref="clip_card" data-template-id="stats_kpi">在 AutoClip 中直接打开同款</a>
+        <a class="f-btn-outline f-btn-sm" id="tplRefDlBtn" href="../../#download" data-share-channel="download" data-share-ref="clip_card" data-template-id="stats_kpi">免费下载桌面端（自动带同款）</a>
+        <button type="button" class="f-ref-copy-btn" id="tplRefCopyBtn" data-recipe="autoclip://style/stats_kpi" data-copy-ok="已复制同款链接" data-copy-idle="复制同款口令">复制同款口令</button>
+      </div>
+    </aside>
     <div class="f-tpl-hero">
       <div>
         <a class="f-back" href="../">‹ 模板广场</a>
@@ -237,6 +249,36 @@ document.getElementById('tplCopyBtn')?.addEventListener('click', function () {
     setTimeout(function () { btn.textContent = btn.dataset.copyIdle; }, 1500);
   });
 });
+(function () {
+  var ref = new URLSearchParams(location.search).get('ref');
+  if (ref !== 'clip_card' && ref !== 'wrapped') return;
+  var banner = document.getElementById('tplRefBanner');
+  if (!banner) return;
+  var eb = document.getElementById('tplRefEyebrow');
+  var sub = document.getElementById('tplRefSub');
+  if (eb) eb.textContent = ref === 'wrapped' ? banner.dataset.ebWrapped : banner.dataset.ebCard;
+  if (sub) sub.textContent = ref === 'wrapped' ? banner.dataset.subWrapped : banner.dataset.subCard;
+  var openBtn = document.getElementById('tplRefOpenBtn');
+  var dlBtn = document.getElementById('tplRefDlBtn');
+  if (openBtn) openBtn.dataset.shareRef = ref;
+  if (dlBtn) dlBtn.dataset.shareRef = ref;
+  banner.hidden = false;
+  requestAnimationFrame(function () { banner.classList.add('is-open'); });
+  var copyRefBtn = document.getElementById('tplRefCopyBtn');
+  copyRefBtn?.addEventListener('click', function () {
+    var recipe = copyRefBtn.dataset.recipe || '';
+    navigator.clipboard?.writeText(recipe).then(function () {
+      copyRefBtn.textContent = copyRefBtn.dataset.copyOk;
+      setTimeout(function () { copyRefBtn.textContent = copyRefBtn.dataset.copyIdle; }, 1600);
+    });
+  });
+  fetch('../../data/release.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (rel) {
+    if (!rel || !rel.assets || !dlBtn) return;
+    var isWin = /Windows/i.test(navigator.userAgent || '');
+    var asset = (isWin && rel.assets.win) ? rel.assets.win : rel.assets.mac;
+    if (asset && asset.url) dlBtn.href = asset.url;
+  }).catch(function () {});
+})();
 </script>
 <script src="../../assets/footer.js"></script>
 <script src="../../assets/analytics-config.js"></script>

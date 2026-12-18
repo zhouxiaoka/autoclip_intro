@@ -25,7 +25,7 @@ SOURCES = ['index.html', 'cases/index.html', 'use-cases/podcast/index.html',
            'use-cases/course/index.html',
            'features/publish/index.html', 'features/auto-cover/index.html',
            'features/style-cloner/index.html', 'templates/index.html',
-           'features/game-streams/index.html']
+           'features/game-streams/index.html', 'wrapped/index.html']
 SOURCES += [p+'index.html' for p in json.loads((ROOT/'data/growth-content.json').read_text())]
 ES_SOURCES = {'index.html', 'guides/first-clips/index.html', 'use-cases/podcast/index.html', 'alternatives/opusclip/index.html'}
 ES_ROUTES = {'', 'guides/first-clips/', 'use-cases/podcast/', 'alternatives/opusclip/'}

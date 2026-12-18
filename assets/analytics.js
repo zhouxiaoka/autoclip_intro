@@ -5,7 +5,8 @@
   const config = window.AUTOCLIP_ANALYTICS_CONFIG || {};
   const root = new URL('../', document.currentScript.src);
   const prefix = 'autoclip.website.analytics.';
-  const pages = new Set(['', 'cases/', 'use-cases/podcast/', 'use-cases/course/', 'features/game-streams/', 'features/publish/', 'features/auto-cover/', 'guides/publish/', 'guides/first-clips/', 'guides/podcast-to-shorts/', 'guides/local-vs-cloud/', 'cases/jensen-dwarkesh/', 'cases/tim-luoyonghao/', 'cases/autoclip-first-run/', 'sponsors/']);
+  const pages = new Set(['', 'cases/', 'use-cases/podcast/', 'use-cases/course/', 'features/game-streams/', 'features/publish/', 'features/auto-cover/', 'guides/publish/', 'guides/first-clips/', 'guides/podcast-to-shorts/', 'guides/local-vs-cloud/', 'cases/jensen-dwarkesh/', 'cases/tim-luoyonghao/', 'cases/autoclip-first-run/', 'sponsors/', 'wrapped/', 'templates/']);
+  const templatePageRe = /^templates\/([a-z0-9][a-z0-9_-]{1,63})\/$/;
   const languages = ["zh", "zh-TW", "en", "ja", "ko", "es", "pt", "ru", "fr", "id", "tr", "vi", "de", "it", "pl", "th", "nl", "uk", "hi", "ar", "fa"];
   const read = key => { try { return localStorage.getItem(prefix + key); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem(prefix + key, value); } catch {} };
@@ -21,7 +22,8 @@
   function pagePath(url) {
     if (url.origin !== root.origin || !url.pathname.startsWith(root.pathname)) return null;
     const p = url.pathname.slice(root.pathname.length).replace(/index\.html$/, '').replace(/^(?:en|es)\//, '');
-    return pages.has(p) ? '/' + p : null;
+    if (pages.has(p) || templatePageRe.test(p)) return '/' + p;
+    return null;
   }
   const slug = value => /^[a-zA-Z0-9_-]{1,64}$/.test(value || '') ? value : undefined;
   const aiSources = Object.freeze({'chatgpt.com': 'chatgpt', 'chat.openai.com': 'chatgpt', 'perplexity.ai': 'perplexity', 'www.perplexity.ai': 'perplexity', 'claude.ai': 'claude', 'gemini.google.com': 'gemini', 'copilot.microsoft.com': 'copilot'});
@@ -49,7 +51,11 @@
     website_sponsor_click: ['sponsor_id', 'placement'],
     website_resource_click: ['resource', 'placement'],
     website_language_change: ['from_language', 'to_language'],
+    share_landing_viewed: ['ref', 'template_id'],
+    share_return_clicked: ['ref', 'channel', 'template_id'],
   };
+  const shareRefs = new Set(['clip_card', 'wrapped']);
+  const shareChannels = new Set(['deep_link', 'download']);
   function capture(event, details = {}) {
     if (!enabled() || !Object.hasOwn(allowed, event)) return;
     try {
@@ -77,7 +83,25 @@
       }).catch(() => {});
     } catch { /* Analytics failures cannot interrupt navigation or playback. */ }
   }
-  function pageview() { if (enabled() && !pageSent) { pageSent = true; capture('website_pageview'); } }
+  function pageview() {
+    if (enabled() && !pageSent) {
+      pageSent = true;
+      capture('website_pageview');
+      try {
+        const u = new URL(location.href);
+        const page = pagePath(u);
+        if (page === '/wrapped/') {
+          capture('share_landing_viewed', {ref: 'wrapped'});
+        } else if (page) {
+          const m = page.slice(1).match(templatePageRe);
+          const ref = u.searchParams.get('ref');
+          if (m && shareRefs.has(ref || '')) {
+            capture('share_landing_viewed', {ref, template_id: m[1]});
+          }
+        }
+      } catch {}
+    }
+  }
   function setConsent(value) {
     consent = value === true ? 'yes' : 'no';
     write('consent', consent);
@@ -92,6 +116,11 @@
     try {
       const u = new URL(a.href, location.href);
       const where = placement(a);
+      if (a.dataset.shareChannel && shareChannels.has(a.dataset.shareChannel)) {
+        const refVal = shareRefs.has(a.dataset.shareRef || '') ? a.dataset.shareRef : undefined;
+        const tplVal = slug(a.dataset.templateId || '');
+        capture('share_return_clicked', {channel: a.dataset.shareChannel, ref: refVal, template_id: tplVal});
+      }
       if (a.dataset.sponsorId && slug(a.dataset.sponsorId)) {
         capture('website_sponsor_click', {sponsor_id: a.dataset.sponsorId, placement: where}); return;
       }
@@ -207,7 +236,7 @@
     }
     host.append(panel);
   }
-  window.AutoClipAnalytics = Object.freeze({setConsent, isEnabled: enabled});
+  window.AutoClipAnalytics = Object.freeze({setConsent, isEnabled: enabled, track: capture});
   window.addEventListener('storage', event => {
     if (event.key !== prefix + 'consent' && event.key !== null) return;
     consent = read('consent');

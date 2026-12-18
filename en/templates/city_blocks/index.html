@@ -21,7 +21,7 @@
 <link rel="icon" type="image/svg+xml" href="../../../logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
-<link rel="stylesheet" href="../../../assets/folio/subpage.css?v=2026-12-18">
+<link rel="stylesheet" href="../../../assets/folio/subpage.css?v=2026-12-18b">
 <link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/templates/city_blocks/">
 <link rel="alternate" hreflang="en" href="https://autoclip.tv/en/templates/city_blocks/">
 <link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/templates/city_blocks/">
@@ -106,6 +106,18 @@
 </header>
 <main class="f-article-main">
   <article class="f-article f-article-wide">
+    <aside class="f-ref-banner" id="tplRefBanner" hidden aria-live="polite" data-template-id="city_blocks" data-eb-card="From a shared clip card · Instant style match" data-eb-wrapped="From Creator Wrapped · Signature style DNA" data-sub-card="Already have AutoClip? Open and auto-install this style in one click — or download the free open-source desktop app." data-sub-wrapped="A creator signature look. Open directly in AutoClip Desktop or download free to render locally with zero watermarks.">
+      <div class="f-ref-copy">
+        <span class="f-ref-eyebrow" id="tplRefEyebrow">From a shared clip card · Instant style match</span>
+        <p class="f-ref-title">Want this exact &quot;City Blocks&quot; look?</p>
+        <p class="f-ref-sub" id="tplRefSub">Already have AutoClip? Open and auto-install this style in one click — or download the free open-source desktop app.</p>
+      </div>
+      <div class="f-ref-actions">
+        <a class="f-btn f-btn-sm" id="tplRefOpenBtn" href="autoclip://style/city_blocks" data-share-channel="deep_link" data-share-ref="clip_card" data-template-id="city_blocks">Open style in AutoClip</a>
+        <a class="f-btn-outline f-btn-sm" id="tplRefDlBtn" href="../../#download" data-share-channel="download" data-share-ref="clip_card" data-template-id="city_blocks">Download Desktop Free (with style)</a>
+        <button type="button" class="f-ref-copy-btn" id="tplRefCopyBtn" data-recipe="autoclip://style/city_blocks" data-copy-ok="Style link copied" data-copy-idle="Copy style link">Copy style link</button>
+      </div>
+    </aside>
     <div class="f-tpl-hero">
       <div>
         <a class="f-back" href="../">‹ Template Gallery</a>
@@ -237,6 +249,36 @@ document.getElementById('tplCopyBtn')?.addEventListener('click', function () {
     setTimeout(function () { btn.textContent = btn.dataset.copyIdle; }, 1500);
   });
 });
+(function () {
+  var ref = new URLSearchParams(location.search).get('ref');
+  if (ref !== 'clip_card' && ref !== 'wrapped') return;
+  var banner = document.getElementById('tplRefBanner');
+  if (!banner) return;
+  var eb = document.getElementById('tplRefEyebrow');
+  var sub = document.getElementById('tplRefSub');
+  if (eb) eb.textContent = ref === 'wrapped' ? banner.dataset.ebWrapped : banner.dataset.ebCard;
+  if (sub) sub.textContent = ref === 'wrapped' ? banner.dataset.subWrapped : banner.dataset.subCard;
+  var openBtn = document.getElementById('tplRefOpenBtn');
+  var dlBtn = document.getElementById('tplRefDlBtn');
+  if (openBtn) openBtn.dataset.shareRef = ref;
+  if (dlBtn) dlBtn.dataset.shareRef = ref;
+  banner.hidden = false;
+  requestAnimationFrame(function () { banner.classList.add('is-open'); });
+  var copyRefBtn = document.getElementById('tplRefCopyBtn');
+  copyRefBtn?.addEventListener('click', function () {
+    var recipe = copyRefBtn.dataset.recipe || '';
+    navigator.clipboard?.writeText(recipe).then(function () {
+      copyRefBtn.textContent = copyRefBtn.dataset.copyOk;
+      setTimeout(function () { copyRefBtn.textContent = copyRefBtn.dataset.copyIdle; }, 1600);
+    });
+  });
+  fetch('../../../data/release.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (rel) {
+    if (!rel || !rel.assets || !dlBtn) return;
+    var isWin = /Windows/i.test(navigator.userAgent || '');
+    var asset = (isWin && rel.assets.win) ? rel.assets.win : rel.assets.mac;
+    if (asset && asset.url) dlBtn.href = asset.url;
+  }).catch(function () {});
+})();
 </script>
 <script src="../../../assets/footer.js"></script>
 <script src="../../../assets/analytics-config.js"></script>

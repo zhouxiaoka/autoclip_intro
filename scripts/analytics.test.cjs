@@ -230,3 +230,39 @@ test('Folio shares existing consent and respects language and Spanish page routi
   const rtl = boot({url:'https://autoclip.tv/en/?lang=fa', dataset:{folio:'ready',locale:'fa'},consent:'yes'});
   assert.equal(rtl.requests[0].payload.properties.language, 'fa');
 });
+
+test('share landing and return clicks respect consent, allowlist refs/channels and never leak hashes', () => {
+  // Wrapped landing with encoded hash — hash must NEVER appear in payload
+  const wrapped = boot({url: 'https://autoclip.tv/wrapped/#v1.secretPayloadToken123', consent: 'yes'});
+  assert.deepEqual(wrapped.events(), ['website_pageview', 'share_landing_viewed']);
+  assert.equal(wrapped.requests[1].payload.properties.page, '/wrapped/');
+  assert.equal(wrapped.requests[1].payload.properties.ref, 'wrapped');
+  assert.equal(wrapped.requests[1].body.includes('secretPayloadToken123'), false);
+
+  wrapped.click('autoclip://wrapped', {shareChannel: 'deep_link', shareRef: 'wrapped'});
+  wrapped.click('https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.8/AutoClip.Desktop_1.7.8_aarch64.dmg', {shareChannel: 'download', shareRef: 'wrapped'});
+  assert.deepEqual(wrapped.events(), ['website_pageview', 'share_landing_viewed', 'share_return_clicked', 'share_return_clicked', 'website_download_click']);
+  assert.equal(wrapped.requests[2].payload.properties.channel, 'deep_link');
+  assert.equal(wrapped.requests[2].payload.properties.ref, 'wrapped');
+  assert.equal(wrapped.requests[3].payload.properties.channel, 'download');
+
+  // Template detail page with ?ref=clip_card
+  const tplRef = boot({url: 'https://autoclip.tv/en/templates/depth_billboard/?ref=clip_card', consent: 'yes'});
+  assert.deepEqual(tplRef.events(), ['website_pageview', 'share_landing_viewed']);
+  assert.equal(tplRef.requests[1].payload.properties.page, '/templates/depth_billboard/');
+  assert.equal(tplRef.requests[1].payload.properties.ref, 'clip_card');
+  assert.equal(tplRef.requests[1].payload.properties.template_id, 'depth_billboard');
+
+  tplRef.click('autoclip://style/depth_billboard', {shareChannel: 'deep_link', shareRef: 'clip_card', templateId: 'depth_billboard'});
+  assert.equal(tplRef.requests[2].payload.event, 'share_return_clicked');
+  assert.equal(tplRef.requests[2].payload.properties.template_id, 'depth_billboard');
+
+  // Template detail page WITHOUT ?ref= does NOT emit share_landing_viewed
+  const tplNormal = boot({url: 'https://autoclip.tv/templates/depth_billboard/', consent: 'yes'});
+  assert.deepEqual(tplNormal.events(), ['website_pageview']);
+
+  // No consent = zero events
+  const noConsent = boot({url: 'https://autoclip.tv/wrapped/#v1.abc12345'});
+  noConsent.click('autoclip://wrapped', {shareChannel: 'deep_link', shareRef: 'wrapped'});
+  assert.equal(noConsent.requests.length, 0);
+});

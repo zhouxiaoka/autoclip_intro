@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-static-language="en" data-source-path="wrapped/">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoClip Creator Wrapped · Local Open-Source AI Video Clipper</title>
+<meta name="description" content="Explore an AutoClip Creator Wrapped report: clips produced locally, editing hours saved, 90-day output cadence, and clickable top visual styles — zero cloud uploads.">
+<link rel="canonical" href="https://autoclip.tv/en/wrapped/">
+<meta property="og:title" content="AutoClip Creator Wrapped · Local Open-Source AI Video Clipper">
+<meta property="og:description" content="Explore an AutoClip Creator Wrapped report: clips produced locally, editing hours saved, 90-day output cadence, and clickable top visual styles — zero cloud uploads.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:url" content="https://autoclip.tv/en/wrapped/">
+<meta property="og:image" content="https://autoclip.tv/img/og-en.png">
+<meta property="og:image:alt" content="AutoClip — Turn long videos &amp; streams into clips, automatically">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AutoClip Creator Wrapped · Local Open-Source AI Video Clipper">
+<meta name="twitter:description" content="Explore an AutoClip Creator Wrapped report: clips produced locally, editing hours saved, 90-day output cadence, and clickable top visual styles — zero cloud uploads.">
+<meta name="twitter:image" content="https://autoclip.tv/img/og-en.png">
+<meta name="twitter:image:alt" content="AutoClip — Turn long videos &amp; streams into clips, automatically">
+<meta name="theme-color" content="#f8f6ef">
+<link rel="icon" type="image/svg+xml" href="../../logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/folio/subpage.css?v=2026-12-18b">
+<link rel="stylesheet" href="../../assets/wrapped.css?v=2026-12-18">
+<link rel="alternate" hreflang="zh-CN" href="https://autoclip.tv/wrapped/">
+<link rel="alternate" hreflang="en" href="https://autoclip.tv/en/wrapped/">
+<link rel="alternate" hreflang="x-default" href="https://autoclip.tv/en/wrapped/">
+<script src="../../assets/language-routing.js"></script>
+</head>
+<body>
+<header class="f-head" id="top">
+  <a class="f-logo" href="../" aria-label="AutoClip"><img src="../../assets/folio/media/logo.svg" alt="">AutoClip</a>
+  <nav class="f-nav" aria-label="Main navigation">
+    <a href="../guides/first-clips/" data-copy="nav_start">Quickstart</a>
+    <a href="../templates/" data-copy="nav_tpl">Templates</a>
+    <a href="../alternatives/" data-copy="nav_alt">Alternatives</a>
+    <a href="../cases/" data-copy="nav_cases">Examples</a>
+    <a href="../../sponsors/">Sponsors</a>
+  </nav>
+  <div class="f-navend">
+    <a class="f-gh" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+    <select id="language" class="f-lang" aria-label="Language / 语言">
+      <option value="zh" lang="zh-CN">简体中文</option>
+      <option value="en" lang="en" selected>English</option>
+    </select>
+    <a class="f-btn f-btn-sm" href="../#download" data-copy="nav_dl">Download</a>
+    <button type="button" class="f-menu" aria-label="Menu" onclick="document.querySelector(&#x27;.f-nav&#x27;).classList.toggle(&#x27;open&#x27;)">
+      <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"></path></svg>
+    </button>
+  </div>
+</header>
+
+<main class="w-main">
+  <div class="w-topbar">
+    <div class="w-topbar-left">
+      <span class="w-sample-pill" id="wrappedSamplePill" data-copy="sample_pill">Sample creator report · install AutoClip to generate yours</span>
+    </div>
+    <div class="w-topbar-right">
+      <div class="w-theme-switch" role="group" aria-label="Theme">
+        <button type="button" class="w-theme-btn" data-set-theme="porcelain" aria-pressed="true" data-copy="theme_light">Warm Porcelain</button>
+        <button type="button" class="w-theme-btn" data-set-theme="obsidian" aria-pressed="false" data-copy="theme_dark">Obsidian Titanium</button>
+      </div>
+      <button type="button" class="w-copy-btn" id="wrappedCopyLink" data-idle="复制战报链接" data-ok="已复制" data-copy="copy_link">Copy report link</button>
+    </div>
+  </div>
+
+  <div class="w-stage">
+    <section class="w-card" id="wrappedCard" data-wrapped-theme="porcelain" aria-label="Creator Wrapped">
+      <div class="w-card-head">
+        <div class="w-identity">
+          <div class="w-avatar" id="wAvatar" aria-hidden="true">A</div>
+          <div class="w-title-wrap">
+            <h2 class="w-card-title" id="wCardTitle" data-copy="card_title">2026 Creator Wrapped</h2>
+            <div class="w-meta-line">
+              <span class="w-handle" id="wHandle"></span>
+              <span class="w-milestone" id="wMilestone" data-copy="milestone_default">40+ clips milestone</span>
+            </div>
+          </div>
+        </div>
+        <span class="w-brand-wordmark" aria-hidden="true">AutoClip</span>
+      </div>
+
+      <div class="w-bento-top">
+        <div class="w-hero-tile">
+          <span class="w-kicker" data-copy="k_clips">Clips produced</span>
+          <div class="w-big-num"><span id="wClipsNum">42</span><span class="w-big-unit" data-copy="u_clips">clips</span></div>
+          <p class="w-sub" id="wProjectsSub" data-copy="sub_projects">Distilled from 19 long videos</p>
+        </div>
+        <div class="w-stone-tile">
+          <span class="w-kicker" data-copy="k_hours">Editing time saved</span>
+          <div class="w-big-num"><span id="wHoursNum">38.5</span><span class="w-big-unit">h</span></div>
+          <p class="w-sub" data-copy="sub_hours">100% local render · zero cloud upload</p>
+        </div>
+      </div>
+
+      <div class="w-bento-mid">
+        <div class="w-mini-tile">
+          <span class="w-kicker" data-copy="k_streak">Longest streak</span>
+          <div class="w-mini-num"><span id="wStreakNum">14</span><span class="w-mini-unit" data-copy="u_days">days</span></div>
+          <p class="w-sub" data-copy="sub_streak">Consistent cadence</p>
+        </div>
+        <div class="w-mini-tile">
+          <span class="w-kicker" data-copy="k_peak">Peak editing hour</span>
+          <div class="w-mini-num" id="wPeakNum">22:00</div>
+          <p class="w-sub" id="wPeakSub" data-copy="sub_peak">Late-night focus</p>
+        </div>
+        <div class="w-mini-tile">
+          <span class="w-kicker" data-copy="k_local">Local &amp; watermark-free</span>
+          <div class="w-mini-num">100%</div>
+          <p class="w-sub" data-copy="sub_local">MIT open-source</p>
+        </div>
+      </div>
+
+      <div class="w-dna-tile">
+        <div class="w-dna-copy">
+          <span class="w-kicker" data-copy="k_dna">Signature visual DNA</span>
+          <div class="w-dna-heading" id="wDnaHeading" data-copy="dna_heading">Restrained Editorial · Interview Focus</div>
+          <div class="w-dna-names" id="wDnaNames">穿影巨幕 · 封面特刊 · 午夜电台</div>
+          <div class="w-dna-hint" data-copy="dna_hint">Click any style poster to open its exact template →</div>
+        </div>
+        <div class="w-dna-thumbs" id="wDnaThumbs" aria-label="Top 3 visual styles"></div>
+      </div>
+
+      <div class="w-hm-tile">
+        <div class="w-hm-head">
+          <span class="w-kicker" data-copy="k_hm">90-day output rhythm</span>
+          <span class="w-hm-active" id="wActiveDays" data-copy="hm_active">54 active days</span>
+        </div>
+        <div class="w-hm-grid" id="wHeatmapGrid" role="img" aria-label="90-day output cadence"></div>
+      </div>
+
+      <div class="w-card-foot">
+        <span data-copy="foot_left">Local open-source AI video clipper</span>
+        <span class="w-card-url">autoclip.tv/wrapped</span>
+      </div>
+    </section>
+
+    <aside class="w-panel" aria-label="Time saved calculator and download">
+      <div>
+        <div class="w-panel-eyebrow" data-copy="calc_eyebrow">3-second time-saved calculator</div>
+        <h1 style="margin-top: 12px;" data-copy="h1">See how many editing hours you could save a year</h1>
+        <p class="w-panel-lede" style="margin-top: 10px;" data-copy="lede">Drop any interview, podcast, lecture, or stream into AutoClip. Cutting, captions, and 100+ open-source visual styles render locally with zero watermarks or monthly caps.</p>
+      </div>
+
+      <div class="w-calc">
+        <div class="w-slider-row">
+          <div class="w-slider-head">
+            <label for="calcVideos" data-copy="slider_videos">Long videos per week</label>
+            <span class="w-slider-val" id="calcVideosVal">3 条 / 周</span>
+          </div>
+          <input type="range" id="calcVideos" class="w-range" min="1" max="14" step="1" value="3">
+        </div>
+
+        <div class="w-slider-row">
+          <div class="w-slider-head">
+            <label for="calcMins" data-copy="slider_mins">Average video length</label>
+            <span class="w-slider-val" id="calcMinsVal">60 分钟</span>
+          </div>
+          <input type="range" id="calcMins" class="w-range" min="15" max="180" step="15" value="60">
+        </div>
+
+        <div class="w-result-box">
+          <span class="w-result-kicker" data-copy="result_kicker">Estimated annual time saved</span>
+          <div class="w-result-num"><span id="calcSavedHours">173</span><span class="w-result-unit" data-copy="result_unit">hours / year</span></div>
+          <p class="w-result-sub" id="calcSavedDays" data-copy="result_sub">Roughly 22 full workdays saved every year · zero cloud uploads or monthly subscriptions</p>
+        </div>
+      </div>
+
+      <div class="w-actions">
+        <a class="f-btn" id="wrappedDownloadBtn" href="https://github.com/zhouxiaoka/autoclip/releases/latest" data-share-channel="download" data-share-ref="wrapped" data-copy="cta_download">Download AutoClip Free — Make My Wrapped</a>
+        <a class="f-btn-outline" id="wrappedOpenAppBtn" href="autoclip://wrapped" data-share-channel="deep_link" data-share-ref="wrapped" data-copy="cta_open">Open in AutoClip</a>
+      </div>
+
+      <div class="w-os-note">
+        <span id="wrappedOsText" data-copy="os_default">macOS Apple Silicon &amp; Windows x64 · Free MIT open-source</span>
+        <a id="wrappedAltOsLink" href="../#download" data-copy="os_alt">View all downloads</a>
+      </div>
+
+      <p class="w-privacy" data-copy="privacy_note">This page decodes only anonymized stats and public style IDs entirely in your browser. Your source videos and file paths never leave your computer.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="f-foot site-footer">
+  <div class="f-cols">
+    <div>
+      <b data-f="h.product">Product</b>
+      <a href="../#how" data-f="oneclick">One-click clips</a>
+      <a href="../cases/" data-f="cases">Case library</a>
+      <a href="../templates/" data-copy="nav_tpl">Templates</a>
+      <a href="../alternatives/" data-copy="nav_alt">Alternatives</a>
+      <a href="../#download" data-f="download">Download</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/releases" target="_blank" rel="noopener" data-f="releases">Releases</a>
+    </div>
+    <div>
+      <b data-f="h.uses">Use cases</b>
+      <a href="../use-cases/podcast/" data-f="podcast">Interviews &amp; podcasts</a>
+      <a href="../use-cases/course/" data-f="course">Courses</a>
+      <a href="../features/game-streams/" data-f="gamestreams">Game streams · 1.6</a>
+      <a href="../features/style-cloner/" data-f="stylecloner">AI Style Cloner · 1.6.4</a>
+      <a href="../features/publish/" data-f="publish">Publish everywhere</a>
+    </div>
+    <div>
+      <b data-f="h.res">Resources</b>
+      <a href="../guides/first-clips/" data-f="first">First clips</a>
+      <a href="../guides/podcast-to-shorts/" data-f="shortsGuide">Podcast to Shorts</a>
+      <a href="../guides/local-vs-cloud/" data-f="choice">Local vs cloud</a>
+      <a href="../blog/" data-f="blog">Blog</a>
+      <a href="../../guides/publish/?lang=en" data-f="guide">Publish guide</a>
+      <a href="../../analytics/" data-f="privacy">Privacy</a>
+    </div>
+    <div>
+      <b data-f="h.dev">Developers</b>
+      <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-f="github">GitHub</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-f="cli">CLI / MCP</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/MULTI_LLM_PROVIDER_GUIDE.md" target="_blank" rel="noopener" data-f="models">Model setup</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener" data-f="skill">Agent skill</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-f="license">MIT License</a>
+    </div>
+    <div>
+      <b data-f="h.comm">Community</b>
+      <a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-f="discuss">Discussions</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-f="issue">Report a bug</a>
+      <a href="../../sponsors/">Sponsor / Partner</a>
+      <a href="mailto:christine_zhouye@163.com" data-f="contact">Contact</a>
+    </div>
+  </div>
+  <div class="f-fine">
+    <a class="f-logo" href="#top"><img src="../../assets/folio/media/logo.svg" alt="">AutoClip</a>
+    <small data-f="copy">© 2025–2026 AutoClip · MIT License</small>
+    <a href="#top" data-copy="back_top">Back to top ↗</a>
+  </div>
+</footer>
+
+<script>window.INNER_COPY = {
+  zh: {
+    "title": "AutoClip 创作战报 · 本地开源 AI 视频剪辑",
+    "meta.desc": "查看 AutoClip 创作者的本地出片战报：累计成片、省下剪辑时长、90 天出片节奏与高频视觉风格 DNA。零视频上传，点击即可复刻同款风格。",
+    "nav_start": "快速上手",
+    "nav_tpl": "模板库",
+    "nav_alt": "竞品对比",
+    "nav_cases": "案例库",
+    "nav_dl": "下载",
+    "sample_pill": "示例创作者战报 · 安装 AutoClip 生成你的专属战报",
+    "theme_light": "暖瓷白",
+    "theme_dark": "哑光钛黑",
+    "copy_link": "复制战报链接",
+    "card_title": "2026 创作战报",
+    "milestone_default": "40+ 成片达成",
+    "k_clips": "累计成片",
+    "u_clips": "条",
+    "sub_projects": "来自 19 段长视频的精选提炼",
+    "k_hours": "省下剪辑时长",
+    "sub_hours": "100% 本地完成 · 零云端上传",
+    "k_streak": "最长连更",
+    "u_days": "天",
+    "sub_streak": "稳定输出周期",
+    "k_peak": "常用剪辑时段",
+    "sub_peak": "深夜专注型",
+    "k_local": "本地无水印",
+    "sub_local": "开源免费直出",
+    "k_dna": "最常使用的画面气质",
+    "dna_heading": "克制杂志 · 访谈纪实",
+    "dna_hint": "点击右侧任意风格海报，直达同款模板 →",
+    "k_hm": "近 90 天出片节奏",
+    "hm_active": "活跃 54 天",
+    "foot_left": "本地开源 AI 视频剪辑",
+    "calc_eyebrow": "3 秒省时测算",
+    "h1": "算算你一年能省下多少剪辑时间",
+    "lede": "把长访谈、播客、课程或直播丢给 AutoClip，在你的电脑本地完成切片、字幕与 100+ 套风格排版，无水印也无需按月订阅。",
+    "slider_videos": "每周处理几条长视频",
+    "slider_mins": "平均每条时长",
+    "result_kicker": "预计每年为你省下",
+    "result_unit": "小时 / 年",
+    "result_sub": "约等于每年多出 22 个完整工作日 · 全程本地运行，零云端上传与订阅费",
+    "cta_download": "免费下载 AutoClip，生成我的战报",
+    "cta_open": "在 AutoClip 中打开",
+    "os_default": "支持 macOS Apple Silicon 与 Windows x64 · MIT 免费开源",
+    "os_alt": "查看全部下载方式",
+    "privacy_note": "本页面纯前端离线解码战报统计数字与公开模板 ID，不托管任何用户视频，原片与文件路径永不离开你的电脑。",
+    "back_top": "返回顶部 ↗"
+  },
+  en: {
+    "title": "AutoClip Creator Wrapped · Local Open-Source AI Video Clipper",
+    "meta.desc": "Explore an AutoClip Creator Wrapped report: clips produced locally, editing hours saved, 90-day output cadence, and clickable top visual styles — zero cloud uploads.",
+    "nav_start": "Quickstart",
+    "nav_tpl": "Templates",
+    "nav_alt": "Alternatives",
+    "nav_cases": "Examples",
+    "nav_dl": "Download",
+    "sample_pill": "Sample creator report · install AutoClip to generate yours",
+    "theme_light": "Warm Porcelain",
+    "theme_dark": "Obsidian Titanium",
+    "copy_link": "Copy report link",
+    "card_title": "2026 Creator Wrapped",
+    "milestone_default": "40+ clips milestone",
+    "k_clips": "Clips produced",
+    "u_clips": "clips",
+    "sub_projects": "Distilled from 19 long videos",
+    "k_hours": "Editing time saved",
+    "sub_hours": "100% local render · zero cloud upload",
+    "k_streak": "Longest streak",
+    "u_days": "days",
+    "sub_streak": "Consistent cadence",
+    "k_peak": "Peak editing hour",
+    "sub_peak": "Late-night focus",
+    "k_local": "Local & watermark-free",
+    "sub_local": "MIT open-source",
+    "k_dna": "Signature visual DNA",
+    "dna_heading": "Restrained Editorial · Interview Focus",
+    "dna_hint": "Click any style poster to open its exact template →",
+    "k_hm": "90-day output rhythm",
+    "hm_active": "54 active days",
+    "foot_left": "Local open-source AI video clipper",
+    "calc_eyebrow": "3-second time-saved calculator",
+    "h1": "See how many editing hours you could save a year",
+    "lede": "Drop any interview, podcast, lecture, or stream into AutoClip. Cutting, captions, and 100+ open-source visual styles render locally with zero watermarks or monthly caps.",
+    "slider_videos": "Long videos per week",
+    "slider_mins": "Average video length",
+    "result_kicker": "Estimated annual time saved",
+    "result_unit": "hours / year",
+    "result_sub": "Roughly 22 full workdays saved every year · zero cloud uploads or monthly subscriptions",
+    "cta_download": "Download AutoClip Free — Make My Wrapped",
+    "cta_open": "Open in AutoClip",
+    "os_default": "macOS Apple Silicon & Windows x64 · Free MIT open-source",
+    "os_alt": "View all downloads",
+    "privacy_note": "This page decodes only anonymized stats and public style IDs entirely in your browser. Your source videos and file paths never leave your computer.",
+    "back_top": "Back to top ↗"
+  }
+};</script>
+<script src="../../assets/wrapped.js?v=2026-12-18"></script>
+<script src="../../assets/footer.js"></script>
+<script src="../../assets/analytics-config.js"></script>
+<script src="../../assets/analytics.js"></script>
+</body>
+</html>

@@ -114,6 +114,15 @@ UI = {
         'var_color': '主色',
         'var_scale': '字号',
         'var_depth': '3D 景深开关',
+        'ref_eb_card': '来自成片分享卡 · 同款风格直通车',
+        'ref_eb_wrapped': '来自创作者战报 · 高频风格 DNA',
+        'ref_title': '想做出同款「{name}」效果？',
+        'ref_sub_card': '已安装 AutoClip 可一键拉起并自动装配同款风格；未安装可免费下载开源桌面端，拖入视频即刻本地复刻。',
+        'ref_sub_wrapped': '创作者常用高频风格。已安装 AutoClip 可直接唤起装配，或免费下载开源桌面端本地零水印复刻。',
+        'ref_open': '在 AutoClip 中直接打开同款',
+        'ref_dl': '免费下载桌面端（自动带同款）',
+        'ref_copy': '复制同款口令',
+        'ref_copied': '已复制同款链接',
     },
     'en': {
         'back': '‹ Template Gallery',
@@ -155,6 +164,15 @@ UI = {
         'var_color': 'Accent color',
         'var_scale': 'Font scale',
         'var_depth': '3D Depth toggle',
+        'ref_eb_card': 'From a shared clip card · Instant style match',
+        'ref_eb_wrapped': 'From Creator Wrapped · Signature style DNA',
+        'ref_title': 'Want this exact "{name}" look?',
+        'ref_sub_card': 'Already have AutoClip? Open and auto-install this style in one click — or download the free open-source desktop app.',
+        'ref_sub_wrapped': 'A creator signature look. Open directly in AutoClip Desktop or download free to render locally with zero watermarks.',
+        'ref_open': 'Open style in AutoClip',
+        'ref_dl': 'Download Desktop Free (with style)',
+        'ref_copy': 'Copy style link',
+        'ref_copied': 'Style link copied',
     },
 }
 
@@ -380,7 +398,7 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
 <link rel="icon" type="image/svg+xml" href="{rel_root}logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="{rel_root}favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{rel_root}apple-touch-icon.png">
-<link rel="stylesheet" href="{rel_root}assets/folio/subpage.css?v=2026-12-18">
+<link rel="stylesheet" href="{rel_root}assets/folio/subpage.css?v=2026-12-18b">
 <link rel="alternate" hreflang="zh-CN" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
@@ -413,6 +431,18 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
 </header>
 <main class="f-article-main">
   <article class="f-article f-article-wide">
+    <aside class="f-ref-banner" id="tplRefBanner" hidden aria-live="polite" data-template-id="{e(tpl["id"])}" data-eb-card="{e(u["ref_eb_card"])}" data-eb-wrapped="{e(u["ref_eb_wrapped"])}" data-sub-card="{e(u["ref_sub_card"])}" data-sub-wrapped="{e(u["ref_sub_wrapped"])}">
+      <div class="f-ref-copy">
+        <span class="f-ref-eyebrow" id="tplRefEyebrow">{e(u["ref_eb_card"])}</span>
+        <p class="f-ref-title">{e(u["ref_title"].format(name=tpl["name"][lang]))}</p>
+        <p class="f-ref-sub" id="tplRefSub">{e(u["ref_sub_card"])}</p>
+      </div>
+      <div class="f-ref-actions">
+        <a class="f-btn f-btn-sm" id="tplRefOpenBtn" href="autoclip://style/{e(tpl["id"])}" data-share-channel="deep_link" data-share-ref="clip_card" data-template-id="{e(tpl["id"])}">{e(u["ref_open"])}</a>
+        <a class="f-btn-outline f-btn-sm" id="tplRefDlBtn" href="{home_href}#download" data-share-channel="download" data-share-ref="clip_card" data-template-id="{e(tpl["id"])}">{e(u["ref_dl"])}</a>
+        <button type="button" class="f-ref-copy-btn" id="tplRefCopyBtn" data-recipe="autoclip://style/{e(tpl["id"])}" data-copy-ok="{e(u["ref_copied"])}" data-copy-idle="{e(u["ref_copy"])}">{e(u["ref_copy"])}</button>
+      </div>
+    </aside>
     <div class="f-tpl-hero">
       <div>
         <a class="f-back" href="{gallery_href}">{e(u['back'])}</a>
@@ -544,6 +574,36 @@ document.getElementById('tplCopyBtn')?.addEventListener('click', function () {{
     setTimeout(function () {{ btn.textContent = btn.dataset.copyIdle; }}, 1500);
   }});
 }});
+(function () {{
+  var ref = new URLSearchParams(location.search).get('ref');
+  if (ref !== 'clip_card' && ref !== 'wrapped') return;
+  var banner = document.getElementById('tplRefBanner');
+  if (!banner) return;
+  var eb = document.getElementById('tplRefEyebrow');
+  var sub = document.getElementById('tplRefSub');
+  if (eb) eb.textContent = ref === 'wrapped' ? banner.dataset.ebWrapped : banner.dataset.ebCard;
+  if (sub) sub.textContent = ref === 'wrapped' ? banner.dataset.subWrapped : banner.dataset.subCard;
+  var openBtn = document.getElementById('tplRefOpenBtn');
+  var dlBtn = document.getElementById('tplRefDlBtn');
+  if (openBtn) openBtn.dataset.shareRef = ref;
+  if (dlBtn) dlBtn.dataset.shareRef = ref;
+  banner.hidden = false;
+  requestAnimationFrame(function () {{ banner.classList.add('is-open'); }});
+  var copyRefBtn = document.getElementById('tplRefCopyBtn');
+  copyRefBtn?.addEventListener('click', function () {{
+    var recipe = copyRefBtn.dataset.recipe || '';
+    navigator.clipboard?.writeText(recipe).then(function () {{
+      copyRefBtn.textContent = copyRefBtn.dataset.copyOk;
+      setTimeout(function () {{ copyRefBtn.textContent = copyRefBtn.dataset.copyIdle; }}, 1600);
+    }});
+  }});
+  fetch('{rel_root}data/release.json').then(function (r) {{ return r.ok ? r.json() : null; }}).then(function (rel) {{
+    if (!rel || !rel.assets || !dlBtn) return;
+    var isWin = /Windows/i.test(navigator.userAgent || '');
+    var asset = (isWin && rel.assets.win) ? rel.assets.win : rel.assets.mac;
+    if (asset && asset.url) dlBtn.href = asset.url;
+  }}).catch(function () {{}});
+}})();
 </script>
 <script src="{rel_root}assets/footer.js"></script>
 <script src="{rel_root}assets/analytics-config.js"></script>
