@@ -4692,5 +4692,993 @@
         }
       ]
     }
+  },
+  "templates/hormozi-captions/": {
+    "kind": "collection",
+    "updated": "2026-12-18",
+    "template_ids": [
+      "yellow_sans_hook",
+      "highlight_note",
+      "ink_loop",
+      "dynamic_word_shout",
+      "split_headline_pop",
+      "red_white_kinetic",
+      "kinetic_slam_pro",
+      "sticker_steps"
+    ],
+    "links": [
+      {
+        "href": "templates/",
+        "zh": "浏览全部 100+ 套开源风格库",
+        "en": "Browse all 100+ free open-source video styles"
+      },
+      "templates/podcast-interview/",
+      "templates/gaming-streamer/",
+      "templates/screencast-tutorial/",
+      "guides/clone-creator-caption-styles/"
+    ],
+    "zh": {
+      "title": "免费高对比口播与类 Hormozi 动态字幕风格合集（本地零水印）| AutoClip",
+      "lede": "精选 AutoClip 100+ 套开源风格库中表现力最强的 8 款高对比亮黄粗体、手绘圈重点与逐词跳动字幕风格。30fps 本地确定性渲染、零水印，支持品牌主色/字号微调与原生 NLE 时间轴导出。",
+      "wall_heading": "8 款高留存口播与动态字幕风格（点击查看实拍视频与 CLI）",
+      "verdict": [
+        "快速选型建议",
+        "想做经典亮黄粗无衬线高对比字幕选 yellow_sans_hook；知识干货需要手绘标重或荧光条选 ink_loop / highlight_note；追求强节拍逐词弹跳与可改品牌色选 split_headline_pop / red_white_kinetic / kinetic_slam_pro。"
+      ],
+      "table": {
+        "heading": "8 款口播动效风格参数速查表",
+        "columns": [
+          "风格名称",
+          "模板 ID",
+          "核心视觉特征",
+          "字号与品牌变量",
+          "一条命令 CLI"
+        ],
+        "rows": [
+          [
+            "高光金句",
+            "yellow_sans_hook",
+            "亮黄粗无衬线左对齐 + 避脸安全区",
+            "主色 + 字号可调",
+            "autoclip run <url> --template yellow_sans_hook"
+          ],
+          [
+            "荧光划重点",
+            "highlight_note",
+            "荧光黄便利贴标题 + 块状逐词高亮",
+            "主色 + 字号可调",
+            "autoclip run <url> --template highlight_note"
+          ],
+          [
+            "圈出重点",
+            "ink_loop",
+            "手绘墨水圆圈标亮关键词 + 静止第二轨",
+            "56px 双语同步",
+            "autoclip run <url> --template ink_loop"
+          ],
+          [
+            "重拍炸词",
+            "dynamic_word_shout",
+            "句尾重拍巨字 + 完整双行智能切换",
+            "高对比无衬线",
+            "autoclip run <url> --template dynamic_word_shout"
+          ],
+          [
+            "酸橙跳词",
+            "split_headline_pop",
+            "荧光绿胶囊随语速逐词跳跃高亮",
+            "严格避脸安全区",
+            "autoclip run <url> --template split_headline_pop"
+          ],
+          [
+            "高能双拍",
+            "red_white_kinetic",
+            "红白双拍随句左右切换 + 译文跟随",
+            "主色 + 字号可调",
+            "autoclip run <url> --template red_white_kinetic"
+          ],
+          [
+            "重锤动效",
+            "kinetic_slam_pro",
+            "SVG 矢量重拍压字回弹动效",
+            "主色 + 字号可调",
+            "autoclip run <url> --template kinetic_slam_pro"
+          ],
+          [
+            "贴纸攻略",
+            "sticker_steps",
+            "手绘箭头 + 花边编号步骤贴纸",
+            "适合 3–5 步攻略",
+            "autoclip run <url> --template sticker_steps"
+          ]
+        ],
+        "note": "全部 8 款均来自 AutoClip 官方持续更新的 100+ 套 MIT 开源风格库，支持桌面端实时预览与本机无水印渲染。"
+      },
+      "sections": [
+        {
+          "h": "三步在本地套用高对比动态字幕",
+          "ordered": true,
+          "items": [
+            "安装免费开源的 AutoClip 桌面端（v1.7.8，支持 macOS Apple Silicon 与 Windows x64），导入长视频链接或本地原片。",
+            "使用本地 Whisper / SenseVoice 自动生成词级时间戳字幕，在风格栏勾选任意口播风格即可秒级预览真实动效。",
+            "如需微调强调色与字号，直接在品牌变量面板修改并保存预设；导出成片无水印，也可一键导出剪映 / CapCut、Premiere Pro、DaVinci Resolve 或 Final Cut Pro 工程。"
+          ]
+        },
+        {
+          "h": "想复刻你自己的招牌字体与色板？",
+          "p": "除了直接选用持续更新的 100+ 套官方风格，AutoClip 内置 AI 风格克隆（Beta）：拖入一条你喜欢的参考短片，约 60 秒即可在本地提取排版层级、配色与字幕节奏并打包为可复用的 .zip 个人专属风格包。"
+        }
+      ],
+      "faq": [
+        [
+          "这些类 Hormozi 风格与逐词跳动字幕风格需要按月订阅或带水印吗？",
+          "不需要。AutoClip 桌面端及全部 100+ 套官方风格均基于 MIT 开源协议免费提供，本机渲染导出 1080×1920 30fps 视频零水印、无时长配额限制。"
+        ],
+        [
+          "高对比亮黄或红白字会不会挡住说话人的脸？",
+          "不会。AutoClip 每套风格都在 template.yaml 中声明了人脸保护区（head_zone）与平台安全边距，字幕默认自动避让面部与平台底部按钮区。"
+        ],
+        [
+          "支持中英文双语字幕与精准词级高亮吗？",
+          "支持。配合本地 Whisper / SenseVoice 词级时间戳，ink_loop、red_white_kinetic 等多款风格原生支持主副双轨同步字幕。"
+        ],
+        [
+          "导出后还能进剪映或 Premiere Pro 继续加贴纸或调色吗？",
+          "可以。AutoClip 免费开源版内置剪映 / CapCut、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 原生时间轴工程导出。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Free Bold & Hormozi-Style Kinetic Caption Templates (Local, No Watermark) | AutoClip",
+      "lede": "8 open-source high-contrast yellow bold, hand-circled emphasis, and word-by-word kinetic caption styles from AutoClip's continuously updated 100+ style library. Deterministic 30fps local rendering with zero watermarks and native NLE export.",
+      "wall_heading": "8 high-retention bold & kinetic caption styles (open any card for preview & CLI)",
+      "verdict": [
+        "Quick pick guide",
+        "Choose yellow_sans_hook for classic bold yellow captions; ink_loop or highlight_note for teaching callouts; and split_headline_pop, red_white_kinetic, or kinetic_slam_pro for bouncing word-by-word kinetic motion with live brand-color controls."
+      ],
+      "table": {
+        "heading": "Side-by-side manifest specs for bold & kinetic caption styles",
+        "columns": [
+          "Style Name",
+          "Template ID",
+          "Signature Treatment",
+          "Controls & Specs",
+          "One-line CLI"
+        ],
+        "rows": [
+          [
+            "Spotlight Gold",
+            "yellow_sans_hook",
+            "Vivid yellow bold sans left-aligned in face-safe zone",
+            "Accent color + Font scale",
+            "autoclip run <url> --template yellow_sans_hook"
+          ],
+          [
+            "Highlighter",
+            "highlight_note",
+            "Yellow highlighter tape header + block word emphasis",
+            "Accent color + Font scale",
+            "autoclip run <url> --template highlight_note"
+          ],
+          [
+            "Ink Loop",
+            "ink_loop",
+            "Hand-drawn ink loop circles one focus word per phrase",
+            "56px synced bilingual",
+            "autoclip run <url> --template ink_loop"
+          ],
+          [
+            "Kinetic Shout",
+            "dynamic_word_shout",
+            "Giant closing punch word + automatic 2-line wrap",
+            "High-contrast sans",
+            "autoclip run <url> --template dynamic_word_shout"
+          ],
+          [
+            "Acid Pop",
+            "split_headline_pop",
+            "Electric-lime hopping pill synced word-by-word",
+            "Face-safe vertical zone",
+            "autoclip run <url> --template split_headline_pop"
+          ],
+          [
+            "Pulse Clash",
+            "red_white_kinetic",
+            "Alternating red/white speech beats + matched translation",
+            "Accent color + Font scale",
+            "autoclip run <url> --template red_white_kinetic"
+          ],
+          [
+            "Kinetic Slam",
+            "kinetic_slam_pro",
+            "Deterministic 30fps SVG slam emphasis & bounce",
+            "Accent color + Font scale",
+            "autoclip run <url> --template kinetic_slam_pro"
+          ],
+          [
+            "Step Sticker",
+            "sticker_steps",
+            "Hand-drawn arrows + numbered step stickers",
+            "Built for 3–5 step tips",
+            "autoclip run <url> --template sticker_steps"
+          ]
+        ],
+        "note": "All 8 styles ship free under MIT inside AutoClip's continuously updated 100+ open-source video style library."
+      },
+      "sections": [
+        {
+          "h": "How to render bold kinetic captions locally in 3 steps",
+          "ordered": true,
+          "items": [
+            "Install free open-source AutoClip Desktop (v1.7.8 for macOS Apple Silicon or Windows x64) and drop in a long video or URL.",
+            "Run local Whisper or SenseVoice transcription for accurate word-level timing, then preview any of the 8 bold styles live on your own footage.",
+            "Customize accent colors and font scale on Brand-Variable flagships, then export watermark-free 1080×1920 MP4s or native timelines for CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro."
+          ]
+        },
+        {
+          "h": "Need a custom creator look beyond our 100+ library?",
+          "p": "Drop any short reference video into AutoClip's built-in AI Style Cloner (Beta) to extract typography hierarchy, palette, caption placement, and motion timing into a reusable local .zip template in roughly 60 seconds."
+        }
+      ],
+      "faq": [
+        [
+          "Are these bold and Hormozi-style caption templates completely free without watermarks?",
+          "Yes. AutoClip Desktop and our continuously updated library of 100+ official styles are MIT open-source and render locally at 1080×1920 30fps with zero watermarks or minute caps."
+        ],
+        [
+          "Will oversized captions cover the speaker's face?",
+          "No. Every style defines explicit face-safe zones (head_zone) and TikTok/Shorts/Reels UI margins so captions never obscure eyes or platform buttons."
+        ],
+        [
+          "Can I change accent colors and font sizes?",
+          "Yes — flagship Brand-Variable styles including yellow_sans_hook, highlight_note, red_white_kinetic, and kinetic_slam_pro include live accent_color and font_scale controls."
+        ],
+        [
+          "Can I still fine-tune clips in Premiere Pro, CapCut, or DaVinci Resolve?",
+          "Yes. Free native NLE timeline export is built right into AutoClip Desktop for CapCut / Jianying, Premiere Pro, DaVinci Resolve, and Final Cut Pro."
+        ]
+      ]
+    }
+  },
+  "templates/podcast-interview/": {
+    "kind": "collection",
+    "updated": "2026-12-18",
+    "template_ids": [
+      "dialogue_turns",
+      "the_record",
+      "vinyl_room",
+      "podcast_dark",
+      "interview_card",
+      "backchat",
+      "cut_and_paste",
+      "focal_plane"
+    ],
+    "links": [
+      {
+        "href": "templates/",
+        "zh": "浏览全部 100+ 套开源风格库",
+        "en": "Browse all 100+ free open-source video styles"
+      },
+      {"href": "use-cases/podcast/", "zh": "访谈与播客自动切片指南", "en": "Podcast & Long Interview Clipping Guide"},
+      "guides/podcast-to-shorts/",
+      "templates/hormozi-captions/",
+      "templates/screencast-tutorial/"
+    ],
+    "zh": {
+      "title": "免费播客与双人访谈切片风格合集（16:9 不裁切 + 说话人署名）| AutoClip",
+      "lede": "精选 AutoClip 100+ 套开源风格库中专为播客、圆桌对谈与人物深访设计的 8 款风格：既包含完整保留 16:9 双人全景的横屏画框，也涵盖随说话人自动切换方向的竖屏气泡与全幅肖像。",
+      "wall_heading": "8 款播客与双人访谈精选风格（点击查看实拍预览与参数）",
+      "verdict": [
+        "横屏双人 vs 竖屏特写怎么选",
+        "双人同框横屏棚拍优先选 dialogue_turns（双色话轮）、the_record（深酒红报刊）或 vinyl_room（黑胶会客室），完整保留 16:9 画面不裁切；竖屏快节奏街访选 backchat（左右对话气泡）或 interview_card（全幅人物引语）。"
+      ],
+      "table": {
+        "heading": "8 款播客与访谈风格构图对照",
+        "columns": [
+          "风格名称",
+          "模板 ID",
+          "画幅构图",
+          "核心亮点",
+          "一条命令 CLI"
+        ],
+        "rows": [
+          [
+            "一问一答",
+            "dialogue_turns",
+            "居中 16:9 不裁切",
+            "双色姓名栏随说话人轮换高亮",
+            "autoclip run <url> --template dialogue_turns"
+          ],
+          [
+            "访谈专栏",
+            "the_record",
+            "居中 16:9 不裁切",
+            "深酒红报刊版 + 实时衬线引语",
+            "autoclip run <url> --template the_record"
+          ],
+          [
+            "黑胶会客室",
+            "vinyl_room",
+            "居中 16:9 不裁切",
+            "旋转黑胶 + 真实片长播放标尺",
+            "autoclip run <url> --template vinyl_room"
+          ],
+          [
+            "午夜电台",
+            "podcast_dark",
+            "居中 16:9 不裁切",
+            "琥珀调谐刻度 + 暗黑科技感",
+            "autoclip run <url> --template podcast_dark"
+          ],
+          [
+            "人物切片",
+            "interview_card",
+            "9:16 全幅人物肖像",
+            "开场姓名署名 + 双语同步引语",
+            "autoclip run <url> --template interview_card"
+          ],
+          [
+            "左右对白",
+            "backchat",
+            "9:16 全幅竖屏",
+            "随说话人左右切换气泡方向与署名",
+            "autoclip run <url> --template backchat"
+          ],
+          [
+            "剪贴访谈",
+            "cut_and_paste",
+            "居中 16:9 不裁切",
+            "Zine 剪报大字 + 撕纸边署名",
+            "autoclip run <url> --template cut_and_paste"
+          ],
+          [
+            "焦面",
+            "focal_plane",
+            "居中 16:9 不裁切",
+            "黑白光学对焦楔 + 摄影留白",
+            "autoclip run <url> --template focal_plane"
+          ]
+        ],
+        "note": "需要极简安静单人特写还可浏览库内的 hush_quote（静语）、sound_bite（短句摘录）与 anchor_type（重心）。"
+      },
+      "sections": [
+        {
+          "h": "为什么横屏双人播客不该强行全屏裁切？",
+          "p": "双人棚拍或圆桌访谈的魅力往往在于发问与聆听者的实时微表情。强行放大裁成 9:16 单人竖屏容易切掉搭档反应并导致画质发糊。AutoClip 提供多款 16:9 居中窗口风格，在保留完整宽屏画面的同时，用杂志报刊、黑胶标尺与双色话轮栏优雅利用上下留白承载双语字幕与主题标题。"
+        },
+        {
+          "h": "播客长视频本地一键出片流程",
+          "ordered": true,
+          "items": [
+            "贴入 YouTube / B 站播客链接或拖入 1–3 小时本地录像，AutoClip 一次通读完整文稿并自动识别完整问答段落与说话人。",
+            "一键生成多条候选切片，按内容调性选用 dialogue_turns、the_record、vinyl_room 或 backchat 实时预览。",
+            "可选开启中英双语字幕翻译与自动封面，本机批量渲染零水印成片并附带多平台发布文案。"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "这些播客风格能自动识别哪位嘉宾正在说话吗？",
+          "可以。AutoClip 结合转写与说话人元数据自动标注每句发言人，dialogue_turns 的双色姓名栏与 backchat 的左右气泡都会随说话人自动切换，且支持在编辑面板随时修改姓名。"
+        ],
+        [
+          "适合做海外英文播客的中英双语精译切片吗？",
+          "非常适合。这 8 款风格全部原生支持双语字幕排布（synced 或 per_cue），译文与原文清晰分层不拥挤。"
+        ],
+        [
+          "16:9 居中窗口发小红书时封面会被裁坏吗？",
+          "不会。居中 16:9 窗口天然契合小红书 3:4 封面视觉中心，标题与核心人物均安全落在封面框内。"
+        ],
+        [
+          "单次 2 小时播客需要上传云端处理吗？",
+          "不需要。剪辑、人脸追踪、本地转写与 30fps 渲染全部在你的电脑本地完成，原片留在自己硬盘。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Free Podcast & Two-Speaker Interview Clip Templates (Uncropped 16:9 & Portrait) | AutoClip",
+      "lede": "8 open-source podcast and interview video styles from AutoClip's continuously updated 100+ library — spanning uncropped 16:9 two-speaker studio frames, broadsheet pull quotes, spinning vinyl layouts, and alternating speaker-turn bubbles.",
+      "wall_heading": "8 curated podcast & interview styles (open any card for live video preview & CLI)",
+      "verdict": [
+        "Uncropped 16:9 vs Portrait guide",
+        "Keep two-person studio shots uncropped with dialogue_turns (alternating dual-color speaker bars), the_record (broadsheet pull quotes), or vinyl_room (spinning record). For snappy vertical street Q&As, pick backchat or interview_card."
+      ],
+      "table": {
+        "heading": "Compare AutoClip podcast & interview framing specs",
+        "columns": [
+          "Style Name",
+          "Template ID",
+          "Framing",
+          "Signature Detail",
+          "One-line CLI"
+        ],
+        "rows": [
+          [
+            "In Conversation",
+            "dialogue_turns",
+            "Uncropped 16:9 window",
+            "Dual-color speaker bars alternate per turn",
+            "autoclip run <url> --template dialogue_turns"
+          ],
+          [
+            "The Record",
+            "the_record",
+            "Uncropped 16:9 window",
+            "Burgundy broadsheet spread + live serif quote",
+            "autoclip run <url> --template the_record"
+          ],
+          [
+            "Vinyl Room",
+            "vinyl_room",
+            "Uncropped 16:9 window",
+            "Spinning vinyl record + clip playback ruler",
+            "autoclip run <url> --template vinyl_room"
+          ],
+          [
+            "Midnight FM",
+            "podcast_dark",
+            "Uncropped 16:9 window",
+            "Obsidian radio frame + amber tuning dial",
+            "autoclip run <url> --template podcast_dark"
+          ],
+          [
+            "Guest Card",
+            "interview_card",
+            "Full-bleed 9:16 portrait",
+            "Opening guest byline + bilingual synced quotes",
+            "autoclip run <url> --template interview_card"
+          ],
+          [
+            "Backchat",
+            "backchat",
+            "Full-bleed 9:16 portrait",
+            "Left/right speech bubbles flip by speaker",
+            "autoclip run <url> --template backchat"
+          ],
+          [
+            "Cut and Paste",
+            "cut_and_paste",
+            "Uncropped 16:9 window",
+            "Indie zine collage headline + torn paper credit",
+            "autoclip run <url> --template cut_and_paste"
+          ],
+          [
+            "Focal Plane",
+            "focal_plane",
+            "Uncropped 16:9 window",
+            "Monochrome optical focus wedges + whitespace",
+            "autoclip run <url> --template focal_plane"
+          ]
+        ],
+        "note": "Also explore hush_quote, sound_bite, and anchor_type inside the full 100+ library for minimalist portrait quotes."
+      },
+      "sections": [
+        {
+          "h": "Why uncropped 16:9 frames outperform aggressive vertical crops for podcasts",
+          "p": "Half the chemistry in a great podcast happens in the listener's reaction shot. Cropping a two-camera studio shot into a single vertical zoom discards context and softens image detail. AutoClip's centered 16:9 interview styles preserve the full horizontal frame while dedicating archival top and bottom margins to speaker names, headlines, and legible two-track captions."
+        },
+        {
+          "h": "Turn a 2-hour podcast into ready-to-post Shorts locally",
+          "ordered": true,
+          "items": [
+            "Paste a YouTube/Bilibili URL or open a local multi-hour studio recording in AutoClip Desktop (v1.7.8).",
+            "AutoClip reads the full transcript in one pass to detect complete Q&A exchanges from question to natural pause.",
+            "Apply dialogue_turns, the_record, vinyl_room, or backchat, review bilingual or single-language captions, and render watermark-free 30fps clips locally."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "How do speaker turns work in In Conversation (dialogue_turns) and Backchat (backchat)?",
+          "AutoClip writes identified speaker labels into each caption cue so dual-color speaker bars and left/right bubbles switch automatically — and you can rename speakers anytime in the editor."
+        ],
+        [
+          "Are these templates suitable for bilingual translated podcast clips?",
+          "Yes. Every template here supports clean two-track synced or per-cue bilingual captions out of the box."
+        ],
+        [
+          "Do I need to upload multi-gigabyte studio recordings to a cloud server?",
+          "No. Transcription (Whisper/SenseVoice), cutting, and 30fps rendering run locally on macOS Apple Silicon or Windows x64."
+        ],
+        [
+          "Can I export podcast clips to Premiere Pro or DaVinci Resolve for audio mastering?",
+          "Yes — free native timeline exports for Premiere Pro, DaVinci Resolve, CapCut, and Final Cut Pro are included."
+        ]
+      ]
+    }
+  },
+  "templates/gaming-streamer/": {
+    "kind": "collection",
+    "updated": "2026-12-18",
+    "template_ids": [
+      "streamer_split",
+      "streamer_pip",
+      "gta_wasted",
+      "speed_reaction",
+      "pixel_relay",
+      "pop_panel",
+      "meme_setup",
+      "final_lap"
+    ],
+    "links": [
+      {
+        "href": "templates/",
+        "zh": "浏览全部 100+ 套开源风格库",
+        "en": "Browse all 100+ free open-source video styles"
+      },
+      {"href": "features/game-streams/", "zh": "游戏直播切片 · OBS 自动接管与 6 种回放来源", "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"},
+      "guides/twitch-vod-to-shorts/",
+      "guides/obs-auto-clip/",
+      "templates/hormozi-captions/"
+    ],
+    "zh": {
+      "title": "免费游戏直播与 Twitch / OBS 主播切片模板合集（画中画 PiP + 双屏分屏）| AutoClip",
+      "lede": "精选 AutoClip 100+ 套开源风格库中专为游戏主播、OBS 本地录像与 Twitch VOD 打造的 8 款高能风格：涵盖上下双屏分屏、满屏画中画 PiP、翻车事件冲击、复古街机与漫画气泡。",
+      "wall_heading": "8 款游戏直播与主播高光精选风格（点击查看动效预览与 CLI）",
+      "verdict": [
+        "游戏切片选型速览",
+        "需要上下两路同时看清主播表情与游戏战局选 streamer_split（双屏高能）；追求 100% 满屏游戏配 360px 悬浮反应窗选 streamer_pip（画中画战局）；翻车名场面选 gta_wasted；复古独立游戏与吐槽选 pixel_relay / pop_panel。"
+      ],
+      "table": {
+        "heading": "8 款游戏直播与反应风格参数对照",
+        "columns": [
+          "风格名称",
+          "模板 ID",
+          "构图与视觉特点",
+          "最佳游戏题材",
+          "一条命令 CLI"
+        ],
+        "rows": [
+          [
+            "双屏高能",
+            "streamer_split",
+            "上下双路实况分屏 + 紫色中缝双语字幕",
+            "FPS 竞技 / 恐怖游戏 / 联机开黑",
+            "autoclip run <vod> --template streamer_split"
+          ],
+          [
+            "画中画战局",
+            "streamer_pip",
+            "满屏竖屏游戏 + 360px 悬浮反应窗与琥珀角标",
+            "动作 3A 单机 / 吃鸡 / 高画质实况",
+            "autoclip run <vod> --template streamer_pip"
+          ],
+          [
+            "名场面翻车",
+            "gta_wasted",
+            "分屏中缝独立字幕 + 失误斜切事件冲击条",
+            "搞笑失误 / 翻车集锦 / 整活瞬间",
+            "autoclip run <vod> --template gta_wasted"
+          ],
+          [
+            "极速反应",
+            "speed_reaction",
+            "Barlow 斜切粗体 + 动态速度线逐句重音",
+            "主播竖屏特写 / 五杀尖叫 / 抽卡出金",
+            "autoclip run <vod> --template speed_reaction"
+          ],
+          [
+            "像素接力",
+            "pixel_relay",
+            "Press Start 2P 街机点阵 + 事件驱动信号灯",
+            "独立肉鸽 / 复古主机 / 速通挑战",
+            "autoclip run <vod> --template pixel_relay"
+          ],
+          [
+            "漫画气泡",
+            "pop_panel",
+            "波普网点漫画对白框 + 译文自适应高度",
+            "直播神吐槽 / 搞笑互怼 / 喜剧切片",
+            "autoclip run <vod> --template pop_panel"
+          ],
+          [
+            "反转梗图",
+            "meme_setup",
+            "顶部亮黄圆角情境大标题 + 粗黑边字幕",
+            "前提设定 + 爆笑反转切片",
+            "autoclip run <vod> --template meme_setup"
+          ],
+          [
+            "冲线时刻",
+            "final_lap",
+            "黑白棋盘旗 + 随片长推进赛道进度条",
+            "赛车模拟 / 残局倒计时 / 速通冲刺",
+            "autoclip run <vod> --template final_lap"
+          ]
+        ],
+        "note": "全部支持直接读取本地 OBS MP4/MKV 录像文件，免上传动辄数十 GB 的整场直播回放。"
+      },
+      "sections": [
+        {
+          "h": "为什么本地切片更适合游戏主播？",
+          "p": "一场 4–8 小时的 1080p60 OBS 本地录像动辄 20–50 GB，上传云端往往耗时数小时。AutoClip 在本机直接读取 OBS 录像目录、Twitch VOD 或本地回放，自动检测高能波峰并套用画中画或双屏风格渲染输出，下播几分钟就能拿到多条无水印短视频。"
+        },
+        {
+          "h": "OBS 下播自动切片工作流",
+          "ordered": true,
+          "items": [
+            "在 AutoClip 桌面端连接你的 OBS 录像文件夹或拖入本地 MP4/MKV 回放文件。",
+            "框选或自动识别摄像头区域，按游戏类型挑选 streamer_split、streamer_pip 或 gta_wasted。",
+            "本地批量渲染 1080×1920 30fps 无水印成片，或导出剪映 / Premiere Pro 时间轴继续叠加音效表情包。"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "需要把几十 GB 的 OBS 录像上传到网盘或云端吗？",
+          "完全不需要。AutoClip 直接在本地读取你的 OBS MP4/MKV 录像并完成剪辑、转写与渲染，节省数小时上传等待。"
+        ],
+        [
+          "双屏高能（streamer_split）和画中画战局（streamer_pip）有什么区别？",
+          "streamer_split 采用上下两路实况分屏配紫色中缝双语字幕，主播表情与游戏同等突出；streamer_pip 保持游戏画面满屏沉浸，主播以 360px 圆角小窗悬浮呈现。"
+        ],
+        [
+          "海外游戏主播搬运能同步出中英双语字幕吗？",
+          "可以。streamer_split、pixel_relay、pop_panel 等均原生支持 synced 双语字幕对齐。"
+        ],
+        [
+          "除了电竞游戏，也支持体育赛事回放吗？",
+          "支持！100+ 风格库内还提供 court_vision（战术板）、modular_score（攻防拆解）、ice_cut（冰面切线）与 speed_sheets（分镜速度）。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Free Gaming, Twitch VOD & OBS Streamer Clip Templates (PiP & Split-Screen) | AutoClip",
+      "lede": "8 open-source gaming and streamer styles from AutoClip's continuously updated 100+ library — featuring dual-arena split-screen, 360px floating facecam PiP, fail banners, retro pixel arcades, and comic speech bubbles. Reads local OBS files directly with zero cloud upload.",
+      "wall_heading": "8 curated gaming & streamer styles (open any card for live preview & CLI)",
+      "verdict": [
+        "Pick the right stream layout",
+        "Use streamer_split for equal top facecam + bottom gameplay with a violet seam; streamer_pip for full-height gameplay + 360px floating cam; gta_wasted for clutch fails; and pixel_relay or pop_panel for indie games and comedy banter."
+      ],
+      "table": {
+        "heading": "Compare AutoClip gaming & streamer clip templates",
+        "columns": [
+          "Style Name",
+          "Template ID",
+          "Layout & Motion",
+          "Best-Fit Clips",
+          "One-line CLI"
+        ],
+        "rows": [
+          [
+            "Dual Arena",
+            "streamer_split",
+            "Top/bottom dual live split + violet bilingual seam",
+            "FPS clutches, horror scares, co-op",
+            "autoclip run <vod> --template streamer_split"
+          ],
+          [
+            "Clutch PiP",
+            "streamer_pip",
+            "Full-height gameplay + 360px floating reaction cam",
+            "AAA action, battle royale, cinematics",
+            "autoclip run <vod> --template streamer_pip"
+          ],
+          [
+            "Wasted Cut",
+            "gta_wasted",
+            "Clean seam captions + diagonal fail event banner",
+            "Epic fails, rage quits, plot twists",
+            "autoclip run <vod> --template gta_wasted"
+          ],
+          [
+            "Full Tilt",
+            "speed_reaction",
+            "Slanted Barlow Condensed + kinetic speed lines",
+            "Portrait facecam reactions & screams",
+            "autoclip run <vod> --template speed_reaction"
+          ],
+          [
+            "Pixel Relay",
+            "pixel_relay",
+            "Press Start 2P marquee + cue-driven event lights",
+            "Indie roguelikes, retro games, speedruns",
+            "autoclip run <vod> --template pixel_relay"
+          ],
+          [
+            "Pop Panel",
+            "pop_panel",
+            "Halftone comic speech bubble auto-sized per line",
+            "Stream roasts, comedy banter, skits",
+            "autoclip run <vod> --template pop_panel"
+          ],
+          [
+            "Plot Twist",
+            "meme_setup",
+            "Bold yellow rounded top setup card + stroked text",
+            "Setup-and-punchline gaming memes",
+            "autoclip run <vod> --template meme_setup"
+          ],
+          [
+            "Final Lap",
+            "final_lap",
+            "Checkered flag + clip-clock racing progress track",
+            "Sim racing, countdown clutches, PBs",
+            "autoclip run <vod> --template final_lap"
+          ]
+        ],
+        "note": "Reads local OBS MP4/MKV captures and downloaded Twitch VODs straight from disk — zero multi-gigabyte uploads."
+      },
+      "sections": [
+        {
+          "h": "Why local-first clipping matters for multi-hour OBS & Twitch VODs",
+          "p": "A 6-hour 1080p60 OBS capture easily tops 30 GB. Uploading that raw file before you can even preview a clip burns hours of bandwidth. AutoClip opens local OBS recordings directly on your computer, finds high-energy moments, applies facecam split or PiP layouts, and renders watermark-free 1080×1920 clips locally."
+        },
+        {
+          "h": "From OBS recording to vertical Shorts in 3 steps",
+          "ordered": true,
+          "items": [
+            "Point AutoClip Desktop (v1.7.8) at your local OBS folder or drop in a downloaded Twitch VOD.",
+            "Select streamer_split, streamer_pip, gta_wasted, or pixel_relay and preview facecam + gameplay framing instantly.",
+            "Batch-export 30fps watermark-free Shorts or send native timelines straight to CapCut, Premiere Pro, or DaVinci Resolve."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Do I need to upload huge OBS MKV/MP4 files to use these templates?",
+          "No. AutoClip reads local OBS MP4 and MKV files directly from your drive and renders every clip locally."
+        ],
+        [
+          "When should I choose Dual Arena (streamer_split) vs Clutch PiP (streamer_pip)?",
+          "Pick Dual Arena when facial reactions and gameplay deserve equal vertical space separated by a center caption band; pick Clutch PiP when full-height gameplay with a corner reaction cam fits better."
+        ],
+        [
+          "Are these templates completely free without watermarks?",
+          "Yes — AutoClip and our 100+ open-source style library are MIT licensed with zero watermarks or minute caps."
+        ],
+        [
+          "Do you also have templates for sports replays?",
+          "Yes — check court_vision, modular_score, ice_cut, and speed_sheets inside our full 100+ style library."
+        ]
+      ]
+    }
+  },
+  "templates/screencast-tutorial/": {
+    "kind": "collection",
+    "updated": "2026-12-18",
+    "template_ids": [
+      "blueprint_demo",
+      "key_press",
+      "mode_switch",
+      "object_study",
+      "bilingual_focus",
+      "verdict_meter",
+      "stats_kpi",
+      "xhs_note"
+    ],
+    "links": [
+      {
+        "href": "templates/",
+        "zh": "浏览全部 100+ 套开源风格库",
+        "en": "Browse all 100+ free open-source video styles"
+      },
+      {"href": "use-cases/course/", "zh": "课程与讲座干货切片指南", "en": "Courses, Lectures & Keynotes Clipping Guide"},
+      "guides/local-whisper-auto-captions/",
+      "templates/podcast-interview/",
+      "templates/hormozi-captions/"
+    ],
+    "zh": {
+      "title": "免费 16:9 录屏演示、软件教程与科技测评风格合集（不裁切界面）| AutoClip",
+      "lede": "精选 AutoClip 100+ 套开源风格库中专为软件演示、AI 工具教程、A/B 横评与双语课程打造的 8 款风格：完整保留 16:9 横屏界面与代码细节不被裁切，字幕独立排布零遮挡。",
+      "wall_heading": "8 款录屏教程与科技测评精选风格（点击查看预览与参数）",
+      "verdict": [
+        "教程与测评选型指南",
+        "软件/代码/SaaS 演示优先选 blueprint_demo（蓝图网格）或 key_press（复古窗口键帽）；做 A vs B 工具横评选 mode_switch；硬件实物开箱选 object_study；语言与双语课程选 bilingual_focus。"
+      ],
+      "table": {
+        "heading": "8 款录屏、教程与测评风格参数速查",
+        "columns": [
+          "风格名称",
+          "模板 ID",
+          "画幅构图",
+          "适用场景",
+          "一条命令 CLI"
+        ],
+        "rows": [
+          [
+            "蓝图演示",
+            "blueprint_demo",
+            "居中 16:9 不裁切",
+            "SaaS 演示 / 编程 IDE / AI 工作流教程",
+            "autoclip run <demo> --template blueprint_demo"
+          ],
+          [
+            "像素桌面",
+            "key_press",
+            "居中 16:9 不裁切",
+            "效率软件技巧 / 快捷键教程 / 复古桌面演示",
+            "autoclip run <demo> --template key_press"
+          ],
+          [
+            "双项对照",
+            "mode_switch",
+            "居中 16:9 不裁切",
+            "显式 A/B 标签切换高亮的模型与工具横评",
+            "autoclip run <demo> --template mode_switch"
+          ],
+          [
+            "拆物志",
+            "object_study",
+            "居中 16:9 不裁切",
+            "硬件开箱 / 工业设计拆解 / 橙色引线旁注",
+            "autoclip run <demo> --template object_study"
+          ],
+          [
+            "双语跟读",
+            "bilingual_focus",
+            "9:16 全幅人物",
+            "薄荷绿标记 + 第二轨词组同步点亮教学",
+            "autoclip run <demo> --template bilingual_focus"
+          ],
+          [
+            "红黑裁判",
+            "verdict_meter",
+            "居中 16:9 不裁切",
+            "实测取景框 + 原文明确结论盖章",
+            "autoclip run <demo> --template verdict_meter"
+          ],
+          [
+            "战绩大屏",
+            "stats_kpi",
+            "9:16 全幅竖屏",
+            "赛道计时牌大数字 + 品牌变量可调",
+            "autoclip run <demo> --template stats_kpi"
+          ],
+          [
+            "种草手卡",
+            "xhs_note",
+            "居中 16:9 不裁切",
+            "钴蓝圈注试用手卡 + 双轨笔记字幕",
+            "autoclip run <demo> --template xhs_note"
+          ]
+        ],
+        "note": "硬核工程与科普视频还可探索库内的 paper_circuit（纸上电路）、case_file（档案夹）与 house_pass（入场凭证）。"
+      },
+      "sections": [
+        {
+          "h": "为什么横屏软件录屏转竖屏一定要用 16:9 居中窗口？",
+          "p": "IDE 代码、命令行输出与 SaaS 工具栏分布在屏幕左右两侧，强行放大裁成 9:16 会切掉菜单按钮、同时字幕容易压住底部状态栏。AutoClip 的 16:9 演示窗口风格完整保留整个桌面录屏画面，把标题、蓝图时间标尺与 56px 大字幕干净放在画面外侧留白区。"
+        },
+        {
+          "h": "开发者与讲师的本地极速出片流水线",
+          "ordered": true,
+          "items": [
+            "录制 16:9 软件演示或课程讲解（建议将浏览器/编辑器缩放至 125%–150% 提升手机端阅读体验）。",
+            "在 AutoClip 桌面端或直接通过 CLI / MCP Agent 指定 blueprint_demo、key_press 或 mode_switch。",
+            "本机完成本地转写与 30fps 确定性渲染，零水印输出短视频或导出原生 NLE 时间轴精剪。"
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "字幕会遮挡录屏底部的任务栏或代码行吗？",
+          "不会。blueprint_demo、key_press、mode_switch、object_study 与 xhs_note 均将标题与字幕严格排布在 16:9 录屏窗口之外，软件界面 100% 无遮挡。"
+        ],
+        [
+          "双项对照（mode_switch）和红黑裁判（verdict_meter）怎么区分？",
+          "mode_switch 面向 A vs B 方案或模型对比，仅在字幕显式标出 A/B 时切换高亮；verdict_meter 面向实测辟谣或结论判定的宽屏测评，只给原文明确标出的结论盖章。"
+        ],
+        [
+          "支持通过 CLI 或 AI Agent（Claude Code / Codex）自动化批量剪教程吗？",
+          "支持！AutoClip 提供完整 CLI 与 MCP Server，一条命令即可批量套用任意模板并本地出片。"
+        ],
+        [
+          "开源免费版有导出分辨率或时长限制吗？",
+          "没有。MIT 开源版支持 1080×1920 30fps 本地无水印渲染，无时长配额限制。"
+        ]
+      ]
+    },
+    "en": {
+      "title": "Free 16:9 Screencast, Software Demo & Tech Review Templates (Uncropped UI) | AutoClip",
+      "lede": "8 open-source tutorial and review styles from AutoClip's continuously updated 100+ library — keeping horizontal 16:9 software UIs, code editors, and A/B comparisons completely uncropped with zero caption overlap.",
+      "wall_heading": "8 curated screencast, course & review styles (open any card for preview & CLI)",
+      "verdict": [
+        "Pick the right tutorial layout",
+        "Use blueprint_demo or key_press for uncropped 16:9 software & CLI walkthroughs; mode_switch for explicit A-vs-B benchmarks; object_study for hardware unboxings; and bilingual_focus for dual-track language lessons."
+      ],
+      "table": {
+        "heading": "Compare AutoClip screencast, course & review templates",
+        "columns": [
+          "Style Name",
+          "Template ID",
+          "Framing",
+          "Best-Fit Content",
+          "One-line CLI"
+        ],
+        "rows": [
+          [
+            "Blueprint",
+            "blueprint_demo",
+            "Uncropped 16:9 window",
+            "SaaS launches, coding IDEs & AI demos",
+            "autoclip run <demo> --template blueprint_demo"
+          ],
+          [
+            "Key Press",
+            "key_press",
+            "Uncropped 16:9 window",
+            "Productivity shortcuts & retro OS window demos",
+            "autoclip run <demo> --template key_press"
+          ],
+          [
+            "Mode Switch",
+            "mode_switch",
+            "Uncropped 16:9 window",
+            "Explicit A/B cue-triggered tool benchmarks",
+            "autoclip run <demo> --template mode_switch"
+          ],
+          [
+            "Object Study",
+            "object_study",
+            "Uncropped 16:9 window",
+            "Hardware teardowns with orange margin callouts",
+            "autoclip run <demo> --template object_study"
+          ],
+          [
+            "Bilingual Focus",
+            "bilingual_focus",
+            "Full-bleed 9:16 portrait",
+            "Mint reading marks + timed second-track phrases",
+            "autoclip run <demo> --template bilingual_focus"
+          ],
+          [
+            "Verdict Bar",
+            "verdict_meter",
+            "Uncropped 16:9 window",
+            "Honest myth/verdict stamp on explicit findings",
+            "autoclip run <demo> --template verdict_meter"
+          ],
+          [
+            "Scoreboard",
+            "stats_kpi",
+            "Full-bleed 9:16 portrait",
+            "Metric readout board with Brand-Variable controls",
+            "autoclip run <demo> --template stats_kpi"
+          ],
+          [
+            "Note Card",
+            "xhs_note",
+            "Uncropped 16:9 window",
+            "Cobalt-annotated product card + two-track notes",
+            "autoclip run <demo> --template xhs_note"
+          ]
+        ],
+        "note": "Also explore paper_circuit, case_file, and house_pass in the full 100+ library for engineering and keynote talks."
+      },
+      "sections": [
+        {
+          "h": "Why horizontal screencasts need uncropped 16:9 windows on Shorts & Reels",
+          "p": "Menus, code sidebars, and terminal panes live on the edges of a 16:9 screen. Cropping a desktop recording to full-bleed 9:16 chops off crucial context and forces subtitles on top of buttons. AutoClip's centered 16:9 tutorial templates keep every pixel of your UI legible while placing headlines, time rulers, and 56px captions cleanly in the outer margins."
+        },
+        {
+          "h": "Local developer & educator clipping workflow",
+          "ordered": true,
+          "items": [
+            "Record your 16:9 desktop demo or lecture (zooming your IDE or browser to 125%–150% keeps mobile text crisp).",
+            "Run AutoClip Desktop (v1.7.8) or automate via CLI / MCP with --template blueprint_demo, key_press, or mode_switch.",
+            "Transcribe locally with Whisper/SenseVoice and render watermark-free 1080×1920 30fps clips or native NLE timelines."
+          ]
+        }
+      ],
+      "faq": [
+        [
+          "Do captions ever cover app toolbars or bottom code lines?",
+          "Never — blueprint_demo, key_press, mode_switch, object_study, and xhs_note keep all titles and subtitles strictly outside the 16:9 screen window."
+        ],
+        [
+          "How is Mode Switch (mode_switch) different from Verdict Bar (verdict_meter)?",
+          "Mode Switch toggles A/B highlights only on explicit A or B cues for side-by-side benchmarks; Verdict Bar stamps explicit verdicts in widescreen reviews."
+        ],
+        [
+          "Can I automate software demo clips via CLI or MCP?",
+          "Yes — AutoClip ships with a full CLI and MCP server so developers and AI agents can render any of the 100+ styles programmatically."
+        ],
+        [
+          "Is there any watermark or export cap on the open-source build?",
+          "No. AutoClip is MIT open-source and renders unlimited 1080×1920 30fps clips locally with zero watermarks."
+        ]
+      ]
+    }
   }
 }

@@ -211,21 +211,32 @@ def schema(text, language, copy, source='index.html'):
                 item['softwareVersion'] = rel_match.group(1) if rel_match else json.loads((ROOT/'data/release.json').read_text())['version']
                 if item.get('screenshot') in (SOCIAL_IMAGE_ZH, SOCIAL_IMAGE_EN):
                     item['screenshot'] = SOCIAL_IMAGE_EN if language != 'zh' else SOCIAL_IMAGE_ZH
-            if item['@type'] == 'ItemList' and source == 'templates/index.html':
-                tpl_data = json.loads((ROOT / 'data/templates-seo.json').read_text(encoding='utf-8'))['templates']
-                item['name'] = copy.get('title', item.get('name', ''))
-                item['description'] = copy.get('meta.desc', item.get('description', ''))
-                item['url'] = SITE + prefix + route(source)
-                item['numberOfItems'] = len(tpl_data)
-                item['itemListElement'] = [
-                    {
-                        '@type': 'ListItem',
-                        'position': idx,
-                        'name': t['name'].get(language, t['name']['en']),
-                        'url': f"{SITE}{prefix}templates/{t['id']}/",
-                    }
-                    for idx, t in enumerate(tpl_data, 1)
-                ]
+            if item['@type'] == 'ItemList':
+                if source == 'templates/index.html':
+                    tpl_data = json.loads((ROOT / 'data/templates-seo.json').read_text(encoding='utf-8'))['templates']
+                    item['name'] = copy.get('title', item.get('name', ''))
+                    item['description'] = copy.get('meta.desc', item.get('description', ''))
+                    item['url'] = SITE + prefix + route(source)
+                    item['numberOfItems'] = len(tpl_data)
+                    item['itemListElement'] = [
+                        {
+                            '@type': 'ListItem',
+                            'position': idx,
+                            'name': t['name'].get(language, t['name']['en']),
+                            'url': f"{SITE}{prefix}templates/{t['id']}/",
+                        }
+                        for idx, t in enumerate(tpl_data, 1)
+                    ]
+                else:
+                    item['name'] = copy.get('h1', item.get('name', ''))
+                    item['description'] = copy.get('lede', item.get('description', ''))
+                    item['url'] = SITE + prefix + route(source)
+                    for idx, el in enumerate(item.get('itemListElement') or []):
+                        if copy.get(f'tpl_{idx}_name'):
+                            el['name'] = copy[f'tpl_{idx}_name']
+                        if el.get('url', '').startswith(SITE + 'templates/'):
+                            slug = el['url'].removeprefix(SITE + 'templates/')
+                            el['url'] = f'{SITE}{prefix}templates/{slug}'
             if item['@type'] == 'FAQPage':
                 item['inLanguage'] = in_lang
                 item['url'] = SITE + prefix + route(source) + '#faq'

@@ -99,7 +99,9 @@ def render(path, item, contents, base_lang='zh'):
         'case': {'zh': '实测案例', 'en': 'Recorded case', 'es': 'Caso real'},
         'guide': {'zh': '使用教程', 'en': 'Guide', 'es': 'Guía rápida'},
         'alternative': {'zh': '客观对比', 'en': 'Comparison', 'es': 'Comparativa'},
+        'collection': {'zh': '精选风格合集', 'en': 'Curated Collection', 'es': 'Colección'},
     }
+    tpl_catalog = {t['id']: t for t in json.loads((ROOT / 'data/templates-seo.json').read_text())['templates']} if item.get('template_ids') else {}
     langs = [l for l in ('zh', 'en', 'es') if l in item]
     for lang in langs:
         d = item[lang]
@@ -110,10 +112,16 @@ def render(path, item, contents, base_lang='zh'):
             'es': ('Descargar gratis','‹ Inicio','Seguir leyendo','Ver video original','Portada automática de este clip','Los derechos del video original pertenecen a su creador. Esta página muestra un resultado público existente y no otorga derechos de redistribución.','Guía de instalación','Documentación CLI / MCP','Configuración de modelos','Preguntas frecuentes','Fuentes oficiales y fecha de verificación','Inicio rápido','Plantillas','Comparativas','Casos','Volver arriba ↗'),
         }[lang]
         c = {'title':d['title'], 'meta.desc':d['lede'], 'h1':d['title'].removesuffix(' | AutoClip'),
-             'lede':d['lede'], 'download':ui_copy[0], 'back':ui_copy[1], 'eyebrow':eb,
+             'lede':d['lede'], 'download':ui_copy[0], 'back':('‹ 风格库' if lang=='zh' else '‹ Style Library') if item['kind']=='collection' else ui_copy[1], 'eyebrow':eb,
              'related':ui_copy[2], 'source':ui_copy[3], 'cover':ui_copy[4], 'rights':ui_copy[5],
              'install':ui_copy[6], 'cli':ui_copy[7], 'models':ui_copy[8],
              'nav_start':ui_copy[11], 'nav_tpl':ui_copy[12], 'nav_alt':ui_copy[13], 'nav_cases':ui_copy[14], 'back_top':ui_copy[15]}
+        if item.get('template_ids'):
+            c['wall_h'] = d.get('wall_heading') or ('本合集精选风格（悬停或点开查看参数与 CLI）' if lang == 'zh' else 'Featured styles in this collection')
+            for ti, tid in enumerate(item['template_ids']):
+                t = tpl_catalog[tid]
+                c[f'tpl_{ti}_name'] = t['name'][lang]
+                c[f'tpl_{ti}_desc'] = t['short_desc'][lang]
         if d.get('meta_note'):
             c['meta_note'] = d['meta_note']
         if d.get('verdict'):
@@ -173,8 +181,9 @@ def render(path, item, contents, base_lang='zh'):
     c = copies[base_lang]
     header = folio_header(depth, langs, c)
     footer = folio_footer(depth, c)
+    back_href = '../' if item['kind'] == 'collection' else depth
     main = (
-        f'<a class="f-back" href="{depth}" data-copy="back">{e(c["back"])}</a>'
+        f'<a class="f-back" href="{back_href}" data-copy="back">{e(c["back"])}</a>'
         f'<div class="f-issue"><span data-copy="eyebrow">{e(c["eyebrow"])}</span></div>'
         f'<h1 data-copy="h1">{e(c["h1"])}</h1>'
     )
@@ -183,7 +192,7 @@ def render(path, item, contents, base_lang='zh'):
             'datePublished':updated,'dateModified':updated,'url':SITE+path,
             'author':{'@type':'Organization','name':'AutoClip','url':SITE},
             'mainEntityOfPage':SITE+path}]
-    if item['kind'] in ('alternative', 'guide'):
+    if item['kind'] in ('alternative', 'guide', 'collection'):
         graph.append({
             '@type': 'SoftwareApplication',
             'name': 'AutoClip',
@@ -195,6 +204,23 @@ def render(path, item, contents, base_lang='zh'):
             'downloadUrl': 'https://github.com/zhouxiaoka/autoclip/releases/latest',
             'description': c['lede'],
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+        })
+    if item.get('template_ids'):
+        graph.append({
+            '@type': 'ItemList',
+            'name': c['h1'],
+            'description': c['lede'],
+            'url': SITE + path,
+            'numberOfItems': len(item['template_ids']),
+            'itemListElement': [
+                {
+                    '@type': 'ListItem',
+                    'position': idx,
+                    'name': tpl_catalog[tid]['name'][base_lang],
+                    'url': f'{SITE}templates/{tid}/',
+                }
+                for idx, tid in enumerate(item['template_ids'], 1)
+            ],
         })
     if item['kind']=='case':
         case=json.loads((ROOT/'cases'/item['case_id']/'case.json').read_text())
@@ -210,6 +236,21 @@ def render(path, item, contents, base_lang='zh'):
         main+=f'<p class="f-article-meta" data-copy="meta_note">{e(c["meta_note"])}</p>'
     if b.get('verdict'):
         main+=f'<aside class="f-verdict-box"><span class="f-verdict-k" data-copy="verdict_k">{e(c["verdict_k"])}</span><p data-copy="verdict_p">{e(c["verdict_p"])}</p></aside>'
+    if item.get('template_ids'):
+        cards = []
+        for ti, tid in enumerate(item['template_ids']):
+            t = tpl_catalog[tid]
+            poster = f'{e(t["poster_url"])}?v=102' if t.get('poster_url') else ''
+            img_html = f'<img src="{poster}" alt="{e(t["name"][base_lang])}" loading="lazy">' if poster else ''
+            cards.append(
+                f'<a class="f-col-card" href="../{e(tid)}/">'
+                f'<div class="f-col-poster">{img_html}</div>'
+                f'<strong data-copy="tpl_{ti}_name">{e(c[f"tpl_{ti}_name"])}</strong>'
+                f'<code>{e(tid)}</code>'
+                f'<span data-copy="tpl_{ti}_desc">{e(c[f"tpl_{ti}_desc"])}</span>'
+                f'</a>'
+            )
+        main += f'<section class="f-article-sec is-major" id="styles"><h2 data-copy="wall_h">{e(c["wall_h"])}</h2><div class="f-col-wall">{"".join(cards)}</div></section>'
     if b.get('table'):
         tbl = b['table']
         thead = ''.join(f'<th scope="col" data-copy="tbl_c{ci}">{e(c[f"tbl_c{ci}"])}</th>' for ci in range(len(tbl['columns'])))
@@ -274,14 +315,16 @@ def render(path, item, contents, base_lang='zh'):
     for key,file in [('install','USER_INSTALLATION_GUIDE.md'),('models','MULTI_LLM_PROVIDER_GUIDE.md'),('cli','CLI_AND_MCP.md')]:
         main+=f'<a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/{file}" target="_blank" rel="noopener" data-copy="{key}">{e(c[key])}</a>'
     main+=f'</div><div class="f-article-cta"><a class="f-btn" href="{depth}#download" data-copy="download">{e(c["download"])}</a></div>'
+    og_img = f'{SITE}img/og-templates-zh.png' if item['kind'] == 'collection' else f'{SITE}img/og.png'
+    article_cls = 'f-article f-article-wide' if item['kind'] == 'collection' else 'f-article'
     return f'''<!DOCTYPE html>
 <html lang="zh-CN" data-media-origin="https://pub-3fb92949b9c2480b89feec5ec03f3540.r2.dev"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(c['title'])}</title><meta name="description" content="{e(c['lede'])}">
-<link rel="canonical" href="{SITE+path}"><meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['lede'])}"><meta property="og:url" content="{SITE+path}"><meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="{SITE}img/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(c['title'])}"><meta name="twitter:description" content="{e(c['lede'])}"><meta name="twitter:image" content="{SITE}img/og.png">
+<link rel="canonical" href="{SITE+path}"><meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['lede'])}"><meta property="og:url" content="{SITE+path}"><meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="{og_img}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(c['title'])}"><meta name="twitter:description" content="{e(c['lede'])}"><meta name="twitter:image" content="{og_img}">
 <meta name="theme-color" content="#f8f6ef">
 <link rel="icon" href="{depth}logo.svg"><link rel="stylesheet" href="{depth}assets/folio/subpage.css?v=2026-12-18">
 <script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False)}</script>
-</head><body>{header}<main class="f-article-main"><article class="f-article">{main}</article></main>{footer}
+</head><body>{header}<main class="f-article-main"><article class="{article_cls}">{main}</article></main>{footer}
 <script>window.INNER_COPY = {json.dumps(copies,ensure_ascii=False)};</script>
 <script src="{depth}assets/inner-page.js"></script><script src="{depth}assets/footer.js"></script><script src="{depth}assets/analytics-config.js"></script><script src="{depth}assets/analytics.js"></script>
 </body></html>

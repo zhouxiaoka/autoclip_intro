@@ -207,6 +207,26 @@ class SearchPages(unittest.TestCase):
             self.assertEqual(faq['url'], f'https://autoclip.tv/{prefix}templates/#faq')
             self.assertEqual(len(faq['mainEntity']), 6)
 
+    def test_curated_template_collection_hubs_emit_itemlist_and_are_indexed(self):
+        from xml.etree import ElementTree
+        urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+        slugs = ('hormozi-captions', 'podcast-interview', 'gaming-streamer', 'screencast-tutorial')
+        for slug in slugs:
+            for lang, prefix, og_name in (('zh', '', 'og-templates-zh.png'), ('en', 'en/', 'og-templates-en.png')):
+                url = f'https://autoclip.tv/{prefix}templates/{slug}/'
+                self.assertIn(url, urls)
+                text = (ROOT / f'{prefix}templates/{slug}/index.html').read_text(encoding='utf-8')
+                self.assertIn(f'rel="canonical" href="{url}"', text)
+                self.assertIn(og_name, text)
+                self.assertIn('f-col-wall', text)
+                graph = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', text)[1])['@graph']
+                types = {x['@type'] for x in graph}
+                self.assertTrue({'Article', 'SoftwareApplication', 'ItemList', 'FAQPage'}.issubset(types))
+                item_list = next(x for x in graph if x['@type'] == 'ItemList')
+                self.assertEqual(item_list['url'], url)
+                self.assertEqual(item_list['numberOfItems'], 8)
+                self.assertTrue(all(el['url'].startswith(f'https://autoclip.tv/{prefix}templates/') for el in item_list['itemListElement']))
+
     def test_sponsors_page_has_required_metrics_tiers_schema_and_sitemap(self):
         from xml.etree import ElementTree
         p = ROOT / 'sponsors/index.html'
