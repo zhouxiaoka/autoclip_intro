@@ -1,4 +1,4 @@
-"""Build 36 individual bilingual template SEO pages from data/templates-seo.json.
+"""Build 70 individual bilingual template SEO pages (65 curated catalog + 5 offline built-in) from data/templates-seo.json.
 
 Generates crawlable static zh/en HTML at:
   - templates/<id>/index.html
@@ -55,6 +55,7 @@ USE_CASE_LABELS = {
 
 RUNTIME_LABEL = {
     'gsap': {'zh': 'GSAP 确定性时间轴引擎（30fps）', 'en': 'GSAP paused-timeline engine (30fps)'},
+    'svg': {'zh': '本地 30fps SVG 矢量时间轴确定性引擎', 'en': 'Local 30fps deterministic SVG motion engine'},
     'canvas': {'zh': '本地 30fps HTML/Canvas 确定性合成', 'en': 'Local 30fps HTML/Canvas deterministic render'},
     'ffmpeg': {'zh': '纯本地 FFmpeg 极速管线（零 HTML 覆层开销）', 'en': 'Pure local FFmpeg pipeline (zero HTML overlay overhead)'},
 }
@@ -77,7 +78,7 @@ UI = {
         'back': '‹ 模板广场',
         'download': '免费下载桌面端',
         'nav_dl': '下载',
-        'all_tpl': '浏览全部 36 款模板',
+        'all_tpl': '浏览全部 65+ 款模板',
         'cli_label': 'CLI / Agent 一键使用',
         'copy': '复制',
         'copied': '已复制',
@@ -118,7 +119,7 @@ UI = {
         'back': '‹ Template Gallery',
         'download': 'Download Desktop (Free)',
         'nav_dl': 'Download',
-        'all_tpl': 'Browse All 36 Templates',
+        'all_tpl': 'Browse All 65+ Templates',
         'cli_label': 'Run via CLI / Agent in one command',
         'copy': 'Copy',
         'copied': 'Copied',
@@ -247,9 +248,7 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
     if s.get('subject_layer'):
         rt_text += u['depth_yes']
     framing_text = FRAMING_LABEL.get(s['framing'], FRAMING_LABEL['full_face'])[lang]
-    if tpl['id'] == 'streamer_split':
-        framing_text = '上 38% 全宽主播特写 + 下 62% 纯净游戏竖屏分屏' if not is_en else '38% full-bleed top facecam + 62% bottom gameplay split'
-    elif tpl['id'] == 'streamer_pip':
+    if tpl['id'] == 'streamer_pip':
         framing_text = '100% 满屏沉浸竖屏游戏 + 360px 圆角悬浮主播窗' if not is_en else '100% full-bleed vertical gameplay + 360px rounded floating cam'
     safe_text = SAFE_AREA_LABEL.get(s['safe_area'], SAFE_AREA_LABEL['tiktok'])[lang]
     fonts_text = ', '.join(s.get('fonts') or ['System Sans'])
@@ -260,8 +259,8 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
     if tpl.get('preview_mp4_url'):
         preview_html = (
             '<div class="f-preview-frame">'
-            f'<video controls playsinline preload="metadata" poster="{e(tpl["poster_url"])}?v=b4">'
-            f'<source src="{e(tpl["preview_mp4_url"])}?v=b4" type="video/mp4">'
+            f'<video controls playsinline preload="metadata" poster="{e(tpl["poster_url"])}?v=65">'
+            f'<source src="{e(tpl["preview_mp4_url"])}?v=65" type="video/mp4">'
             '</video></div>'
             f'<p class="f-preview-cap">{e(u["preview_cap_catalog"])}</p>'
         )

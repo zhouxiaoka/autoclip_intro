@@ -23,7 +23,7 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 - [English website](https://autoclip.tv/en/)
 - [Spanish landing pages (Español)](https://autoclip.tv/es/)
 - [AI Style Cloner](https://autoclip.tv/en/features/style-cloner/)
-- [Free AI Caption & Clip Templates Gallery (36 templates: Hormozi yellow bold, OpusClip/Submagic kinetic alternatives, Streamer PiP & split-screen, podcast cards, minimal pills, 3D depth)](https://autoclip.tv/en/templates/)
+- [Free AI Caption & Clip Templates Gallery (65+ templates: Hormozi yellow bold, OpusClip/Submagic kinetic alternatives, Streamer PiP & split-screen, podcast cards, minimal pills, 3D depth)](https://autoclip.tv/en/templates/)
 - [Game stream clipping](https://autoclip.tv/en/features/game-streams/)
 - [First clips](https://autoclip.tv/en/guides/first-clips/)
 - [Free AI video clipper for Windows & Mac](https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/)

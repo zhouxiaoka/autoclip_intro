@@ -529,7 +529,7 @@
           ],
           [
             "画幅、模板与 B-Roll",
-            "支持 9:16 竖屏与 16:9 横屏；内置 + 热更新 36 款模板、AI 风格克隆（约 60 秒提取参考短片字幕风格为 .zip）与逐句文本重剪（Edit by sentence，跨草稿选句重排保留原稿）；暂无内置付费图库/AI B-Roll。",
+            "支持 9:16 竖屏与 16:9 横屏；内置 + 热更新 65+ 款模板、AI 风格克隆（约 60 秒提取参考短片字幕风格为 .zip）与逐句文本重剪（Edit by sentence，跨草稿选句重排保留原稿）；暂无内置付费图库/AI B-Roll。",
             "Starter 主打 9:16，Pro 起支持 9:16 / 1:1 / 16:9 多画幅、品牌套件，以及内置 AI 图片/视频 B-Roll 与图库 B-Roll。",
             {
               "label": "opus.pro/pricing（2026-12-04）",
@@ -612,7 +612,7 @@
           "items": [
             "下载并安装桌面版：从官网或 GitHub Releases 下载 macOS（Apple Silicon .dmg，v1.7.3+ 已签名公证，拖入应用程序后直接双击打开）或 Windows（x64 .exe，首次运行在 SmartScreen 选「更多信息 → 仍要运行」）。",
             "配置分析模型：在「设置 → 服务商与模型」填入你的 LLM API Key 并点击测试连接；若希望完全离线零 API 费用，可配置本地 Ollama / LM Studio。",
-            "复刻你原本的品牌视觉：从内置与热更新的 36 款模板中选一套，调好主色与字号并点「存为品牌色（Brand Kit）」；也可把过往爆款成片拖入「AI 风格克隆」，约 60 秒生成可复用的本机 .zip 模板。",
+            "复刻你原本的品牌视觉：从内置与热更新的 65+ 款模板中选一套，调好主色与字号并点「存为品牌色（Brand Kit）」；也可把过往爆款成片拖入「AI 风格克隆」，约 60 秒生成可复用的本机 .zip 模板。",
             "同一条原片对照验收：导入与 OpusClip 相同的视频与目标平台，对比成片观点完整性、字幕准确度、可用条数与总耗时，确认满足日常出片质量后再取消原订阅。"
           ]
         }
@@ -720,7 +720,7 @@
           ],
           [
             "Templates, styling & B-Roll",
-            "9:16 vertical and 16:9 landscape; 36 free templates, local AI Style Cloner (clone any reference clip's caption look into a reusable .zip in ~60s), and Edit by sentence remixing across drafts; no built-in stock/AI B-Roll library.",
+            "9:16 vertical and 16:9 landscape; 65+ free templates, local AI Style Cloner (clone any reference clip's caption look into a reusable .zip in ~60s), and Edit by sentence remixing across drafts; no built-in stock/AI B-Roll library.",
             "Starter focuses on 9:16 with 1 brand kit; Pro adds 9:16 / 1:1 / 16:9 aspect ratios, multiple brand kits, and built-in AI image/video B-Roll plus stock B-Roll.",
             {
               "label": "opus.pro/pricing (2026-12-04)",
@@ -902,7 +902,7 @@
           ],
           [
             "Plantillas, Style Cloner y B-Roll",
-            "36 plantillas gratuitas, AI Style Cloner local (clona el estilo de subtítulos de un clip de referencia en ~60 s a un .zip reutilizable) y Edit by sentence para reordenar frases entre borradores; no incluye banco de B-Roll de pago.",
+            "65+ plantillas gratuitas, AI Style Cloner local (clona el estilo de subtítulos de un clip de referencia en ~60 s a un .zip reutilizable) y Edit by sentence para reordenar frases entre borradores; no incluye banco de B-Roll de pago.",
             "Ofrece múltiples formatos, Brand Kits y biblioteca integrada de B-Roll con IA / stock en planes de pago.",
             {
               "label": "opus.pro/pricing",
@@ -947,7 +947,7 @@
           "items": [
             "Instala AutoClip v1.7.7: en Mac Apple Silicon ejecuta brew install --cask autoclip (o descarga el .dmg notarizado por Apple); en Windows x64 descarga el instalador .exe oficial.",
             "Conecta tu modelo: pega tu propia clave API (OpenAI, Gemini, DeepSeek, Qwen, OpenRouter) en Ajustes o conecta Ollama / LM Studio en local para coste API $0.",
-            "Iguala tu estilo visual: elige una de las 36 plantillas gratuitas o arrastra un clip previo a AI Style Cloner para generar una plantilla .zip local reutilizable en ~60 segundos.",
+            "Iguala tu estilo visual: elige una de las 65+ plantillas gratuitas o arrastra un clip previo a AI Style Cloner para generar una plantilla .zip local reutilizable en ~60 segundos.",
             "Compara el mismo episodio: genera clips verticales con subtítulos, portada y textos para publicar, y comprueba la exportación a CapCut, Premiere o DaVinci antes de decidir."
           ]
         }
@@ -1033,7 +1033,7 @@
           ],
           [
             "主播竖屏分屏模板",
-            "内置与热更新模板包含「双屏高能（上 38% 主播特写 + 下 62% 游戏画面 + 中缝动态字幕）」「名场面翻车」等 9:16 主播专属版式，支持保存品牌色。",
+            "内置与热更新模板包含「极速反应（上 38% 主播特写 + 下 62% 游戏画面 + 中缝动态字幕）」「名场面翻车」等 9:16 主播专属版式，支持保存品牌色。",
             "一套操作直接生成适合 Shorts、TikTok、Reels、抖音与 B 站的竖屏成片。"
           ],
           [
@@ -1053,7 +1053,7 @@
             "安装桌面端并配置模型：下载 macOS（Apple Silicon）或 Windows x64 正式版（内置 FFmpeg 与 Python）。在「设置 → 服务商与模型」填入自己的 LLM API Key 并测试连接，或配置本地 Ollama / LM Studio 实现零云端 API 费用。",
             "导入 Twitch VOD 或开启 OBS 自动接管：粘贴公开 Twitch VOD 链接进入后台拉取，或在游戏直播模式绑定 OBS 录制目录——下播停止录制后自动发现新录像，也可直接拖入采集卡本地文件。",
             "无损裁掉开播前与下播后杂项：用首尾无损裁切去掉等待画面、切出桌面和收尾闲聊，既保护隐私又缩短后续转写耗时。",
-            "选择目标平台与主播分屏模板：勾选 YouTube Shorts / TikTok / Reels 或抖音 / B 站，选择主播分屏模板（如双屏高能），开启本地 Whisper / SenseVoice 转写并点击一键生成。",
+            "选择目标平台与主播分屏模板：勾选 YouTube Shorts / TikTok / Reels 或抖音 / B 站，选择主播分屏模板（如极速反应），开启本地 Whisper / SenseVoice 转写并点击一键生成。",
             "核对成片或导出到剪映 / PR 精修：逐条检查高能起止点、摄像头裁切和游戏黑话字幕；满意的直接用交付包发布，想加慢镜头或梗图特效的直接导出原生 NLE 时间轴工程继续精剪。"
           ]
         },
@@ -1084,7 +1084,7 @@
         ],
         [
           "竖屏分屏能把主播摄像头和游戏画面分开排版吗？",
-          "可以。模板库内置「双屏高能」「名场面翻车」等游戏主播专属 9:16 分屏模板，自动把主播摄像头区与核心游戏画面分别排布在上下区域，并在中缝叠加动态字幕；不同游戏 UI 位置差异较大时，也可在桌面微调器或导出的剪映 / Premiere / 达芬奇工程里细调裁切框。"
+          "可以。模板库内置「极速反应」「名场面翻车」等游戏主播专属 9:16 分屏模板，自动把主播摄像头区与核心游戏画面分别排布在上下区域，并在中缝叠加动态字幕；不同游戏 UI 位置差异较大时，也可在桌面微调器或导出的剪映 / Premiere / 达芬奇工程里细调裁切框。"
         ],
         [
           "生成的切片可以直接进剪映、Premiere Pro 或 DaVinci Resolve 二次精剪吗？",
@@ -1126,7 +1126,7 @@
           ],
           [
             "9:16 streamer split-screen templates",
-            "Includes dedicated gaming layouts such as Dual Arena (38% top facecam + 62% bottom gameplay with seam kinetic captions) and Wasted Cut, plus customizable Brand Kits.",
+            "Includes dedicated gaming layouts such as Full Tilt (38% top facecam + 62% bottom gameplay with seam kinetic captions) and Wasted Cut, plus customizable Brand Kits.",
             "Turns 16:9 gameplay + facecam into vertical Shorts, TikToks and Reels without rebuilding layouts from scratch."
           ],
           [
@@ -1146,7 +1146,7 @@
             "Install AutoClip and connect a model: download the macOS (Apple Silicon) or Windows x64 release (FFmpeg and Python are bundled). In Settings → Providers & models, enter your own LLM API key and click Test connection—or point to local Ollama / LM Studio for $0 API cost.",
             "Import your Twitch VOD or link OBS: paste a public Twitch VOD URL for background download, bind your OBS output folder for automatic post-stream capture, or drop a local capture-card recording directly into the app.",
             "Losslessly trim pre-stream and post-stream footage: snip the \"Starting Soon\" screen, desktop alt-tabs and ending raid chatter using instant stream-copy trim before transcription starts.",
-            "Pick destination & streamer layout: choose YouTube Shorts, TikTok or Reels, select a vertical gaming template (such as Dual Arena), enable local Whisper / SenseVoice transcription, and run production.",
+            "Pick destination & streamer layout: choose YouTube Shorts, TikTok or Reels, select a vertical gaming template (such as Full Tilt), enable local Whisper / SenseVoice transcription, and run production.",
             "Review clips or open in your NLE: inspect the hook, clutch ending, facecam crop and gaming slang captions. Publish ready MP4s directly (or via optional Upload-Post), or export the native timeline to CapCut, Premiere Pro, DaVinci Resolve or Final Cut Pro for meme edits and SFX."
           ]
         },
@@ -1178,7 +1178,7 @@
         ],
         [
           "Does AutoClip support 9:16 facecam + gameplay split-screen layouts?",
-          "Yes. Built-in and hot-updatable gaming templates like Dual Arena (38% top facecam + 62% bottom gameplay with seam captions) and Wasted Cut format 16:9 streams for vertical Shorts, TikTok and Reels. Because HUD layouts vary by game, you can fine-tune framing in the tweak editor or exported NLE project."
+          "Yes. Built-in and hot-updatable gaming templates like Full Tilt (38% top facecam + 62% bottom gameplay with seam captions) and Wasted Cut format 16:9 streams for vertical Shorts, TikTok and Reels. Because HUD layouts vary by game, you can fine-tune framing in the tweak editor or exported NLE project."
         ],
         [
           "Can I export rough cuts to Premiere Pro, DaVinci Resolve, CapCut or Final Cut Pro?",
@@ -1257,7 +1257,7 @@
           ],
           [
             "剪辑软件工程导出（NLE）与模板",
-            "免费开源版即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程；内置 + 热更新 36 款模板、AI 风格克隆（.zip 共享）与逐句文本重剪（Edit by sentence）。",
+            "免费开源版即可原生导出剪映 / CapCut、Adobe Premiere Pro、DaVinci Resolve、Final Cut Pro 时间轴工程；内置 + 热更新 65+ 款模板、AI 风格克隆（.zip 共享）与逐句文本重剪（Edit by sentence）。",
             "提供在线浏览器剪辑器、Brand Kit、自定义模板与最高 4K 成片导出，主打云端一站式剪完即排期发布，不以本地 NLE 工程文件交互为主。",
             {
               "label": "vizard.ai/pricing（2026-12-15）",
@@ -1302,7 +1302,7 @@
           "items": [
             "安装桌面正式版：从官网或 GitHub Releases 下载 macOS（Apple Silicon .dmg，v1.7.3+ 已通过 Apple Developer ID 签名与官方公证，拖入应用程序后直接双击打开）或 Windows（x64 .exe，首次运行在 SmartScreen 选「更多信息 → 仍要运行」）。",
             "接入模型服务：在「设置 → 服务商与模型」填入自己的 API Key（Qwen、DeepSeek、OpenAI、Gemini 等）并测试连接，或接入本机 Ollama / LM Studio 实现零云端 API 费用。",
-            "挑选或克隆品牌样式：在 36 款免费模板中挑选版式并保存品牌色，或把你过去在 Vizard 剪出的满意样片拖进「AI 风格克隆」生成可复用的本机 .zip 模板。",
+            "挑选或克隆品牌样式：在 65+ 款免费模板中挑选版式并保存品牌色，或把你过去在 Vizard 剪出的满意样片拖进「AI 风格克隆」生成可复用的本机 .zip 模板。",
             "同原片对照验证：用同一条长视频输出短视频、字幕与封面，对比高光完整度、成片画质与导出 NLE 工程体验，确认满意后再决定是否取消云端订阅。"
           ]
         }
@@ -1398,7 +1398,7 @@
           ],
           [
             "NLE timeline export & templates",
-            "Free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro; includes 36 free templates, local AI Style Cloner (.zip packs), and Edit by sentence remixing.",
+            "Free open-source edition exports native timelines to CapCut / Jianying, Adobe Premiere Pro, DaVinci Resolve and Final Cut Pro; includes 65+ free templates, local AI Style Cloner (.zip packs), and Edit by sentence remixing.",
             "Browser timeline editor, Brand Kits and 4K export designed for an all-in-one cloud-to-social workflow rather than local NLE project handoff.",
             {
               "label": "vizard.ai/pricing (2026-12-15)",
@@ -1443,7 +1443,7 @@
           "items": [
             "Install the desktop app: download macOS (Apple Silicon .dmg — signed with Apple Developer ID and notarized by Apple in v1.7.3+, drag to Applications and open directly) or Windows x64 (.exe — one-time SmartScreen 'More info -> Run anyway').",
             "Connect your model: open Settings -> Providers & models, enter your API key (OpenAI, Gemini, DeepSeek, Qwen, OpenRouter, etc.) and test the connection—or point to local Ollama / LM Studio for $0 cloud API cost.",
-            "Match your visual look: pick from 36 free templates and save your Brand Kit colors, or drop an existing Vizard clip into AI Style Cloner to generate a reusable local .zip template in ~60 seconds.",
+            "Match your visual look: pick from 65+ free templates and save your Brand Kit colors, or drop an existing Vizard clip into AI Style Cloner to generate a reusable local .zip template in ~60 seconds.",
             "Compare real outputs side-by-side: process the same episode in both tools and compare clip completeness, caption accuracy, export speed and NLE handoff before canceling your subscription."
           ]
         }
@@ -1498,7 +1498,7 @@
     ],
     "zh": {
       "title": "AutoClip vs Submagic（2026）：免费开源字幕风格克隆与长视频切片替代方案 | AutoClip",
-      "lede": "如果你喜欢 Submagic 的动态高光字幕模板，但不想为 2–5 分钟短视频按月付 $19–$69 订阅费，也不想把 1–3 小时播客先裁短再上传云端，开源本地工具 AutoClip（v1.7.7）提供 AI 风格克隆、36 款免费模板与零水印本地渲染；如果你更看重免安装浏览器剪辑、内置 Storyblocks B-Roll 和 AI 声音降噪，Submagic 依然更省事。",
+      "lede": "如果你喜欢 Submagic 的动态高光字幕模板，但不想为 2–5 分钟短视频按月付 $19–$69 订阅费，也不想把 1–3 小时播客先裁短再上传云端，开源本地工具 AutoClip（v1.7.7）提供 AI 风格克隆、65+ 款免费模板与零水印本地渲染；如果你更看重免安装浏览器剪辑、内置 Storyblocks B-Roll 和 AI 声音降噪，Submagic 依然更省事。",
       "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7 与 Submagic 官方定价页（submagic.co/pricing）",
       "verdict": [
         "一句话结论",
@@ -1534,7 +1534,7 @@
           ],
           [
             "爆款字幕样式与风格克隆",
-            "内置 + 热更新 36 款免费模板（涵盖杂志衬线、影院遮幅、3D 人像穿背与主播分屏）+ 本地 AI 风格克隆（拖入参考短片约 60 秒提取字体、高亮色、动效与安全区为可共享 .zip 模板）+ Brand Kit 品牌色。",
+            "内置 + 热更新 65+ 款免费模板（涵盖杂志衬线、影院遮幅、3D 人像穿背与主播分屏）+ 本地 AI 风格克隆（拖入参考短片约 60 秒提取字体、高亮色、动效与安全区为可共享 .zip 模板）+ Brand Kit 品牌色。",
             "内置热门创作者同款动态字幕预设、表情符号与自动缩放，Pro/Business 起开放 Brand Kit 与最多 30 套自定义模板（Business）。",
             {
               "label": "submagic.co/pricing（2026-12-16）",
@@ -1597,7 +1597,7 @@
       "faq": [
         [
           "AutoClip 可以免费做出类似 Alex Hormozi / Submagic 的逐词高亮动态字幕吗？",
-          "可以。AutoClip 内置与热更新 36 款免费模板，支持逐词高亮、双语字幕、安全区控制与 Brand Kit 配色；更进一步，你还可以把任意参考短片拖进 AI Style Cloner，约 60 秒自动提取其字幕样式为可复用本机模板，无水印也无月度条数限制。"
+          "可以。AutoClip 内置与热更新 65+ 款免费模板，支持逐词高亮、双语字幕、安全区控制与 Brand Kit 配色；更进一步，你还可以把任意参考短片拖进 AI Style Cloner，约 60 秒自动提取其字幕样式为可复用本机模板，无水印也无月度条数限制。"
         ],
         [
           "Submagic 和 AutoClip 在处理长视频时有什么本质区别？",
@@ -1630,11 +1630,11 @@
     },
     "en": {
       "title": "AutoClip vs Submagic (2026): Free Open-Source Style Cloner & Clipper Alternative | AutoClip",
-      "lede": "Love Submagic's viral dynamic captions but don't want $19–$69/month credit caps or 2–5 minute duration limits? AutoClip (v1.7.7) is a free MIT open-source local alternative with AI Style Cloner (clone any creator's caption look in ~60s), 36 templates, and full 1–6 hour long-video clipping—while Submagic still wins if you want a browser app with built-in Storyblocks B-Roll.",
+      "lede": "Love Submagic's viral dynamic captions but don't want $19–$69/month credit caps or 2–5 minute duration limits? AutoClip (v1.7.7) is a free MIT open-source local alternative with AI Style Cloner (clone any creator's caption look in ~60s), 65+ templates, and full 1–6 hour long-video clipping—while Submagic still wins if you want a browser app with built-in Storyblocks B-Roll.",
       "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 against Submagic's official pricing page (submagic.co/pricing)",
       "verdict": [
         "Bottom line",
-        "Choose AutoClip (v1.7.7) for free MIT open-source local rendering with zero watermarks, zero monthly video caps, full 1–6 hour podcast/VOD clipping, AI Style Cloner + 36 free templates, Edit by sentence remixing, official Homebrew Cask install (brew install --cask autoclip), and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Submagic for a zero-install browser workflow with built-in Storyblocks B-Roll and one-click AI audio cleanup."
+        "Choose AutoClip (v1.7.7) for free MIT open-source local rendering with zero watermarks, zero monthly video caps, full 1–6 hour podcast/VOD clipping, AI Style Cloner + 65+ free templates, Edit by sentence remixing, official Homebrew Cask install (brew install --cask autoclip), and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Submagic for a zero-install browser workflow with built-in Storyblocks B-Roll and one-click AI audio cleanup."
       ],
       "table": {
         "heading": "Side-by-side comparison with verified official sources",
@@ -1729,7 +1729,7 @@
       "faq": [
         [
           "Can AutoClip clone Hormozi-style or Submagic-style word-by-word captions for free?",
-          "Yes. AutoClip ships 36 free templates with word-level emphasis, safe-zone framing and Brand Kit colors—and includes local AI Style Cloner so you can drop any reference short clip and extract its caption style into a reusable .zip template with zero watermarks or monthly caps."
+          "Yes. AutoClip ships 65+ free templates with word-level emphasis, safe-zone framing and Brand Kit colors—and includes local AI Style Cloner so you can drop any reference short clip and extract its caption style into a reusable .zip template with zero watermarks or monthly caps."
         ],
         [
           "What is the main workflow difference between Submagic and AutoClip?",
@@ -1779,7 +1779,7 @@
       "meta_note": "数据核证日期：2026-12-16 · 对应 AutoClip v1.7.7 与 Descript 官方定价页（descript.com/pricing）",
       "verdict": [
         "一句话结论",
-        "AutoClip（v1.7.7）胜在 MIT 免费开源、无水印、无每月 10–40 小时媒体/转写时长限制、全部在本地渲染，内置「逐句重剪（Edit by sentence）」与批量长转短出片、36 款模板 + AI 风格克隆、Homebrew 一键安装与免费剪映 / Premiere / 达芬奇时间轴导出；Descript 胜在成熟的多轨文档式全能剪辑体验、Underlord AI 助手、Studio Sound 声音修复、Overdub 语音克隆与多人云端审片协作。"
+        "AutoClip（v1.7.7）胜在 MIT 免费开源、无水印、无每月 10–40 小时媒体/转写时长限制、全部在本地渲染，内置「逐句重剪（Edit by sentence）」与批量长转短出片、65+ 款模板 + AI 风格克隆、Homebrew 一键安装与免费剪映 / Premiere / 达芬奇时间轴导出；Descript 胜在成熟的多轨文档式全能剪辑体验、Underlord AI 助手、Studio Sound 声音修复、Overdub 语音克隆与多人云端审片协作。"
       ],
       "table": {
         "heading": "AutoClip vs Descript 核心维度客观对比（附官方来源）",
@@ -1820,7 +1820,7 @@
           ],
           [
             "批量长转短与视觉包装",
-            "贴一个链接或导入原片，自动批产 10+ 条竖屏成片 + 36 款模板 / AI 风格克隆 + 封面图 + 各平台发布文案，同时适配抖音 / 小红书 / B 站 / TikTok / Shorts / Reels。",
+            "贴一个链接或导入原片，自动批产 10+ 条竖屏成片 + 65+ 款模板 / AI 风格克隆 + 封面图 + 各平台发布文案，同时适配抖音 / 小红书 / B 站 / TikTok / Shorts / Reels。",
             "内置 Create Clips 功能与模板，但核心定位仍是全流程长片与播客剪辑，中文平台模板与零风控交付包并非重点。",
             {
               "label": "descript.com/pricing（2026-12-16）",
@@ -1866,7 +1866,7 @@
             "安装正式版 v1.7.7：Apple Silicon Mac 运行 brew install --cask autoclip 或下载已公证 .dmg；Windows x64 下载 .exe 安装包。",
             "接入本地或云端模型：填写自有 LLM API Key 或本地 Ollama / LM Studio，开启本机 Whisper / SenseVoice 离线转写（不限小时数）。",
             "一键生成候选草稿并逐句重剪：查看 AI 挑出的候选高光，用「Edit by sentence（逐句重剪）」跨草稿挑选最强金句、调整语序、点击试听并另存为新剪辑，原稿自动保留。",
-            "渲染交付包或导出 NLE 工程：套用 36 款免费模板或 AI 风格克隆，批量输出无水印竖屏成片、封面与文案，或在已连接支持的平台上批量排期发布。"
+            "渲染交付包或导出 NLE 工程：套用 65+ 款免费模板或 AI 风格克隆，批量输出无水印竖屏成片、封面与文案，或在已连接支持的平台上批量排期发布。"
           ]
         }
       ],
@@ -1911,7 +1911,7 @@
       "meta_note": "Fact-checked 2026-12-16 · Compares AutoClip v1.7.7 against Descript's official pricing page (descript.com/pricing)",
       "verdict": [
         "Bottom line",
-        "Choose AutoClip (v1.7.7) for free MIT open-source local clipping with Edit by sentence remixing across drafts, unlimited offline Whisper / SenseVoice transcription (zero monthly media-hour caps), 36 templates + AI Style Cloner, official Homebrew Cask install (brew install --cask autoclip), and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Descript if you need a full multitrack document-style cloud studio with Underlord AI, Overdub voice cloning, 30+ language dubbing, and multi-seat team review."
+        "Choose AutoClip (v1.7.7) for free MIT open-source local clipping with Edit by sentence remixing across drafts, unlimited offline Whisper / SenseVoice transcription (zero monthly media-hour caps), 65+ templates + AI Style Cloner, official Homebrew Cask install (brew install --cask autoclip), and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports. Choose Descript if you need a full multitrack document-style cloud studio with Underlord AI, Overdub voice cloning, 30+ language dubbing, and multi-seat team review."
       ],
       "table": {
         "heading": "Side-by-side comparison with verified official sources",
@@ -1952,7 +1952,7 @@
           ],
           [
             "Long-to-short batch clipping",
-            "Paste a link or drop a file to batch-generate 10+ vertical Shorts with 36 templates, AI Style Cloner, covers and platform-native post copy for YouTube Shorts, TikTok, Reels, Douyin, Xiaohongshu & Bilibili.",
+            "Paste a link or drop a file to batch-generate 10+ vertical Shorts with 65+ templates, AI Style Cloner, covers and platform-native post copy for YouTube Shorts, TikTok, Reels, Douyin, Xiaohongshu & Bilibili.",
             "Includes Create Clips and templates inside its broader podcast/video studio; less specialized for multi-platform short packaging + Chinese platforms.",
             {
               "label": "descript.com/pricing (2026-12-16)",
@@ -1998,7 +1998,7 @@
             "Install AutoClip v1.7.7: on Apple Silicon macOS run brew install --cask autoclip (or download the Apple-notarized .dmg); on Windows x64 download the .exe installer.",
             "Connect a model: add your own LLM API key in Settings or connect local Ollama / LM Studio, and enable offline Whisper / SenseVoice transcription with zero monthly hour caps.",
             "Generate highlights and Edit by sentence: inspect AI picks, pull the strongest lines across drafts, reorder and audition your new cut while preserving the originals.",
-            "Render or export to your NLE: apply one of 36 templates or AI Style Cloner, export watermark-free clips + covers + post copy (or batch-schedule on supported platforms), or open the native timeline in Premiere / DaVinci / CapCut."
+            "Render or export to your NLE: apply one of 65+ templates or AI Style Cloner, export watermark-free clips + covers + post copy (or batch-schedule on supported platforms), or open the native timeline in Premiere / DaVinci / CapCut."
           ]
         }
       ],
@@ -2088,7 +2088,7 @@
           ],
           [
             "模板、风格克隆与逐句重剪",
-            "内置 + 热更新 36 款免费模板、本地 AI 风格克隆（约 60 秒提取参考短片样式为 .zip）与逐句重剪（Edit by sentence，跨草稿选句重排保留原稿）。",
+            "内置 + 热更新 65+ 款免费模板、本地 AI 风格克隆（约 60 秒提取参考短片样式为 .zip）与逐句重剪（Edit by sentence，跨草稿选句重排保留原稿）。",
             "内置爆款评分、说话人自动居中、99+ 语种动态字幕，以及含 B-Roll 与开头钩子标题的在线编辑器。",
             {
               "label": "klap.app/pricing（2026-12-16）",
@@ -2215,7 +2215,7 @@
           ],
           [
             "Templates, Style Cloner & remixing",
-            "36 free templates, local AI Style Cloner (clone any reference clip's caption style into a portable .zip in ~60s), and Edit by sentence remixing across drafts.",
+            "65+ free templates, local AI Style Cloner (clone any reference clip's caption style into a portable .zip in ~60s), and Edit by sentence remixing across drafts.",
             "AI clipping with virality score, active-speaker reframing, 99+ language animated captions, and browser editor with B-Roll & hook titles.",
             {
               "label": "klap.app/pricing (2026-12-16)",
@@ -2363,7 +2363,7 @@
           ],
           [
             "核心出片与导出能力",
-            "长视频一键出片、36 款模板 + AI 风格克隆、逐句重剪（Edit by sentence）、支持平台批量排期，以及免费导出剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 原生工程。",
+            "长视频一键出片、65+ 款模板 + AI 风格克隆、逐句重剪（Edit by sentence）、支持平台批量排期，以及免费导出剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 原生工程。",
             "与 macOS 完全一致的流水线、模板库、风格克隆、逐句重剪、批量排期及原生 NLE 工程导出，另有 CLI 与 MCP Server。"
           ]
         ],
@@ -2378,7 +2378,7 @@
             "安装 AutoClip v1.7.7：macOS 用户推荐直接执行 brew install --cask autoclip（或下载已公证 .dmg）；Windows x64 用户下载 .exe 安装包。",
             "选择你的分析模型：想零云端费用且保护隐私，可连接本机 Ollama / LM Studio；追求更高挑片精度与极低单次成本，填入 Qwen、DeepSeek、OpenAI 或 Gemini 自有 API Key 并测试连通。",
             "导入片源（链接或本地文件）：粘贴有权处理的 YouTube / B 站 / Twitch 链接，或直接拖入本地 MP4 / MKV 播客、网课或 OBS 录像（无字幕时自动启用本机 Whisper / SenseVoice 离线转写）。",
-            "挑选模板与逐句精调：从 36 款模板中选一套或用 AI 风格克隆复刻心仪样式；需要重排金句节奏时，用「逐句重剪（Edit by sentence）」跨草稿抽句试听并保留原稿。",
+            "挑选模板与逐句精调：从 65+ 款模板中选一套或用 AI 风格克隆复刻心仪样式；需要重排金句节奏时，用「逐句重剪（Edit by sentence）」跨草稿抽句试听并保留原稿。",
             "导出成片、NLE 工程或批量排期：一键保存无水印 9:16/16:9 成片、封面图与发布文案包；也可免费导出到剪映 / PR / 达芬奇精修，或在已连接支持的平台批量排期发布。"
           ]
         },
@@ -2468,8 +2468,8 @@
           ],
           [
             "Core clipping & exports",
-            "Batch long-to-short clipping, 36 templates + AI Style Cloner, Edit by sentence remixing, batch scheduling on supported platforms, and free native CapCut / Premiere Pro / DaVinci Resolve / FCP timeline exports.",
-            "Identical pipeline, 36 templates, Style Cloner, Edit by sentence, batch scheduling, native NLE exports, plus CLI & MCP server."
+            "Batch long-to-short clipping, 65+ templates + AI Style Cloner, Edit by sentence remixing, batch scheduling on supported platforms, and free native CapCut / Premiere Pro / DaVinci Resolve / FCP timeline exports.",
+            "Identical pipeline, 65+ templates, Style Cloner, Edit by sentence, batch scheduling, native NLE exports, plus CLI & MCP server."
           ]
         ],
         "note": "Honest benchmark note: Local runtime depends on video length, existing captions, and hardware. In our 2026-10-01 published run on Apple Silicon, a 1h43m captioned interview produced 10 rendered shorts in ~7.5 minutes (~CNY 0.09 estimated text-model cost)."
@@ -2483,7 +2483,7 @@
             "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (or open the Apple-notarized .dmg); on Windows x64 run the official .exe installer.",
             "Choose local or BYO cloud AI: point to local Ollama / LM Studio for a 100% offline $0-API setup, or add your own OpenAI, Gemini, DeepSeek or Qwen API key and click Test connection.",
             "Import a local file or supported link: drop an MP4/MKV podcast, lecture or OBS recording—or paste a YouTube, Bilibili or Twitch link you have rights to process. Missing captions automatically fall back to local Whisper / SenseVoice.",
-            "Style captions & Edit by sentence: pick one of 36 templates or clone a creator's style in ~60s with AI Style Cloner; use Edit by sentence to pull and reorder standout quotes across drafts while keeping originals.",
+            "Style captions & Edit by sentence: pick one of 65+ templates or clone a creator's style in ~60s with AI Style Cloner; use Edit by sentence to pull and reorder standout quotes across drafts while keeping originals.",
             "Export watermark-free clips, NLE timelines or schedule posts: save finished 9:16/16:9 clips, covers and post copy locally, export native CapCut / Premiere Pro / DaVinci Resolve / FCP timelines, or batch-schedule on supported connected platforms."
           ]
         },
@@ -2542,7 +2542,7 @@
       },
       {
         "href": "templates/",
-        "zh": "模板广场 · 浏览 36 款免费开源短视频模板",
+        "zh": "模板广场 · 浏览 65+ 款免费开源短视频模板",
         "en": "Template Gallery · Browse 36 Free Open-Source Templates"
       },
       "alternatives/submagic/",
@@ -2553,7 +2553,7 @@
     "zh": {
       "title": "如何免费克隆爆款博主字幕风格（本地 Whisper 自动字幕 + AI 风格克隆教程）| AutoClip",
       "lede": "想做出 Alex Hormozi 式逐词高亮、杂志衬线或影院遮幅等爆款竖屏字幕，但不想每个月为云端字幕软件付订阅费？本文教你用免费开源的 AutoClip v1.7.7：在本地用 Whisper / SenseVoice 免费生成逐词时间轴字幕，并用 AI 风格克隆（Style Cloner）约 60 秒把任意参考短片的字幕排版导出为可复用的 .zip 模板。",
-      "meta_note": "适用版本：AutoClip v1.7.7 · 本地 Whisper / SenseVoice 自动字幕 + AI 风格克隆 + 36 款免费模板",
+      "meta_note": "适用版本：AutoClip v1.7.7 · 本地 Whisper / SenseVoice 自动字幕 + AI 风格克隆 + 65+ 款免费模板",
       "verdict": [
         "核心工作流",
         "不用逐帧手调字号、描边和位置，也不用为每条短片按积分付费。把一条你喜欢的参考短片拖进 AutoClip 的 AI Style Cloner，约 60 秒生成本机可编辑模板（含高亮色、字重、位置安全区与 Brand Kit），再结合本地 Whisper / SenseVoice 离线逐词字幕批量渲染无水印 9:16 成片。"
@@ -2579,7 +2579,7 @@
           ],
           [
             "36 款内置与热更新模板",
-            "开箱提供 36 款免费模板（杂志衬线、3D 人像景深穿背、影院遮幅、红号清单、数据战绩卡、游戏主播分屏等），支持保存 Brand Kit 品牌主色。",
+            "开箱提供 65+ 款免费模板（杂志衬线、3D 人像景深穿背、影院遮幅、红号清单、数据战绩卡、游戏主播分屏等），支持保存 Brand Kit 品牌主色。",
             "不想从零克隆时，直接挑一套贴合题材的模板微调即可出片。"
           ],
           [
@@ -2634,7 +2634,7 @@
           "url": "https://autoclip.tv/features/style-cloner/"
         },
         {
-          "label": "AutoClip 36 款免费开源模板广场 — https://autoclip.tv/templates/",
+          "label": "AutoClip 65+ 款免费开源模板广场 — https://autoclip.tv/templates/",
           "url": "https://autoclip.tv/templates/"
         },
         {
@@ -2646,7 +2646,7 @@
     "en": {
       "title": "How to Clone Creator Caption Styles Free (Local Whisper Auto Captions + AI Style Cloner) | AutoClip",
       "lede": "Want Hormozi-style word-by-word animated captions, editorial serif headers, or clean podcast subtitles without paying monthly cloud fees? Learn how to generate offline local Whisper / SenseVoice auto captions and clone any reference short's caption layout into a reusable local .zip template in ~60 seconds with free, MIT open-source AutoClip v1.7.7.",
-      "meta_note": "Built for AutoClip v1.7.7 · Local Whisper / SenseVoice auto captions + AI Style Cloner + 36 free templates",
+      "meta_note": "Built for AutoClip v1.7.7 · Local Whisper / SenseVoice auto captions + AI Style Cloner + 65+ free templates",
       "verdict": [
         "Core workflow",
         "Skip rebuilding font weights, highlight colors and safe margins by hand—and skip per-video cloud caption credits. Drop a reference clip into AutoClip's AI Style Cloner to extract a reusable .zip caption template in ~60 seconds, pair it with offline local Whisper / SenseVoice word-level timestamps, and batch-render watermark-free 9:16 Shorts locally."
@@ -2671,7 +2671,7 @@
             "Clone a proven visual identity once and reuse it across every episode or share the .zip with editors."
           ],
           [
-            "36 free templates + Brand Kit",
+            "65+ free templates + Brand Kit",
             "Ships 36 built-in & hot-updatable layouts (kinetic word emphasis, editorial serif, cinema letterbox, 3D depth subject-behind-text, gaming split-screen) with saved Brand Kit colors.",
             "Start immediately from a battle-tested template whenever you don't have a reference clip."
           ],
@@ -2769,7 +2769,7 @@
         "rows": [
           [
             "会员墙与定价模式",
-            "MIT 开源永久免费：全部 36 款模板、AI 风格克隆、本地 Whisper 自动字幕、逐句重剪与原画质导出均无会员墙、无水印。云端 LLM 仅按自有 API Key 实耗付费，接本地 Ollama 时零云端费用。",
+            "MIT 开源永久免费：全部 65+ 款模板、AI 风格克隆、本地 Whisper 自动字幕、逐句重剪与原画质导出均无会员墙、无水印。云端 LLM 仅按自有 API Key 实耗付费，接本地 Ollama 时零云端费用。",
             "Free（$0）含基础剪辑与免费入门模板；Pro $19.99/月解锁全部高级模板、Pro 功能与 1 TB 云空间；Ultra $79/月（$900/年）解锁更高 AI 额度与专属 AI 功能；Team 按席位计费（促销参考 $12.49/席/月）。",
             {
               "label": "capcut.com/pricing（2026-12-16）",
@@ -2778,7 +2778,7 @@
           ],
           [
             "自动字幕与风格模板",
-            "本机 Whisper / SenseVoice 免费无限时长离线自动字幕（支持作者字幕/SRT 复用与中英双语），内置 36 款免费模板 + 本地 AI 风格克隆（约 60 秒提取参考短片样式为 .zip）。",
+            "本机 Whisper / SenseVoice 免费无限时长离线自动字幕（支持作者字幕/SRT 复用与中英双语），内置 65+ 款免费模板 + 本地 AI 风格克隆（约 60 秒提取参考短片样式为 .zip）。",
             "内置自动字幕与海量特效/花字模板，但高级字幕样式、热门 Pro 模板和批量 AI 功能受 Pro / Ultra 会员限制，使用 Pro 素材后导出需付费升级。",
             {
               "label": "capcut.com/tools/desktop-video-editor（2026-12-16）",
@@ -2841,7 +2841,7 @@
           "items": [
             "安装 AutoClip v1.7.7：Apple Silicon Mac 终端运行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe。",
             "开启本机免费自动字幕与模型：配置本机 Whisper / SenseVoice 离线转写，并接入自有 LLM API Key 或 $0 本地 Ollama / LM Studio。",
-            "选择模板或克隆爆款样式：用 36 款免费模板或 AI 风格克隆复刻你喜欢的字幕排版，并用 Edit by sentence 逐句微调节奏。",
+            "选择模板或克隆爆款样式：用 65+ 款免费模板或 AI 风格克隆复刻你喜欢的字幕排版，并用 Edit by sentence 逐句微调节奏。",
             "直接出片或一键导出 CapCut 工程：满意的短片直接导出无水印 MP4、封面与文案；想继续加转场贴纸的直接导出原生 CapCut / 剪映时间轴打开。"
           ]
         }
@@ -2897,7 +2897,7 @@
         "rows": [
           [
             "Paywalls & subscription tiers",
-            "MIT open-source and free forever: all 36 templates, AI Style Cloner, offline Whisper captions, Edit by sentence and full-resolution exports are unlocked with zero paywalls or watermarks. Pay only your own cloud LLM API usage—or $0 with local Ollama.",
+            "MIT open-source and free forever: all 65+ templates, AI Style Cloner, offline Whisper captions, Edit by sentence and full-resolution exports are unlocked with zero paywalls or watermarks. Pay only your own cloud LLM API usage—or $0 with local Ollama.",
             "Free ($0) covers basic tools & starter templates; Pro is $19.99/mo for all premium templates, Pro features & 1 TB Space storage; Ultra is $79/mo ($900/yr) for exclusive AI features; Team is per-seat ($12.49/seat/mo promo shown).",
             {
               "label": "capcut.com/pricing (2026-12-16)",
@@ -2906,7 +2906,7 @@
           ],
           [
             "Auto captions & caption styling",
-            "Unlimited offline local Whisper / SenseVoice word-level captions (or creator caption/SRT reuse) + 36 free templates + local AI Style Cloner (extract any creator's caption look into a reusable .zip in ~60s).",
+            "Unlimited offline local Whisper / SenseVoice word-level captions (or creator caption/SRT reuse) + 65+ free templates + local AI Style Cloner (extract any creator's caption look into a reusable .zip in ~60s).",
             "Built-in auto captions and rich effects, but advanced caption styles, trending Pro templates and bulk AI tools are increasingly gated behind Pro/Ultra subscriptions.",
             {
               "label": "capcut.com/tools/desktop-video-editor (2026-12-16)",
@@ -2969,7 +2969,7 @@
           "items": [
             "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 download the official .exe installer.",
             "Enable offline captions & model: use local Whisper / SenseVoice transcription (zero minute caps) with your own LLM API key or $0 local Ollama / LM Studio.",
-            "Style & refine: pick from 36 free templates or clone your favorite look via AI Style Cloner, and reorder punchy quotes with Edit by sentence.",
+            "Style & refine: pick from 65+ free templates or clone your favorite look via AI Style Cloner, and reorder punchy quotes with Edit by sentence.",
             "Export MP4s or native CapCut timelines: render watermark-free clips + covers + post copy directly, or open the exported native timeline inside CapCut, Premiere Pro, DaVinci Resolve or Final Cut Pro."
           ]
         }
@@ -3056,7 +3056,7 @@
           ],
           [
             "核心产品定位",
-            "专注开源本地长视频转短片工作流：高光挑片、36 款模板 + AI 风格克隆、逐句文本重剪（Edit by sentence）、封面文案交付包与 NLE 工程导出。",
+            "专注开源本地长视频转短片工作流：高光挑片、65+ 款模板 + AI 风格克隆、逐句文本重剪（Edit by sentence）、封面文案交付包与 NLE 工程导出。",
             "已从单一 AI 切片工具转型为 AI 社媒内容工作室：结合品牌官网与历史帖子生成每周脚本（5 篇/周至无限）、AI 生成视频与品牌社媒全案。",
             {
               "label": "munchstudio.com/pricing（2026-12-16）",
@@ -3101,7 +3101,7 @@
           "items": [
             "安装 v1.7.7 桌面端：Apple Silicon Mac 执行 brew install --cask autoclip（已公证）或下载 .dmg；Windows x64 下载 .exe。",
             "连接自有模型或本地 Ollama：填入 Qwen / DeepSeek / OpenAI / Gemini API Key 或配置本地 Ollama / LM Studio，启用本机 Whisper / SenseVoice 离线转写。",
-            "套用 36 款模板或 AI 风格克隆：拖入过往满意成片约 60 秒克隆出本机 .zip 模板，并用 Edit by sentence 逐句重排金句。",
+            "套用 65+ 款模板或 AI 风格克隆：拖入过往满意成片约 60 秒克隆出本机 .zip 模板，并用 Edit by sentence 逐句重排金句。",
             "本地出片、排期或导出 NLE：一键生成无水印成片、封面和平台文案，在已连接支持的平台上批量排期，或导出到剪映 / Premiere / 达芬奇继续精修。"
           ]
         }
@@ -3175,7 +3175,7 @@
           ],
           [
             "Core focus",
-            "Dedicated local AI video clipper & repurposing pipeline: highlight selection, 36 templates + AI Style Cloner, Edit by sentence, covers, platform post copy, and native NLE exports.",
+            "Dedicated local AI video clipper & repurposing pipeline: highlight selection, 65+ templates + AI Style Cloner, Edit by sentence, covers, platform post copy, and native NLE exports.",
             "Expanded from standalone clipping into an AI social studio that trains on brand websites/posts to generate weekly scripts (5/week to unlimited) and AI-generated social videos.",
             {
               "label": "munchstudio.com/pricing (2026-12-16)",
@@ -3220,7 +3220,7 @@
           "items": [
             "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe installer.",
             "Connect your model: paste your own API key (OpenAI, Gemini, DeepSeek, Qwen, OpenRouter) or connect $0 local Ollama / LM Studio alongside offline Whisper / SenseVoice transcription.",
-            "Clone your look & remix: pick one of 36 templates or drop a past clip into AI Style Cloner (~60s .zip template), and reorder quotes with Edit by sentence.",
+            "Clone your look & remix: pick one of 65+ templates or drop a past clip into AI Style Cloner (~60s .zip template), and reorder quotes with Edit by sentence.",
             "Export or batch-schedule: save watermark-free clips, covers and platform-native post copy, batch-schedule on supported connected platforms, or open native timelines in CapCut / Premiere / DaVinci."
           ]
         }
@@ -3302,7 +3302,7 @@
           ],
           [
             "字幕样式与二次编辑",
-            "内置 36 款免费动态模板（逐词高亮、杂志衬线、影院遮幅、3D 人像穿背）+ AI 风格克隆 + 逐句重剪（Edit by sentence）+ 免费导出 NLE 字幕轨。",
+            "内置 65+ 款免费动态模板（逐词高亮、杂志衬线、影院遮幅、3D 人像穿背）+ AI 风格克隆 + 逐句重剪（Edit by sentence）+ 免费导出 NLE 字幕轨。",
             "高级花字样式与导出去水印通常需要按月付费。"
           ]
         ],
@@ -3317,7 +3317,7 @@
             "安装 AutoClip v1.7.7：Apple Silicon Mac 运行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe（内置 Python 与 FFmpeg）。",
             "选择本地转写引擎：中文与中英混合访谈推荐 SenseVoice，英文及其他外语播客推荐本地 Whisper；首次使用会自动下载本地模型权重，请预留磁盘空间。",
             "导入无字幕视频或配套 SRT：直接拖入本地 MP4/MKV 或粘贴有权处理的链接。若已有现成作者字幕或 .srt 文件，AutoClip 会自动优先复用以省去转写耗时。",
-            "套用模板、核对字幕并导出：挑选 36 款免费字幕模板或用 AI 风格克隆复刻心仪排版，预览确认专有名词与安全区无误后，本机渲染无水印成片或导出原生剪映 / PR / 达芬奇字幕时间轴。"
+            "套用模板、核对字幕并导出：挑选 65+ 款免费字幕模板或用 AI 风格克隆复刻心仪排版，预览确认专有名词与安全区无误后，本机渲染无水印成片或导出原生剪映 / PR / 达芬奇字幕时间轴。"
           ]
         },
         {
@@ -3364,7 +3364,7 @@
     },
     "en": {
       "title": "Free Local Whisper & SenseVoice Auto Captions (Unlimited Offline Subtitles) | AutoClip",
-      "lede": "Tired of cloud auto-caption apps capping you at 60 minutes or 10 hours a month—or forcing Pro subscriptions to remove watermarks? AutoClip v1.7.7 runs local Whisper and SenseVoice offline on your Windows PC or Apple Silicon Mac for unlimited, watermark-free word-level captions, bilingual subtitle translation, 36 templates, AI Style Cloner, and native NLE exports.",
+      "lede": "Tired of cloud auto-caption apps capping you at 60 minutes or 10 hours a month—or forcing Pro subscriptions to remove watermarks? AutoClip v1.7.7 runs local Whisper and SenseVoice offline on your Windows PC or Apple Silicon Mac for unlimited, watermark-free word-level captions, bilingual subtitle translation, 65+ templates, AI Style Cloner, and native NLE exports.",
       "meta_note": "Built for AutoClip v1.7.7 · Offline local Whisper & SenseVoice transcription · Unlimited minutes · Zero watermarks",
       "verdict": [
         "Bottom line",
@@ -3396,7 +3396,7 @@
           ],
           [
             "Styling & NLE handoff",
-            "36 free templates (word-level emphasis, editorial serif, cinema letterbox, 3D depth) + AI Style Cloner + Edit by sentence + free native NLE timeline export.",
+            "65+ free templates (word-level emphasis, editorial serif, cinema letterbox, 3D depth) + AI Style Cloner + Edit by sentence + free native NLE timeline export.",
             "Advanced templates, Brand Kits and watermark removal require recurring monthly fees."
           ]
         ],
@@ -3411,7 +3411,7 @@
             "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe installer (Python and FFmpeg are bundled).",
             "Pick your local ASR engine: choose local Whisper for English and global multilingual podcasts, or SenseVoice for Chinese and mixed Mandarin/English talks. First run downloads the local model weights automatically.",
             "Import uncaptioned video or an existing SRT: drop a local MP4/MKV or paste a supported link. If creator captions or an .srt file already exist, AutoClip reuses them to save time.",
-            "Style, verify & export: apply one of 36 free templates or a cloned Style Cloner .zip pack, spot-check proper nouns and safe zones, then render watermark-free MP4s or export native CapCut / Premiere / DaVinci / FCP timelines."
+            "Style, verify & export: apply one of 65+ free templates or a cloned Style Cloner .zip pack, spot-check proper nouns and safe zones, then render watermark-free MP4s or export native CapCut / Premiere / DaVinci / FCP timelines."
           ]
         },
         {
@@ -3683,7 +3683,7 @@
       "meta_note": "适用版本：AutoClip v1.7.7 · 本地优先渲染 · 零云端上传 · 支持 Homebrew Cask 与 Windows x64",
       "verdict": [
         "一句话流程",
-        "贴入你有权处理的 YouTube 链接或直接导入本机原片文件 → AutoClip 优先读取现成字幕（无字幕时自动走本地 Whisper / SenseVoice 离线转写）→ 由你自选的云端 API Key 或 $0 本地 Ollama 挑出高能片段 → 套用 36 款免费模板或 AI 风格克隆，用本机 FFmpeg 渲染无水印 9:16 Shorts、封面与发布文案。"
+        "贴入你有权处理的 YouTube 链接或直接导入本机原片文件 → AutoClip 优先读取现成字幕（无字幕时自动走本地 Whisper / SenseVoice 离线转写）→ 由你自选的云端 API Key 或 $0 本地 Ollama 挑出高能片段 → 套用 65+ 款免费模板或 AI 风格克隆，用本机 FFmpeg 渲染无水印 9:16 Shorts、封面与发布文案。"
       ],
       "table": {
         "heading": "本地离线剪辑 YouTube 转 Shorts vs 云端网页切片对比",
@@ -3731,7 +3731,7 @@
             "安装 AutoClip v1.7.7：Apple Silicon Mac 终端执行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe（已内置 Python 与 FFmpeg）。",
             "配置模型（支持全离线）：填入自有 LLM API Key 并测试连通，或指向本机 Ollama / LM Studio，让挑片分析也在本地完成（零云端 API 费用）。",
             "导入 YouTube 链接或本地原片：粘贴有权处理的 YouTube 链接拉回本机，或直接拖入本地导出的成片原档；有作者字幕时自动复用，无字幕时自动启用本机 Whisper / SenseVoice 离线转写。",
-            "选模板与逐句重剪：勾选 YouTube Shorts / TikTok / Reels（及抖音 / 小红书 / B 站），从 36 款免费模板挑一套或用 AI 风格克隆提取心仪样式；用 Edit by sentence 精调开场 3 秒钩子。",
+            "选模板与逐句重剪：勾选 YouTube Shorts / TikTok / Reels（及抖音 / 小红书 / B 站），从 65+ 款免费模板挑一套或用 AI 风格克隆提取心仪样式；用 Edit by sentence 精调开场 3 秒钩子。",
             "本机渲染并导出发布包：FFmpeg 本地输出无水印竖屏成片、匹配封面与平台文案，可直接在受支持账号批量排期，或免费导出原生剪映 / Premiere / 达芬奇时间轴。"
           ]
         },
@@ -3830,7 +3830,7 @@
             "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe (Python and FFmpeg are bundled).",
             "Connect local or BYO AI: point to local Ollama / LM Studio for a 100% offline $0-API workflow, or paste your own OpenAI, Gemini, DeepSeek or Qwen API key.",
             "Import your YouTube link or local master file: paste a YouTube URL you have rights to process—or drop an already-downloaded MP4/MKV. Existing creator captions are reused automatically; uncaptioned footage falls back to local Whisper / SenseVoice.",
-            "Pick a template & refine hooks: select YouTube Shorts, TikTok or Reels, choose from 36 free templates (or clone a look with AI Style Cloner), and tighten pacing with Edit by sentence while keeping originals intact.",
+            "Pick a template & refine hooks: select YouTube Shorts, TikTok or Reels, choose from 65+ free templates (or clone a look with AI Style Cloner), and tighten pacing with Edit by sentence while keeping originals intact.",
             "Render locally & publish: FFmpeg exports watermark-free clips, covers and platform copy locally—batch-schedule on supported connected accounts or open native timelines in CapCut / Premiere Pro / DaVinci Resolve."
           ]
         },
@@ -3887,9 +3887,9 @@
         "en": "Game Stream Clipping · OBS Auto-Capture & 6 Replay Sources"
       },
       {
-        "href": "templates/streamer_split/",
-        "zh": "双屏高能（streamer_split）主播竖屏分屏模板",
-        "en": "Dual Arena (streamer_split) Vertical Streamer Template"
+        "href": "templates/speed_reaction/",
+        "zh": "极速反应（speed_reaction）主播竖屏分屏模板",
+        "en": "Full Tilt (speed_reaction) Vertical Streamer Template"
       },
       {
         "href": "templates/streamer_pip/",
@@ -3902,11 +3902,11 @@
     ],
     "zh": {
       "title": "OBS 下播自动切片教程：15–30 GB 长录屏本地秒裁私人桌面并生成 TikTok / Shorts / 抖音高光 | AutoClip",
-      "lede": "用 OBS 播完 4 小时游戏或直播后，电脑里躺着 15–30 GB 的 MKV/MP4 录像，既不想熬夜手动拉进度条找高光，也不想排队上传云端按分钟扣费？AutoClip v1.7.7 原生支持连接 OBS 下播自动接管、秒级无损裁掉开播前后私人桌面、本机高光检测 + streamer_split / streamer_pip 主播分屏模板，全部在本机 FFmpeg 免费无水印渲染。",
-      "meta_note": "适用版本：AutoClip v1.7.7 · OBS 自动接管 + 无损隐私裁切 + streamer_split / streamer_pip 主播模板",
+      "lede": "用 OBS 播完 4 小时游戏或直播后，电脑里躺着 15–30 GB 的 MKV/MP4 录像，既不想熬夜手动拉进度条找高光，也不想排队上传云端按分钟扣费？AutoClip v1.7.7 原生支持连接 OBS 下播自动接管、秒级无损裁掉开播前后私人桌面、本机高光检测 + speed_reaction / streamer_pip 主播分屏模板，全部在本机 FFmpeg 免费无水印渲染。",
+      "meta_note": "适用版本：AutoClip v1.7.7 · OBS 自动接管 + 无损隐私裁切 + speed_reaction / streamer_pip 主播模板",
       "verdict": [
         "核心优势",
-        "开播前花 3 分钟在 AutoClip 绑定 OBS 录制目录、设好首尾隐私裁切与单场 AI 调用上限，下播停止录制后电脑自动接管 15–30 GB 本地录像：先用 FFmpeg 流拷贝秒裁私人桌面，再用本地 Whisper / SenseVoice 与模型挑出 8–45 秒团战操作和第一反应，直接套用 streamer_split / streamer_pip 渲染竖屏高光或导出剪映 / Premiere / 达芬奇工程。"
+        "开播前花 3 分钟在 AutoClip 绑定 OBS 录制目录、设好首尾隐私裁切与单场 AI 调用上限，下播停止录制后电脑自动接管 15–30 GB 本地录像：先用 FFmpeg 流拷贝秒裁私人桌面，再用本地 Whisper / SenseVoice 与模型挑出 8–45 秒团战操作和第一反应，直接套用 speed_reaction / streamer_pip 渲染竖屏高光或导出剪映 / Premiere / 达芬奇工程。"
       ],
       "table": {
         "heading": "OBS 长录屏本地自动切片 5 大核心环节",
@@ -3934,7 +3934,7 @@
           ],
           [
             "主播专属竖屏分屏模板",
-            "内置 streamer_split（双屏高能：上 38% 主播摄像头 + 下 62% 游戏实况 + 中缝动态字幕）与 streamer_pip（主播画中画）等 9:16 模板，并支持 AI 风格克隆。",
+            "内置 speed_reaction（极速反应：上 38% 主播摄像头 + 下 62% 游戏实况 + 中缝动态字幕）与 streamer_pip（主播画中画）等 9:16 模板，并支持 AI 风格克隆。",
             "16:9 横屏实况一键转为适合 TikTok、YouTube Shorts、Reels、抖音与 B 站的竖屏高光。"
           ],
           [
@@ -3954,7 +3954,7 @@
             "安装 AutoClip v1.7.7：Apple Silicon Mac 运行 brew install --cask autoclip（已 Apple 公证）或下载 .dmg；Windows x64 下载官方 .exe（内置便携 Python 与 FFmpeg）。",
             "在 OBS 检查录制格式与路径：建议使用 MKV 或碎片化 MP4 录制（防意外断电损坏文件），记下 OBS 录像保存文件夹，并尽量分离人声与游戏音轨。",
             "在 AutoClip 绑定 OBS 与隐私裁切：开启游戏直播 / OBS 监听，选中 OBS 输出目录，设定开播前与下播后自动无损裁掉的分钟数以及单场费用上限。",
-            "选好主播竖屏模板与本地转写：在模板库中选用 streamer_split（上下双屏高能）或 streamer_pip（画中画），启用本机 Whisper / SenseVoice 离线转写，并配置自有 LLM Key 或 $0 本地 Ollama。",
+            "选好主播竖屏模板与本地转写：在模板库中选用 speed_reaction（上下极速反应）或 streamer_pip（画中画），启用本机 Whisper / SenseVoice 离线转写，并配置自有 LLM Key 或 $0 本地 Ollama。",
             "睡醒 5 分钟集中审片与发布：按高光主题快速回看候选切片，用 Edit by sentence 微调节奏，直接导出无水印交付包，在受支持平台批量排期，或导出剪映 / PR / 达芬奇工程加特效。"
           ]
         },
@@ -3976,8 +3976,8 @@
           "不需要。AutoClip 内置 FFmpeg，可以直接读取 OBS 输出的 .mkv 与 .mp4 录像，并以流拷贝方式秒级无损裁掉开播前后私人桌面。"
         ],
         [
-          "streamer_split 和 streamer_pip 两款主播模板有什么区别？",
-          "streamer_split（双屏高能）采用上 38% 主播摄像头特写 + 下 62% 游戏核心画面的经典竖屏分屏并在中缝叠加动态字幕，适合反应密集的团战/翻车名场面；streamer_pip（主播画中画）保留更大比例游戏主画面并以画中画叠加主播反应，适合需要看清游戏视野的攻略或精彩操作。"
+          "speed_reaction 和 streamer_pip 两款主播模板有什么区别？",
+          "speed_reaction（极速反应）采用上 38% 主播摄像头特写 + 下 62% 游戏核心画面的经典竖屏分屏并在中缝叠加动态字幕，适合反应密集的团战/翻车名场面；streamer_pip（主播画中画）保留更大比例游戏主画面并以画中画叠加主播反应，适合需要看清游戏视野的攻略或精彩操作。"
         ],
         [
           "处理 4 小时 20 GB 的 OBS 录像需要向 AutoClip 付费吗？",
@@ -3991,8 +3991,8 @@
           "url": "https://autoclip.tv/features/game-streams/"
         },
         {
-          "label": "双屏高能模板（streamer_split）详情 — https://autoclip.tv/templates/streamer_split/",
-          "url": "https://autoclip.tv/templates/streamer_split/"
+          "label": "极速反应模板（speed_reaction）详情 — https://autoclip.tv/templates/speed_reaction/",
+          "url": "https://autoclip.tv/templates/speed_reaction/"
         },
         {
           "label": "主播画中画模板（streamer_pip）详情 — https://autoclip.tv/templates/streamer_pip/",
@@ -4006,11 +4006,11 @@
     },
     "en": {
       "title": "OBS Auto Clip: Turn Long OBS Recordings into TikToks & Shorts Locally (Free, Open Source) | AutoClip",
-      "lede": "Finished a 4-hour OBS stream with a 15–30 GB MKV/MP4 sitting on your drive? Don't scrub timelines at 3 AM or wait hours uploading to metered cloud clippers. Free MIT open-source AutoClip v1.7.7 connects to your OBS folder for post-stream auto-capture, losslessly trims private pre/post desktop footage, detects highlights locally, and renders vertical streamer_split & streamer_pip clips via bundled FFmpeg.",
-      "meta_note": "Built for AutoClip v1.7.7 · OBS auto-capture + lossless desktop trim + streamer_split & streamer_pip vertical templates",
+      "lede": "Finished a 4-hour OBS stream with a 15–30 GB MKV/MP4 sitting on your drive? Don't scrub timelines at 3 AM or wait hours uploading to metered cloud clippers. Free MIT open-source AutoClip v1.7.7 connects to your OBS folder for post-stream auto-capture, losslessly trims private pre/post desktop footage, detects highlights locally, and renders vertical speed_reaction & streamer_pip clips via bundled FFmpeg.",
+      "meta_note": "Built for AutoClip v1.7.7 · OBS auto-capture + lossless desktop trim + speed_reaction & streamer_pip vertical templates",
       "verdict": [
         "Bottom line",
-        "Spend 3 minutes linking your OBS output folder, setting head/tail privacy trim and a per-session AI cap before you go live. When OBS stops recording, AutoClip locally trims private desktop footage via instant FFmpeg stream-copy, runs offline Whisper / SenseVoice + highlight detection for 8–45s plays and reactions, and renders watermark-free streamer_split / streamer_pip clips or exports native NLE timelines."
+        "Spend 3 minutes linking your OBS output folder, setting head/tail privacy trim and a per-session AI cap before you go live. When OBS stops recording, AutoClip locally trims private desktop footage via instant FFmpeg stream-copy, runs offline Whisper / SenseVoice + highlight detection for 8–45s plays and reactions, and renders watermark-free speed_reaction / streamer_pip clips or exports native NLE timelines."
       ],
       "table": {
         "heading": "5 stages of local OBS auto-clipping (v1.7.7)",
@@ -4038,7 +4038,7 @@
           ],
           [
             "Vertical streamer templates",
-            "Ships dedicated 9:16 layouts including streamer_split (Dual Arena: 38% top facecam + 62% bottom gameplay with seam captions) and streamer_pip (Streamer PiP), plus AI Style Cloner.",
+            "Ships dedicated 9:16 layouts including speed_reaction (Full Tilt: 38% top facecam + 62% bottom gameplay with seam captions) and streamer_pip (Streamer PiP), plus AI Style Cloner.",
             "Converts 16:9 OBS gameplay + facecam into TikTok, YouTube Shorts and Reels without rebuilding layouts."
           ],
           [
@@ -4058,7 +4058,7 @@
             "Install AutoClip v1.7.7: on Apple Silicon Mac run brew install --cask autoclip (Apple-notarized) or download the .dmg; on Windows x64 run the official .exe (portable Python and FFmpeg bundled).",
             "Check OBS output settings: record in MKV or fragmented MP4 (crash-safe), note your OBS recording directory, and put your commentary mic on a clean audio track if possible.",
             "Link OBS & privacy trim in AutoClip: enable OBS recording folder capture, set how many minutes to losslessly trim from the start and end, and configure a per-session AI call budget cap.",
-            "Choose streamer_split or streamer_pip & local ASR: pick your preferred 9:16 gaming template, enable offline local Whisper / SenseVoice transcription, and connect your own LLM API key or $0 local Ollama.",
+            "Choose speed_reaction or streamer_pip & local ASR: pick your preferred 9:16 gaming template, enable offline local Whisper / SenseVoice transcription, and connect your own LLM API key or $0 local Ollama.",
             "Review & post in 5 minutes the next morning: skim grouped highlight candidates, tighten any clip with Edit by sentence, export watermark-free publish kits (or batch-schedule on supported accounts), or open native timelines in Premiere / DaVinci / CapCut."
           ]
         },
@@ -4080,8 +4080,8 @@
           "No. AutoClip bundles FFmpeg and reads OBS .mkv and .mp4 recordings directly—including lossless stream-copy trimming of pre/post desktop footage."
         ],
         [
-          "When should I use streamer_split vs streamer_pip?",
-          "Use streamer_split (Dual Arena: 38% top facecam + 62% bottom gameplay with kinetic seam captions) for reaction-heavy clutches, jumpscares and squad fails. Use streamer_pip (Streamer PiP) when wider gameplay visibility matters more and you want a clean picture-in-picture facecam overlay."
+          "When should I use speed_reaction vs streamer_pip?",
+          "Use speed_reaction (Full Tilt: 38% top facecam + 62% bottom gameplay with kinetic seam captions) for reaction-heavy clutches, jumpscares and squad fails. Use streamer_pip (Streamer PiP) when wider gameplay visibility matters more and you want a clean picture-in-picture facecam overlay."
         ],
         [
           "Is there any file-size limit or monthly subscription for 20 GB OBS recordings?",
@@ -4095,8 +4095,8 @@
           "url": "https://autoclip.tv/en/features/game-streams/"
         },
         {
-          "label": "Dual Arena Template (streamer_split) — https://autoclip.tv/en/templates/streamer_split/",
-          "url": "https://autoclip.tv/en/templates/streamer_split/"
+          "label": "Full Tilt Template (speed_reaction) — https://autoclip.tv/en/templates/speed_reaction/",
+          "url": "https://autoclip.tv/en/templates/speed_reaction/"
         },
         {
           "label": "Streamer PiP Template (streamer_pip) — https://autoclip.tv/en/templates/streamer_pip/",
@@ -4350,7 +4350,7 @@
       "meta_note": "适用版本：AutoClip v1.7.7 · Ollama / LM Studio 本地大模型 + 本地 Whisper / SenseVoice + 本机 FFmpeg",
       "verdict": [
         "核心结论",
-        "把「本地 Whisper / SenseVoice 离线转写 + 本地 Ollama / LM Studio 文本分析 + 本机 FFmpeg 硬件渲染」串在同一台电脑上，AutoClip v1.7.7 就能实现 100% 离线、¥0 云端 API 费用、零上传的隐私视频切片，并照样输出 36 款模板、AI 风格克隆、逐句重剪与原生 NLE 工程。"
+        "把「本地 Whisper / SenseVoice 离线转写 + 本地 Ollama / LM Studio 文本分析 + 本机 FFmpeg 硬件渲染」串在同一台电脑上，AutoClip v1.7.7 就能实现 100% 离线、¥0 云端 API 费用、零上传的隐私视频切片，并照样输出 65+ 款模板、AI 风格克隆、逐句重剪与原生 NLE 工程。"
       ],
       "table": {
         "heading": "全本地 Ollama 模式 vs 自带云端 API Key 模式实操对比",
@@ -4409,7 +4409,7 @@
         ],
         [
           "全本地模式支持哪些输出格式？",
-          "与云端模型模式完全一致：支持 36 款免费模板、AI 风格克隆、逐句重剪、无水印 9:16/16:9 成片 MP4、封面文案包，以及免费原生导出剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 工程。"
+          "与云端模型模式完全一致：支持 65+ 款免费模板、AI 风格克隆、逐句重剪、无水印 9:16/16:9 成片 MP4、封面文案包，以及免费原生导出剪映 / Premiere Pro / DaVinci Resolve / Final Cut Pro 工程。"
         ]
       ],
       "sources_heading": "模型配置与本地部署文档",
@@ -4434,7 +4434,7 @@
       "meta_note": "Built for AutoClip v1.7.7 · Local Ollama / LM Studio + offline Whisper / SenseVoice + bundled FFmpeg",
       "verdict": [
         "Bottom line",
-        "By combining offline Whisper / SenseVoice transcription, local Ollama or LM Studio highlight analysis, and bundled FFmpeg rendering on one computer, AutoClip v1.7.7 runs 100% offline at $0 cloud API cost—with full access to 36 templates, AI Style Cloner, Edit by sentence and free native NLE exports."
+        "By combining offline Whisper / SenseVoice transcription, local Ollama or LM Studio highlight analysis, and bundled FFmpeg rendering on one computer, AutoClip v1.7.7 runs 100% offline at $0 cloud API cost—with full access to 65+ templates, AI Style Cloner, Edit by sentence and free native NLE exports."
       ],
       "table": {
         "heading": "100% Local Ollama mode vs BYO cloud API key mode",
@@ -4493,7 +4493,7 @@
         ],
         [
           "Do I lose templates or NLE export when running 100% offline?",
-          "No. All 36 templates, AI Style Cloner, Edit by sentence, watermark-free local MP4 rendering, and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports work identically."
+          "No. All 65+ templates, AI Style Cloner, Edit by sentence, watermark-free local MP4 rendering, and free native CapCut / Premiere Pro / DaVinci Resolve / Final Cut Pro exports work identically."
         ]
       ],
       "sources_heading": "Provider & self-hosting documentation",
@@ -4526,7 +4526,7 @@
     ],
     "zh": {
       "title": "MCP 视频剪辑服务器与 CLI 自动化教程：让 Claude Code / Cursor 自动把长视频剪成 Shorts | AutoClip",
-      "lede": "想让 Claude Code、Claude Desktop、Cursor 或 opencode 直接调用本机视频剪辑流水线，或者用一条命令批处理整个文件夹的播客与访谈录像？AutoClip v1.7.7 内置 MIT 开源本地 CLI、MCP Server（uvx autoclip-mcp）与官方 Agent Skill，与桌面端共享同一套数据目录与 36 款模板，无云端 API 订阅锁死。",
+      "lede": "想让 Claude Code、Claude Desktop、Cursor 或 opencode 直接调用本机视频剪辑流水线，或者用一条命令批处理整个文件夹的播客与访谈录像？AutoClip v1.7.7 内置 MIT 开源本地 CLI、MCP Server（uvx autoclip-mcp）与官方 Agent Skill，与桌面端共享同一套数据目录与 65+ 款模板，无云端 API 订阅锁死。",
       "meta_note": "适用版本：AutoClip v1.7.7 · 开源本地 CLI + MCP Server（uvx autoclip-mcp）+ Claude Code Plugin / Agent Skill",
       "verdict": [
         "一句话总结",
@@ -4584,8 +4584,8 @@
           "云端 MCP 需要把视频上传到厂商服务器并消耗按月订阅的云端积分；AutoClip MCP 是 MIT 开源代码、完全运行在你自己的电脑上，直接读写本地视频、调用本地 Whisper / FFmpeg，并支持自由切换任意 LLM 或本地 Ollama。"
         ],
         [
-          "CLI 批处理支持指定 36 款模板中的某一款吗？",
-          "支持。你可以在模板广场查看任意模板的 slug（如 depth_card_peek、streamer_split、editorial_serif），在命令行通过 --template 参数直接指定，或由 Agent 自动传入。"
+          "CLI 批处理支持指定 65+ 款模板中的某一款吗？",
+          "支持。你可以在模板广场查看任意模板的 slug（如 depth_card_peek、speed_reaction、editorial_serif），在命令行通过 --template 参数直接指定，或由 Agent 自动传入。"
         ],
         [
           "通过 MCP 创建的项目能在桌面端可视化微调吗？",
@@ -4668,8 +4668,8 @@
           "Hosted cloud MCP agents upload your videos to vendor servers and bill against paid cloud credit pools. AutoClip MCP is MIT open source, runs locally on your own disk with bundled FFmpeg and local Whisper, and lets you plug in any LLM provider or $0 local Ollama."
         ],
         [
-          "Can I target any of the 36 templates from CLI or MCP?",
-          "Yes. Every template in the Template Gallery has a stable slug (such as depth_card_peek, streamer_split, editorial_serif) that you or your agent can pass directly via --template."
+          "Can I target any of the 65+ templates from CLI or MCP?",
+          "Yes. Every template in the Template Gallery has a stable slug (such as depth_card_peek, speed_reaction, editorial_serif) that you or your agent can pass directly via --template."
         ],
         [
           "Can I visually tweak clips that an agent generated via MCP?",
