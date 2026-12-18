@@ -1,0 +1,74 @@
+# 官网全量模板库与上游 templates-catalog/catalog.json 自动同步。三个触发源，任一即可：
+#   1. repository_dispatch  —— 主仓 / astra_direct_publish.py 热更新模板后秒级触发
+#   2. schedule             —— 每 6 小时自动兜底一次
+#   3. workflow_dispatch    —— 支持手动一键触发（可选指定自定义 catalog_url）
+# 严格 fail-closed：拉取失败、JSON 损坏、有效模板少于 100 套或单测门禁不通过时
+# 非 0 退出，不提交、不请求 Pages 构建，线上保持上一份有效版本。
+name: Sync templates catalog
+
+on:
+  repository_dispatch:
+    types: [templates-catalog-updated]
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      catalog_url:
+        description: "自定义 catalog.json URL（留空使用官方 GitHub Release 主源 + COS 兜底）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-templates
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync templates catalog and rebuild static SEO pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CATALOG_URL: ${{ github.event.client_payload.catalog_url || inputs.catalog_url || '' }}
+        run: |
+          args=()
+          if [[ -n "$CATALOG_URL" ]]; then
+            args+=(--catalog-url "$CATALOG_URL")
+          fi
+          python3 scripts/sync_templates.py "${args[@]}"
+
+      - name: Run Python unit test gate
+        run: python3 -m unittest discover -s scripts -p '*_test.py'
+
+      - name: Run Node test gate
+        run: node --test scripts/*.test.cjs
+
+      - name: Commit and push if changed
+        run: |
+          paths=(data/templates-catalog.json data/templates-seo.json data/growth-content.json templates en/templates sitemap.xml)
+          if [[ -z "$(git status --porcelain -- "${paths[@]}")" ]]; then
+            echo "模板库已是最新"; exit 0
+          fi
+          COUNT=$(python3 -c 'import json; print(len(json.load(open("data/templates-catalog.json"))["templates"]))')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- "${paths[@]}"
+          git commit -m "chore: sync templates catalog (${COUNT} cloud styles)"
+          git push
+
+      # GITHUB_TOKEN 推送不会触发 Pages；显式请求构建，也允许重跑恢复部署。
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

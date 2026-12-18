@@ -727,7 +727,8 @@
             "Yes. Depth Titan exposes a depth_enabled toggle alongside accent_color (#EF4444 default) and font_scale (S / M / L)."
           ]
         ]
-      }
+      },
+      "size_bytes": 334149
     },
     {
       "id": "highlight_note",
@@ -861,7 +862,8 @@
             "Highlighter uses full-frame vertical speaker framing with floating tape/sticker captions, while Note Card places a 16:9 horizontal video window inside a warm paper stationery card."
           ]
         ]
-      }
+      },
+      "size_bytes": 143686
     },
     {
       "id": "podcast_dark",
@@ -980,7 +982,8 @@
             "Yes. It renders per-cue bilingual subtitles cleanly inside the lower obsidian margin at 1348px."
           ]
         ]
-      }
+      },
+      "size_bytes": 408760
     },
     {
       "id": "magazine_issue",
@@ -1100,7 +1103,8 @@
             "Cover Issue features a structured magazine masthead bar and Playfair Display typography for serialized columns, whereas Atelier Serif skips the header bar and offers customizable Brand-Variable color/size controls with Instrument Serif."
           ]
         ]
-      }
+      },
+      "size_bytes": 474829
     },
     {
       "id": "streamer_pip",
@@ -1218,7 +1222,8 @@
             "Yes. Run --template streamer_pip on public Twitch VODs, OBS auto-captured recordings, or local capture-card files locally with zero watermarks."
           ]
         ]
-      }
+      },
+      "size_bytes": 322786
     },
     {
       "id": "depth_zen",
@@ -1359,7 +1364,8 @@
             "Yes. Toggle depth_enabled off anytime in AutoClip Desktop while keeping your chosen accent_color and font_scale."
           ]
         ]
-      }
+      },
+      "size_bytes": 333691
     },
     {
       "id": "bilingual_focus",
@@ -1475,7 +1481,8 @@
             "Yes. Like every AutoClip catalog template, it is MIT open-source and renders locally at 1080×1920 30fps with zero watermarks."
           ]
         ]
-      }
+      },
+      "size_bytes": 253406
     },
     {
       "id": "dialogue_turns",
@@ -1592,7 +1599,8 @@
             "Yes. Synced captions work cleanly for single-language transcripts as well as bilingual pairs."
           ]
         ]
-      }
+      },
+      "size_bytes": 293735
     },
     {
       "id": "object_study",
@@ -1709,7 +1717,8 @@
             "Yes — run autoclip run <video_or_url> --template object_study directly from your terminal or AI agent."
           ]
         ]
-      }
+      },
+      "size_bytes": 327012
     },
     {
       "id": "after_hours",
@@ -1826,7 +1835,8 @@
             "Cinema 24 uses black letterbox bars and ultra-light condensed sans captions; After Hours stays full-bleed portrait with warm Instrument Serif typography and an end-credit title beat."
           ]
         ]
-      }
+      },
+      "size_bytes": 235297
     },
     {
       "id": "speed_reaction",
@@ -1943,7 +1953,8 @@
             "Never. It renders 100% locally at 1080×1920 30fps under AutoClip's MIT open-source license."
           ]
         ]
-      }
+      },
+      "size_bytes": 295243
     },
     {
       "id": "blueprint_demo",
@@ -2059,7 +2070,8 @@
             "Yes. Run autoclip run <screencast.mp4> --template blueprint_demo locally or invoke it via AutoClip's MCP server."
           ]
         ]
-      }
+      },
+      "size_bytes": 260257
     },
     {
       "id": "ink_loop",
@@ -2175,7 +2187,8 @@
             "Yes — it renders 100% locally at 1080×1920 30fps under AutoClip's MIT open-source license."
           ]
         ]
-      }
+      },
+      "size_bytes": 247564
     },
     {
       "id": "the_record",
@@ -2292,7 +2305,8 @@
             "No — the 16:9 window preserves the entire horizontal shot uncropped."
           ]
         ]
-      }
+      },
+      "size_bytes": 230780
     },
     {
       "id": "pixel_relay",
@@ -2409,7 +2423,8 @@
             "Yes. AutoClip reads local OBS MP4/MKV captures and VOD files directly with zero cloud upload."
           ]
         ]
-      }
+      },
+      "size_bytes": 314844
     },
     {
       "id": "postmarked",
@@ -2526,7 +2541,8 @@
             "Both — pick it in AutoClip Desktop or run autoclip run <video> --template postmarked."
           ]
         ]
-      }
+      },
+      "size_bytes": 248458
     },
     {
       "id": "mode_switch",
@@ -2642,7 +2658,8 @@
             "Yes — AutoClip exports free native timelines to Premiere Pro, DaVinci Resolve, CapCut, and Final Cut Pro."
           ]
         ]
-      }
+      },
+      "size_bytes": 214609
     },
     {
       "id": "silver_frame",
@@ -2759,7 +2776,8 @@
             "No — it fades cleanly after the opening beat while the amber dialogue captions and elapsed film counter continue."
           ]
         ]
-      }
+      },
+      "size_bytes": 264102
     },
     {
       "id": "vinyl_room",
@@ -2875,7 +2893,8 @@
             "Yes — 56px per-cue captions display original and translated lines cleanly below the 16:9 frame."
           ]
         ]
-      }
+      },
+      "size_bytes": 295011
     },
     {
       "id": "final_lap",
@@ -2991,7 +3010,8 @@
             "Absolutely — any high-stakes countdown or last-second finish works naturally with the Final Lap framing."
           ]
         ]
-      }
+      },
+      "size_bytes": 292922
     },
     {
       "id": "orangery",
@@ -3108,7 +3128,8 @@
             "Yes. Add short recipe notes or diary lines as timed captions inside AutoClip's editor and render locally at 30fps."
           ]
         ]
-      }
+      },
+      "size_bytes": 247531
     },
     {
       "id": "pop_panel",
@@ -3224,7 +3245,8 @@
             "Yes — AutoClip cuts and renders local OBS MP4/MKV captures directly with zero cloud upload."
           ]
         ]
-      }
+      },
+      "size_bytes": 289392
     },
     {
       "id": "key_press",
@@ -3340,7 +3362,8 @@
             "It is engineered specifically for horizontal 16:9 desktop recordings. For vertical phone captures, use a full_face template like highlight_note or clean_pill."
           ]
         ]
-      }
+      },
+      "size_bytes": 250583
     },
     {
       "id": "opal",
@@ -3457,7 +3480,8 @@
             "Opal is full-frame portrait with pearlescent beauty/fashion typography; Object Study is an uncropped 16:9 industrial catalog layout for wide hardware reviews."
           ]
         ]
-      }
+      },
+      "size_bytes": 292029
     },
     {
       "id": "launch_window",
@@ -3573,7 +3597,8 @@
             "Yes — 56px synced captions remain crisp throughout the clip."
           ]
         ]
-      }
+      },
+      "size_bytes": 222238
     },
     {
       "id": "buttercream",
@@ -3690,7 +3715,8 @@
             "Yes — 56px Poppins Bold captions remain crisp in the lower safe zone while leaving the central baking footage bright."
           ]
         ]
-      }
+      },
+      "size_bytes": 300677
     },
     {
       "id": "streamer_split",
@@ -3808,7 +3834,8 @@
             "No — AutoClip reads local OBS captures and VODs directly on your computer and renders locally with zero watermarks."
           ]
         ]
-      }
+      },
+      "size_bytes": 343633
     },
     {
       "id": "drift",
@@ -3924,7 +3951,8 @@
             "Yes — add concise species facts or poetic notes in AutoClip's caption track and render locally."
           ]
         ]
-      }
+      },
+      "size_bytes": 246939
     },
     {
       "id": "house_pass",
@@ -4040,7 +4068,8 @@
             "House Pass cleanly omits the speaker credit line so the perforated ticket layout stays balanced."
           ]
         ]
-      }
+      },
+      "size_bytes": 245231
     },
     {
       "id": "backchat",
@@ -4156,7 +4185,8 @@
             "The bubbles stay consistently anchored on that speaker's side until another identified speaker chimes in."
           ]
         ]
-      }
+      },
+      "size_bytes": 261457
     },
     {
       "id": "meme_setup",
@@ -4275,7 +4305,8 @@
             "Yes. AutoClip's LLM drafts the setup hook automatically, and you can edit it in the desktop tweak editor before rendering or inside your exported NLE project."
           ]
         ]
-      }
+      },
+      "size_bytes": 158481
     },
     {
       "id": "next_stop",
@@ -4391,7 +4422,8 @@
             "Never. It preserves the full horizontal frame inside a centered window with wayfinding margins above and below."
           ]
         ]
-      }
+      },
+      "size_bytes": 260098
     },
     {
       "id": "sumi",
@@ -4508,7 +4540,8 @@
             "Yes — synced captions cleanly render single-language or bilingual poetic commentary locally."
           ]
         ]
-      }
+      },
+      "size_bytes": 256400
     },
     {
       "id": "city_blocks",
@@ -4624,7 +4657,8 @@
             "Yes — both primary and translated lines align cleanly along the left margin."
           ]
         ]
-      }
+      },
+      "size_bytes": 261587
     },
     {
       "id": "clean_pill",
@@ -4758,7 +4792,8 @@
             "No. Captions sit cleanly in the 1410px TikTok/Shorts face-safe band below the speaker's chin and above platform bottom controls."
           ]
         ]
-      }
+      },
+      "size_bytes": 189428
     },
     {
       "id": "case_file",
@@ -4874,7 +4909,8 @@
             "Yes — 56px per-cue notes cleanly display both original narration and translations."
           ]
         ]
-      }
+      },
+      "size_bytes": 256741
     },
     {
       "id": "sound_clash",
@@ -4991,7 +5027,8 @@
             "Yes — per-cue captions cleanly display original lyrics alongside translations."
           ]
         ]
-      }
+      },
+      "size_bytes": 356698
     },
     {
       "id": "paw_pals",
@@ -5107,7 +5144,8 @@
             "Yes — type funny pet thoughts directly into AutoClip's caption editor and render locally at 30fps."
           ]
         ]
-      }
+      },
+      "size_bytes": 280254
     },
     {
       "id": "grand_matinee",
@@ -5224,7 +5262,8 @@
             "Yes — the intertitle panel renders both primary and translated lines cleanly."
           ]
         ]
-      }
+      },
+      "size_bytes": 257002
     },
     {
       "id": "interview_card",
@@ -5342,7 +5381,8 @@
             "No. Because it uses window framing instead of vertical pan-and-scan, the full 16:9 frame stays visible from edge to edge."
           ]
         ]
-      }
+      },
+      "size_bytes": 290183
     },
     {
       "id": "news_desk",
@@ -5458,7 +5498,8 @@
             "Yes — every frame is driven purely by AutoClip's deterministic frame clock with zero jitter."
           ]
         ]
-      }
+      },
+      "size_bytes": 235146
     },
     {
       "id": "order_up",
@@ -5574,7 +5615,8 @@
             "Order Up features a steaming pot and expanding diner receipt for energetic street food and chef reels; Cherry Tile frames home pans in checkered tiles and crossed utensils."
           ]
         ]
-      }
+      },
+      "size_bytes": 303207
     },
     {
       "id": "night_atlas",
@@ -5690,7 +5732,8 @@
             "Yes — it tracks exact clip duration deterministically at 30fps."
           ]
         ]
-      }
+      },
+      "size_bytes": 208394
     },
     {
       "id": "field_glass",
@@ -5806,7 +5849,8 @@
             "Yes — its aperture graphics and uncropped 16:9 window suit telephoto lens tests naturally."
           ]
         ]
-      }
+      },
+      "size_bytes": 237925
     },
     {
       "id": "molten_type",
@@ -5923,7 +5967,8 @@
             "No. It renders deterministically at 30fps through AutoClip's local HTML/Canvas pipeline on standard Apple Silicon Macs and Windows PCs."
           ]
         ]
-      }
+      },
+      "size_bytes": 341863
     },
     {
       "id": "xhs_note",
@@ -6041,7 +6086,8 @@
             "Yes — its safe area is calibrated specifically so titles and the main window remain well inside 3:4 previews."
           ]
         ]
-      }
+      },
+      "size_bytes": 292366
     },
     {
       "id": "sun_chaser",
@@ -6158,7 +6204,8 @@
             "Yes — full-bleed 9:16 framing uses your entire portrait screen with zero black bars."
           ]
         ]
-      }
+      },
+      "size_bytes": 318310
     },
     {
       "id": "court_vision",
@@ -6275,7 +6322,8 @@
             "Yes — synced 33px left-aligned captions support single-language or bilingual breakdowns cleanly."
           ]
         ]
-      }
+      },
+      "size_bytes": 346244
     },
     {
       "id": "threadwork",
@@ -6391,7 +6439,8 @@
             "Yes — 35px synced captions fit single-language or bilingual craft notes cleanly."
           ]
         ]
-      }
+      },
+      "size_bytes": 308409
     },
     {
       "id": "cut_and_paste",
@@ -6509,7 +6558,8 @@
             "No — the centered 16:9 window preserves the full interview shot uncropped."
           ]
         ]
-      }
+      },
+      "size_bytes": 390515
     },
     {
       "id": "sky_scan",
@@ -6625,7 +6675,8 @@
             "No — the radar lines use light transparency and peripheral framing to keep aerial subjects clear."
           ]
         ]
-      }
+      },
+      "size_bytes": 237914
     },
     {
       "id": "solo_magenta",
@@ -6745,7 +6796,8 @@
             "It works across current AutoClip desktop releases and CLI with instant catalog hot-install."
           ]
         ]
-      }
+      },
+      "size_bytes": 407715
     },
     {
       "id": "cinema_letterbox",
@@ -6863,7 +6915,8 @@
             "Choose Cinema 24 for pure black film bars and condensed sans minimalism; choose Atelier Serif for full-bleed footage with mixed regular/italic editorial serif typography."
           ]
         ]
-      }
+      },
+      "size_bytes": 249279
     },
     {
       "id": "paper_fold",
@@ -6980,7 +7033,8 @@
             "Yes — 33px synced captions display two languages cleanly in the archival lower margin."
           ]
         ]
-      }
+      },
+      "size_bytes": 268310
     },
     {
       "id": "red_list_hook",
@@ -7099,7 +7153,8 @@
             "Yes, numbered items scale naturally with your cues—though 3 to 5 points usually hit the strongest 45–60 second retention curve."
           ]
         ]
-      }
+      },
+      "size_bytes": 300100
     },
     {
       "id": "editorial_serif",
@@ -7235,7 +7290,8 @@
             "Yes. Customize accent_color (default #FFFBEB) and font_scale (S / M / L) in Desktop and save them as your channel Brand Kit."
           ]
         ]
-      }
+      },
+      "size_bytes": 351527
     },
     {
       "id": "garden_vlog",
@@ -7354,7 +7410,8 @@
             "Yes — both Caveat and Space Grotesk ship bundled inside the template package."
           ]
         ]
-      }
+      },
+      "size_bytes": 485714
     },
     {
       "id": "stats_kpi",
@@ -7490,7 +7547,8 @@
             "Yes. Scoreboard includes accent_color (default #22C55E) and font_scale (S / M / L) controls that save directly into your Brand Kit."
           ]
         ]
-      }
+      },
+      "size_bytes": 418540
     },
     {
       "id": "cinema_card_motion",
@@ -7626,7 +7684,8 @@
             "Motion Card requires AutoClip v1.6.4 or newer (fully supported in the current free v1.6.8 release)."
           ]
         ]
-      }
+      },
+      "size_bytes": 347947
     },
     {
       "id": "editorial_pairing",
@@ -7746,7 +7805,8 @@
             "Script & Serif feels warm, intimate, and lifestyle-driven (food, wellness, fashion diaries), whereas Cover Issue adds a top hairline ISSUE masthead and Playfair Display high-fashion magazine styling."
           ]
         ]
-      }
+      },
+      "size_bytes": 361439
     },
     {
       "id": "kinetic_slam_pro",
@@ -7881,7 +7941,8 @@
             "Once installed from the catalog into AutoClip v1.6.4+, GSAP rendering runs 100% locally on your computer."
           ]
         ]
-      }
+      },
+      "size_bytes": 340317
     },
     {
       "id": "sticker_steps",
@@ -8001,7 +8062,8 @@
             "Pick Step Sticker for sequential 1-2-3 tutorials where order matters; pick Red Rank for parallel Top-N lists and tip roundups."
           ]
         ]
-      }
+      },
+      "size_bytes": 456316
     },
     {
       "id": "red_white_kinetic",
@@ -8137,7 +8199,8 @@
             "Yes — v1.2.0 aligns the translated track directly to each alternating cue beat."
           ]
         ]
-      }
+      },
+      "size_bytes": 405726
     },
     {
       "id": "dynamic_word_shout",
@@ -8256,7 +8319,8 @@
             "Yes. The solid black caption strip behind crisp white text holds contrast over cluttered or high-motion frames."
           ]
         ]
-      }
+      },
+      "size_bytes": 377155
     },
     {
       "id": "yellow_sans_hook",
@@ -8390,7 +8454,8 @@
             "Yes. Spotlight Gold exposes accent_color (default #FACC15) and font_scale (S / M / L) right inside AutoClip Desktop."
           ]
         ]
-      }
+      },
+      "size_bytes": 223716
     },
     {
       "id": "verdict_meter",
@@ -8509,7 +8574,8 @@
             "30–60 second clips built around one testable claim, myth, or product feature where the conclusion lands in the final third."
           ]
         ]
-      }
+      },
+      "size_bytes": 303153
     },
     {
       "id": "split_headline_pop",
@@ -8627,7 +8693,8 @@
             "Pick Acid Pop when you want energetic word-by-word motion in vivid lime; pick Porcelain Pill for calm, minimalist full-phrase white pills with customizable brand colors."
           ]
         ]
-      }
+      },
+      "size_bytes": 231640
     },
     {
       "id": "depth_chapter_num",
@@ -8767,7 +8834,8 @@
             "Flip the built-in depth_enabled toggle off in AutoClip Desktop to keep the exact same typography and brand color in flat mode."
           ]
         ]
-      }
+      },
+      "size_bytes": 320902
     },
     {
       "id": "depth_neon_glow",
@@ -8907,7 +8975,8 @@
             "You can customize accent_color (default #22D3EE), font_scale (S / M / L), and toggle depth_enabled live inside AutoClip Desktop."
           ]
         ]
-      }
+      },
+      "size_bytes": 315403
     },
     {
       "id": "depth_card_peek",
@@ -9047,7 +9116,8 @@
             "Use Alpha Peek (v1.6.3+) for on-camera talking heads where 3D behind-shoulder visual depth sets you apart; use Scoreboard for faceless clips or clean top-pill stat readouts."
           ]
         ]
-      }
+      },
+      "size_bytes": 329906
     },
     {
       "id": "gta_wasted",
@@ -9165,7 +9235,8 @@
             "Yes. Use --template gta_wasted on any public Twitch VOD URL, OBS auto-captured recording, or Elgato/ShadowPlay file locally for free."
           ]
         ]
-      }
+      },
+      "size_bytes": 343770
     },
     {
       "id": "hush_quote",
@@ -9281,7 +9352,8 @@
             "Yes — its 33px synced dual-track layout keeps both languages refined and unobtrusive."
           ]
         ]
-      }
+      },
+      "size_bytes": 226290
     },
     {
       "id": "impact_red",
@@ -9416,7 +9488,8 @@
             "Yes. Crimson Drop is a Brand-Variable flagship template with accent_color (default #EF4444) and font_scale (S / M / L) controls."
           ]
         ]
-      }
+      },
+      "size_bytes": 326724
     },
     {
       "id": "tidal_print",
@@ -9532,7 +9605,8 @@
             "No — it uses full-bleed 9:16 portrait framing."
           ]
         ]
-      }
+      },
+      "size_bytes": 278614
     },
     {
       "id": "paper_circuit",
@@ -9648,7 +9722,8 @@
             "Yes — the centered 16:9 window preserves full horizontal geometry."
           ]
         ]
-      }
+      },
+      "size_bytes": 244016
     },
     {
       "id": "cherry_tile",
@@ -9764,7 +9839,8 @@
             "Yes — 33px synced captions cleanly present ingredients and steps in two languages."
           ]
         ]
-      }
+      },
+      "size_bytes": 317497
     },
     {
       "id": "cut_time",
@@ -9880,7 +9956,8 @@
             "No — the note heads are driven automatically by your transcript cues during local 30fps rendering."
           ]
         ]
-      }
+      },
+      "size_bytes": 298338
     },
     {
       "id": "solstice_dial",
@@ -9996,7 +10073,8 @@
             "Not at all — eclipses, twilight horizons, and any wide sky timelapse fit its calibrated aesthetic naturally."
           ]
         ]
-      }
+      },
+      "size_bytes": 240195
     },
     {
       "id": "wingspan",
@@ -10112,7 +10190,8 @@
             "Yes — its refined field-guide typography works gracefully across marine biology, insects, ecology, and natural history clips."
           ]
         ]
-      }
+      },
+      "size_bytes": 249320
     },
     {
       "id": "spool_marker",
@@ -10228,7 +10307,8 @@
             "Yes — 33px synced captions keep both languages tidy below your hands."
           ]
         ]
-      }
+      },
+      "size_bytes": 318937
     },
     {
       "id": "offset_press",
@@ -10344,7 +10424,8 @@
             "Yes — the ink shift is calibrated at 1080×1920 so text stays razor-sharp and readable."
           ]
         ]
-      }
+      },
+      "size_bytes": 290724
     },
     {
       "id": "sea_level",
@@ -10460,7 +10541,8 @@
             "Sea Level is playful and bubbly for sunlit beach leisure and animals; Drift is quiet and serif-led for underwater diving and nature macro."
           ]
         ]
-      }
+      },
+      "size_bytes": 300506
     },
     {
       "id": "blank_verse",
@@ -10576,7 +10658,8 @@
             "Yes — it extends smoothly from start to finish based on the exact clip length."
           ]
         ]
-      }
+      },
+      "size_bytes": 249961
     },
     {
       "id": "focal_plane",
@@ -10692,7 +10775,8 @@
             "Yes — it works naturally for both sit-down conversations and horizontal cinematography tutorials."
           ]
         ]
-      }
+      },
+      "size_bytes": 263017
     },
     {
       "id": "burst_index",
@@ -10808,7 +10892,8 @@
             "Burst Index is tuned for science, launches, and physical speed with clean 33px explainer captions; Full Tilt uses louder 56px captions built for gaming streamer reactions."
           ]
         ]
-      }
+      },
+      "size_bytes": 275240
     },
     {
       "id": "modular_score",
@@ -10924,7 +11009,8 @@
             "No — all captions and playbook graphics live cleanly outside the 16:9 frame."
           ]
         ]
-      }
+      },
+      "size_bytes": 283802
     },
     {
       "id": "lozenge",
@@ -11040,7 +11126,8 @@
             "No — it preserves bright, appetizing exposure across the food close-up."
           ]
         ]
-      }
+      },
+      "size_bytes": 270739
     },
     {
       "id": "black_sand",
@@ -11156,7 +11243,8 @@
             "Yes — rugged canyons, dark coastlines, storms, and earth-science explainers all suit it naturally."
           ]
         ]
-      }
+      },
+      "size_bytes": 307243
     },
     {
       "id": "reedbed",
@@ -11272,7 +11360,8 @@
             "No — they stay gracefully outside the centered observation window."
           ]
         ]
-      }
+      },
+      "size_bytes": 255739
     },
     {
       "id": "sound_bite",
@@ -11388,7 +11477,8 @@
             "No — they anchor cleanly within the safe margin away from the face zone."
           ]
         ]
-      }
+      },
+      "size_bytes": 273417
     },
     {
       "id": "speed_exposure",
@@ -11504,7 +11594,8 @@
             "No — it preserves the entire 16:9 window uncropped."
           ]
         ]
-      }
+      },
+      "size_bytes": 267331
     },
     {
       "id": "ice_cut",
@@ -11620,7 +11711,8 @@
             "Yes — the centered 16:9 window preserves full horizon and slope perspective."
           ]
         ]
-      }
+      },
+      "size_bytes": 265599
     },
     {
       "id": "woodcut",
@@ -11736,7 +11828,8 @@
             "Woodcut brings bold Western national-park woodblock hatching and upright condensed sans type; Sumi brings quiet East Asian ink washes and serif restraint."
           ]
         ]
-      }
+      },
+      "size_bytes": 263473
     },
     {
       "id": "cobalt_gate",
@@ -11852,7 +11945,8 @@
             "No — it frames the perimeter symmetrically so vertical lines remain unobstructed."
           ]
         ]
-      }
+      },
+      "size_bytes": 252639
     },
     {
       "id": "anchor_type",
@@ -11968,7 +12062,8 @@
             "Yes — 33px synced dual-track captions stay cleanly anchored above the small footer title."
           ]
         ]
-      }
+      },
+      "size_bytes": 271163
     },
     {
       "id": "understory",
@@ -12084,7 +12179,8 @@
             "Yes — the centered 16:9 window preserves every fine detail without vertical crop loss."
           ]
         ]
-      }
+      },
+      "size_bytes": 285648
     },
     {
       "id": "speed_sheets",
@@ -12200,7 +12296,8 @@
             "No — the centered 16:9 window preserves full wide-angle motion."
           ]
         ]
-      }
+      },
+      "size_bytes": 304274
     },
     {
       "id": "drypoint",
@@ -12316,7 +12413,8 @@
             "Yes — scale and contrast are calibrated specifically for 1080×1920 mobile viewing."
           ]
         ]
-      }
+      },
+      "size_bytes": 284168
     },
     {
       "id": "horizon_pair",
@@ -12432,7 +12530,8 @@
             "Never. It preserves the complete 16:9 horizontal frame inside archival vertical margins."
           ]
         ]
-      }
+      },
+      "size_bytes": 246334
     },
     {
       "id": "ghost_staff",
@@ -12548,7 +12647,8 @@
             "Yes — add short song credits, BPM notes, or recording details in AutoClip's caption track."
           ]
         ]
-      }
+      },
+      "size_bytes": 322429
     },
     {
       "id": "slit_scan",
@@ -12664,7 +12764,8 @@
             "Yes — science history, industrial design archives, and classic documentary clips all suit its silver slit-scan aesthetic."
           ]
         ]
-      }
+      },
+      "size_bytes": 241069
     },
     {
       "id": "shoji_moon",
@@ -12780,7 +12881,8 @@
             "Yes — moonlit skylines, quiet lakes at night, and atmospheric cinema clips fit its serene framing beautifully."
           ]
         ]
-      }
+      },
+      "size_bytes": 227722
     }
   ]
 }

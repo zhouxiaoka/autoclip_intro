@@ -108,12 +108,17 @@ class SearchPages(unittest.TestCase):
         for p in (ROOT/'en').rglob('index.html'):
             self.assertNotIn('https://autoclip.tv/img/og.png', p.read_text(), str(p))
 
-    def test_all_107_template_seo_pages_are_unique_indexed_and_paired(self):
+    def test_all_template_seo_pages_are_unique_indexed_and_paired(self):
         from xml.etree import ElementTree
         data = json.loads((ROOT/'data/templates-seo.json').read_text())
         catalog = json.loads((ROOT/'data/templates-catalog.json').read_text())
-        self.assertEqual(len(data['templates']), 107)
-        self.assertEqual(len(catalog['templates']), 102)
+        builtins = [t for t in data['templates'] if t['source'] == 'builtin']
+        catalog_seo = [t for t in data['templates'] if t['source'] == 'catalog']
+        expected_total = len(data['templates'])
+        self.assertGreaterEqual(len(catalog['templates']), 100)
+        self.assertEqual(len(builtins), 5)
+        self.assertEqual(len(catalog_seo), len(catalog['templates']))
+        self.assertEqual({t['id'] for t in catalog_seo}, {t['id'] for t in catalog['templates']})
         urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
         en_titles, zh_titles, en_descs = set(), set(), set()
         for tpl in data['templates']:
@@ -138,9 +143,9 @@ class SearchPages(unittest.TestCase):
                 self.assertTrue(any(x['@type'] == 'FAQPage' and len(x['mainEntity']) >= 2 for x in graph))
                 if tpl['source'] == 'catalog':
                     self.assertTrue(any(x['@type'] == 'VideoObject' for x in graph))
-        self.assertEqual(len(en_titles), 107)
-        self.assertEqual(len(zh_titles), 107)
-        self.assertEqual(len(en_descs), 107)
+        self.assertEqual(len(en_titles), expected_total)
+        self.assertEqual(len(zh_titles), expected_total)
+        self.assertEqual(len(en_descs), expected_total)
 
     def test_spanish_lean_3_page_pilot_is_complete_and_strictly_bounded(self):
         from xml.etree import ElementTree
@@ -197,10 +202,11 @@ class SearchPages(unittest.TestCase):
             app = next(x for x in graph if x['@type'] == 'SoftwareApplication')
             self.assertEqual(app['softwareVersion'], live_ver)
             self.assertEqual(app['offers']['price'], '0')
+            expected_total = len(json.loads((ROOT / 'data/templates-seo.json').read_text(encoding='utf-8'))['templates'])
             item_list = next(x for x in graph if x['@type'] == 'ItemList')
             self.assertEqual(item_list['url'], f'https://autoclip.tv/{prefix}templates/')
-            self.assertEqual(item_list['numberOfItems'], 107)
-            self.assertEqual(len(item_list['itemListElement']), 107)
+            self.assertEqual(item_list['numberOfItems'], expected_total)
+            self.assertEqual(len(item_list['itemListElement']), expected_total)
             self.assertTrue(all(el['url'].startswith(f'https://autoclip.tv/{prefix}templates/') for el in item_list['itemListElement']))
             faq = next(x for x in graph if x['@type'] == 'FAQPage')
             self.assertEqual(faq['inLanguage'], in_lang)
