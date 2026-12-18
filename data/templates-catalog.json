@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T18:31:36.706743+00:00",
+  "updated_at": "2026-12-18T19:20:32.583179+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -4474,6 +4474,2406 @@
       "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.poster.webp",
       "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.preview.mp4",
       "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/first_minute-1.0.0.preview.webm"
+    },
+    {
+      "id": "mist_letter",
+      "version": "1.0.0",
+      "name": {
+        "zh": "雾中来信",
+        "en": "Mist Letter",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "斜行手写题字，片头渐隐，保留全屏画面。适合瀑布游记。",
+        "en": "A handwritten dedication for forest walks. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "letter",
+        "story",
+        "forest walks",
+        "open"
+      ],
+      "category": "general",
+      "order": 149,
+      "sha256": "0257fe1ee3122527243fdc44c4d5780c20f255e46fae019aad0cfa7d49ac03a3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.zip",
+      "size_bytes": 367646,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.preview.webm"
+    },
+    {
+      "id": "orbit_column",
+      "version": "1.0.0",
+      "name": {
+        "zh": "轨道专栏",
+        "en": "Orbit Column",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双行衬线刊头，标题压低，为上方主体留白。适合天文解读。",
+        "en": "A two-line editorial headline for space explainers. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "essay",
+        "interview",
+        "space explainers",
+        "low"
+      ],
+      "category": "interview",
+      "order": 150,
+      "sha256": "a0715a025cc3caef7c3b9e3cb9a0783767b7ee98c5c5cb783a485222b5d7cc0f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbit_column-1.0.0.zip",
+      "size_bytes": 246176,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbit_column-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbit_column-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbit_column-1.0.0.preview.webm"
+    },
+    {
+      "id": "curb_rush",
+      "version": "1.0.0",
+      "name": {
+        "zh": "街角疾驰",
+        "en": "Curb Rush",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "斜切加速入场，暗色展窗分隔影像、时码和正文。适合滑板慢动作。",
+        "en": "A fast diagonal entrance for skate videos. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "sport",
+        "action",
+        "skate videos",
+        "frame"
+      ],
+      "category": "general",
+      "order": 151,
+      "sha256": "c1802ee9c19ad7c58a65d2e2ff5f72cf56f52d62092333e6e28269abe33c01e9",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_rush-1.0.0.zip",
+      "size_bytes": 312818,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_rush-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_rush-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_rush-1.0.0.preview.webm"
+    },
+    {
+      "id": "pink_distance",
+      "version": "1.0.0",
+      "name": {
+        "zh": "远处的粉红",
+        "en": "Pink Distance",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "细体片名缓入，片头渐隐，保留全屏画面。适合湿地观察。",
+        "en": "A wide title fading into the frame for wildlife journals. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "lifestyle",
+        "portrait",
+        "wildlife journals",
+        "open"
+      ],
+      "category": "general",
+      "order": 152,
+      "sha256": "0f532b32509d3f00367ccf4a981413a28e11a727ee69bf06c0ada9bb874f8421",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.zip",
+      "size_bytes": 247186,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.preview.webm"
+    },
+    {
+      "id": "tram_log",
+      "version": "1.0.0",
+      "name": {
+        "zh": "列车札记",
+        "en": "Tram Log",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "逐字展开的电报，标题压低，为上方主体留白。适合通勤记录。",
+        "en": "A typewriter reveal for rail travel. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "journal",
+        "rail travel",
+        "low"
+      ],
+      "category": "general",
+      "order": 153,
+      "sha256": "99c60df7889da86fad451210f34a07df0331fe0c19fa82b67a150e0f99880454",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tram_log-1.0.0.zip",
+      "size_bytes": 291740,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tram_log-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tram_log-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tram_log-1.0.0.preview.webm"
+    },
+    {
+      "id": "christmas_lane",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞灯巷",
+        "en": "Christmas Lane",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "莓红叠印与奶白斜体，暗色展窗分隔影像、时码和正文。适合圣诞亮灯。",
+        "en": "A double impression in cranberry and cream for Christmas lights. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "holiday",
+        "celebration",
+        "Christmas lights",
+        "frame"
+      ],
+      "category": "general",
+      "order": 154,
+      "sha256": "cabe3633ed69487e5961271b5877a983ed3676371de8c78555e20ec0eb119954",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/christmas_lane-1.0.0.zip",
+      "size_bytes": 288302,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/christmas_lane-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/christmas_lane-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/christmas_lane-1.0.0.preview.webm"
+    },
+    {
+      "id": "green_departure",
+      "version": "1.0.0",
+      "name": {
+        "zh": "绿皮车出发",
+        "en": "Green Departure",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双向错行标题，片头渐隐，保留全屏画面。适合铁路旅行。",
+        "en": "A split headline on opposite margins for train journeys. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "city",
+        "street",
+        "train journeys",
+        "open"
+      ],
+      "category": "general",
+      "order": 155,
+      "sha256": "bb63461f7ad2465d15cfdc990c95fec5a42d0781c614390ec81f40a734a7ad72",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.zip",
+      "size_bytes": 337028,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.preview.webm"
+    },
+    {
+      "id": "harbour_neon",
+      "version": "1.0.0",
+      "name": {
+        "zh": "海港霓虹",
+        "en": "Harbour Neon",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "柔光斜体片名，标题压低，为上方主体留白。适合城市夜景。",
+        "en": "A softly lit italic title for skyline films. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "night",
+        "recap",
+        "skyline films",
+        "low"
+      ],
+      "category": "general",
+      "order": 156,
+      "sha256": "928fe3bd97cb10eaad15674bc2b1336980c844fdbfe878f117c192d270eeca2d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/harbour_neon-1.0.0.zip",
+      "size_bytes": 258934,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/harbour_neon-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/harbour_neon-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/harbour_neon-1.0.0.preview.webm"
+    },
+    {
+      "id": "wing_log",
+      "version": "1.0.0",
+      "name": {
+        "zh": "翅膀观察簿",
+        "en": "Wing Log",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "序号与纤细标题，暗色展窗分隔影像、时码和正文。适合微距科普。",
+        "en": "An indexed caption with a running counter for macro studies. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "science",
+        "explain",
+        "macro studies",
+        "frame"
+      ],
+      "category": "general",
+      "order": 157,
+      "sha256": "8385bf5646076cb17261d50943413a4f65d804202773b3b36ce66927f9f90a74",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_log-1.0.0.zip",
+      "size_bytes": 270266,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_log-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_log-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_log-1.0.0.preview.webm"
+    },
+    {
+      "id": "toast_table",
+      "version": "1.0.0",
+      "name": {
+        "zh": "面包与黄油",
+        "en": "Toast Table",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖色食谱刊头与细线，片头渐隐，保留全屏画面。适合早餐教程。",
+        "en": "A warm cookbook title and fine rule for breakfast recipes. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "food",
+        "tutorial",
+        "breakfast recipes",
+        "open"
+      ],
+      "category": "general",
+      "order": 158,
+      "sha256": "337ffd85292dfcec59d7264670016f08829c16c631b43310aed042a7702f6fc3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/toast_table-1.0.0.zip",
+      "size_bytes": 357056,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/toast_table-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/toast_table-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/toast_table-1.0.0.preview.webm"
+    },
+    {
+      "id": "ivory_print",
+      "version": "1.0.0",
+      "name": {
+        "zh": "琴键印记",
+        "en": "Ivory Print",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "展签式落款，标题压低，为上方主体留白。适合音乐赏析。",
+        "en": "A museum-style hanging label for piano lessons. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "art",
+        "culture",
+        "piano lessons",
+        "low"
+      ],
+      "category": "general",
+      "order": 159,
+      "sha256": "d6684c0a7ccdf4abf925efe1240ac3e7a77cc1606a4e6a87bba55e3a07517bb7",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_print-1.0.0.zip",
+      "size_bytes": 282273,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_print-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_print-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_print-1.0.0.preview.webm"
+    },
+    {
+      "id": "steam_arrival",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蒸汽进站",
+        "en": "Steam Arrival",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "横向滑入的站名，暗色展窗分隔影像、时码和正文。适合机车特写。",
+        "en": "Sliding destination type for steam trains. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "transit",
+        "steam trains",
+        "frame"
+      ],
+      "category": "general",
+      "order": 160,
+      "sha256": "65c7081ecdf756e607ea45fc0d4b14b14b0c89fb6f1045c7db4a6bc95dc52e68",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/steam_arrival-1.0.0.zip",
+      "size_bytes": 316155,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/steam_arrival-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/steam_arrival-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/steam_arrival-1.0.0.preview.webm"
+    },
+    {
+      "id": "island_lines",
+      "version": "1.0.0",
+      "name": {
+        "zh": "离岸航线",
+        "en": "Island Lines",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双行标题轻缓错开，片头渐隐，保留全屏画面。适合海岛航拍。",
+        "en": "Two lines drifting apart for island travel. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "ocean",
+        "nature",
+        "island travel",
+        "open"
+      ],
+      "category": "general",
+      "order": 161,
+      "sha256": "fc0eb5ea504ff07ff48075c3ae03093793fa862e9a74f7d5f335b0688139da2b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.zip",
+      "size_bytes": 283495,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.preview.webm"
+    },
+    {
+      "id": "launch_beat",
+      "version": "1.0.0",
+      "name": {
+        "zh": "升空节拍",
+        "en": "Launch Beat",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首拍弹入的粗斜体，标题压低，为上方主体留白。适合航天现场。",
+        "en": "A quick scale accent on the opening beat for launch footage. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "sport",
+        "hook",
+        "launch footage",
+        "low"
+      ],
+      "category": "general",
+      "order": 162,
+      "sha256": "54c4146650ba2887bc0940d22e4699ee1f9516541b687ee267baf1a8732632ac",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/launch_beat-1.0.0.zip",
+      "size_bytes": 227212,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/launch_beat-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/launch_beat-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/launch_beat-1.0.0.preview.webm"
+    },
+    {
+      "id": "keeper_quote",
+      "version": "1.0.0",
+      "name": {
+        "zh": "竹间问答",
+        "en": "Keeper Quote",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "引语式开题，暗色展窗分隔影像、时码和正文。适合动物解说。",
+        "en": "Opening quotation marks around the subject for animal stories. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "interview",
+        "quote",
+        "animal stories",
+        "frame"
+      ],
+      "category": "interview",
+      "order": 163,
+      "sha256": "964dbfa91b0857cc47f08e6db09879d06c2c149792cc9727c0d234a701b901c5",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/keeper_quote-1.0.0.zip",
+      "size_bytes": 327007,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/keeper_quote-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/keeper_quote-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/keeper_quote-1.0.0.preview.webm"
+    },
+    {
+      "id": "kiln_notes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "窑边手记",
+        "en": "Kiln Notes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "手写刷字与划线，片头渐隐，保留全屏画面。适合玻璃工艺。",
+        "en": "A brush title with a drawn underline for glassmaking. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "craft",
+        "process",
+        "glassmaking",
+        "open"
+      ],
+      "category": "general",
+      "order": 164,
+      "sha256": "55f5c9b6e08955ec4cfc40f3649680d4c9573eadea6a13e458b1c53538557c2e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kiln_notes-1.0.0.zip",
+      "size_bytes": 320174,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kiln_notes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kiln_notes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kiln_notes-1.0.0.preview.webm"
+    },
+    {
+      "id": "night_matinee",
+      "version": "1.0.0",
+      "name": {
+        "zh": "花火夜场",
+        "en": "Night Matinee",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "从中央揭开的影院片名，标题压低，为上方主体留白。适合新年庆典。",
+        "en": "A marquee title revealed from the center for New Year shows. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "film",
+        "retrospective",
+        "New Year shows",
+        "low"
+      ],
+      "category": "general",
+      "order": 165,
+      "sha256": "0c3b905c6b39a59a4cb622fd433543a5036f18247138c624bd2f738386743e16",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_matinee-1.0.0.zip",
+      "size_bytes": 293085,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_matinee-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_matinee-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_matinee-1.0.0.preview.webm"
+    },
+    {
+      "id": "dawn_drift",
+      "version": "1.0.0",
+      "name": {
+        "zh": "黎明浮游",
+        "en": "Dawn Drift",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "上升标题与水平长线，暗色展窗分隔影像、时码和正文。适合热气球旅行。",
+        "en": "A rising title with an extended horizon for balloon rides. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "landscape",
+        "slow",
+        "balloon rides",
+        "frame"
+      ],
+      "category": "general",
+      "order": 166,
+      "sha256": "7f24b27a26ec4a60edc2f1f88758a71d16210eaf0136d976d4c5eae0ee7ffee8",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dawn_drift-1.0.0.zip",
+      "size_bytes": 279565,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dawn_drift-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dawn_drift-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dawn_drift-1.0.0.preview.webm"
+    },
+    {
+      "id": "wind_lab",
+      "version": "1.0.0",
+      "name": {
+        "zh": "风力实验室",
+        "en": "Wind Lab",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "扫描揭示的实验题目，片头渐隐，保留全屏画面。适合能源科普。",
+        "en": "A precise scan across the subject line for wind power. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "engineering",
+        "lab",
+        "wind power",
+        "open"
+      ],
+      "category": "general",
+      "order": 167,
+      "sha256": "3200abe7c15c27bbe2fef7c3c92925884e8bf9c154a62f8bea53ccdd0185d52a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wind_lab-1.0.0.zip",
+      "size_bytes": 248444,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wind_lab-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wind_lab-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wind_lab-1.0.0.preview.webm"
+    },
+    {
+      "id": "letter_room",
+      "version": "1.0.0",
+      "name": {
+        "zh": "印刷旧事",
+        "en": "Letter Room",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首字放大与正体署名，标题压低，为上方主体留白。适合印刷史。",
+        "en": "A large initial and an upright byline for printing history. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "history",
+        "editorial",
+        "printing history",
+        "low"
+      ],
+      "category": "general",
+      "order": 168,
+      "sha256": "bd4495d5fd7e7da79eb4b263e814722f9792e2ae4e9505adb60d815b42db0356",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/letter_room-1.0.0.zip",
+      "size_bytes": 286150,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/letter_room-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/letter_room-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/letter_room-1.0.0.preview.webm"
+    },
+    {
+      "id": "december_glass",
+      "version": "1.0.0",
+      "name": {
+        "zh": "十二月橱窗",
+        "en": "December Glass",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "琥珀色漏光与手写标题，暗色展窗分隔影像、时码和正文。适合圣诞散步。",
+        "en": "A handwritten title in amber light for Christmas walks. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "memories",
+        "season",
+        "Christmas walks",
+        "frame"
+      ],
+      "category": "general",
+      "order": 169,
+      "sha256": "508a3337c31383ddd389681ff484ecc4302a5e22ea2f922cabf9c1f7023a96dd",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/december_glass-1.0.0.zip",
+      "size_bytes": 264872,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/december_glass-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/december_glass-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/december_glass-1.0.0.preview.webm"
+    },
+    {
+      "id": "drum_echo",
+      "version": "1.0.0",
+      "name": {
+        "zh": "街头鼓点",
+        "en": "Drum Echo",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首词的运动残影，片头渐隐，保留全屏画面。适合街头音乐。",
+        "en": "An echo trailing the leading word for street music. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "music",
+        "motion",
+        "street music",
+        "open"
+      ],
+      "category": "general",
+      "order": 170,
+      "sha256": "e4fbb193ce1eb44cc4b07e0dea311b364c9875c46ece4227d58f28dda86489c4",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drum_echo-1.0.0.zip",
+      "size_bytes": 318781,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drum_echo-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drum_echo-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drum_echo-1.0.0.preview.webm"
+    },
+    {
+      "id": "roast_club",
+      "version": "1.0.0",
+      "name": {
+        "zh": "烘焙俱乐部",
+        "en": "Roast Club",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "错位阴影与圆润手写体，标题压低，为上方主体留白。适合咖啡制作。",
+        "en": "Offset shadow on a soft script for coffee roasting. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "weekend",
+        "vlog",
+        "coffee roasting",
+        "low"
+      ],
+      "category": "general",
+      "order": 171,
+      "sha256": "862fc03477a1feddd02c189f695ab6bcd73349b32cc1c0e691bdc10e4b055c36",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/roast_club-1.0.0.zip",
+      "size_bytes": 281789,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/roast_club-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/roast_club-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/roast_club-1.0.0.preview.webm"
+    },
+    {
+      "id": "petal_frame",
+      "version": "1.0.0",
+      "name": {
+        "zh": "花间取景",
+        "en": "Petal Frame",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "取景边角与实时时码，暗色展窗分隔影像、时码和正文。适合昆虫观察。",
+        "en": "A focus window and elapsed time for insect studies. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "documentary",
+        "field",
+        "insect studies",
+        "frame"
+      ],
+      "category": "general",
+      "order": 172,
+      "sha256": "0ca69ea0025df98f8c2f20f9a28b530997fd6914bf7e0107ec485982e6a720ec",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_frame-1.0.0.zip",
+      "size_bytes": 275269,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_frame-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_frame-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/petal_frame-1.0.0.preview.webm"
+    },
+    {
+      "id": "blue_almanac",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蓝岸年鉴",
+        "en": "Blue Almanac",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双线年鉴标题，片头渐隐，保留全屏画面。适合海岸回顾。",
+        "en": "A double-rule almanac heading for coastal memories. The title fades as the story begins.",
+        "locales": {}
+      },
+      "tags": [
+        "recap",
+        "annual",
+        "coastal memories",
+        "open"
+      ],
+      "category": "general",
+      "order": 173,
+      "sha256": "7e588356f4f7eba6f5af5fd07887083a23e70d644c60f12e8a50a6fe5e34c084",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_almanac-1.0.0.zip",
+      "size_bytes": 278144,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_almanac-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_almanac-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_almanac-1.0.0.preview.webm"
+    },
+    {
+      "id": "city_mic",
+      "version": "1.0.0",
+      "name": {
+        "zh": "城市有声",
+        "en": "City Mic",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "粗细交替的两段标题，标题压低，为上方主体留白。适合城市随谈。",
+        "en": "A headline that swaps weights halfway for city commentary. A low title keeps the top of the frame clear.",
+        "locales": {}
+      },
+      "tags": [
+        "creator",
+        "podcast",
+        "city commentary",
+        "low"
+      ],
+      "category": "interview",
+      "order": 174,
+      "sha256": "0068fd97ba9f3d9f23d26faaa3c034ad388177904460e93879dbfe901df5964a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_mic-1.0.0.zip",
+      "size_bytes": 303278,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_mic-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_mic-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/city_mic-1.0.0.preview.webm"
+    },
+    {
+      "id": "blue_depths",
+      "version": "1.0.0",
+      "name": {
+        "zh": "深蓝片尾",
+        "en": "Blue Depths",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "快门展开的片尾式题名，暗色展窗分隔影像、时码和正文。适合海洋纪录。",
+        "en": "A closing credit that opens like a shutter for ocean films. A dark inset separates the picture from the time and text.",
+        "locales": {}
+      },
+      "tags": [
+        "outdoors",
+        "cinema",
+        "ocean films",
+        "frame"
+      ],
+      "category": "general",
+      "order": 175,
+      "sha256": "1393b5712b6d3f0e53536ced01196bba57bb37a9b5809eab2ae8da69e85ec484",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_depths-1.0.0.zip",
+      "size_bytes": 239284,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_depths-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_depths-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/blue_depths-1.0.0.preview.webm"
+    },
+    {
+      "id": "winter_mail",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞邮简",
+        "en": "Winter Mail",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "斜行手写题字，纸色刊头衔接下方阅读进度。适合圣诞夜景。",
+        "en": "A handwritten dedication for holiday letters. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "letter",
+        "story",
+        "holiday letters",
+        "folio"
+      ],
+      "category": "general",
+      "order": 176,
+      "sha256": "703e8d2e4be569c4321d3e3744908e381ffbd57d320707f7f82fc350cae36cec",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_mail-1.0.0.zip",
+      "size_bytes": 357426,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_mail-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_mail-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_mail-1.0.0.preview.webm"
+    },
+    {
+      "id": "paper_knot",
+      "version": "1.0.0",
+      "name": {
+        "zh": "指尖工序",
+        "en": "Paper Knot",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双行衬线刊头，宽银幕构图突出中景动作。适合绳结教学。",
+        "en": "A two-line editorial headline for craft lessons. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "essay",
+        "interview",
+        "craft lessons",
+        "wide"
+      ],
+      "category": "interview",
+      "order": 177,
+      "sha256": "e2a694f35e19b82a0d71119232466845dda2dc50c1888e5a4fe7d0cb03c0ca10",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/paper_knot-1.0.0.zip",
+      "size_bytes": 246508,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/paper_knot-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/paper_knot-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/paper_knot-1.0.0.preview.webm"
+    },
+    {
+      "id": "night_drive",
+      "version": "1.0.0",
+      "name": {
+        "zh": "午夜车窗",
+        "en": "Night Drive",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "斜切加速入场，署名行衔接浅色字幕栏。适合夜路随拍。",
+        "en": "A fast diagonal entrance for night drives. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "sport",
+        "action",
+        "night drives",
+        "deck"
+      ],
+      "category": "general",
+      "order": 178,
+      "sha256": "8b441ac4aa7f6258d20a2e1328a0138cd1224fe859fc460158e275eb214686f8",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_drive-1.0.0.zip",
+      "size_bytes": 297713,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_drive-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_drive-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_drive-1.0.0.preview.webm"
+    },
+    {
+      "id": "purple_hour",
+      "version": "1.0.0",
+      "name": {
+        "zh": "细看薰衣草",
+        "en": "Purple Hour",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "细体片名缓入，纸色刊头衔接下方阅读进度。适合花园微距。",
+        "en": "A wide title fading into the frame for garden stories. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "lifestyle",
+        "portrait",
+        "garden stories",
+        "folio"
+      ],
+      "category": "general",
+      "order": 179,
+      "sha256": "cd4005ae421abd2e9aa227f11c3aef02a264a8bcba97760b3f673a0fd2d53717",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/purple_hour-1.0.0.zip",
+      "size_bytes": 255355,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/purple_hour-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/purple_hour-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/purple_hour-1.0.0.preview.webm"
+    },
+    {
+      "id": "tree_diary",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞树日记",
+        "en": "Tree Diary",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "逐字展开的电报，宽银幕构图突出中景动作。适合布景记录。",
+        "en": "A typewriter reveal for Christmas trees. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "journal",
+        "Christmas trees",
+        "wide"
+      ],
+      "category": "general",
+      "order": 180,
+      "sha256": "dbe12eb168ff47dce0300fac63ee682c6135361f2784b2f2a20ab756d39a54c3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tree_diary-1.0.0.zip",
+      "size_bytes": 288491,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tree_diary-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tree_diary-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tree_diary-1.0.0.preview.webm"
+    },
+    {
+      "id": "eve_in_gold",
+      "version": "1.0.0",
+      "name": {
+        "zh": "金色除夕",
+        "en": "Eve In Gold",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "莓红叠印与奶白斜体，署名行衔接浅色字幕栏。适合新年烟火。",
+        "en": "A double impression in cranberry and cream for New Year lights. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "holiday",
+        "celebration",
+        "New Year lights",
+        "deck"
+      ],
+      "category": "general",
+      "order": 181,
+      "sha256": "88ec5c9437ac06be1a6b7c62f1b02f62ceb682b52b1d39c0929533ee40b58061",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/eve_in_gold-1.0.0.zip",
+      "size_bytes": 289175,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/eve_in_gold-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/eve_in_gold-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/eve_in_gold-1.0.0.preview.webm"
+    },
+    {
+      "id": "pan_flash",
+      "version": "1.0.0",
+      "name": {
+        "zh": "翻锅瞬间",
+        "en": "Pan Flash",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双向错行标题，纸色刊头衔接下方阅读进度。适合街头烹饪。",
+        "en": "A split headline on opposite margins for street food. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "city",
+        "street",
+        "street food",
+        "folio"
+      ],
+      "category": "general",
+      "order": 182,
+      "sha256": "48c633758dbe2d04f40dfb20f6e2403c99f6d805959b7161198860fa07884c21",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pan_flash-1.0.0.zip",
+      "size_bytes": 294427,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pan_flash-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pan_flash-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pan_flash-1.0.0.preview.webm"
+    },
+    {
+      "id": "coffee_date",
+      "version": "1.0.0",
+      "name": {
+        "zh": "咖啡约定",
+        "en": "Coffee Date",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "柔光斜体片名，宽银幕构图突出中景动作。适合意式咖啡。",
+        "en": "A softly lit italic title for espresso bars. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "night",
+        "recap",
+        "espresso bars",
+        "wide"
+      ],
+      "category": "general",
+      "order": 183,
+      "sha256": "314ae2ce03d96adcc80d78665013cf57b07b875cf74c08c3ee4016c58cb8327f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_date-1.0.0.zip",
+      "size_bytes": 272000,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_date-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_date-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_date-1.0.0.preview.webm"
+    },
+    {
+      "id": "drop_test",
+      "version": "1.0.0",
+      "name": {
+        "zh": "水滴实验",
+        "en": "Drop Test",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "序号与纤细标题，署名行衔接浅色字幕栏。适合慢镜头物理。",
+        "en": "An indexed caption with a running counter for slow motion. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "science",
+        "explain",
+        "slow motion",
+        "deck"
+      ],
+      "category": "general",
+      "order": 184,
+      "sha256": "322bf8a4141f2399178ce962f42cd769b6ddde2ac6a97fd9c61e3e2f83e35e74",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drop_test-1.0.0.zip",
+      "size_bytes": 247361,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drop_test-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drop_test-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/drop_test-1.0.0.preview.webm"
+    },
+    {
+      "id": "proof_time",
+      "version": "1.0.0",
+      "name": {
+        "zh": "发酵日记",
+        "en": "Proof Time",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖色食谱刊头与细线，纸色刊头衔接下方阅读进度。适合面团变化。",
+        "en": "A warm cookbook title and fine rule for bread baking. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "food",
+        "tutorial",
+        "bread baking",
+        "folio"
+      ],
+      "category": "general",
+      "order": 185,
+      "sha256": "ff7537aec61618f6f65d55b47cc635b9a6f39379f68f19e7782fe2955904e71c",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/proof_time-1.0.0.zip",
+      "size_bytes": 369832,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/proof_time-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/proof_time-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/proof_time-1.0.0.preview.webm"
+    },
+    {
+      "id": "loom_study",
+      "version": "1.0.0",
+      "name": {
+        "zh": "织造图录",
+        "en": "Loom Study",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "展签式落款，宽银幕构图突出中景动作。适合手作讲解。",
+        "en": "A museum-style hanging label for weaving. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "art",
+        "culture",
+        "weaving",
+        "wide"
+      ],
+      "category": "general",
+      "order": 186,
+      "sha256": "75201af5964bdd5e4a7cb66d1258e7982f1ac6edeeb4e0d149f122891cb74685",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/loom_study-1.0.0.zip",
+      "size_bytes": 288717,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/loom_study-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/loom_study-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/loom_study-1.0.0.preview.webm"
+    },
+    {
+      "id": "coast_stop",
+      "version": "1.0.0",
+      "name": {
+        "zh": "海边一站",
+        "en": "Coast Stop",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "横向滑入的站名，署名行衔接浅色字幕栏。适合海湾漫游。",
+        "en": "Sliding destination type for coastal trips. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "transit",
+        "coastal trips",
+        "deck"
+      ],
+      "category": "general",
+      "order": 187,
+      "sha256": "8d3738507e46d7de11885ffd4ae1459a9b46ede604e841971502324c85f55cff",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coast_stop-1.0.0.zip",
+      "size_bytes": 318008,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coast_stop-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coast_stop-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coast_stop-1.0.0.preview.webm"
+    },
+    {
+      "id": "river_rhythm",
+      "version": "1.0.0",
+      "name": {
+        "zh": "河畔短歌",
+        "en": "River Rhythm",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双行标题轻缓错开，纸色刊头衔接下方阅读进度。适合水上运动。",
+        "en": "Two lines drifting apart for boat rides. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "ocean",
+        "nature",
+        "boat rides",
+        "folio"
+      ],
+      "category": "general",
+      "order": 188,
+      "sha256": "425280d6631aea3779c4d7e2ed5c7d34512ac57fb0941eb84b419ebfd8748615",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/river_rhythm-1.0.0.zip",
+      "size_bytes": 298667,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/river_rhythm-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/river_rhythm-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/river_rhythm-1.0.0.preview.webm"
+    },
+    {
+      "id": "forest_dash",
+      "version": "1.0.0",
+      "name": {
+        "zh": "林间身影",
+        "en": "Forest Dash",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首拍弹入的粗斜体，宽银幕构图突出中景动作。适合动物行为。",
+        "en": "A quick scale accent on the opening beat for wildlife shorts. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "sport",
+        "hook",
+        "wildlife shorts",
+        "wide"
+      ],
+      "category": "general",
+      "order": 189,
+      "sha256": "1fdf545886a74818cbea25258b5dca45bc70d423802563744f5082f599480a33",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/forest_dash-1.0.0.zip",
+      "size_bytes": 265599,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/forest_dash-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/forest_dash-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/forest_dash-1.0.0.preview.webm"
+    },
+    {
+      "id": "coffee_chat",
+      "version": "1.0.0",
+      "name": {
+        "zh": "咖啡闲谈",
+        "en": "Coffee Chat",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "引语式开题，署名行衔接浅色字幕栏。适合晨间对谈。",
+        "en": "Opening quotation marks around the subject for morning chats. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "interview",
+        "quote",
+        "morning chats",
+        "deck"
+      ],
+      "category": "interview",
+      "order": 190,
+      "sha256": "4260977db9314f57cbca88982354a1213a96ab8eec42fd8203ca646ea0186052",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_chat-1.0.0.zip",
+      "size_bytes": 326172,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_chat-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_chat-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coffee_chat-1.0.0.preview.webm"
+    },
+    {
+      "id": "garden_brush",
+      "version": "1.0.0",
+      "name": {
+        "zh": "花园笔触",
+        "en": "Garden Brush",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "手写刷字与划线，纸色刊头衔接下方阅读进度。适合花园笔记。",
+        "en": "A brush title with a drawn underline for garden notes. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "craft",
+        "process",
+        "garden notes",
+        "folio"
+      ],
+      "category": "general",
+      "order": 191,
+      "sha256": "25fc9b4dec24748ba7a4296afe383d50fb20ba5344de3fd5b0a9d5e784764ae4",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_brush-1.0.0.zip",
+      "size_bytes": 333214,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_brush-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_brush-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/garden_brush-1.0.0.preview.webm"
+    },
+    {
+      "id": "night_ritual",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞夜归",
+        "en": "Night Ritual",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "从中央揭开的影院片名，宽银幕构图突出中景动作。适合冬夜故事。",
+        "en": "A marquee title revealed from the center for Christmas films. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "film",
+        "retrospective",
+        "Christmas films",
+        "wide"
+      ],
+      "category": "general",
+      "order": 192,
+      "sha256": "145fc78512ae3b598f762ed8896b0f9719538d91890f117d526c19366e74f123",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_ritual-1.0.0.zip",
+      "size_bytes": 279433,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_ritual-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_ritual-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_ritual-1.0.0.preview.webm"
+    },
+    {
+      "id": "open_horizon",
+      "version": "1.0.0",
+      "name": {
+        "zh": "远方晨色",
+        "en": "Open Horizon",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "上升标题与水平长线，署名行衔接浅色字幕栏。适合空中旅行。",
+        "en": "A rising title with an extended horizon for aerial travel. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "landscape",
+        "slow",
+        "aerial travel",
+        "deck"
+      ],
+      "category": "general",
+      "order": 193,
+      "sha256": "118726e44ead82953a6f342f5417c19d3ee1d1d4dc2441e25de2ccd97dd19003",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_horizon-1.0.0.zip",
+      "size_bytes": 268002,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_horizon-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_horizon-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/open_horizon-1.0.0.preview.webm"
+    },
+    {
+      "id": "metal_record",
+      "version": "1.0.0",
+      "name": {
+        "zh": "机械档案",
+        "en": "Metal Record",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "扫描揭示的实验题目，纸色刊头衔接下方阅读进度。适合打字机原理。",
+        "en": "A precise scan across the subject line for machine history. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "engineering",
+        "lab",
+        "machine history",
+        "folio"
+      ],
+      "category": "general",
+      "order": 194,
+      "sha256": "b6243177a97cf2e79048c32265c3f23ca33d6b026154b0e4e70243043eeca468",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/metal_record-1.0.0.zip",
+      "size_bytes": 251922,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/metal_record-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/metal_record-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/metal_record-1.0.0.preview.webm"
+    },
+    {
+      "id": "quiet_recital",
+      "version": "1.0.0",
+      "name": {
+        "zh": "黑白独奏",
+        "en": "Quiet Recital",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首字放大与正体署名，宽银幕构图突出中景动作。适合演奏教学。",
+        "en": "A large initial and an upright byline for piano studies. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "history",
+        "editorial",
+        "piano studies",
+        "wide"
+      ],
+      "category": "general",
+      "order": 195,
+      "sha256": "4fcc02a39cc67aed6135e7c183da9b0ce26f2405681a72c7ec2a978233c8d74d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/quiet_recital-1.0.0.zip",
+      "size_bytes": 252306,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/quiet_recital-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/quiet_recital-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/quiet_recital-1.0.0.preview.webm"
+    },
+    {
+      "id": "little_red",
+      "version": "1.0.0",
+      "name": {
+        "zh": "红毛来客",
+        "en": "Little Red",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "琥珀色漏光与手写标题，署名行衔接浅色字幕栏。适合小熊猫观察。",
+        "en": "A handwritten title in amber light for animal diaries. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "memories",
+        "season",
+        "animal diaries",
+        "deck"
+      ],
+      "category": "general",
+      "order": 196,
+      "sha256": "4c4d6dce5ae61eafd1ce2ad054749853868ef6fada62a3acf056c660f8120f5f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/little_red-1.0.0.zip",
+      "size_bytes": 279806,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/little_red-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/little_red-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/little_red-1.0.0.preview.webm"
+    },
+    {
+      "id": "heat_wave",
+      "version": "1.0.0",
+      "name": {
+        "zh": "熔岩脉动",
+        "en": "Heat Wave",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首词的运动残影，纸色刊头衔接下方阅读进度。适合火山科普。",
+        "en": "An echo trailing the leading word for volcano videos. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "music",
+        "motion",
+        "volcano videos",
+        "folio"
+      ],
+      "category": "general",
+      "order": 197,
+      "sha256": "dae60e3a992237988dcfbc86a60f40d3a2d2bd3f57b351790f674db36676740a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/heat_wave-1.0.0.zip",
+      "size_bytes": 299943,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/heat_wave-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/heat_wave-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/heat_wave-1.0.0.preview.webm"
+    },
+    {
+      "id": "kitchen_hour",
+      "version": "1.0.0",
+      "name": {
+        "zh": "灶台时光",
+        "en": "Kitchen Hour",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "错位阴影与圆润手写体，宽银幕构图突出中景动作。适合家庭烹饪。",
+        "en": "Offset shadow on a soft script for home cooking. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "weekend",
+        "vlog",
+        "home cooking",
+        "wide"
+      ],
+      "category": "general",
+      "order": 198,
+      "sha256": "dcd4941c259a1f20584d5791c4866d23607dfcbb87bdbae9567e0ec13a7b8d06",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kitchen_hour-1.0.0.zip",
+      "size_bytes": 271984,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kitchen_hour-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kitchen_hour-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/kitchen_hour-1.0.0.preview.webm"
+    },
+    {
+      "id": "dusk_watch",
+      "version": "1.0.0",
+      "name": {
+        "zh": "黄昏观察",
+        "en": "Dusk Watch",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "取景边角与实时时码，署名行衔接浅色字幕栏。适合城市摄影。",
+        "en": "A focus window and elapsed time for city lights. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "documentary",
+        "field",
+        "city lights",
+        "deck"
+      ],
+      "category": "general",
+      "order": 199,
+      "sha256": "0c5ea1b20aee7f6c5abbb5b367eaef90adc08b38bde34e0d0bf22c5ad00a811e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dusk_watch-1.0.0.zip",
+      "size_bytes": 307645,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dusk_watch-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dusk_watch-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/dusk_watch-1.0.0.preview.webm"
+    },
+    {
+      "id": "winter_index",
+      "version": "1.0.0",
+      "name": {
+        "zh": "雪地年表",
+        "en": "Winter Index",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双线年鉴标题，纸色刊头衔接下方阅读进度。适合冬日总结。",
+        "en": "A double-rule almanac heading for winter recaps. A paper masthead and a reading line follow the speaker.",
+        "locales": {}
+      },
+      "tags": [
+        "recap",
+        "annual",
+        "winter recaps",
+        "folio"
+      ],
+      "category": "general",
+      "order": 200,
+      "sha256": "c6275ff72e96a69056f426124d5384334b82ea8b281d8ea7b34ab9b79d4d304a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_index-1.0.0.zip",
+      "size_bytes": 269511,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_index-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_index-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/winter_index-1.0.0.preview.webm"
+    },
+    {
+      "id": "field_voice",
+      "version": "1.0.0",
+      "name": {
+        "zh": "花间讲堂",
+        "en": "Field Voice",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "粗细交替的两段标题，宽银幕构图突出中景动作。适合自然讲解。",
+        "en": "A headline that swaps weights halfway for garden science. A wide film aperture keeps the action in the middle.",
+        "locales": {}
+      },
+      "tags": [
+        "creator",
+        "podcast",
+        "garden science",
+        "wide"
+      ],
+      "category": "interview",
+      "order": 201,
+      "sha256": "08dded49d92b35bdf6c95f5e26027593a88d10759e8c128a5725f3494dfe8541",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_voice-1.0.0.zip",
+      "size_bytes": 255143,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_voice-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_voice-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_voice-1.0.0.preview.webm"
+    },
+    {
+      "id": "horizon_cinema",
+      "version": "1.0.0",
+      "name": {
+        "zh": "地平线剧场",
+        "en": "Horizon Cinema",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "快门展开的片尾式题名，署名行衔接浅色字幕栏。适合跨年现场。",
+        "en": "A closing credit that opens like a shutter for firework films. An inset byline leads into a light caption column.",
+        "locales": {}
+      },
+      "tags": [
+        "outdoors",
+        "cinema",
+        "firework films",
+        "deck"
+      ],
+      "category": "general",
+      "order": 202,
+      "sha256": "9290a2e6c3653669a5c9b91864f3951fb9047dbfac99f270359918f582d07ae0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/horizon_cinema-1.0.0.zip",
+      "size_bytes": 265105,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/horizon_cinema-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/horizon_cinema-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/horizon_cinema-1.0.0.preview.webm"
+    },
+    {
+      "id": "market_postcard",
+      "version": "1.0.0",
+      "name": {
+        "zh": "市集明信片",
+        "en": "Market Postcard",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "斜行手写题字，暖色漏光托住下方题记。适合圣诞市集。",
+        "en": "A handwritten dedication for Christmas market. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "letter",
+        "story",
+        "Christmas market",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 203,
+      "sha256": "c7f6cb910f41b26ef9f6b00aacf5c2a50787ac93b443d17ecf743708879d78c2",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.zip",
+      "size_bytes": 379884,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.preview.webm"
+    },
+    {
+      "id": "inside_glass",
+      "version": "1.0.0",
+      "name": {
+        "zh": "炉边访谈",
+        "en": "Inside Glass",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双行衬线刊头，片名从正中升起，露出主体。适合匠人访谈。",
+        "en": "A two-line editorial headline for maker interviews. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "essay",
+        "interview",
+        "maker interviews",
+        "rise"
+      ],
+      "category": "interview",
+      "order": 204,
+      "sha256": "6253c8ba5e52f26ccb8ef1268ac73005bf7d72d6440693c932ce7efbda2157cb",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.zip",
+      "size_bytes": 262716,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.preview.webm"
+    },
+    {
+      "id": "night_launch",
+      "version": "1.0.0",
+      "name": {
+        "zh": "夜间点火",
+        "en": "Night Launch",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "斜切加速入场，细线随字幕节奏切换。适合火箭升空。",
+        "en": "A fast diagonal entrance for rocket launches. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "sport",
+        "action",
+        "rocket launches",
+        "spine"
+      ],
+      "category": "general",
+      "order": 205,
+      "sha256": "6df22ee5bc43914492594764bb30faef66ddef7b467594782de08b8c62e4a5da",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.zip",
+      "size_bytes": 294455,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.preview.webm"
+    },
+    {
+      "id": "yellow_study",
+      "version": "1.0.0",
+      "name": {
+        "zh": "黄玫瑰习作",
+        "en": "Yellow Study",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "细体片名缓入，暖色漏光托住下方题记。适合花卉特写。",
+        "en": "A wide title fading into the frame for flower studies. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "lifestyle",
+        "portrait",
+        "flower studies",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 206,
+      "sha256": "e07a98d2ccf69f5aa71ca9851755b6b818f8fb00b7bcb476e821d6ef2b34cf23",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.zip",
+      "size_bytes": 213793,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.preview.webm"
+    },
+    {
+      "id": "station_letter",
+      "version": "1.0.0",
+      "name": {
+        "zh": "站台信笺",
+        "en": "Station Letter",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "逐字展开的电报，片名从正中升起，露出主体。适合通勤观察。",
+        "en": "A typewriter reveal for commuter stories. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "journal",
+        "commuter stories",
+        "rise"
+      ],
+      "category": "general",
+      "order": 207,
+      "sha256": "3c664cff8b7438dd857ae7b6676269ef526f2cb34154d87469c702ed6aa141dd",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.zip",
+      "size_bytes": 286180,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.preview.webm"
+    },
+    {
+      "id": "village_noel",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞小镇",
+        "en": "Village Noel",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "莓红叠印与奶白斜体，细线随字幕节奏切换。适合圣诞街景。",
+        "en": "A double impression in cranberry and cream for Christmas walks. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "holiday",
+        "celebration",
+        "Christmas walks",
+        "spine"
+      ],
+      "category": "general",
+      "order": 208,
+      "sha256": "ee90b731afd13ab2f37f7f34276fd8c23e52aa58ee82b5f0bd4bc3d56df988ca",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.zip",
+      "size_bytes": 282272,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.preview.webm"
+    },
+    {
+      "id": "sugar_slope",
+      "version": "1.0.0",
+      "name": {
+        "zh": "雪坡骑行",
+        "en": "Sugar Slope",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双向错行标题，暖色漏光托住下方题记。适合冬季运动。",
+        "en": "A split headline on opposite margins for snow cycling. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "city",
+        "street",
+        "snow cycling",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 209,
+      "sha256": "0bc50b30491da55720b69df3476dc06e43d493b1e2ed7cd13d512a3cad0a040e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.zip",
+      "size_bytes": 326778,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.preview.webm"
+    },
+    {
+      "id": "espresso_glow",
+      "version": "1.0.0",
+      "name": {
+        "zh": "浓缩微光",
+        "en": "Espresso Glow",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "柔光斜体片名，片名从正中升起，露出主体。适合咖啡萃取。",
+        "en": "A softly lit italic title for coffee science. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "night",
+        "recap",
+        "coffee science",
+        "rise"
+      ],
+      "category": "general",
+      "order": 210,
+      "sha256": "c774805537197b2899ba64f7a710d13f388e33917a8597eca796b11ad32a1c09",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.zip",
+      "size_bytes": 283299,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.preview.webm"
+    },
+    {
+      "id": "bridge_scale",
+      "version": "1.0.0",
+      "name": {
+        "zh": "桥梁尺度",
+        "en": "Bridge Scale",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "序号与纤细标题，细线随字幕节奏切换。适合工程讲解。",
+        "en": "An indexed caption with a running counter for bridge design. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "science",
+        "explain",
+        "bridge design",
+        "spine"
+      ],
+      "category": "general",
+      "order": 211,
+      "sha256": "1c433ca9d5b752bcc59c28c04b8a872171b08833499e23235078f6012eb4cde0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.zip",
+      "size_bytes": 286020,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.preview.webm"
+    },
+    {
+      "id": "holiday_dough",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞面团",
+        "en": "Holiday Dough",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖色食谱刊头与细线，暖色漏光托住下方题记。适合节日食谱。",
+        "en": "A warm cookbook title and fine rule for holiday recipes. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "food",
+        "tutorial",
+        "holiday recipes",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 212,
+      "sha256": "6e50f8368be74984aabf50ded4f6bba746ca7c80228af614b686f5646eedb288",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.zip",
+      "size_bytes": 379320,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.preview.webm"
+    },
+    {
+      "id": "rain_gallery",
+      "version": "1.0.0",
+      "name": {
+        "zh": "水珠展厅",
+        "en": "Rain Gallery",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "展签式落款，片名从正中升起，露出主体。适合光影试验。",
+        "en": "A museum-style hanging label for water studies. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "art",
+        "culture",
+        "water studies",
+        "rise"
+      ],
+      "category": "general",
+      "order": 213,
+      "sha256": "4eff18f8ef0341b35586292122f519cadef503316175a55db8743e4a4d34dd3a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.zip",
+      "size_bytes": 304551,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.preview.webm"
+    },
+    {
+      "id": "coal_line",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蒸汽支线",
+        "en": "Coal Line",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "横向滑入的站名，细线随字幕节奏切换。适合铁路纪实。",
+        "en": "Sliding destination type for rail journeys. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "travel",
+        "transit",
+        "rail journeys",
+        "spine"
+      ],
+      "category": "general",
+      "order": 214,
+      "sha256": "9ed62d42965f70e3a3161d6e7a561d4ea82f749d861866a696129fe9c71b2569",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.zip",
+      "size_bytes": 323460,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.preview.webm"
+    },
+    {
+      "id": "wing_tide",
+      "version": "1.0.0",
+      "name": {
+        "zh": "悬停瞬间",
+        "en": "Wing Tide",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双行标题轻缓错开，暖色漏光托住下方题记。适合鸟类特写。",
+        "en": "Two lines drifting apart for bird watching. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "ocean",
+        "nature",
+        "bird watching",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 215,
+      "sha256": "82bf43bbc8aff0fae1aab50e2f1e927a0e15ae122068268f84d9c7983e2e8ba5",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.zip",
+      "size_bytes": 295317,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.preview.webm"
+    },
+    {
+      "id": "tarmac_motion",
+      "version": "1.0.0",
+      "name": {
+        "zh": "地面滑行",
+        "en": "Tarmac Motion",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首拍弹入的粗斜体，片名从正中升起，露出主体。适合滑板教学。",
+        "en": "A quick scale accent on the opening beat for board skills. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "sport",
+        "hook",
+        "board skills",
+        "rise"
+      ],
+      "category": "general",
+      "order": 216,
+      "sha256": "8267d95d9c676a5b611fef2e5d5b38457df7561478a7621f39c6cdf17ae2e6b6",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.zip",
+      "size_bytes": 282974,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.preview.webm"
+    },
+    {
+      "id": "cafe_exchange",
+      "version": "1.0.0",
+      "name": {
+        "zh": "咖啡馆问答",
+        "en": "Cafe Exchange",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "引语式开题，细线随字幕节奏切换。适合咖啡技巧。",
+        "en": "Opening quotation marks around the subject for barista tips. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "interview",
+        "quote",
+        "barista tips",
+        "spine"
+      ],
+      "category": "interview",
+      "order": 217,
+      "sha256": "feab79c8a6e373733ddbc757e46795bfffd7301a3a187767c93d4fefecb66fd6",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.zip",
+      "size_bytes": 328092,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.preview.webm"
+    },
+    {
+      "id": "field_stroke",
+      "version": "1.0.0",
+      "name": {
+        "zh": "风车速写",
+        "en": "Field Stroke",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "手写刷字与划线，暖色漏光托住下方题记。适合风场观察。",
+        "en": "A brush title with a drawn underline for wind farms. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "craft",
+        "process",
+        "wind farms",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 218,
+      "sha256": "a6905ad47543e409669e48f360bed403844ce877de3256b49b89a2f6f83bc060",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.zip",
+      "size_bytes": 312462,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.preview.webm"
+    },
+    {
+      "id": "snow_reel",
+      "version": "1.0.0",
+      "name": {
+        "zh": "雪夜胶片",
+        "en": "Snow Reel",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "从中央揭开的影院片名，片名从正中升起，露出主体。适合冬夜影像。",
+        "en": "A marquee title revealed from the center for snow stories. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "film",
+        "retrospective",
+        "snow stories",
+        "rise"
+      ],
+      "category": "general",
+      "order": 219,
+      "sha256": "e050a5cd7054cbe149ac38a56c134908ddeb37e5d9cad026e537e39037d31c54",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.zip",
+      "size_bytes": 296336,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.preview.webm"
+    },
+    {
+      "id": "valley_air",
+      "version": "1.0.0",
+      "name": {
+        "zh": "山谷远景",
+        "en": "Valley Air",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "上升标题与水平长线，细线随字幕节奏切换。适合城市远眺。",
+        "en": "A rising title with an extended horizon for landscape films. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "landscape",
+        "slow",
+        "landscape films",
+        "spine"
+      ],
+      "category": "general",
+      "order": 220,
+      "sha256": "0c8c0729d934199b2d52df228e09be62346b2ba121f7c503f3a692d69731425f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.zip",
+      "size_bytes": 305293,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.preview.webm"
+    },
+    {
+      "id": "orbital_signal",
+      "version": "1.0.0",
+      "name": {
+        "zh": "轨道信号",
+        "en": "Orbital Signal",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "扫描揭示的实验题目，暖色漏光托住下方题记。适合地球观测。",
+        "en": "A precise scan across the subject line for Earth from orbit. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "engineering",
+        "lab",
+        "Earth from orbit",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 221,
+      "sha256": "ae7e6dd92775a8007e0ca60bc68c38169d3910f4e59975ea1322bf5421d50787",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.zip",
+      "size_bytes": 282603,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.preview.webm"
+    },
+    {
+      "id": "old_crossing",
+      "version": "1.0.0",
+      "name": {
+        "zh": "旧桥记忆",
+        "en": "Old Crossing",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首字放大与正体署名，片名从正中升起，露出主体。适合城市建筑。",
+        "en": "A large initial and an upright byline for bridge stories. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "history",
+        "editorial",
+        "bridge stories",
+        "rise"
+      ],
+      "category": "general",
+      "order": 222,
+      "sha256": "b246522def7a9b74376cb11d922b086348aa3f70ecc4474330ba907e28835929",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.zip",
+      "size_bytes": 308041,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.preview.webm"
+    },
+    {
+      "id": "honey_light",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蜜色午后",
+        "en": "Honey Light",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "琥珀色漏光与手写标题，细线随字幕节奏切换。适合花间随笔。",
+        "en": "A handwritten title in amber light for nature diaries. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "memories",
+        "season",
+        "nature diaries",
+        "spine"
+      ],
+      "category": "general",
+      "order": 223,
+      "sha256": "fb0764212afe2eac6cd467a00e81c390f597ea4d2a84d6a0a391c70e8e55337c",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.zip",
+      "size_bytes": 290290,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.preview.webm"
+    },
+    {
+      "id": "current_run",
+      "version": "1.0.0",
+      "name": {
+        "zh": "水面疾行",
+        "en": "Current Run",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "首词的运动残影，暖色漏光托住下方题记。适合快艇航拍。",
+        "en": "An echo trailing the leading word for speedboat shots. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "music",
+        "motion",
+        "speedboat shots",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 224,
+      "sha256": "45aef4857f8944eaea18914f84d793458ee2ca849b0e9a690665aff01525098b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.zip",
+      "size_bytes": 312976,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.preview.webm"
+    },
+    {
+      "id": "pastry_break",
+      "version": "1.0.0",
+      "name": {
+        "zh": "手作午歇",
+        "en": "Pastry Break",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "错位阴影与圆润手写体，片名从正中升起，露出主体。适合面包塑形。",
+        "en": "Offset shadow on a soft script for bread shaping. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "weekend",
+        "vlog",
+        "bread shaping",
+        "rise"
+      ],
+      "category": "general",
+      "order": 225,
+      "sha256": "395796a634502330c4e7731d644c06a7c6dcb7a84426798240dd010d16f2d048",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.zip",
+      "size_bytes": 249991,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.preview.webm"
+    },
+    {
+      "id": "wild_lens",
+      "version": "1.0.0",
+      "name": {
+        "zh": "野外镜头",
+        "en": "Wild Lens",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "取景边角与实时时码，细线随字幕节奏切换。适合野生动物。",
+        "en": "A focus window and elapsed time for sea otters. A slim beat marker guides the eye to the next phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "documentary",
+        "field",
+        "sea otters",
+        "spine"
+      ],
+      "category": "general",
+      "order": 226,
+      "sha256": "24e013347bd495224a24bbd33ff1de2c9b5cc810688f42c50249c00b5eb8cde2",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.zip",
+      "size_bytes": 296977,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.preview.webm"
+    },
+    {
+      "id": "holiday_book",
+      "version": "1.0.0",
+      "name": {
+        "zh": "节日画册",
+        "en": "Holiday Book",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "双线年鉴标题，暖色漏光托住下方题记。适合新年焰火。",
+        "en": "A double-rule almanac heading for holiday recap. A lower dedication sits inside a warm light leak.",
+        "locales": {}
+      },
+      "tags": [
+        "recap",
+        "annual",
+        "holiday recap",
+        "sunset"
+      ],
+      "category": "general",
+      "order": 227,
+      "sha256": "719316387bafd85b5113614cf6f115560c2ab50d5c7ce09994f6bb12a34c329d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.zip",
+      "size_bytes": 277540,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.preview.webm"
+    },
+    {
+      "id": "after_train",
+      "version": "1.0.0",
+      "name": {
+        "zh": "末班车以后",
+        "en": "After Train",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "粗细交替的两段标题，片名从正中升起，露出主体。适合街道延时。",
+        "en": "A headline that swaps weights halfway for city timelapse. The centered hook rises to reveal the subject.",
+        "locales": {}
+      },
+      "tags": [
+        "creator",
+        "podcast",
+        "city timelapse",
+        "rise"
+      ],
+      "category": "interview",
+      "order": 228,
+      "sha256": "285e80dc34e1795cc3c6c1d93d8a9ebb2f985d6359b7d82d0445842a93a8e869",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.zip",
+      "size_bytes": 305654,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.preview.webm"
     }
   ]
 }
