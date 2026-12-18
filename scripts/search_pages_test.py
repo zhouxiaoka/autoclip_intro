@@ -108,19 +108,13 @@ class SearchPages(unittest.TestCase):
         for p in (ROOT/'en').rglob('index.html'):
             self.assertNotIn('https://autoclip.tv/img/og.png', p.read_text(), str(p))
 
-    def test_all_70_template_seo_pages_are_unique_indexed_and_paired(self):
+    def test_all_107_template_seo_pages_are_unique_indexed_and_paired(self):
         from xml.etree import ElementTree
         data = json.loads((ROOT/'data/templates-seo.json').read_text())
         catalog = json.loads((ROOT/'data/templates-catalog.json').read_text())
-        self.assertEqual(len(data['templates']), 70)
-        self.assertEqual(len(catalog['templates']), 65)
-        retired = {'streamer_split', 'xhs_note', 'garden_vlog', 'red_white_kinetic'}
-        self.assertFalse(retired & {t['id'] for t in data['templates']})
-        self.assertFalse(retired & {t['id'] for t in catalog['templates']})
+        self.assertEqual(len(data['templates']), 107)
+        self.assertEqual(len(catalog['templates']), 102)
         urls = {x.text for x in ElementTree.parse(ROOT/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
-        for rid in retired:
-            self.assertNotIn(f'https://autoclip.tv/templates/{rid}/', urls)
-            self.assertNotIn(f'https://autoclip.tv/en/templates/{rid}/', urls)
         en_titles, zh_titles, en_descs = set(), set(), set()
         for tpl in data['templates']:
             tid = tpl['id']
@@ -144,9 +138,9 @@ class SearchPages(unittest.TestCase):
                 self.assertTrue(any(x['@type'] == 'FAQPage' and len(x['mainEntity']) >= 2 for x in graph))
                 if tpl['source'] == 'catalog':
                     self.assertTrue(any(x['@type'] == 'VideoObject' for x in graph))
-        self.assertEqual(len(en_titles), 70)
-        self.assertEqual(len(zh_titles), 70)
-        self.assertEqual(len(en_descs), 70)
+        self.assertEqual(len(en_titles), 107)
+        self.assertEqual(len(zh_titles), 107)
+        self.assertEqual(len(en_descs), 107)
 
     def test_spanish_lean_3_page_pilot_is_complete_and_strictly_bounded(self):
         from xml.etree import ElementTree
@@ -205,8 +199,8 @@ class SearchPages(unittest.TestCase):
             self.assertEqual(app['offers']['price'], '0')
             item_list = next(x for x in graph if x['@type'] == 'ItemList')
             self.assertEqual(item_list['url'], f'https://autoclip.tv/{prefix}templates/')
-            self.assertEqual(item_list['numberOfItems'], 70)
-            self.assertEqual(len(item_list['itemListElement']), 70)
+            self.assertEqual(item_list['numberOfItems'], 107)
+            self.assertEqual(len(item_list['itemListElement']), 107)
             self.assertTrue(all(el['url'].startswith(f'https://autoclip.tv/{prefix}templates/') for el in item_list['itemListElement']))
             faq = next(x for x in graph if x['@type'] == 'FAQPage')
             self.assertEqual(faq['inLanguage'], in_lang)

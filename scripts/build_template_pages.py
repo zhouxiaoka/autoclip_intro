@@ -1,4 +1,4 @@
-"""Build 70 individual bilingual template SEO pages (65 curated catalog + 5 offline built-in) from data/templates-seo.json.
+"""Build individual bilingual template SEO pages (102 cloud + 5 offline built-in = 107) from data/templates-seo.json.
 
 Generates crawlable static zh/en HTML at:
   - templates/<id>/index.html
@@ -18,8 +18,8 @@ SITE = 'https://autoclip.tv/'
 DATA_PATH = ROOT / 'data/templates-seo.json'
 
 SOCIAL_IMAGE = {
-    'zh': SITE + 'img/og.png',
-    'en': SITE + 'img/og-en.png',
+    'zh': SITE + 'img/og-templates-zh.png',
+    'en': SITE + 'img/og-templates-en.png',
 }
 
 USE_CASE_LABELS = {
@@ -78,7 +78,7 @@ UI = {
         'back': '‹ 模板广场',
         'download': '免费下载桌面端',
         'nav_dl': '下载',
-        'all_tpl': '浏览全部 65+ 款模板',
+        'all_tpl': '浏览全部 100+ 套风格',
         'cli_label': 'CLI / Agent 一键使用',
         'copy': '复制',
         'copied': '已复制',
@@ -119,7 +119,7 @@ UI = {
         'back': '‹ Template Gallery',
         'download': 'Download Desktop (Free)',
         'nav_dl': 'Download',
-        'all_tpl': 'Browse All 65+ Templates',
+        'all_tpl': 'Browse All 100+ Styles',
         'cli_label': 'Run via CLI / Agent in one command',
         'copy': 'Copy',
         'copied': 'Copied',
@@ -248,7 +248,9 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
     if s.get('subject_layer'):
         rt_text += u['depth_yes']
     framing_text = FRAMING_LABEL.get(s['framing'], FRAMING_LABEL['full_face'])[lang]
-    if tpl['id'] == 'streamer_pip':
+    if tpl['id'] == 'streamer_split':
+        framing_text = '上下两路实况分屏 + 紫色中缝承载双语字幕' if not is_en else 'Split dual live views separated by a violet bilingual caption seam'
+    elif tpl['id'] == 'streamer_pip':
         framing_text = '100% 满屏沉浸竖屏游戏 + 360px 圆角悬浮主播窗' if not is_en else '100% full-bleed vertical gameplay + 360px rounded floating cam'
     safe_text = SAFE_AREA_LABEL.get(s['safe_area'], SAFE_AREA_LABEL['tiktok'])[lang]
     fonts_text = ', '.join(s.get('fonts') or ['System Sans'])
@@ -259,8 +261,8 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
     if tpl.get('preview_mp4_url'):
         preview_html = (
             '<div class="f-preview-frame">'
-            f'<video controls playsinline preload="metadata" poster="{e(tpl["poster_url"])}?v=65">'
-            f'<source src="{e(tpl["preview_mp4_url"])}?v=65" type="video/mp4">'
+            f'<video controls playsinline preload="metadata" poster="{e(tpl["poster_url"])}?v=102">'
+            f'<source src="{e(tpl["preview_mp4_url"])}?v=102" type="video/mp4">'
             '</video></div>'
             f'<p class="f-preview-cap">{e(u["preview_cap_catalog"])}</p>'
         )

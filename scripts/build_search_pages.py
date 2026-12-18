@@ -19,6 +19,8 @@ SOCIAL_IMAGE_ZH = SITE + 'img/og.png'
 SOCIAL_IMAGE_ALT_ZH = 'AutoClip — 一个链接，一键出片的开源 AI 视频剪辑工具'
 SOCIAL_IMAGE_EN = SITE + 'img/og-en.png'
 SOCIAL_IMAGE_ALT_EN = 'AutoClip — Turn long videos & streams into clips, automatically'
+SOCIAL_IMAGE_TPL_ZH = SITE + 'img/og-templates-zh.png'
+SOCIAL_IMAGE_TPL_EN = SITE + 'img/og-templates-en.png'
 SOURCES = ['index.html', 'cases/index.html', 'use-cases/podcast/index.html',
            'use-cases/course/index.html',
            'features/publish/index.html', 'features/auto-cover/index.html',
@@ -137,6 +139,10 @@ class Render(HTMLParser):
                     a['content'] = SOCIAL_IMAGE_EN
                 elif self.language == 'zh' and a.get('content') == SOCIAL_IMAGE_EN:
                     a['content'] = SOCIAL_IMAGE_ZH
+                elif self.language != 'zh' and a.get('content') == SOCIAL_IMAGE_TPL_ZH:
+                    a['content'] = SOCIAL_IMAGE_TPL_EN
+                elif self.language == 'zh' and a.get('content') == SOCIAL_IMAGE_TPL_EN:
+                    a['content'] = SOCIAL_IMAGE_TPL_ZH
             if name in ('og:image:alt', 'twitter:image:alt'):
                 a['content'] = SOCIAL_IMAGE_ALT_ZH if self.language == 'zh' else SOCIAL_IMAGE_ALT_EN
             if name == 'og:url': a['content'] = self.canonical
