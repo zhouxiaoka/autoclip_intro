@@ -259,16 +259,16 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
     # Preview widget
     if tpl.get('preview_mp4_url'):
         preview_html = (
-            '<div class="tpl-preview-frame">'
+            '<div class="f-preview-frame">'
             f'<video controls playsinline preload="metadata" poster="{e(tpl["poster_url"])}?v=b4">'
             f'<source src="{e(tpl["preview_mp4_url"])}?v=b4" type="video/mp4">'
             '</video></div>'
-            f'<p class="tpl-preview-cap">{e(u["preview_cap_catalog"])}</p>'
+            f'<p class="f-preview-cap">{e(u["preview_cap_catalog"])}</p>'
         )
     else:
         preview_html = (
-            f'<div class="tpl-blueprint-frame">{render_blueprint_svg(tpl, lang)}</div>'
-            f'<p class="tpl-preview-cap">{e(u["preview_cap_builtin"])}</p>'
+            f'<div class="f-blueprint-frame">{render_blueprint_svg(tpl, lang)}</div>'
+            f'<p class="f-preview-cap">{e(u["preview_cap_builtin"])}</p>'
         )
 
     # Specs rows
@@ -350,6 +350,11 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
     p_home = f'{rel_root}{"en/" if is_en else ""}'
     p_pub = f'{rel_root}guides/publish/{"?lang=en" if is_en else ""}'
     f = footer_dict
+    nav_start = 'Quickstart' if is_en else '快速上手'
+    nav_tpl = 'Templates' if is_en else '模板库'
+    nav_alt = 'Alternatives' if is_en else '竞品对比'
+    nav_cases = 'Examples' if is_en else '案例库'
+    back_top = 'Back to top ↗' if is_en else '返回顶部 ↗'
 
     return f'''<!DOCTYPE html>
 <html lang="{"en" if is_en else "zh-CN"}" data-static-language="{lang}" data-source-path="{page_route}">
@@ -370,16 +375,11 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
 <meta name="twitter:title" content="{e(d['seo_title'])}">
 <meta name="twitter:description" content="{e(d['meta_desc'])}">
 <meta name="twitter:image" content="{SOCIAL_IMAGE[lang]}">
-<meta name="theme-color" content="#F6F5F3">
+<meta name="theme-color" content="#f8f6ef">
 <link rel="icon" type="image/svg+xml" href="{rel_root}logo.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="{rel_root}favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{rel_root}apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="{fonts_href}" rel="stylesheet" media="print" onload="this.media=&#x27;all&#x27;">
-<link rel="stylesheet" href="{rel_root}tokens.css">
-<link rel="stylesheet" href="{rel_root}assets/home.css?v=2026-10-02-player">
-<link rel="stylesheet" href="{rel_root}assets/article.css">
+<link rel="stylesheet" href="{rel_root}assets/folio/subpage.css?v=2026-12-18">
 <link rel="alternate" hreflang="zh-CN" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
@@ -388,132 +388,152 @@ def render_page(tpl: dict, by_id: dict[str, dict], lang: str, footer_dict: dict[
 {json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=2)}
 </script>
 </head>
-<body class="paper-article">
-<div class="footer-reveal" aria-hidden="true">
-  <img src="{rel_root}assets/art/reveal-01-camera.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  <img src="{rel_root}assets/art/reveal-02-wash.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  <img src="{rel_root}assets/art/reveal-03-scissors.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  <img src="{rel_root}assets/art/reveal-04-stamp.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  <img src="{rel_root}assets/art/reveal-05-lens.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  <img src="{rel_root}assets/art/reveal-06-clips.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
-</div>
-<div class="site-flow">
-<header class="nav">
-  <div class="container nav-in">
-    <a class="brand serif" href="{home_href}" aria-label="AutoClip"><img src="{rel_root}logo.svg" alt="">AutoClip</a>
-    <div class="nav-right">
-      <div id="ac-docsearch" class="nav-docsearch"></div>
-      <div class="lang">
-        <select id="language" aria-label="Language / 语言">
-          <option value="zh" lang="zh-CN"{" selected" if not is_en else ""}>简体中文</option>
-          <option value="en" lang="en"{" selected" if is_en else ""}>English</option>
-        </select>
-      </div>
-      <a class="btn btn-primary btn-sm" href="{home_href}#download">{e(u['nav_dl'])}</a>
-    </div>
+<body>
+<header class="f-head" id="top">
+  <a class="f-logo" href="{home_href}" aria-label="AutoClip"><img src="{rel_root}assets/folio/media/logo.svg" alt="">AutoClip</a>
+  <nav class="f-nav" aria-label="{"Main navigation" if is_en else "主导航"}">
+    <a href="{p_home}guides/first-clips/">{nav_start}</a>
+    <a href="{gallery_href}" aria-current="page">{nav_tpl}</a>
+    <a href="{p_home}alternatives/">{nav_alt}</a>
+    <a href="{p_home}cases/">{nav_cases}</a>
+    <a href="{rel_root}sponsors/">Sponsors</a>
+  </nav>
+  <div class="f-navend">
+    <a class="f-gh" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+    <select id="language" class="f-lang" aria-label="Language / 语言">
+      <option value="zh" lang="zh-CN"{" selected" if not is_en else ""}>简体中文</option>
+      <option value="en" lang="en"{" selected" if is_en else ""}>English</option>
+    </select>
+    <a class="f-btn f-btn-sm" href="{home_href}#download">{e(u['nav_dl'])}</a>
+    <button type="button" class="f-menu" aria-label="Menu" onclick="document.querySelector('.f-nav').classList.toggle('open')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+    </button>
   </div>
 </header>
-<main class="article-main paper-main">
-  <article class="container article-content tpl-detail-content">
-    <div class="tpl-detail-hero">
+<main class="f-article-main">
+  <article class="f-article f-article-wide">
+    <div class="f-tpl-hero">
       <div>
-        <a class="back" href="{gallery_href}">{e(u['back'])}</a>
-        <div class="tpl-detail-meta">{e(eyebrow)}</div>
+        <a class="f-back" href="{gallery_href}">{e(u['back'])}</a>
+        <div class="f-issue"><span>{e(eyebrow)}</span></div>
         <h1>{e(d['h1'])}</h1>
-        <p class="lede">{e(d['lede'])}</p>
-        <div class="tpl-cli-box">
-          <span class="tpl-cli-label">{e(u['cli_label'])}</span>
-          <div class="tpl-cli-row">
+        <p class="f-lede">{e(d['lede'])}</p>
+        <div class="f-cli-box">
+          <span class="f-cli-label">{e(u['cli_label'])}</span>
+          <div class="f-cli-row">
             <code id="tplCliCmd">{e(cli_cmd)}</code>
-            <button type="button" class="tpl-cli-copy" id="tplCopyBtn" data-copy-ok="{e(u['copied'])}" data-copy-idle="{e(u['copy'])}">{e(u['copy'])}</button>
+            <button type="button" class="f-cli-copy" id="tplCopyBtn" data-copy-ok="{e(u['copied'])}" data-copy-idle="{e(u['copy'])}">{e(u['copy'])}</button>
           </div>
         </div>
-        <div class="inner-cta">
-          <a class="btn btn-primary btn-sm" href="{home_href}#download">{e(u['download'])}</a>
-          <a class="btn btn-secondary btn-sm" href="{gallery_href}">{e(u['all_tpl'])}</a>
+        <div class="f-article-cta">
+          <a class="f-btn f-btn-sm" href="{home_href}#download">{e(u['download'])}</a>
+          <a class="f-btn-outline f-btn-sm" href="{gallery_href}">{e(u['all_tpl'])}</a>
         </div>
       </div>
-      <div class="tpl-detail-preview">
+      <div class="f-tpl-preview">
         {preview_html}
       </div>
     </div>
 
-    <section class="article-section" id="design">
+    <section class="f-article-sec is-major" id="design">
       <h2>{e(u['design_h'])}</h2>
       <p>{e(d['design_breakdown'])}</p>
     </section>
 
-    <section class="article-section" id="specs">
+    <section class="f-article-sec" id="specs">
       <h2>{e(u['specs_h'])}</h2>
-      <div class="article-table-wrap">
-        <table class="article-table">
+      <div class="f-table-wrap">
+        <table class="f-table">
           <thead><tr><th scope="col">{e(u['specs_c0'])}</th><th scope="col">{e(u['specs_c1'])}</th></tr></thead>
           <tbody>{rows_html}</tbody>
         </table>
       </div>
     </section>
 
-    <section class="article-section" id="fit">
+    <section class="f-article-sec" id="fit">
       <h2>{e(u['fit_h'])}</h2>
-      <div class="tpl-fit-grid">
-        <div class="tpl-fit-col">
+      <div class="f-fit-grid">
+        <div class="f-fit-col">
           <h3>{e(u['best_h'])}</h3>
-          <ul class="article-list">{best_lis}</ul>
+          <ul class="f-list">{best_lis}</ul>
         </div>
-        <div class="tpl-fit-col">
+        <div class="f-fit-col">
           <h3>{e(u['avoid_h'])}</h3>
-          <ul class="article-list">{avoid_lis}</ul>
+          <ul class="f-list">{avoid_lis}</ul>
         </div>
       </div>
     </section>
 
-    <section class="article-section" id="tips">
+    <section class="f-article-sec" id="tips">
       <h2>{e(u['tips_h'])}</h2>
-      <ol class="article-steps">{tips_lis}</ol>
+      <ol class="f-ordered">{tips_lis}</ol>
     </section>
 
-    <section class="article-section" id="faq">
+    <section class="f-article-sec is-major" id="faq">
       <h2>{e(u['faq_h'])}</h2>
-      <div class="article-faq">{faq_html}</div>
+      <div class="f-article-faq">{faq_html}</div>
     </section>
 
-    <nav class="article-related">
-      <h2>{e(u['rel_h'])}</h2>
-      <div class="tpl-rel-grid">{"".join(rel_cards)}</div>
-      <a href="{uc_href}" style="margin-top:12px;">{e(uc_label)}</a>
-      <a href="{gallery_href}">{e(u['all_tpl'])}</a>
+    <nav class="f-related">
+      <div class="f-folio"><span class="f-folio-left">{e(u['rel_h'])}</span></div>
+      <div class="f-rel-grid">{"".join(rel_cards)}</div>
+      <div class="f-related-links">
+        <a href="{uc_href}">{e(uc_label)}</a>
+        <a href="{gallery_href}">{e(u['all_tpl'])}</a>
+      </div>
     </nav>
   </article>
 </main>
-<footer class="footer site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-      <div class="fcol"><h3 data-f="h.product">{e(f['h.product'])}</h3><a href="{p_home}#how" data-f="oneclick">{e(f['oneclick'])}</a><a href="{p_home}cases/" data-f="cases">{e(f['cases'])}</a><a href="{p_home}#numbers" data-f="numbers">{e(f['numbers'])}</a><a href="{p_home}#download" data-f="download">{e(f['download'])}</a><a href="https://github.com/zhouxiaoka/autoclip/releases" target="_blank" rel="noopener" data-f="releases">{e(f['releases'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CHANGELOG.md" target="_blank" rel="noopener" data-f="changelog">{e(f['changelog'])}</a></div>
-      </div>
-      <nav class="footer-links" aria-label="{"Footer" if is_en else "页脚"}">
-      <div class="fcol"><h3 data-f="h.uses">{e(f['h.uses'])}</h3><a href="{p_home}use-cases/podcast/" data-f="podcast">{e(f['podcast'])}</a><a href="{p_home}use-cases/course/" data-f="course">{e(f['course'])}</a><a href="{p_home}features/game-streams/" data-f="gamestreams">{e(f['gamestreams'])}</a><a href="{p_home}features/publish/" data-f="publish">{e(f['publish'])}</a><a href="{p_home}features/auto-cover/" data-f="cover">{e(f['cover'])}</a></div>
-      <div class="fcol"><h3 data-f="h.res">{e(f['h.res'])}</h3><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/USER_INSTALLATION_GUIDE.md" target="_blank" rel="noopener" data-f="install">{e(f['install'])}</a><a href="{p_home}guides/first-clips/" data-f="first">{e(f['first'])}</a><a href="{p_home}guides/podcast-to-shorts/" data-f="shortsGuide">{e(f['shortsGuide'])}</a><a href="{p_home}guides/local-vs-cloud/" data-f="choice">{e(f['choice'])}</a><a href="{p_home}blog/" data-f="blog">{e(f['blog'])}</a><a href="{p_pub}" data-f="guide">{e(f['guide'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/MULTI_LLM_PROVIDER_GUIDE.md" target="_blank" rel="noopener" data-f="models">{e(f['models'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/FAQ.md" target="_blank" rel="noopener" data-f="faq">{e(f['faq'])}</a><a href="{rel_root}analytics/" data-f="privacy">{e(f['privacy'])}</a></div>
-      <div class="fcol"><h3 data-f="h.dev">{e(f['h.dev'])}</h3><a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-f="github">{e(f['github'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-f="cli">{e(f['cli'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/DOCKER.md" target="_blank" rel="noopener" data-f="docker">{e(f['docker'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener" data-f="skill">{e(f['skill'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" data-f="contrib">{e(f['contrib'])}</a><a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-f="license">{e(f['license'])}</a></div>
-      <div class="fcol"><h3 data-f="h.comm">{e(f['h.comm'])}</h3><a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-f="discuss">{e(f['discuss'])}</a><a href="https://github.com/zhouxiaoka/autoclip/discussions/new?category=show-and-tell" target="_blank" rel="noopener" data-f="submit">{e(f['submit'])}</a><a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-f="issue">{e(f['issue'])}</a><a href="https://github.com/zhouxiaoka/autoclip/issues/96" target="_blank" rel="noopener" data-f="known">{e(f['known'])}</a><a href="mailto:christine_zhouye@163.com" data-f="contact">{e(f['contact'])}</a></div>
-      </nav>
+<footer class="f-foot site-footer">
+  <div class="f-cols">
+    <div>
+      <b data-f="h.product">{e(f['h.product'])}</b>
+      <a href="{p_home}#how" data-f="oneclick">{e(f['oneclick'])}</a>
+      <a href="{p_home}cases/" data-f="cases">{e(f['cases'])}</a>
+      <a href="{gallery_href}">{nav_tpl}</a>
+      <a href="{p_home}alternatives/">{nav_alt}</a>
+      <a href="{p_home}#download" data-f="download">{e(f['download'])}</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/releases" target="_blank" rel="noopener" data-f="releases">{e(f['releases'])}</a>
     </div>
-    <div class="footer-meta">
-      <div class="footer-social">
-        <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.46-1.1-1.46-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.8c.85.004 1.71.11 2.51.32 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .27.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"></path></svg></a>
-        <a href="mailto:christine_zhouye@163.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg></a>
-      </div>
-      <span data-f="copy">{e(f['copy'])}</span>
+    <div>
+      <b data-f="h.uses">{e(f['h.uses'])}</b>
+      <a href="{p_home}use-cases/podcast/" data-f="podcast">{e(f['podcast'])}</a>
+      <a href="{p_home}use-cases/course/" data-f="course">{e(f['course'])}</a>
+      <a href="{p_home}features/game-streams/" data-f="gamestreams">{e(f['gamestreams'])}</a>
+      <a href="{p_home}features/style-cloner/" data-f="stylecloner">{e(f['stylecloner'])}</a>
+      <a href="{p_home}features/publish/" data-f="publish">{e(f['publish'])}</a>
     </div>
-    <a class="footer-mark" href="{p_home}" aria-label="AutoClip">
-      <svg class="footer-wordmark" viewBox="0 0 920 168" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <text x="460" y="148" text-anchor="middle">AutoClip</text>
-      </svg>
-    </a>
+    <div>
+      <b data-f="h.res">{e(f['h.res'])}</b>
+      <a href="{p_home}guides/first-clips/" data-f="first">{e(f['first'])}</a>
+      <a href="{p_home}guides/podcast-to-shorts/" data-f="shortsGuide">{e(f['shortsGuide'])}</a>
+      <a href="{p_home}guides/local-vs-cloud/" data-f="choice">{e(f['choice'])}</a>
+      <a href="{p_home}blog/" data-f="blog">{e(f['blog'])}</a>
+      <a href="{p_pub}" data-f="guide">{e(f['guide'])}</a>
+      <a href="{rel_root}analytics/" data-f="privacy">{e(f['privacy'])}</a>
+    </div>
+    <div>
+      <b data-f="h.dev">{e(f['h.dev'])}</b>
+      <a href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener" data-f="github">{e(f['github'])}</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/CLI_AND_MCP.md" target="_blank" rel="noopener" data-f="cli">{e(f['cli'])}</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/docs/MULTI_LLM_PROVIDER_GUIDE.md" target="_blank" rel="noopener" data-f="models">{e(f['models'])}</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md" target="_blank" rel="noopener" data-f="skill">{e(f['skill'])}</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/blob/main/LICENSE" target="_blank" rel="noopener" data-f="license">{e(f['license'])}</a>
+    </div>
+    <div>
+      <b data-f="h.comm">{e(f['h.comm'])}</b>
+      <a href="https://github.com/zhouxiaoka/autoclip/discussions" target="_blank" rel="noopener" data-f="discuss">{e(f['discuss'])}</a>
+      <a href="https://github.com/zhouxiaoka/autoclip/issues/new/choose" target="_blank" rel="noopener" data-f="issue">{e(f['issue'])}</a>
+      <a href="{rel_root}sponsors/">Sponsor / Partner</a>
+      <a href="mailto:christine_zhouye@163.com" data-f="contact">{e(f['contact'])}</a>
+    </div>
+  </div>
+  <div class="f-fine">
+    <a class="f-logo" href="#top"><img src="{rel_root}assets/folio/media/logo.svg" alt="">AutoClip</a>
+    <small data-f="copy">{e(f['copy'])}</small>
+    <a href="#top">{back_top}</a>
   </div>
 </footer>
-<div class="footer-reveal-end" aria-hidden="true"></div>
-</div>
 <script>
 document.getElementById('tplCopyBtn')?.addEventListener('click', function () {{
   var cmd = document.getElementById('tplCliCmd')?.textContent || '';
