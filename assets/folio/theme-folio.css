@@ -307,6 +307,121 @@ body.v2 .stage#stage .tpl-card .clip-media { border-radius: 6px !important; }
 .tpl-collections, .tpl-dir, .tpl-faq { border-top: 1.5px solid #2c281e !important; }
 .tpl-col-k { color: #b13419 !important; }
 
+/* Algolia DocSearch trigger aligned to Folio light warm-paper header */
+header.nav .DocSearch-Button {
+  background: #eeebe1 !important;
+  color: #211f1a !important;
+  border: 1px solid #241d1536 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+header.nav .DocSearch-Button:hover {
+  background: #fffdf7 !important;
+  border-color: #211f1a !important;
+  box-shadow: none !important;
+}
+header.nav .DocSearch-Button .DocSearch-Search-Icon,
+header.nav .DocSearch-Button-Placeholder {
+  color: #4e4942 !important;
+}
+header.nav .DocSearch-Button-Key {
+  background: #f8f6ef !important;
+  color: #605c54 !important;
+  box-shadow: inset 0 -1px 0 #241d1536, 0 1px 1px #241d1514 !important;
+}
+
+/* Blog & Research Notes warm-paper Folio conversion (overrides legacy dark blog.css) */
+body.blog-page {
+  --ac-bg: #f8f6ef;
+  --ac-card: #fffdf7;
+  --ac-ink: #211f1a;
+  --ac-sub: #4e4942;
+  --ac-muted: #605c54;
+  --ac-line: #241d1536;
+  --ac-line-2: #241d1522;
+  --ac-thumb: #eeebe1;
+  --ac-accent: #b13419;
+  --ac-cta-bg: #211f1a;
+  --ac-cta-fg: #ffffff;
+  background: #f8f6ef !important;
+  color: #211f1a !important;
+  color-scheme: light !important;
+}
+body.blog-page .nav .container { width: min(89%, 1324px); max-width: 1324px; }
+body.blog-page .blog-wrap { width: min(89%, 1324px); }
+body.blog-page .blog-head h1,
+body.blog-page .post-body h1,
+body.blog-page .post-body h2,
+body.blog-page .post-body h3,
+body.blog-page .blog-card h2,
+body.blog-page .post-pager strong,
+body.blog-page .post-body strong,
+body.blog-page .post-body th {
+  color: #211f1a !important;
+}
+body.blog-page .blog-card:hover h2,
+body.blog-page .post-pager a:hover strong {
+  color: #b13419 !important;
+}
+body.blog-page .blog-head .lede,
+body.blog-page .blog-card p,
+body.blog-page .post-body,
+body.blog-page .post-body p,
+body.blog-page .post-body li,
+body.blog-page .post-body td {
+  color: #2c2822 !important;
+}
+body.blog-page .post-kicker,
+body.blog-page .post-back,
+body.blog-page .post-body .kicker,
+body.blog-page .post-body figcaption,
+body.blog-page .post-body figcaption .credit,
+body.blog-page .toc p,
+body.blog-page .toc a,
+body.blog-page .post-pager span {
+  color: #605c54 !important;
+}
+body.blog-page .tag,
+body.blog-page .blog-head .eyebrow,
+body.blog-page .blog-feed,
+body.blog-page .post-body a,
+body.blog-page .post-back:hover {
+  color: #b13419 !important;
+}
+body.blog-page .post-body a { text-decoration-color: rgba(177, 52, 25, .42) !important; }
+body.blog-page .post-body a:hover { color: #8c2610 !important; }
+body.blog-page .post-body li::marker { color: #b13419 !important; }
+body.blog-page .post-body blockquote {
+  background: #eeebe1 !important;
+  border-left: 3px solid #b13419 !important;
+  border-radius: 4px;
+  padding: 16px 20px !important;
+  color: #211f1a !important;
+}
+body.blog-page .post-body code {
+  color: #211f1a !important;
+  background: #eeebe1 !important;
+}
+body.blog-page .blog-list,
+body.blog-page .blog-card,
+body.blog-page .post-body hr,
+body.blog-page .post-body td,
+body.blog-page .post-pager {
+  border-color: #241d1536 !important;
+}
+body.blog-page .post-body .table-scroll { border-top: 1.5px solid #2c281e !important; }
+body.blog-page .post-body th { border-bottom: 1.5px solid #b13419 !important; }
+body.blog-page .toc-section.is-open > a,
+body.blog-page .toc a:hover {
+  color: #211f1a !important;
+}
+body.blog-page .toc a[aria-current="true"] {
+  color: #b13419 !important;
+  background: #eeebe1 !important;
+  font-weight: 500;
+}
+body.blog-page .toc a[aria-current="true"]::before { background: #e74019 !important; }
+
 /* Unified Folio Footer */
 footer.site-footer {
   background: #f8f6ef !important;

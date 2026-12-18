@@ -750,6 +750,7 @@ def document(page_route, language, title, description, image, zh_url, en_url, js
 <link rel="stylesheet" href="{esc(asset(page_route, 'tokens.css'))}">
 <link rel="stylesheet" href="{esc(asset(page_route, 'assets/home.css?v=2026-10-09-blog'))}">
 <link rel="stylesheet" href="{esc(asset(page_route, 'assets/blog.css?v=2026-10-09-meta'))}">
+<link rel="stylesheet" href="{esc(asset(page_route, 'assets/folio/theme-folio.css?v=2026-12-18'))}">
 <script type="application/ld+json">
 {json.dumps(jsonld, ensure_ascii=False, indent=2)}
 </script>
