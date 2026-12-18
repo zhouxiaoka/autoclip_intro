@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:51:33.361198+00:00",
+  "updated_at": "2026-12-18T17:15:56.672894+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -3946,6 +3946,180 @@
       "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.poster.webp",
       "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.preview.mp4",
       "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ring_tail-1.0.0.preview.webm"
+    },
+    {
+      "id": "abyssal_silk",
+      "version": "1.0.0",
+      "name": {
+        "zh": "深海绸光",
+        "en": "Abyssal Silk",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "细密流线与手写片名随水波舒展，适合水下摄影和舒缓旁白",
+        "en": "Flowing contours and a handwritten title for underwater films and soft narration",
+        "locales": {}
+      },
+      "tags": [
+        "ocean",
+        "underwater",
+        "slow"
+      ],
+      "category": "general",
+      "order": 131,
+      "sha256": "f28f60e1bfcaaa763ecb40a2d7df7e0facf529130249d79074af7d304ef4a7a0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/abyssal_silk-1.0.0.zip",
+      "size_bytes": 359249,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/abyssal_silk-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/abyssal_silk-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/abyssal_silk-1.0.0.preview.webm"
+    },
+    {
+      "id": "ivory_recital",
+      "version": "1.0.0",
+      "name": {
+        "zh": "象牙夜曲",
+        "en": "Ivory Recital",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "装饰艺术风的金色扇面和流动琴键，为音乐会与艺术访谈留出舞台",
+        "en": "A gilded fan and a moving piano keyboard frame recitals and artist interviews",
+        "locales": {}
+      },
+      "tags": [
+        "music",
+        "concert",
+        "culture"
+      ],
+      "category": "general",
+      "order": 132,
+      "sha256": "5db452ecd7d4f1e92a4261685b77e217c3d108fcfd6cc08f4438fddf40739b9c",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_recital-1.0.0.zip",
+      "size_bytes": 276143,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_recital-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_recital-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/ivory_recital-1.0.0.preview.webm"
+    },
+    {
+      "id": "curb_cut",
+      "version": "1.0.0",
+      "name": {
+        "zh": "街角横滑",
+        "en": "Curb Cut",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "钴蓝撕纸和斜体标题夹住横向动作，适合街头运动与训练回放",
+        "en": "Cobalt paper edges and slanted lettering keep wide street action in view",
+        "locales": {}
+      },
+      "tags": [
+        "skate",
+        "sport",
+        "street"
+      ],
+      "category": "general",
+      "order": 133,
+      "sha256": "7631f1d80bafc67806408485562c2fa7b8b7739295c3e969424bbdc8b959814f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_cut-1.0.0.zip",
+      "size_bytes": 286242,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_cut-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_cut-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/curb_cut-1.0.0.preview.webm"
+    },
+    {
+      "id": "flamingo_club",
+      "version": "1.0.0",
+      "name": {
+        "zh": "粉羽舞会",
+        "en": "Flamingo Club",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "糖果色日落和手绘倒影随镜头摇曳，适合旅行短片和动物群像",
+        "en": "A sherbet sunset and rippling reflections for travel diaries and wildlife in motion",
+        "locales": {}
+      },
+      "tags": [
+        "wildlife",
+        "travel",
+        "retro"
+      ],
+      "category": "general",
+      "order": 134,
+      "sha256": "c46082f89fb936584dbeef0fa41038913195b0807a86c58b814a268c620cacc9",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flamingo_club-1.0.0.zip",
+      "size_bytes": 283946,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flamingo_club-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flamingo_club-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/flamingo_club-1.0.0.preview.webm"
+    },
+    {
+      "id": "specimen_book",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蝶翼图谱",
+        "en": "Specimen Book",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "带有铜版蝶翼插画的纸页从下方展开，适合微距观察与自然笔记",
+        "en": "An engraved wing and paper margin for macro studies and natural history",
+        "locales": {}
+      },
+      "tags": [
+        "nature",
+        "macro",
+        "notes"
+      ],
+      "category": "knowledge",
+      "order": 135,
+      "sha256": "75db31aa9cdb4f4084dbe5da0b06e75a841a9927a45ca033e0ad522a96ad0751",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/specimen_book-1.0.0.zip",
+      "size_bytes": 295001,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/specimen_book-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/specimen_book-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/specimen_book-1.0.0.preview.webm"
+    },
+    {
+      "id": "plume_vector",
+      "version": "1.0.0",
+      "name": {
+        "zh": "夜航向量",
+        "en": "Plume Vector",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "橙色轨迹沿俯仰刻度穿过夜空，为工程和航天讲解标记进度",
+        "en": "An amber flight path traces the timeline for engineering and space stories",
+        "locales": {}
+      },
+      "tags": [
+        "engineering",
+        "science",
+        "flight"
+      ],
+      "category": "knowledge",
+      "order": 136,
+      "sha256": "ea2de04a510061e28f7c3bc89e8f3df94b509c9787cbacff8dad05fb560a45df",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.zip",
+      "size_bytes": 302999,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/plume_vector-1.0.0.preview.webm"
     }
   ]
 }
