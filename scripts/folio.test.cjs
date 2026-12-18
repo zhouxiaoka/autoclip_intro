@@ -13,7 +13,7 @@ test('all static entry points keep local release data and load Folio before cons
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
     const html = read(file);
     let last = 0;
-    for (const src of ['folio/translations.js', 'folio/folio.js?v=20261215-2', 'analytics-config.js', 'analytics.js']) {
+    for (const src of ['folio/translations.js?v=20261218-100', 'folio/folio.js?v=20261218-100', 'analytics-config.js', 'analytics.js']) {
       const next = html.indexOf('assets/'+src+'"></script>');
       assert.ok(next > last, file+' '+src);
       last = next;

@@ -179,7 +179,6 @@ code { font-family: var(--mono); font-size: .88em; }
   gap: 16px;
   padding: 17px 0;
   font: 500 13px/1.4 var(--mono);
-  text-transform: uppercase;
   letter-spacing: .035em;
   color: var(--ink);
 }
@@ -205,7 +204,6 @@ code { font-family: var(--mono); font-size: .88em; }
   color: var(--accent);
   border-bottom: 1px solid var(--accent);
   padding-bottom: 1px;
-  text-transform: uppercase;
   letter-spacing: .04em;
 }
 .f-hero h1 {
@@ -314,8 +312,7 @@ code { font-family: var(--mono); font-size: .88em; }
 }
 .f-verdict-k {
   font: 500 12px/1.4 var(--mono);
-  text-transform: uppercase;
-  letter-spacing: .07em;
+  letter-spacing: .015em;
   color: var(--accent);
 }
 .f-verdict p {
@@ -355,7 +352,6 @@ code { font-family: var(--mono); font-size: .88em; }
   padding-bottom: 14px;
   border-bottom: 1px solid var(--rule);
   font: 500 11.5px/1.3 var(--mono);
-  text-transform: uppercase;
   letter-spacing: .05em;
   color: var(--muted);
 }
@@ -521,8 +517,7 @@ code { font-family: var(--mono); font-size: .88em; }
 }
 .f-contact .f-tag {
   font: 500 12px/1.4 var(--mono);
-  text-transform: uppercase;
-  letter-spacing: .08em;
+  letter-spacing: .015em;
   color: var(--accent);
 }
 .f-contact h2 {
@@ -710,8 +705,7 @@ code { font-family: var(--mono); font-size: .88em; }
 .f-verdict-box .f-verdict-k {
   display: block;
   font: 500 12px/1.4 var(--mono);
-  text-transform: uppercase;
-  letter-spacing: .07em;
+  letter-spacing: .015em;
   color: var(--accent);
   margin-bottom: 8px;
 }
@@ -777,7 +771,6 @@ code { font-family: var(--mono); font-size: .88em; }
   padding: 14px 16px 12px 0;
   font: 500 12px/1.4 var(--mono);
   letter-spacing: .04em;
-  text-transform: uppercase;
   color: var(--muted);
   border-bottom: 1px solid var(--rule);
   vertical-align: bottom;
@@ -876,8 +869,7 @@ code { font-family: var(--mono); font-size: .88em; }
 }
 .f-sources h2 {
   font: 500 12px/1.4 var(--mono);
-  letter-spacing: .08em;
-  text-transform: uppercase;
+  letter-spacing: .015em;
   color: var(--accent);
   margin-bottom: 12px;
 }
@@ -957,8 +949,7 @@ code { font-family: var(--mono); font-size: .88em; }
 .f-cli-label {
   display: block;
   font: 500 11.5px/1.4 var(--mono);
-  letter-spacing: .06em;
-  text-transform: uppercase;
+  letter-spacing: .015em;
   color: var(--accent);
   margin-bottom: 8px;
 }
@@ -1014,8 +1005,7 @@ code { font-family: var(--mono); font-size: .88em; }
 .f-fit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 36px; margin-top: 14px; }
 .f-fit-col h3 {
   font: 500 12px/1.4 var(--mono);
-  letter-spacing: .07em;
-  text-transform: uppercase;
+  letter-spacing: .015em;
   color: var(--accent);
   margin: 0 0 8px;
 }

@@ -169,8 +169,7 @@ header.nav .lang select:hover { border-color: #211f1a !important; }
   align-items: center;
   gap: 8px;
   font: 500 12px/1.4 var(--ac-font-mono) !important;
-  letter-spacing: .06em;
-  text-transform: uppercase;
+  letter-spacing: .015em;
   color: #b13419 !important;
 }
 .eyebrow::before {
