@@ -279,10 +279,11 @@ class SyncTemplatesTests(unittest.TestCase):
         base_count = len(cat["templates"])
         max_order = max(int(t.get("order") or 0) for t in cat["templates"])
 
-        # Expand to 520 cloud templates spanning templates-catalog-p2 and templates-catalog-p3 shards
-        target_total = 520
+        # Keep both synthetic shards populated as the live catalog grows past 360 and 520.
+        target_total = max(520, base_count + 2)
+        shard_boundary = base_count + (target_total - base_count) // 2
         for idx in range(base_count, target_total):
-            shard = "templates-catalog-p2" if idx < 360 else "templates-catalog-p3"
+            shard = "templates-catalog-p2" if idx < shard_boundary else "templates-catalog-p3"
             tid = f"shard_style_{idx:04d}"
             order_val = max_order + (idx - base_count) + 1
             cat["templates"].append({
@@ -311,7 +312,7 @@ class SyncTemplatesTests(unittest.TestCase):
                 "preview_webm_url": f"https://github.com/zhouxiaoka/autoclip/releases/download/{shard}/{tid}-1.0.0.preview.webm",
             })
 
-        cat_file = self._write_catalog("sharded_520.json", cat)
+        cat_file = self._write_catalog(f"sharded_{target_total}.json", cat)
         rc = sync_templates.sync(
             site,
             catalog_url=cat_file.as_uri(),
@@ -341,7 +342,7 @@ class SyncTemplatesTests(unittest.TestCase):
             self.assertEqual(fb_list[0]["id"], p3_id)
             self.assertIn(f'"numberOfItems": {target_total + 5}', idx_html)
 
-        # Full catalog JSON holds all 520 templates for async LIVE_CATALOG_URL hydration
+        # Full catalog JSON holds all templates for async LIVE_CATALOG_URL hydration
         synced_cat = json.loads((site / "data/templates-catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(len(synced_cat["templates"]), target_total)
 
