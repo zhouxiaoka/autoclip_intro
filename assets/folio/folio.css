@@ -185,34 +185,30 @@ dialog:has(.studybook){width:min(94vw,113dvh,960px);border-radius:14px;overflow-
 .H .supplement{border-top:1px solid var(--ink);padding:0 0 52px;text-align:left}
 .supplement .reel{margin-top:20px}
 #numbers .stats>div:last-child{font-size:.79em}
-.featureTour{width:100%;background:#211e1a;color:#faf6ea;display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:left;overflow:hidden;border-radius:10px;position:relative;isolation:isolate;padding:5.5% 7%}
+.featureTour{width:100%;background:#211e1a;color:#faf6ea;display:grid;grid-template-columns:44% 56%;align-items:center;text-align:left;overflow:hidden;border-radius:10px;position:relative;isolation:isolate}
 .featureTour:before{position:absolute;content:"";inset:0;z-index:-1;background:url(media/paper.svg);opacity:.045}
 .featureTour:hover{opacity:1}
+.tourIntro{padding:10% 0 10% 14%;z-index:1}
+.tourPoster{display:block;overflow:hidden;mask-image:linear-gradient(to right,transparent,#000 10%)}
+.tourPoster img{display:block;width:100%;height:auto;transition:transform .45s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.featureTour:hover .tourPoster img{transform:scale(1.025)}}
 .tourIntro small{font:12px var(--mono);letter-spacing:.05em}
 .tourIntro>span{display:block;font:clamp(42px,6.2vw,100px)/1.02 var(--display);letter-spacing:-.045em;margin:6% 0}
 .tourIntro b{display:inline-flex;align-items:center;background:#fffdf5;color:var(--ink);padding:14px 18px;border-radius:40px;font-size:14px;font-weight:550;gap:10px}
 .tourIntro svg{width:14px;height:14px}
-.prints{height:100%;position:relative}
-.prints img{width:37%;aspect-ratio:9/16;position:absolute;top:10%;left:31%;transform:rotate(-2deg);border:5px solid #fffdf4;box-shadow:2px 4px 18px #0006;transition:translate .3s;z-index:1}
-.prints img:first-child{left:1%;top:26%;transform:rotate(-14deg);z-index:0}
-.prints img:last-child{left:62%;top:-3%;transform:rotate(10deg);z-index:2}
-.featureTour:hover .prints img{translate:0 -7%}
 @media(max-width:760px){
  .H .picks{gap:10px}.storyname{display:block;font-size:12px}.storyname code{display:block;margin-bottom:5px}
- .featureTour{padding:7% 5%;grid-template-columns:54% 1fr}
+ .featureTour{grid-template-columns:1fr}
+ .tourPoster{grid-row:1;mask-image:none}
+ .tourIntro{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;padding:16px 5% 20px}
+ .tourIntro>span{order:-1;width:100%;margin:0}
  .tourIntro>span{font-size:8.5vw}.tourIntro small{font-size:9px}
  .tourIntro b{font-size:11px;padding:9px 11px;gap:5px}
- .prints img{border:2px solid #fffdf4;width:52%;top:24%}
- .prints img:last-child{top:7%;left:65%}.prints img:first-child{top:40%}
 }
-@media(prefers-reduced-motion:reduce){.prints img{transition:none}}
 
 #cases [data-case="7"] img {transform:scale(1.40);transform-origin:50% 97%}
 #cases [data-case="4"] img {object-position:center 15%}
 .featureTour .tourIntro em{color:#edb680}
-.H .featureTour .prints img:first-child{top:15%}
-.H .featureTour .prints img:nth-child(2){top:2%}
-@media(max-width:760px){.H .featureTour .prints img:first-child{top:19%}.H .featureTour .prints img:nth-child(2){top:12%}}
 @media(max-width:400px){.H .studybook .redtab{font-size:8px}}
 #cases [data-case="4"] img{transform:scale(1.16);transform-origin:50% 0}
 
@@ -221,11 +217,11 @@ dialog:has(.studybook){width:min(94vw,113dvh,960px);border-radius:14px;overflow-
 .H dialog:has(.launchfilm) .close:hover{background:#ffffff20;opacity:1}
 .launchfilm .filmcredit{height:52px;display:flex;align-items:center;gap:16px;padding:0 58px 0 21px;font:12px var(--mono);letter-spacing:.045em}
 .launchfilm .filmcredit small{font:inherit;color:#edb680}
-.launchfilm video{aspect-ratio:16/9;object-fit:contain;width:100%;height:auto;background:#0b0908}
+.launchfilm video{display:block;aspect-ratio:16/9;object-fit:contain;width:100%;height:auto;background:#0b0908}
 .launchfilm .filmfallback{display:block;text-align:center;padding:36px 12px;color:#edb680}
-@media(max-width:760px){
- .H dialog:has(.launchfilm){width:min(97vw,calc((96dvh - 46px) * 1.77778));border-radius:7px}
- .H dialog:has(.launchfilm) .close{top:3px;right:5px}
+@media(max-width:760px),(max-height:500px){
+ .H dialog:has(.launchfilm){max-width:97vw;width:min(97vw,calc((96dvh - 46px) * 1.77778));border-radius:7px}
+ .H dialog:has(.launchfilm) .close{width:44px;height:44px;top:0;right:2px}
  .launchfilm .filmcredit{height:44px;gap:10px;font-size:10px;padding-left:12px}
  .featureTour .tourIntro b{font-size:clamp(10px,2.7vw,13px);padding:10px;gap:5px}
  .featureTour .tourIntro svg{width:11px}
@@ -874,7 +870,7 @@ body:has(.underprint) main{position:relative;z-index:1;background:var(--bg)}
 .localized .deckbar .who{min-width:146px}
 .localized .legend{max-width:100%}
 .localized .legend .guide{font-size:12px;text-align:center;white-space:normal;line-height:1.5}
-.localized .deckbar,.localized .who,.localized .ticket,.localized .pocket,.localized .snapshot,.localized .prints,.localized .fine small,.localized .downloads small,.localized .logo,.localized .gh,.localized .footer-mark,.localized .filmcredit,.localized .samplebook,.localized .terminal,.localized .redtab,.localized .edition .sheets,.localized .phoneprint,.localized .projector,.localized .underprint{direction:ltr;unicode-bidi:isolate}
+.localized .deckbar,.localized .who,.localized .ticket,.localized .pocket,.localized .snapshot,.localized .fine small,.localized .downloads small,.localized .logo,.localized .gh,.localized .footer-mark,.localized .filmcredit,.localized .samplebook,.localized .terminal,.localized .redtab,.localized .edition .sheets,.localized .phoneprint,.localized .projector,.localized .underprint{direction:ltr;unicode-bidi:isolate}
 .localized .deckbar .contactSheet{max-width:125px}
 .localized .indexmenu div{width:max-content}
 .localized .navend{gap:15px}
@@ -921,6 +917,8 @@ body:has(.underprint) main{position:relative;z-index:1;background:var(--bg)}
 .H[dir=rtl]{--sans:Tahoma,"Geeza Pro",Arial,sans-serif;--display:News,"Geeza Pro",Tahoma,serif}
 .H[dir=rtl] .archive{direction:ltr}
 .H[dir=rtl] .guide{direction:rtl}
+.H[dir=rtl] .tourPoster{mask-image:none}
+.H[dir=rtl] .tourIntro{padding-inline:12% 4%}
 .H[dir=rtl] :is(.intro,.featureTour,.split,.bench,.remix,.fine,.cols,#double,.stages button,.slip,.reading,.finder,.finder-list button,.choice-slip,.consent-text,#faq details,#compare>div+div>div,.grid p,.grid small,.slip .item){text-align:start}
 .H[dir=rtl] .indexmenu div{right:0;left:auto}
 .H[dir=rtl] .folio a{margin-right:auto;margin-left:0}

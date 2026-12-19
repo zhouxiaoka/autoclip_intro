@@ -13,7 +13,7 @@ test('all static entry points keep local release data and load Folio before cons
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
     const html = read(file);
     let last = 0;
-    for (const src of ['folio/translations.js?v=20261219-v2', 'folio/folio.js?v=20261219-v2', 'analytics-config.js', 'analytics.js']) {
+    for (const src of ['folio/translations.js?v=20261219-film32', 'folio/folio.js?v=20261219-film32', 'analytics-config.js', 'analytics.js']) {
       const next = html.indexOf('assets/'+src+'"></script>');
       assert.ok(next > last, file+' '+src);
       last = next;
@@ -58,21 +58,26 @@ test('the four featured stories have posters and videos, including both source e
   assert.match(script, /preload="none" src="\/assets\/folio\/media\/lauren-src\.mp4/);
 });
 
-test('the player, search and static fallbacks all advertise the 52-second launch film', () => {
-  assert.match(script, /data-film.*00:52/);
-  assert.match(script, /filmcredit.*00:52/);
-  assert.match(script, /Watch the launch video · 00:52/);
+test('the player, search and static fallbacks all advertise the 32-second launch film', () => {
+  assert.match(script, /data-film.*00:32/);
+  assert.match(script, /filmcredit.*00:32/);
+  assert.match(script, /Watch the launch video · 00:32/);
   assert.ok(!script.includes('00:30') && !catalog.includes('00:30'));
+  assert.ok(!script.includes('00:52') && !catalog.includes('00:52'));
+  assert.match(script, /data-film.*tourPoster.*poster\.webp.*poster\.jpg/);
+  assert.match(script, /launchfilm.*<video playsinline controls preload="metadata".*poster=.*1080p\.mp4/);
   const media = 'assets/video/autoclip-promo-en-';
+  assert.ok(fs.statSync(path.join(root,media+'poster.webp')).size > 1000);
+  assert.ok(fs.statSync(path.join(root,media+'1080p.mp4')).size <= 18000000);
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
     const html = read(file);
     for (const suffix of ['1080p.mp4', '1080p.webm', 'poster.jpg']) {
-      const url = media+suffix+'?v=launch-v7';
+      const url = media+suffix+'?v=launch-32';
       assert.ok(html.includes(url), file+' '+url);
       if (!suffix.endsWith('webm')) assert.ok(script.includes(url));
     }
-    assert.match(html, /data-i18n="film.eyebrow">52/);
-    assert.match(html, /data-i18n="film.fallback">[^<]*52/);
-    assert.doesNotMatch(html, /film\.(?:eyebrow|fallback)['"]:['"][^'"]*(?:30|三十)/);
+    assert.match(html, /data-i18n="film.eyebrow">32/);
+    assert.match(html, /data-i18n="film.fallback">[^<]*32/);
+    assert.doesNotMatch(html, /film\.(?:eyebrow|fallback)['"]:['"][^'"]*(?:30|52|三十)/);
   }
 });
