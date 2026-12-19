@@ -13,7 +13,7 @@ test('all static entry points keep local release data and load Folio before cons
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
     const html = read(file);
     let last = 0;
-    for (const src of ['folio/translations.js?v=20261218-100', 'folio/folio.js?v=20261218-100', 'analytics-config.js', 'analytics.js']) {
+    for (const src of ['folio/translations.js?v=20261218-100-v7', 'folio/folio.js?v=20261218-100-v7', 'analytics-config.js', 'analytics.js']) {
       const next = html.indexOf('assets/'+src+'"></script>');
       assert.ok(next > last, file+' '+src);
       last = next;
@@ -36,7 +36,7 @@ test('all 21 languages have menu names and a localized hero', () => {
 });
 
 test('Folio movie references and CSS assets resolve in the published directory', () => {
-  const files = [...script.matchAll(/["'](\/(?:assets|cases)\/[^'"\s]+\.mp4)["']/g)].map(m=>m[1]);
+  const files = [...script.matchAll(/["'](\/(?:assets|cases)\/[^'"\s]+\.mp4)(?:\?[^'"\s]*)?["']/g)].map(m=>m[1]);
   assert.ok(files.includes('/assets/video/autoclip-promo-en-1080p.mp4'));
   assert.ok(files.filter(f=>f.startsWith('/cases/')).length >= 14);
   const css = read('assets/folio/folio.css');
@@ -56,4 +56,23 @@ test('the four featured stories have posters and videos, including both source e
   }
   assert.ok(fs.existsSync(path.join(media, 'lauren-en.jpg')));
   assert.match(script, /preload="none" src="\/assets\/folio\/media\/lauren-src\.mp4/);
+});
+
+test('the player, search and static fallbacks all advertise the 52-second launch film', () => {
+  assert.match(script, /data-film.*00:52/);
+  assert.match(script, /filmcredit.*00:52/);
+  assert.match(script, /Watch the launch video · 00:52/);
+  assert.ok(!script.includes('00:30') && !catalog.includes('00:30'));
+  const media = 'assets/video/autoclip-promo-en-';
+  for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
+    const html = read(file);
+    for (const suffix of ['1080p.mp4', '1080p.webm', 'poster.jpg']) {
+      const url = media+suffix+'?v=launch-v7';
+      assert.ok(html.includes(url), file+' '+url);
+      if (!suffix.endsWith('webm')) assert.ok(script.includes(url));
+    }
+    assert.match(html, /data-i18n="film.eyebrow">52/);
+    assert.match(html, /data-i18n="film.fallback">[^<]*52/);
+    assert.doesNotMatch(html, /film\.(?:eyebrow|fallback)['"]:['"][^'"]*(?:30|三十)/);
+  }
 });
