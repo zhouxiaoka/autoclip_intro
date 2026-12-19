@@ -49,6 +49,7 @@ FALLBACK_CATALOG_URL = (
 )
 SITE = "https://autoclip.tv/"
 DEFAULT_MIN_TEMPLATES = 100
+FALLBACK_TEMPLATES_LIMIT = 48
 BUILTIN_IDS = frozenset({"editorial", "street", "news", "cinema", "classic"})
 SAFE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{1,63}$")
 
@@ -691,8 +692,12 @@ def patch_templates_index(html_text: str, catalog: dict, seo_doc: dict) -> str:
     if n2 != 1:
         fail("templates/index.html 缺少 Catalog templates 导航容器，中止更新")
 
-    # 3. 更新 const FALLBACK_TEMPLATES = [...];
-    fallback_json = json.dumps(cat_list, ensure_ascii=False).replace("</", "<\\/")
+    # 3. 更新 const FALLBACK_TEMPLATES = [...];（仅内联排序最前的 48 套，防止千套级 HTML 体积爆炸）
+    fallback_slice = sorted(
+        cat_list,
+        key=lambda t: (-(int(t.get("order") or 0)), str(t.get("id") or "")),
+    )[:FALLBACK_TEMPLATES_LIMIT]
+    fallback_json = json.dumps(fallback_slice, ensure_ascii=False).replace("</", "<\\/")
     new_html, n3 = re.subn(
         r"const FALLBACK_TEMPLATES = \[.*?\];",
         lambda _: f"const FALLBACK_TEMPLATES = {fallback_json};",

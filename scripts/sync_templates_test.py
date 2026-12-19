@@ -120,8 +120,12 @@ class SyncTemplatesTests(unittest.TestCase):
 
         for idx_rel in ("templates/index.html", "en/templates/index.html"):
             idx_html = (site / idx_rel).read_text(encoding="utf-8")
-            self.assertIn('"id": "ember_notes"', idx_html)
+            self.assertIn('href="ember_notes/"', idx_html)
             self.assertIn(f'"numberOfItems": {len(after_seo["templates"])}', idx_html)
+            fb_match = re.search(r"const FALLBACK_TEMPLATES = (\[.*?\]);", idx_html, re.DOTALL)
+            self.assertIsNotNone(fb_match, f"{idx_rel} missing FALLBACK_TEMPLATES")
+            fb_list = json.loads(fb_match.group(1))
+            self.assertEqual(len(fb_list), sync_templates.FALLBACK_TEMPLATES_LIMIT)
 
         # Idempotent --check passes
         rc_check = sync_templates.sync(
@@ -267,6 +271,79 @@ class SyncTemplatesTests(unittest.TestCase):
             dry_run=True,
         )
         self.assertEqual(rc, 0)
+
+    def test_sharded_p2_p3_release_urls_and_520_scale_cap_fallback_at_48(self):
+        site = _make_isolated_site(self.tmp_path)
+        cat = self._base_catalog()
+        cat["updated_at"] = "2026-12-22T12:00:00+00:00"
+        base_count = len(cat["templates"])
+        max_order = max(int(t.get("order") or 0) for t in cat["templates"])
+
+        # Expand to 520 cloud templates spanning templates-catalog-p2 and templates-catalog-p3 shards
+        target_total = 520
+        for idx in range(base_count, target_total):
+            shard = "templates-catalog-p2" if idx < 360 else "templates-catalog-p3"
+            tid = f"shard_style_{idx:04d}"
+            order_val = max_order + (idx - base_count) + 1
+            cat["templates"].append({
+                "id": tid,
+                "version": "1.0.0",
+                "name": {"zh": f"分片风格 {idx}", "en": f"Shard Style {idx}", "locales": {}},
+                "desc": {
+                    "zh": f"来自 {shard} 分片发布页的测试模板 #{idx}",
+                    "en": f"Sharded template #{idx} served from {shard} release",
+                    "locales": {},
+                },
+                "tags": ["editorial", "captions"],
+                "category": "general",
+                "order": order_val,
+                "sha256": f"{idx:064x}",
+                "download_url": f"https://github.com/zhouxiaoka/autoclip/releases/download/{shard}/{tid}-1.0.0.zip",
+                "size_bytes": 240000 + idx,
+                "min_app_version": None,
+                "author": "AutoClip",
+                "featured": False,
+                "badge": None,
+                "status": "published",
+                "target_locales": [],
+                "poster_url": f"https://github.com/zhouxiaoka/autoclip/releases/download/{shard}/{tid}-1.0.0.poster.webp",
+                "preview_mp4_url": f"https://github.com/zhouxiaoka/autoclip/releases/download/{shard}/{tid}-1.0.0.preview.mp4",
+                "preview_webm_url": f"https://github.com/zhouxiaoka/autoclip/releases/download/{shard}/{tid}-1.0.0.preview.webm",
+            })
+
+        cat_file = self._write_catalog("sharded_520.json", cat)
+        rc = sync_templates.sync(
+            site,
+            catalog_url=cat_file.as_uri(),
+            fallback_url=None,
+            min_templates=100,
+        )
+        self.assertEqual(rc, 0)
+
+        # Verify sharded p2 and p3 URLs survived intact end-to-end into HTML detail pages & data JSON
+        p2_id = f"shard_style_{base_count:04d}"
+        p3_id = f"shard_style_{target_total - 1:04d}"
+        p2_html = (site / f"en/templates/{p2_id}/index.html").read_text(encoding="utf-8")
+        p3_html = (site / f"templates/{p3_id}/index.html").read_text(encoding="utf-8")
+        self.assertIn(f"/download/templates-catalog-p2/{p2_id}-1.0.0.poster.webp", p2_html)
+        self.assertIn(f"/download/templates-catalog-p2/{p2_id}-1.0.0.preview.mp4", p2_html)
+        self.assertIn(f"/download/templates-catalog-p3/{p3_id}-1.0.0.poster.webp", p3_html)
+        self.assertIn(f"/download/templates-catalog-p3/{p3_id}-1.0.0.preview.mp4", p3_html)
+
+        # Verify FALLBACK_TEMPLATES is strictly capped at 48 on both zh & en gallery pages
+        # and starts with the highest-order template (matching renderGrid() first-paint order)
+        for idx_rel in ("templates/index.html", "en/templates/index.html"):
+            idx_html = (site / idx_rel).read_text(encoding="utf-8")
+            fb_match = re.search(r"const FALLBACK_TEMPLATES = (\[.*?\]);", idx_html, re.DOTALL)
+            self.assertIsNotNone(fb_match, f"{idx_rel} missing FALLBACK_TEMPLATES")
+            fb_list = json.loads(fb_match.group(1))
+            self.assertEqual(len(fb_list), 48)
+            self.assertEqual(fb_list[0]["id"], p3_id)
+            self.assertIn(f'"numberOfItems": {target_total + 5}', idx_html)
+
+        # Full catalog JSON holds all 520 templates for async LIVE_CATALOG_URL hydration
+        synced_cat = json.loads((site / "data/templates-catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(synced_cat["templates"]), target_total)
 
 
 if __name__ == "__main__":

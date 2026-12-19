@@ -170,6 +170,13 @@ class SearchPages(unittest.TestCase):
             text = (ROOT / rel).read_text(encoding='utf-8')
             self.assertNotIn('href="./${', text, f'{rel} must not expose literal template interpolation in href')
             self.assertNotIn('href="${', text, f'{rel} must not expose literal template interpolation in href')
+            fb_match = re.search(r'const FALLBACK_TEMPLATES = (\[.*?\]);', text, re.DOTALL)
+            self.assertIsNotNone(fb_match, f'{rel} missing FALLBACK_TEMPLATES')
+            fb_list = json.loads(fb_match.group(1))
+            self.assertLessEqual(len(fb_list), 48, f'{rel} FALLBACK_TEMPLATES must stay capped at 48')
+            self.assertEqual(len(fb_list), 48)
+            self.assertIn('const PAGE_SIZE = 48;', text)
+            self.assertIn('IntersectionObserver', text)
 
     def test_alternatives_and_guides_emit_software_application_and_faq_schema(self):
         entries = json.loads((ROOT / 'data/growth-content.json').read_text(encoding='utf-8'))
