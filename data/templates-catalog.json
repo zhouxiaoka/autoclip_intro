@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T08:16:38.603885+00:00",
+  "updated_at": "2026-12-19T09:54:52.129268+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -198,7 +198,7 @@
     },
     {
       "id": "magazine_issue",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "name": {
         "zh": "封面特刊",
         "en": "Cover Issue",
@@ -218,18 +218,18 @@
       ],
       "category": "general",
       "order": 13,
-      "sha256": "4971570f39b037d8886db88d9554909d3e18ab1176d2dd2139eadadb5df3376c",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.zip",
-      "size_bytes": 571604,
+      "sha256": "b77d9867b6d3c5c87b430114656900d939de536fc48bbfecfadb0b0460e1f27f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.zip",
+      "size_bytes": 545422,
       "min_app_version": null,
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.preview.webm",
       "collection": "european_editorial",
       "archetype": "cover_story",
       "match_profile": {
@@ -325,7 +325,7 @@
     },
     {
       "id": "depth_zen",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "zh": "浮世留白",
         "en": "Zen Behind",
@@ -345,18 +345,18 @@
       ],
       "category": "general",
       "order": 15,
-      "sha256": "98d675c07a41d043d921e972ef1c2e3b2454c516cb20adc47bad8cc796c856a2",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.zip",
-      "size_bytes": 333691,
+      "sha256": "4cc94eca07bbc2b8d53d3df696dbda6c1874b93453fb4168e2d4271ea265f417",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.zip",
+      "size_bytes": 371692,
       "min_app_version": "1.6.3",
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.preview.webm",
       "collection": "modern_luxury",
       "archetype": "depth_headline",
       "match_profile": {
@@ -2452,7 +2452,7 @@
     },
     {
       "id": "interview_card",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "zh": "人物切片",
         "en": "Guest Card",
@@ -2471,18 +2471,18 @@
       ],
       "category": "interview",
       "order": 50,
-      "sha256": "c7fa665ae7a80a932515f84967169abb54eb8fa4d443ec095a8efd696b9951f5",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.zip",
-      "size_bytes": 290183,
+      "sha256": "1317e978295ae4acaa73ff9c2c2170af05c56318dff4e884fdad777b539f3c22",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.zip",
+      "size_bytes": 350975,
       "min_app_version": null,
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.preview.webm",
       "collection": "creator_interview",
       "archetype": "portrait_quote",
       "match_profile": {
@@ -3457,7 +3457,7 @@
     },
     {
       "id": "editorial_serif",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "name": {
         "zh": "画报诗行",
         "en": "Atelier Serif",
@@ -3477,18 +3477,18 @@
       ],
       "category": "general",
       "order": 64,
-      "sha256": "0a37ffe63111a01ff65cc5fff95b9398c97f40088a7dcd685bd2c7a430f4879d",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.zip",
-      "size_bytes": 390751,
+      "sha256": "ba0b070f7638e189b24b9c29704f424f6bd418e2784188044d07d7af04f566fc",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.zip",
+      "size_bytes": 368443,
       "min_app_version": null,
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.preview.webm",
       "collection": "european_editorial",
       "archetype": "editorial_caption",
       "match_profile": {
@@ -3522,7 +3522,7 @@
     },
     {
       "id": "garden_vlog",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "name": {
         "zh": "手账漫记",
         "en": "Doodle Diary",
@@ -3542,18 +3542,18 @@
       ],
       "category": "general",
       "order": 65,
-      "sha256": "d3946045bc12f77801d3401d59f0a6253cacfd4b25f94406c496ada57589c1f6",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.zip",
-      "size_bytes": 547652,
+      "sha256": "4a0b4d8382601f12d84af4926d7fa4077365d54a98677bbcbb36f1bb458c0c44",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.zip",
+      "size_bytes": 530428,
       "min_app_version": null,
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.preview.webm",
       "collection": "tokyo_journal",
       "archetype": "travel_diary",
       "match_profile": {
@@ -3586,7 +3586,7 @@
     },
     {
       "id": "stats_kpi",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "zh": "战绩大屏",
         "en": "Scoreboard",
@@ -3606,18 +3606,18 @@
       ],
       "category": "knowledge",
       "order": 66,
-      "sha256": "d83d875f201319946912a4540d15c802945f97b97f19ae198c3e756475813849",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.zip",
-      "size_bytes": 418540,
+      "sha256": "b64693cb164615f4cc2936ad4c225fd0bb1676b7c62571b872abbd3306c6cbac",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.zip",
+      "size_bytes": 418556,
       "min_app_version": null,
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.preview.webm",
       "collection": "creator_business",
       "archetype": "big_number",
       "match_profile": {
@@ -3713,7 +3713,7 @@
     },
     {
       "id": "editorial_pairing",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "name": {
         "zh": "手写情书",
         "en": "Script & Serif",
@@ -3733,18 +3733,18 @@
       ],
       "category": "general",
       "order": 67,
-      "sha256": "76c73555a37d7a3d1de73fecc4758c1dc4a9f341c1641b49f316780fab6baddd",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.zip",
-      "size_bytes": 389268,
+      "sha256": "9ba998915a193f8c683b3745790cd156505391cf61bc6385c3798abf61654d3a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.zip",
+      "size_bytes": 387795,
       "min_app_version": null,
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.preview.webm",
       "collection": "european_editorial",
       "archetype": "paired_title",
       "match_profile": {
@@ -4233,15 +4233,15 @@
     },
     {
       "id": "depth_chapter_num",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "zh": "序幕破界",
         "en": "Chapter Zero",
         "locales": {}
       },
       "desc": {
-        "zh": "章节大字从人物身后升起，关闭景深时收成行首编号",
-        "en": "Chapter numerals rise behind the subject or sit beside captions with depth off",
+        "zh": "章节数字从人物身后升起，字幕保留完整的步骤和编号",
+        "en": "Chapter numbers rise behind the subject while the full step remains in the captions",
         "locales": {}
       },
       "tags": [
@@ -4253,18 +4253,18 @@
       ],
       "category": "knowledge",
       "order": 77,
-      "sha256": "f3b7865a0b1f9e40edad9d02757396e769fd9b3c05f7119aea7b199878ad54f9",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.zip",
-      "size_bytes": 320902,
+      "sha256": "0e7c1a5e385add4ef2b49b57daf5ff610edf8f529b52ed137c6f39602b29012a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.zip",
+      "size_bytes": 379251,
       "min_app_version": "1.6.3",
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.preview.webm",
       "collection": "knowledge",
       "archetype": "depth_headline",
       "match_profile": {
@@ -4361,7 +4361,7 @@
     },
     {
       "id": "depth_card_peek",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "zh": "肩后情报",
         "en": "Alpha Peek",
@@ -4381,18 +4381,18 @@
       ],
       "category": "knowledge",
       "order": 79,
-      "sha256": "7084ec9d6906ea7dbc1920208f21445fc663c6ba0b01bde1e3573ad402f819c7",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.zip",
-      "size_bytes": 329906,
+      "sha256": "256839ce07fcbbaf37ce3b169358af3446b44802fb21e8697312e721c37274f6",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.zip",
+      "size_bytes": 383780,
       "min_app_version": "1.6.3",
       "author": "AutoClip",
       "featured": false,
       "badge": null,
       "status": "published",
       "target_locales": [],
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.preview.webm",
       "collection": "creator_tech",
       "archetype": "depth_headline",
       "match_profile": {
@@ -21571,6 +21571,702 @@
         },
         "energy": "calm",
         "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "apex_duet",
+      "version": "1.0.0",
+      "name": {
+        "zh": "弯心双屏",
+        "en": "Apex Duet",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "上方保留车手镜头，赛道和操作提示分区呈现。",
+        "en": "A driver view above a race feed with separate callouts.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "racing_duet",
+        "at the wheel"
+      ],
+      "category": "gaming",
+      "order": 371,
+      "sha256": "9211ad8c60f2dd612a92ece42ec9497aaf749d376af4fe0e6f415db395138846",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.zip",
+      "size_bytes": 288280,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "racing_duet",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "split",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.65,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "clock_table",
+      "version": "1.0.0",
+      "name": {
+        "zh": "棋钟对局",
+        "en": "Clock Table",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "棋盘在上，讲解近景在下，米白中缝随落子计时。",
+        "en": "Board above a commentary closeup with a narrow clock between them.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "board_analysis",
+        "blitz chess"
+      ],
+      "category": "gaming",
+      "order": 372,
+      "sha256": "1c280b8a5da83ae85bf4fd20adef5489257a354e2ca156cb21a78a7f4b403d4c",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.zip",
+      "size_bytes": 286214,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "board_analysis",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "split",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.65,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "relay_room",
+      "version": "1.0.0",
+      "name": {
+        "zh": "双屏接力",
+        "en": "Relay Room",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "全宽战局与人物画窗错位，左侧为讲解提纲。",
+        "en": "A wide play field with an offset presenter and a side title.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "dual_commentary",
+        "team view"
+      ],
+      "category": "gaming",
+      "order": 373,
+      "sha256": "d2b5b5d1947881b491ecd9b43ffb5bc6905ad5196a4a68f0b430619c1d492ea2",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.zip",
+      "size_bytes": 298510,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "dual_commentary",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "split",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.85,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "southpaw_live",
+      "version": "1.0.0",
+      "name": {
+        "zh": "左岸小窗",
+        "en": "Southpaw Live",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "人像固定左上，右侧留给提示，字幕沿左侧换行。",
+        "en": "A left camera with a facing title and open central play area.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "pip_left",
+        "race notes"
+      ],
+      "category": "gaming",
+      "order": 374,
+      "sha256": "a98814273098f62726ca2ee8a8c1d8f7e47fd71fb41349d371c1213a78e8d405",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.zip",
+      "size_bytes": 334660,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "pip_left",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "pip",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.65,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "pit_window",
+      "version": "1.0.0",
+      "name": {
+        "zh": "进站视窗",
+        "en": "Pit Window",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "右上横窗保留操作动作，斜体题签与解说分开。",
+        "en": "A wide right camera pairs with an italic commentary title.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "pip_wide",
+        "live review"
+      ],
+      "category": "gaming",
+      "order": 375,
+      "sha256": "4b9c13daa704943895ea6f1c3a98d398a880d28ba19ac65624861be597da2678",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.zip",
+      "size_bytes": 277505,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "pip_wide",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "pip",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.65,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "desk_inset",
+      "version": "1.0.0",
+      "name": {
+        "zh": "桌面近景",
+        "en": "Desk Inset",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "屏幕与手部小窗分区，字幕避开操作边缘。",
+        "en": "A desk inset sits below a wide screen so controls stay visible.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "pip_desktop",
+        "desk view"
+      ],
+      "category": "gaming",
+      "order": 376,
+      "sha256": "14f4975aae6aebd82791a8a7251190f5f7b52b6c80efc8d1fb561c31afd87268",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.zip",
+      "size_bytes": 284800,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "pip_desktop",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "pip",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.65,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "replay_pulse",
+      "version": "1.0.0",
+      "name": {
+        "zh": "反应瞬间",
+        "en": "Replay Pulse",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "单句反应跟随停顿出现，计时细线标记当下。",
+        "en": "A timed reaction line with a small running clock.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "reaction_cut",
+        "replay"
+      ],
+      "category": "gaming",
+      "order": 377,
+      "sha256": "0d01ab349e2e6d7ab26511e7d7a05a3a2d6023d4dfba3f62c9f4a9f85fe50a68",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.zip",
+      "size_bytes": 332425,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "reaction_cut",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "window",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.85,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "match_minutes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "局后笔记",
+        "en": "Match Minutes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "复盘沿对白时间戳展开，保留上一刻和当前画面。",
+        "en": "A review ledger uses actual cue times to place each observation.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_gaming",
+        "replay_sequence",
+        "match notes"
+      ],
+      "category": "gaming",
+      "order": 378,
+      "sha256": "9b96e51be1beb9a397933b3b18a2836a457ec07095d8baf3a4dc2bcdba9c79b4",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.zip",
+      "size_bytes": 278914,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.preview.webm",
+      "collection": "creator_gaming",
+      "archetype": "replay_sequence",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "window",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "gaming": 0.97,
+          "news_commentary": 0.85,
+          "talking_head": 0.71,
+          "vlog": 0.52
+        },
+        "energy": "moderate",
+        "tone": "competitive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "counterpoint_page",
+      "version": "1.0.0",
+      "name": {
+        "zh": "反问页边",
+        "en": "Counterpoint Page",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "问答换页时挪动页边引线，答案旁保留原问题。",
+        "en": "A margin rule changes sides while the answer recalls its question.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "qa_turn",
+        "wind notes"
+      ],
+      "category": "knowledge",
+      "order": 379,
+      "sha256": "359ca7934e29d7d40bc2dec1958b67f3790f8390b37e937da87bf7b69880634e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.zip",
+      "size_bytes": 279046,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "qa_turn",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "keynote": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "calm",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "revision_proof",
+      "version": "1.0.0",
+      "name": {
+        "zh": "校样订正",
+        "en": "Revision Proof",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "将误解与订正分栏排进校样，当前结论加重。",
+        "en": "A proofreader’s mark sets the correction apart from the claim.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "myth_reality",
+        "field study"
+      ],
+      "category": "knowledge",
+      "order": 380,
+      "sha256": "163b4538a2b1c080723ad5a77ba3c08d94c13d7da746d271ae617c173ea66307",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.zip",
+      "size_bytes": 305218,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "myth_reality",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "documentary": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "calm",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "two_mics",
+      "version": "1.0.0",
+      "name": {
+        "zh": "双声夜谈",
+        "en": "Two Mics",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "发言者切换时左右换位，译文跟随主句。",
+        "en": "Speaker turns change alignment and keep both languages together.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "turn_transcript",
+        "in conversation"
+      ],
+      "category": "podcast",
+      "order": 381,
+      "sha256": "3e228d669084322c42b3a442a47520a06f00e30e892349f36be6804332bbadc3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.zip",
+      "size_bytes": 235016,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "turn_transcript",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "window",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "podcast_duo": 0.97,
+          "podcast_solo": 0.85,
+          "duo_interview": 0.68
+        },
+        "energy": "calm",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "quiet_steps",
+      "version": "1.0.0",
+      "name": {
+        "zh": "留白教程",
+        "en": "Quiet Steps",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "把当前步骤排在画面下缘，指令区随字幕换页。",
+        "en": "A quiet lower margin for the current step and its translation.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_tech",
+        "procedure_strip",
+        "workshop"
+      ],
+      "category": "tutorial",
+      "order": 382,
+      "sha256": "ae252431aeefd93f8006734a82d85df08469b7c7f5bccd67467edf79c546b783",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.zip",
+      "size_bytes": 291090,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.preview.webm",
+      "collection": "creator_tech",
+      "archetype": "procedure_strip",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "window",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "screencast": 0.97,
+          "product_demo": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "technical",
         "caption_density": "heavy",
         "language_fit": [
           "en",

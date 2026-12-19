@@ -378,11 +378,11 @@
   </url>
   <url>
     <loc>https://autoclip.tv/templates/depth_zen/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/en/templates/depth_zen/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/templates/bilingual_focus/</loc>
@@ -650,11 +650,11 @@
   </url>
   <url>
     <loc>https://autoclip.tv/templates/interview_card/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/en/templates/interview_card/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/templates/news_desk/</loc>
@@ -794,11 +794,11 @@
   </url>
   <url>
     <loc>https://autoclip.tv/templates/stats_kpi/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/en/templates/stats_kpi/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/templates/cinema_card_motion/</loc>
@@ -874,11 +874,11 @@
   </url>
   <url>
     <loc>https://autoclip.tv/templates/depth_chapter_num/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/en/templates/depth_chapter_num/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/templates/depth_neon_glow/</loc>
@@ -890,11 +890,11 @@
   </url>
   <url>
     <loc>https://autoclip.tv/templates/depth_card_peek/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/en/templates/depth_card_peek/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://autoclip.tv/templates/gta_wasted/</loc>
@@ -3214,6 +3214,102 @@
   </url>
   <url>
     <loc>https://autoclip.tv/en/templates/practice_score/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/apex_duet/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/apex_duet/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/clock_table/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/clock_table/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/relay_room/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/relay_room/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/southpaw_live/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/southpaw_live/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/pit_window/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/pit_window/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/desk_inset/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/desk_inset/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/replay_pulse/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/replay_pulse/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/match_minutes/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/match_minutes/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/counterpoint_page/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/counterpoint_page/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/revision_proof/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/revision_proof/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/two_mics/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/two_mics/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/templates/quiet_steps/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://autoclip.tv/en/templates/quiet_steps/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>

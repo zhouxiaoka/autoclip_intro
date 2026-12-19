@@ -996,7 +996,7 @@
         "zh": "高质感时尚刊物风：顶部极细横线刊号栏（ISSUE · 标题）+ 底部 Playfair Display 衬线斜体混排字幕",
         "en": "High-fashion editorial magazine look: hairline issue header at top + refined Playfair Display regular/italic captions"
       },
-      "version": "1.1.1",
+      "version": "1.1.2",
       "min_app_version": null,
       "category": "general",
       "tags": [
@@ -1007,10 +1007,10 @@
         "animated"
       ],
       "order": 13,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.1.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/magazine_issue-1.1.2.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -1104,7 +1104,7 @@
           ]
         ]
       },
-      "size_bytes": 571604
+      "size_bytes": 545422
     },
     {
       "id": "streamer_pip",
@@ -1236,7 +1236,7 @@
         "zh": "留白斜体刊头与柔和的奶油色衬线字幕",
         "en": "An airy italic masthead and softly shaded serif captions"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_app_version": "1.6.3",
       "category": "general",
       "tags": [
@@ -1247,10 +1247,10 @@
         "animated"
       ],
       "order": 15,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_zen-1.2.0.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_zen-1.2.1.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -1365,7 +1365,7 @@
           ]
         ]
       },
-      "size_bytes": 333691
+      "size_bytes": 371692
     },
     {
       "id": "bilingual_focus",
@@ -5276,7 +5276,7 @@
         "zh": "全幅人物肖像，开场姓名与随发言切换的双语引语",
         "en": "Full-frame interview portraits with an opening byline and bilingual quotes"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_app_version": null,
       "category": "interview",
       "tags": [
@@ -5286,10 +5286,10 @@
         "xiaohongshu"
       ],
       "order": 50,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/interview_card-1.2.0.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/interview_card-1.2.1.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -5382,7 +5382,7 @@
           ]
         ]
       },
-      "size_bytes": 290183
+      "size_bytes": 350975
     },
     {
       "id": "news_desk",
@@ -7167,7 +7167,7 @@
         "zh": "水印式小题与左下双行衬线诗句，双语正文独立换行",
         "en": "A low-set serif title unfolds in two beats above bilingual captions"
       },
-      "version": "2.2.1",
+      "version": "2.2.2",
       "min_app_version": null,
       "category": "general",
       "tags": [
@@ -7178,10 +7178,10 @@
         "face-safe"
       ],
       "order": 64,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_serif-2.2.1.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_serif-2.2.2.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -7291,7 +7291,7 @@
           ]
         ]
       },
-      "size_bytes": 390751
+      "size_bytes": 368443
     },
     {
       "id": "garden_vlog",
@@ -7304,7 +7304,7 @@
         "zh": "手写标题、会动的蜡笔涂鸦和承载双语的撕边纸",
         "en": "A hand-lettered diary with a drawn flourish and torn paper for both caption tracks"
       },
-      "version": "1.2.1",
+      "version": "1.2.2",
       "min_app_version": null,
       "category": "general",
       "tags": [
@@ -7315,10 +7315,10 @@
         "animated"
       ],
       "order": 65,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/garden_vlog-1.2.1.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/garden_vlog-1.2.2.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -7411,7 +7411,7 @@
           ]
         ]
       },
-      "size_bytes": 547652
+      "size_bytes": 530428
     },
     {
       "id": "stats_kpi",
@@ -7424,7 +7424,7 @@
         "zh": "赛道计时牌风格，大数字与单位分层，保留输入的正负号",
         "en": "Trackside typography with separate values and units for supplied figures"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_app_version": null,
       "category": "knowledge",
       "tags": [
@@ -7435,10 +7435,10 @@
         "animated"
       ],
       "order": 66,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/stats_kpi-1.2.0.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/stats_kpi-1.2.1.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -7548,7 +7548,7 @@
           ]
         ]
       },
-      "size_bytes": 418540
+      "size_bytes": 418556
     },
     {
       "id": "cinema_card_motion",
@@ -7698,7 +7698,7 @@
         "zh": "手写花体与高对比衬线标题搭配，独立双语字幕",
         "en": "A calligraphic second line with a crisp serif lead and separate captions"
       },
-      "version": "1.2.1",
+      "version": "1.2.2",
       "min_app_version": null,
       "category": "general",
       "tags": [
@@ -7709,10 +7709,10 @@
         "animated"
       ],
       "order": 67,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/editorial_pairing-1.2.1.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/editorial_pairing-1.2.2.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -7806,7 +7806,7 @@
           ]
         ]
       },
-      "size_bytes": 389268
+      "size_bytes": 387795
     },
     {
       "id": "kinetic_slam_pro",
@@ -8704,10 +8704,10 @@
         "en": "Chapter Zero"
       },
       "short_desc": {
-        "zh": "章节大字从人物身后升起，关闭景深时收成行首编号",
-        "en": "Chapter numerals rise behind the subject or sit beside captions with depth off"
+        "zh": "章节数字从人物身后升起，字幕保留完整的步骤和编号",
+        "en": "Chapter numbers rise behind the subject while the full step remains in the captions"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_app_version": "1.6.3",
       "category": "knowledge",
       "tags": [
@@ -8718,10 +8718,10 @@
         "3d"
       ],
       "order": 77,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_chapter_num-1.2.0.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_chapter_num-1.2.1.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -8835,7 +8835,7 @@
           ]
         ]
       },
-      "size_bytes": 320902
+      "size_bytes": 379251
     },
     {
       "id": "depth_neon_glow",
@@ -8989,7 +8989,7 @@
         "zh": "薄荷色数字券从人物肩后升起，副题和双语字幕置于前景",
         "en": "A mint numeric ticket behind the subject with foreground captions"
       },
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_app_version": "1.6.3",
       "category": "knowledge",
       "tags": [
@@ -9000,10 +9000,10 @@
         "3d"
       ],
       "order": 79,
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.preview.webm",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/depth_card_peek-1.2.0.zip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/depth_card_peek-1.2.1.zip",
       "specs": {
         "canvas": "1080×1920 · 30fps (9:16)",
         "motion_runtime": "canvas",
@@ -9117,7 +9117,7 @@
           ]
         ]
       },
-      "size_bytes": 329906
+      "size_bytes": 383780
     },
     {
       "id": "gta_wasted",
@@ -43492,6 +43492,1422 @@
           [
             "How do I apply practice_score in AutoClip Desktop or CLI?",
             "Pick Practice Score directly inside AutoClip Desktop's template gallery, or pass --template practice_score when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "apex_duet",
+      "source": "catalog",
+      "name": {
+        "zh": "弯心双屏",
+        "en": "Apex Duet"
+      },
+      "short_desc": {
+        "zh": "上方保留车手镜头，赛道和操作提示分区呈现。",
+        "en": "A driver view above a race feed with separate callouts."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "racing_duet",
+        "at the wheel"
+      ],
+      "order": 371,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/apex_duet-1.0.0.zip",
+      "size_bytes": 288280,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "clock_table",
+        "relay_room",
+        "southpaw_live",
+        "pit_window"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "弯心双屏（Apex Duet / apex_duet）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「弯心双屏（apex_duet）」：上方保留车手镜头，赛道和操作提示分区呈现。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "弯心双屏（Apex Duet）· 游戏与直播切片模板",
+        "lede": "上方保留车手镜头，赛道和操作提示分区呈现。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「弯心双屏（apex_duet）」面向游戏与直播切片场景（标签：creator_gaming、racing_duet、at the wheel），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：上方保留车手镜头，赛道和操作提示分区呈现。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 弯心双屏 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template apex_duet，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「弯心双屏（apex_duet）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 apex_duet？",
+            "在 AutoClip 桌面端风格库搜索「弯心双屏」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template apex_duet。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Apex Duet (apex_duet) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Apex Duet (apex_duet) for AutoClip: A driver view above a race feed with separate callouts.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Apex Duet — Gaming & livestream Video Template",
+        "lede": "A driver view above a race feed with separate callouts.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Apex Duet (apex_duet) is built for gaming & livestream clips (creator_gaming, racing_duet, at the wheel). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A driver view above a race feed with separate callouts.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Apex Duet",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template apex_duet.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Apex Duet (apex_duet) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply apex_duet in AutoClip Desktop or CLI?",
+            "Pick Apex Duet directly inside AutoClip Desktop's template gallery, or pass --template apex_duet when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clock_table",
+      "source": "catalog",
+      "name": {
+        "zh": "棋钟对局",
+        "en": "Clock Table"
+      },
+      "short_desc": {
+        "zh": "棋盘在上，讲解近景在下，米白中缝随落子计时。",
+        "en": "Board above a commentary closeup with a narrow clock between them."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "board_analysis",
+        "blitz chess"
+      ],
+      "order": 372,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/clock_table-1.0.0.zip",
+      "size_bytes": 286214,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "relay_room",
+        "southpaw_live",
+        "pit_window"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "棋钟对局（Clock Table / clock_table）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「棋钟对局（clock_table）」：棋盘在上，讲解近景在下，米白中缝随落子计时。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "棋钟对局（Clock Table）· 游戏与直播切片模板",
+        "lede": "棋盘在上，讲解近景在下，米白中缝随落子计时。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「棋钟对局（clock_table）」面向游戏与直播切片场景（标签：creator_gaming、board_analysis、blitz chess），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：棋盘在上，讲解近景在下，米白中缝随落子计时。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 棋钟对局 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template clock_table，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「棋钟对局（clock_table）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 clock_table？",
+            "在 AutoClip 桌面端风格库搜索「棋钟对局」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template clock_table。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Clock Table (clock_table) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Clock Table (clock_table) for AutoClip: Board above a commentary closeup with a narrow clock between them.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Clock Table — Gaming & livestream Video Template",
+        "lede": "Board above a commentary closeup with a narrow clock between them.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Clock Table (clock_table) is built for gaming & livestream clips (creator_gaming, board_analysis, blitz chess). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: Board above a commentary closeup with a narrow clock between them.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Clock Table",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template clock_table.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Clock Table (clock_table) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply clock_table in AutoClip Desktop or CLI?",
+            "Pick Clock Table directly inside AutoClip Desktop's template gallery, or pass --template clock_table when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "relay_room",
+      "source": "catalog",
+      "name": {
+        "zh": "双屏接力",
+        "en": "Relay Room"
+      },
+      "short_desc": {
+        "zh": "全宽战局与人物画窗错位，左侧为讲解提纲。",
+        "en": "A wide play field with an offset presenter and a side title."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "dual_commentary",
+        "team view"
+      ],
+      "order": 373,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/relay_room-1.0.0.zip",
+      "size_bytes": 298510,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "clock_table",
+        "southpaw_live",
+        "pit_window"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "双屏接力（Relay Room / relay_room）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「双屏接力（relay_room）」：全宽战局与人物画窗错位，左侧为讲解提纲。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "双屏接力（Relay Room）· 游戏与直播切片模板",
+        "lede": "全宽战局与人物画窗错位，左侧为讲解提纲。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「双屏接力（relay_room）」面向游戏与直播切片场景（标签：creator_gaming、dual_commentary、team view），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：全宽战局与人物画窗错位，左侧为讲解提纲。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 双屏接力 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template relay_room，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「双屏接力（relay_room）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 relay_room？",
+            "在 AutoClip 桌面端风格库搜索「双屏接力」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template relay_room。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Relay Room (relay_room) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Relay Room (relay_room) for AutoClip: A wide play field with an offset presenter and a side title.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Relay Room — Gaming & livestream Video Template",
+        "lede": "A wide play field with an offset presenter and a side title.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Relay Room (relay_room) is built for gaming & livestream clips (creator_gaming, dual_commentary, team view). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A wide play field with an offset presenter and a side title.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Relay Room",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template relay_room.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Relay Room (relay_room) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply relay_room in AutoClip Desktop or CLI?",
+            "Pick Relay Room directly inside AutoClip Desktop's template gallery, or pass --template relay_room when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "southpaw_live",
+      "source": "catalog",
+      "name": {
+        "zh": "左岸小窗",
+        "en": "Southpaw Live"
+      },
+      "short_desc": {
+        "zh": "人像固定左上，右侧留给提示，字幕沿左侧换行。",
+        "en": "A left camera with a facing title and open central play area."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "pip_left",
+        "race notes"
+      ],
+      "order": 374,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/southpaw_live-1.0.0.zip",
+      "size_bytes": 334660,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "clock_table",
+        "relay_room",
+        "pit_window"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "左岸小窗（Southpaw Live / southpaw_live）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「左岸小窗（southpaw_live）」：人像固定左上，右侧留给提示，字幕沿左侧换行。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "左岸小窗（Southpaw Live）· 游戏与直播切片模板",
+        "lede": "人像固定左上，右侧留给提示，字幕沿左侧换行。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「左岸小窗（southpaw_live）」面向游戏与直播切片场景（标签：creator_gaming、pip_left、race notes），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：人像固定左上，右侧留给提示，字幕沿左侧换行。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 左岸小窗 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template southpaw_live，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「左岸小窗（southpaw_live）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 southpaw_live？",
+            "在 AutoClip 桌面端风格库搜索「左岸小窗」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template southpaw_live。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Southpaw Live (southpaw_live) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Southpaw Live (southpaw_live) for AutoClip: A left camera with a facing title and open central play area.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Southpaw Live — Gaming & livestream Video Template",
+        "lede": "A left camera with a facing title and open central play area.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Southpaw Live (southpaw_live) is built for gaming & livestream clips (creator_gaming, pip_left, race notes). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A left camera with a facing title and open central play area.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Southpaw Live",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template southpaw_live.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Southpaw Live (southpaw_live) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply southpaw_live in AutoClip Desktop or CLI?",
+            "Pick Southpaw Live directly inside AutoClip Desktop's template gallery, or pass --template southpaw_live when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pit_window",
+      "source": "catalog",
+      "name": {
+        "zh": "进站视窗",
+        "en": "Pit Window"
+      },
+      "short_desc": {
+        "zh": "右上横窗保留操作动作，斜体题签与解说分开。",
+        "en": "A wide right camera pairs with an italic commentary title."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "pip_wide",
+        "live review"
+      ],
+      "order": 375,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/pit_window-1.0.0.zip",
+      "size_bytes": 277505,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "clock_table",
+        "relay_room",
+        "southpaw_live"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "进站视窗（Pit Window / pit_window）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「进站视窗（pit_window）」：右上横窗保留操作动作，斜体题签与解说分开。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "进站视窗（Pit Window）· 游戏与直播切片模板",
+        "lede": "右上横窗保留操作动作，斜体题签与解说分开。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「进站视窗（pit_window）」面向游戏与直播切片场景（标签：creator_gaming、pip_wide、live review），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：右上横窗保留操作动作，斜体题签与解说分开。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 进站视窗 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template pit_window，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「进站视窗（pit_window）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 pit_window？",
+            "在 AutoClip 桌面端风格库搜索「进站视窗」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template pit_window。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Pit Window (pit_window) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Pit Window (pit_window) for AutoClip: A wide right camera pairs with an italic commentary title.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Pit Window — Gaming & livestream Video Template",
+        "lede": "A wide right camera pairs with an italic commentary title.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Pit Window (pit_window) is built for gaming & livestream clips (creator_gaming, pip_wide, live review). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A wide right camera pairs with an italic commentary title.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Pit Window",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template pit_window.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Pit Window (pit_window) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply pit_window in AutoClip Desktop or CLI?",
+            "Pick Pit Window directly inside AutoClip Desktop's template gallery, or pass --template pit_window when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "desk_inset",
+      "source": "catalog",
+      "name": {
+        "zh": "桌面近景",
+        "en": "Desk Inset"
+      },
+      "short_desc": {
+        "zh": "屏幕与手部小窗分区，字幕避开操作边缘。",
+        "en": "A desk inset sits below a wide screen so controls stay visible."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "pip_desktop",
+        "desk view"
+      ],
+      "order": 376,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/desk_inset-1.0.0.zip",
+      "size_bytes": 284800,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "clock_table",
+        "relay_room",
+        "southpaw_live"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "桌面近景（Desk Inset / desk_inset）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「桌面近景（desk_inset）」：屏幕与手部小窗分区，字幕避开操作边缘。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "桌面近景（Desk Inset）· 游戏与直播切片模板",
+        "lede": "屏幕与手部小窗分区，字幕避开操作边缘。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「桌面近景（desk_inset）」面向游戏与直播切片场景（标签：creator_gaming、pip_desktop、desk view），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：屏幕与手部小窗分区，字幕避开操作边缘。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 桌面近景 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template desk_inset，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「桌面近景（desk_inset）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 desk_inset？",
+            "在 AutoClip 桌面端风格库搜索「桌面近景」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template desk_inset。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Desk Inset (desk_inset) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Desk Inset (desk_inset) for AutoClip: A desk inset sits below a wide screen so controls stay visible.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Desk Inset — Gaming & livestream Video Template",
+        "lede": "A desk inset sits below a wide screen so controls stay visible.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Desk Inset (desk_inset) is built for gaming & livestream clips (creator_gaming, pip_desktop, desk view). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A desk inset sits below a wide screen so controls stay visible.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Desk Inset",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template desk_inset.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Desk Inset (desk_inset) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply desk_inset in AutoClip Desktop or CLI?",
+            "Pick Desk Inset directly inside AutoClip Desktop's template gallery, or pass --template desk_inset when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "replay_pulse",
+      "source": "catalog",
+      "name": {
+        "zh": "反应瞬间",
+        "en": "Replay Pulse"
+      },
+      "short_desc": {
+        "zh": "单句反应跟随停顿出现，计时细线标记当下。",
+        "en": "A timed reaction line with a small running clock."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "reaction_cut",
+        "replay"
+      ],
+      "order": 377,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/replay_pulse-1.0.0.zip",
+      "size_bytes": 332425,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "clock_table",
+        "relay_room",
+        "southpaw_live"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "反应瞬间（Replay Pulse / replay_pulse）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「反应瞬间（replay_pulse）」：单句反应跟随停顿出现，计时细线标记当下。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "反应瞬间（Replay Pulse）· 游戏与直播切片模板",
+        "lede": "单句反应跟随停顿出现，计时细线标记当下。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「反应瞬间（replay_pulse）」面向游戏与直播切片场景（标签：creator_gaming、reaction_cut、replay），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：单句反应跟随停顿出现，计时细线标记当下。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 反应瞬间 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template replay_pulse，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「反应瞬间（replay_pulse）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 replay_pulse？",
+            "在 AutoClip 桌面端风格库搜索「反应瞬间」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template replay_pulse。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Replay Pulse (replay_pulse) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Replay Pulse (replay_pulse) for AutoClip: A timed reaction line with a small running clock.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Replay Pulse — Gaming & livestream Video Template",
+        "lede": "A timed reaction line with a small running clock.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Replay Pulse (replay_pulse) is built for gaming & livestream clips (creator_gaming, reaction_cut, replay). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A timed reaction line with a small running clock.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Replay Pulse",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template replay_pulse.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Replay Pulse (replay_pulse) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply replay_pulse in AutoClip Desktop or CLI?",
+            "Pick Replay Pulse directly inside AutoClip Desktop's template gallery, or pass --template replay_pulse when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "match_minutes",
+      "source": "catalog",
+      "name": {
+        "zh": "局后笔记",
+        "en": "Match Minutes"
+      },
+      "short_desc": {
+        "zh": "复盘沿对白时间戳展开，保留上一刻和当前画面。",
+        "en": "A review ledger uses actual cue times to place each observation."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "gaming",
+      "tags": [
+        "creator_gaming",
+        "replay_sequence",
+        "match notes"
+      ],
+      "order": 378,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/match_minutes-1.0.0.zip",
+      "size_bytes": 278914,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "apex_duet",
+        "clock_table",
+        "relay_room",
+        "southpaw_live"
+      ],
+      "use_case_link": "features/game-streams/",
+      "zh": {
+        "seo_title": "局后笔记（Match Minutes / match_minutes）免费游戏与直播切片模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源游戏与直播切片模板「局后笔记（match_minutes）」：复盘沿对白时间戳展开，保留上一刻和当前画面。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "局后笔记（Match Minutes）· 游戏与直播切片模板",
+        "lede": "复盘沿对白时间戳展开，保留上一刻和当前画面。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「局后笔记（match_minutes）」面向游戏与直播切片场景（标签：creator_gaming、replay_sequence、match notes），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：复盘沿对白时间戳展开，保留上一刻和当前画面。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "游戏直播高光、Twitch VOD 与 OBS 本地录屏切片（匹配 局后笔记 视觉节奏）",
+          "需要快速突出操作瞬间、主播反应与节奏字幕的竖屏短视频",
+          "希望免月费、在本机直接渲染 1080×1920 无水印成片的游戏创作者"
+        ],
+        "avoid_when": [
+          "节奏舒缓的长篇访谈或播客对话（建议改用 podcast_dark 或 dialogue_turns）",
+          "以大段代码或表格演示为主的软件教程（建议改用 blueprint_demo 或 key_press）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template match_minutes，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「局后笔记（match_minutes）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 match_minutes？",
+            "在 AutoClip 桌面端风格库搜索「局后笔记」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template match_minutes。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Match Minutes (match_minutes) Free Gaming & livestream Video Template | AutoClip",
+        "meta_desc": "Free open-source gaming & livestream style Match Minutes (match_minutes) for AutoClip: A review ledger uses actual cue times to place each observation.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Match Minutes — Gaming & livestream Video Template",
+        "lede": "A review ledger uses actual cue times to place each observation.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Match Minutes (match_minutes) is built for gaming & livestream clips (creator_gaming, replay_sequence, match notes). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A review ledger uses actual cue times to place each observation.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Gaming highlights, Twitch VODs, and local OBS recordings suited to Match Minutes",
+          "Fast-paced vertical reaction clips that need clear focal captions",
+          "Streamers rendering 1080×1920 watermark-free clips locally without monthly caps"
+        ],
+        "avoid_when": [
+          "Calm long-form interviews or sit-down podcasts (try podcast_dark or dialogue_turns)",
+          "Detailed desktop software walkthroughs with fine UI text (try blueprint_demo or key_press)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template match_minutes.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Match Minutes (match_minutes) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply match_minutes in AutoClip Desktop or CLI?",
+            "Pick Match Minutes directly inside AutoClip Desktop's template gallery, or pass --template match_minutes when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "counterpoint_page",
+      "source": "catalog",
+      "name": {
+        "zh": "反问页边",
+        "en": "Counterpoint Page"
+      },
+      "short_desc": {
+        "zh": "问答换页时挪动页边引线，答案旁保留原问题。",
+        "en": "A margin rule changes sides while the answer recalls its question."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "qa_turn",
+        "wind notes"
+      ],
+      "order": 379,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/counterpoint_page-1.0.0.zip",
+      "size_bytes": 279046,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "open_floor",
+        "answer_echo",
+        "highlight_note",
+        "bilingual_focus"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "反问页边（Counterpoint Page / counterpoint_page）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「反问页边（counterpoint_page）」：问答换页时挪动页边引线，答案旁保留原问题。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "反问页边（Counterpoint Page）· 知识科普与演示模板",
+        "lede": "问答换页时挪动页边引线，答案旁保留原问题。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「反问页边（counterpoint_page）」面向知识科普与演示场景（标签：knowledge、qa_turn、wind notes），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：问答换页时挪动页边引线，答案旁保留原问题。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（问答换页时挪动页边引线，答案旁保留原问题。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template counterpoint_page，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「反问页边（counterpoint_page）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 counterpoint_page？",
+            "在 AutoClip 桌面端风格库搜索「反问页边」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template counterpoint_page。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Counterpoint Page (counterpoint_page) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Counterpoint Page (counterpoint_page) for AutoClip: A margin rule changes sides while the answer recalls its question.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Counterpoint Page — Knowledge & tutorial Video Template",
+        "lede": "A margin rule changes sides while the answer recalls its question.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Counterpoint Page (counterpoint_page) is built for knowledge & tutorial clips (knowledge, qa_turn, wind notes). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A margin rule changes sides while the answer recalls its question.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A margin rule changes sides while the answer recalls its question.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template counterpoint_page.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Counterpoint Page (counterpoint_page) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply counterpoint_page in AutoClip Desktop or CLI?",
+            "Pick Counterpoint Page directly inside AutoClip Desktop's template gallery, or pass --template counterpoint_page when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "revision_proof",
+      "source": "catalog",
+      "name": {
+        "zh": "校样订正",
+        "en": "Revision Proof"
+      },
+      "short_desc": {
+        "zh": "将误解与订正分栏排进校样，当前结论加重。",
+        "en": "A proofreader’s mark sets the correction apart from the claim."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "myth_reality",
+        "field study"
+      ],
+      "order": 380,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/revision_proof-1.0.0.zip",
+      "size_bytes": 305218,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "second_look",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "校样订正（Revision Proof / revision_proof）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「校样订正（revision_proof）」：将误解与订正分栏排进校样，当前结论加重。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "校样订正（Revision Proof）· 知识科普与演示模板",
+        "lede": "将误解与订正分栏排进校样，当前结论加重。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「校样订正（revision_proof）」面向知识科普与演示场景（标签：knowledge、myth_reality、field study），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：将误解与订正分栏排进校样，当前结论加重。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（将误解与订正分栏排进校样，当前结论加重。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template revision_proof，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「校样订正（revision_proof）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 revision_proof？",
+            "在 AutoClip 桌面端风格库搜索「校样订正」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template revision_proof。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Revision Proof (revision_proof) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Revision Proof (revision_proof) for AutoClip: A proofreader’s mark sets the correction apart from the claim.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Revision Proof — Knowledge & tutorial Video Template",
+        "lede": "A proofreader’s mark sets the correction apart from the claim.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Revision Proof (revision_proof) is built for knowledge & tutorial clips (knowledge, myth_reality, field study). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A proofreader’s mark sets the correction apart from the claim.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A proofreader’s mark sets the correction apart from the claim.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template revision_proof.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Revision Proof (revision_proof) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply revision_proof in AutoClip Desktop or CLI?",
+            "Pick Revision Proof directly inside AutoClip Desktop's template gallery, or pass --template revision_proof when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "two_mics",
+      "source": "catalog",
+      "name": {
+        "zh": "双声夜谈",
+        "en": "Two Mics"
+      },
+      "short_desc": {
+        "zh": "发言者切换时左右换位，译文跟随主句。",
+        "en": "Speaker turns change alignment and keep both languages together."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "podcast",
+      "tags": [
+        "creator_podcast",
+        "turn_transcript",
+        "in conversation"
+      ],
+      "order": 381,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/two_mics-1.0.0.zip",
+      "size_bytes": 235016,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "piano_sidebar",
+        "cutaway_radio",
+        "slow_broadcast",
+        "table_reading"
+      ],
+      "use_case_link": "use-cases/podcast/",
+      "zh": {
+        "seo_title": "双声夜谈（Two Mics / two_mics）免费播客访谈模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源播客访谈模板「双声夜谈（two_mics）」：发言者切换时左右换位，译文跟随主句。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "双声夜谈（Two Mics）· 播客访谈模板",
+        "lede": "发言者切换时左右换位，译文跟随主句。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「双声夜谈（two_mics）」面向播客访谈场景（标签：creator_podcast、turn_transcript、in conversation），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：发言者切换时左右换位，译文跟随主句。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "播客对谈、人物专访与观点拆解短视频（突出「双声夜谈」版式气质）",
+          "中英双语播客搬运、跨语言知识分享与圆桌讨论片段",
+          "重视信息层次与字幕可读性、希望一键出片并可导出 NLE 精剪的创作者"
+        ],
+        "avoid_when": [
+          "高密度游戏操作或夸张恶搞反转短片（建议改用 streamer_pip 或 meme_setup）",
+          "需要超大跳动字幕主导全屏的快节奏街采（建议改用 yellow_sans_hook 或 red_white_kinetic）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template two_mics，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「双声夜谈（two_mics）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 two_mics？",
+            "在 AutoClip 桌面端风格库搜索「双声夜谈」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template two_mics。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Two Mics (two_mics) Free Podcast & interview Video Template | AutoClip",
+        "meta_desc": "Free open-source podcast & interview style Two Mics (two_mics) for AutoClip: Speaker turns change alignment and keep both languages together.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Two Mics — Podcast & interview Video Template",
+        "lede": "Speaker turns change alignment and keep both languages together.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Two Mics (two_mics) is built for podcast & interview clips (creator_podcast, turn_transcript, in conversation). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: Speaker turns change alignment and keep both languages together.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Podcast episodes, founder interviews, and commentary clips framed with Two Mics",
+          "Bilingual clips pairing original speech with synced translated subtitles",
+          "Creators who want clean local renders plus native CapCut, Premiere Pro, or DaVinci exports"
+        ],
+        "avoid_when": [
+          "High-chaos gaming highlights or meme edits (try streamer_pip or meme_setup)",
+          "Ultra-loud street-interview hooks where oversized kinetic words dominate (try yellow_sans_hook)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template two_mics.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Two Mics (two_mics) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply two_mics in AutoClip Desktop or CLI?",
+            "Pick Two Mics directly inside AutoClip Desktop's template gallery, or pass --template two_mics when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quiet_steps",
+      "source": "catalog",
+      "name": {
+        "zh": "留白教程",
+        "en": "Quiet Steps"
+      },
+      "short_desc": {
+        "zh": "把当前步骤排在画面下缘，指令区随字幕换页。",
+        "en": "A quiet lower margin for the current step and its translation."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "tutorial",
+      "tags": [
+        "creator_tech",
+        "procedure_strip",
+        "workshop"
+      ],
+      "order": 382,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_steps-1.0.0.zip",
+      "size_bytes": 291090,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "full_face",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "tiktok",
+        "font_px": 42,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 180,
+        "sub_top": 1350,
+        "head_zone": [
+          260,
+          1080
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "signal_margin",
+        "machine_notes",
+        "rotor_readout",
+        "depth_billboard"
+      ],
+      "use_case_link": "guides/first-clips/",
+      "zh": {
+        "seo_title": "留白教程（Quiet Steps / quiet_steps）免费通用短视频模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源通用短视频模板「留白教程（quiet_steps）」：把当前步骤排在画面下缘，指令区随字幕换页。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "留白教程（Quiet Steps）· 通用短视频模板",
+        "lede": "把当前步骤排在画面下缘，指令区随字幕换页。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「留白教程（quiet_steps）」面向通用短视频场景（标签：creator_tech、procedure_strip、workshop），采用 1080×1920 30fps 画幅与9:16 全屏竖屏构图（自动避让人物面部与平台交互区），核心视觉表现为：把当前步骤排在画面下缘，指令区随字幕换页。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "适配「留白教程」风格的个人观点、主题叙事与短视频切片（把当前步骤排在画面下缘，指令区随字幕换页。）",
+          "希望在抖音、小红书、TikTok、Reels 与 YouTube Shorts 保持统一视觉识别的创作者",
+          "偏好本地开源工作流、支持 CLI / Agent 批量出片与原生 NLE 工程导出的团队"
+        ],
+        "avoid_when": [
+          "需要双人横屏同框的播客访谈（建议改用 dialogue_turns 或 podcast_dark）",
+          "以游戏实况画中画为主的直播切片（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template quiet_steps，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「留白教程（quiet_steps）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 quiet_steps？",
+            "在 AutoClip 桌面端风格库搜索「留白教程」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template quiet_steps。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Quiet Steps (quiet_steps) Free Editorial & creator short Video Template | AutoClip",
+        "meta_desc": "Free open-source editorial & creator short style Quiet Steps (quiet_steps) for AutoClip: A quiet lower margin for the current step and its translation.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Quiet Steps — Editorial & creator short Video Template",
+        "lede": "A quiet lower margin for the current step and its translation.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Quiet Steps (quiet_steps) is built for editorial & creator short clips (creator_tech, procedure_strip, workshop). It renders at 1080×1920 30fps using a 9:16 full-bleed vertical framing with face-safe caption placement, centered on its signature treatment: A quiet lower margin for the current step and its translation.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Creator shorts, commentary, and visual storytelling built around Quiet Steps (A quiet lower margin for the current step and its translation.)",
+          "Consistent publishing across TikTok, YouTube Shorts, Reels, Douyin, and Xiaohongshu",
+          "Creators who prefer local open-source rendering with CLI automation and native NLE exports"
+        ],
+        "avoid_when": [
+          "Wide two-speaker interviews that require an uncropped 16:9 frame (try dialogue_turns or podcast_dark)",
+          "Twitch or OBS gameplay highlights needing a dedicated facecam window (try streamer_pip)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template quiet_steps.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Quiet Steps (quiet_steps) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply quiet_steps in AutoClip Desktop or CLI?",
+            "Pick Quiet Steps directly inside AutoClip Desktop's template gallery, or pass --template quiet_steps when running AutoClip from the CLI or MCP."
           ]
         ]
       }
