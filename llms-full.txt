@@ -38,7 +38,7 @@ You do not need a timeline editor. You do not need to chat with an AI to get the
 | Sources | YouTube, Bilibili, local files (OBS MP4/MKV, podcasts, courses) |
 | Transcripts | Creator subtitles first; else local Whisper / SenseVoice or a configured cloud STT |
 | Models | Bring your own key (Qwen, DeepSeek, GPT, Gemini, …) or local Ollama / LM Studio (100% offline option) |
-| Styling & Editing | AI Style Cloner, 100+ free open-source visual templates (continuously updated), sentence-level remixing, free native NLE exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro) |
+| Styling & Editing | AI Style Cloner, 300+ free open-source visual templates (continuously updated), sentence-level remixing, free native NLE exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro) |
 | Default yield | Top 10 scored moments are produced automatically; more stay one click away |
 | Layouts | Interview (Douyin / Xiaohongshu); full-frame podcast (TikTok / Reels / Shorts); landscape (Bilibili / YouTube) |
 
@@ -94,7 +94,7 @@ Klap alternative comparison: https://autoclip.tv/en/alternatives/klap/
 CapCut alternative comparison: https://autoclip.tv/en/alternatives/capcut/
 GetMunch alternative comparison: https://autoclip.tv/en/alternatives/getmunch/
 
-Free AI caption & clip templates gallery (100+ free open-source video styles: bold creator captions, kinetic typography, Streamer PiP & split-screen, podcast cards, minimal pills, 3D depth): https://autoclip.tv/en/templates/
+Free AI caption & clip templates gallery (300+ free open-source video styles: bold creator captions, kinetic typography, Streamer PiP & split-screen, podcast cards, minimal pills, 3D depth): https://autoclip.tv/en/templates/
 AI Style Cloner (clone any creator look locally in ~60s): https://autoclip.tv/en/features/style-cloner/
 First-run guide: https://autoclip.tv/en/guides/first-clips/
 Free AI video clipper for Windows & Mac: https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/

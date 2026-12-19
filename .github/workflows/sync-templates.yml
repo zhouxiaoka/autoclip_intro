@@ -56,7 +56,7 @@ jobs:
 
       - name: Commit and push if changed
         run: |
-          paths=(data/templates-catalog.json data/templates-seo.json data/growth-content.json templates en/templates sitemap.xml)
+          paths=(data/templates-catalog.json data/templates-seo.json data/growth-content.json templates en es index.html features/style-cloner/index.html use-cases/podcast/index.html use-cases/course/index.html wrapped/index.html llms.txt llms-full.txt assets/folio/folio.js assets/folio/translations.js scripts/build_template_pages.py guides alternatives sitemap.xml)
           if [[ -z "$(git status --porcelain -- "${paths[@]}")" ]]; then
             echo "模板库已是最新"; exit 0
           fi

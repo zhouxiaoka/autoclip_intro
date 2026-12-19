@@ -52,6 +52,51 @@ DEFAULT_MIN_TEMPLATES = 100
 FALLBACK_TEMPLATES_LIMIT = 48
 BUILTIN_IDS = frozenset({"editorial", "street", "news", "cinema", "classic"})
 SAFE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{1,63}$")
+TIER_LABEL_RE = re.compile(r"(?<![\d,])(?:100|300|500|1,000)\+")
+TIER_COPY_FILES: tuple[str, ...] = (
+    "llms.txt",
+    "llms-full.txt",
+    "index.html",
+    "assets/folio/translations.js",
+    "features/style-cloner/index.html",
+    "use-cases/podcast/index.html",
+    "use-cases/course/index.html",
+    "wrapped/index.html",
+    "scripts/build_template_pages.py",
+)
+
+
+def catalog_tier_label(count: int) -> str:
+    """将云端模板总数映射为对外宣传的自动演进档位（300+ / 500+ / 1,000+）。"""
+    if count >= 1000:
+        return "1,000+"
+    if count >= 500:
+        return "500+"
+    if count >= 300:
+        return "300+"
+    return "100+"
+
+
+def patch_tier_text(text: str, count: int) -> str:
+    tier = catalog_tier_label(count)
+    return TIER_LABEL_RE.sub(tier, text)
+
+
+def patch_folio_js_tier(text: str, count: int) -> str:
+    tier = catalog_tier_label(count)
+    num = tier.rstrip("+")
+    tier_pat = r"(?:34|100|300|500|1,000)\+"
+    num_pat = r"(?:34|100|300|500|1,000)"
+    text = re.sub(rf"(Browse ){tier_pat}( templates)", rf"\g<1>{tier}\2", text)
+    text = re.sub(rf"(浏览 ){tier_pat}( 套风格)", rf"\g<1>{tier}\2", text)
+    text = re.sub(rf"(AI Style Cloner & ){tier_pat}( Templates)", rf"\g<1>{tier}\2", text)
+    text = re.sub(rf"(AI Style Cloner y más de ){num_pat}( plantillas)", rf"\g<1>{num}\2", text)
+    text = re.sub(rf"(Cloneur de style IA et ){tier_pat}( modèles)", rf"\g<1>{tier}\2", text)
+    text = re.sub(rf"(AI Style Cloner ＆ ){num_pat}(種類以上のテンプレート)", rf"\g<1>{num}\2", text)
+    text = re.sub(rf"(AI 스타일 클로너 및 ){tier_pat}( 템플릿)", rf"\g<1>{tier}\2", text)
+    text = re.sub(rf"(AI Style Cloner e ){tier_pat}( Templates)", rf"\g<1>{tier}\2", text)
+    text = re.sub(rf"(AI Style Cloner и ){tier_pat}( шаблона)", rf"\g<1>{tier}\2", text)
+    return text
 
 # 首屏默认策展标杆（常青旗舰混排：3D 景深 / 杂志 / 播客 / 知识 / 电影 / 游戏 / 极简）
 CURATED_EVERGREEN_IDS: tuple[str, ...] = (
@@ -925,7 +970,12 @@ def sync(
 
     new_catalog_text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
     new_seo_text = json.dumps(new_seo, ensure_ascii=False, indent=2) + "\n"
-    new_growth_text = json.dumps(new_growth, ensure_ascii=False, indent=2) + "\n"
+    cloud_count = len(catalog["templates"])
+    raw_growth_text = growth_path.read_text(encoding="utf-8")
+    if healed_collections:
+        new_growth_text = patch_tier_text(json.dumps(new_growth, ensure_ascii=False, indent=2) + "\n", cloud_count)
+    else:
+        new_growth_text = patch_tier_text(raw_growth_text, cloud_count)
 
     old_index_text = index_path.read_text(encoding="utf-8")
     new_index_text = patch_templates_index(old_index_text, catalog, new_seo)
@@ -945,8 +995,23 @@ def sync(
     ):
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             pending_files.append((path, content))
-    if healed_collections and growth_path.read_text(encoding="utf-8") != new_growth_text:
+    if raw_growth_text != new_growth_text:
         pending_files.append((growth_path, new_growth_text))
+
+    for rel in TIER_COPY_FILES:
+        target = root / rel
+        if not target.is_file():
+            continue
+        old_txt = target.read_text(encoding="utf-8")
+        new_txt = patch_tier_text(old_txt, cloud_count)
+        if old_txt != new_txt:
+            pending_files.append((target, new_txt))
+    folio_js_path = root / "assets/folio/folio.js"
+    if folio_js_path.is_file():
+        old_js = folio_js_path.read_text(encoding="utf-8")
+        new_js = patch_folio_js_tier(old_js, cloud_count)
+        if old_js != new_js:
+            pending_files.append((folio_js_path, new_js))
 
     summary = (
         f"Source: {source_used} | catalog={len(catalog['templates'])} | "

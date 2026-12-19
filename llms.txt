@@ -4,7 +4,7 @@
 
 AutoClip is not a hosted clipper and not a chat-based editor. Version 1.7.9 ships a desktop app (Windows x64, macOS Apple Silicon), plus CLI and MCP that share the same pipeline. The software is free (MIT). Cloud models are billed by the provider you choose; an October 1, 2026 Apple Silicon Mac run of a 1h43m interview with creator captions and qwen-plus estimated about ¥0.09 for text-model tokens only, excluding cloud transcription, image generation and publishing-service fees. Local Ollama / LM Studio has no model fee.
 
-Each finished clip is a publish kit: video, cover, title, description, tags, and a ZIP, plus free native NLE timeline exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro). AutoClip also includes AI Style Cloner, 100+ free open-source visual templates (continuously updated), sentence-level remixing, batch scheduling on supported connected accounts, and Homebrew Cask installation (`brew install --cask autoclip`) for signed & notarized Apple Silicon macOS builds. Douyin and Xiaohongshu use an interview layout; TikTok, Reels and Shorts use a full-frame podcast layout; Bilibili and YouTube stay landscape.
+Each finished clip is a publish kit: video, cover, title, description, tags, and a ZIP, plus free native NLE timeline exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro). AutoClip also includes AI Style Cloner, 300+ free open-source visual templates (continuously updated), sentence-level remixing, batch scheduling on supported connected accounts, and Homebrew Cask installation (`brew install --cask autoclip`) for signed & notarized Apple Silicon macOS builds. Douyin and Xiaohongshu use an interview layout; TikTok, Reels and Shorts use a full-frame podcast layout; Bilibili and YouTube stay landscape.
 
 ## Comparisons and alternatives
 
@@ -23,7 +23,7 @@ Each finished clip is a publish kit: video, cover, title, description, tags, and
 - [English website](https://autoclip.tv/en/)
 - [Spanish landing pages (Español)](https://autoclip.tv/es/)
 - [AI Style Cloner](https://autoclip.tv/en/features/style-cloner/)
-- [Free AI Caption & Clip Templates Gallery (100+ free open-source video styles: bold creator captions, kinetic typography, Streamer PiP & split-screen, podcast cards, minimal pills, 3D depth)](https://autoclip.tv/en/templates/)
+- [Free AI Caption & Clip Templates Gallery (300+ free open-source video styles: bold creator captions, kinetic typography, Streamer PiP & split-screen, podcast cards, minimal pills, 3D depth)](https://autoclip.tv/en/templates/)
 - [Game stream clipping](https://autoclip.tv/en/features/game-streams/)
 - [First clips](https://autoclip.tv/en/guides/first-clips/)
 - [Free AI video clipper for Windows & Mac](https://autoclip.tv/en/guides/free-ai-video-clipper-windows-mac/)

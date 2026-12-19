@@ -393,7 +393,7 @@ const resources=(()=>{
     "workflows/game-streams": "Game Streams & Live Replays",
     "workflows/packaging-and-publish": "Packaging, Covers & Publishing",
     "workflows/podcast": "Podcast & Interview Clipping",
-    "workflows/style-cloner": "AI Style Cloner & 34+ Templates"
+    "workflows/style-cloner": "AI Style Cloner & 300+ Templates"
   },
   "es": {
     "docker": "Autoalojamiento con Docker",
@@ -406,7 +406,7 @@ const resources=(()=>{
     "workflows/game-streams": "Streams de videojuegos y repeticiones en vivo",
     "workflows/packaging-and-publish": "Empaquetado, portadas y publicación",
     "workflows/podcast": "Recorte de pódcasts y entrevistas",
-    "workflows/style-cloner": "AI Style Cloner y más de 34 plantillas"
+    "workflows/style-cloner": "AI Style Cloner y más de 300 plantillas"
   },
   "fr": {
     "docker": "Auto-hébergement Docker",
@@ -419,7 +419,7 @@ const resources=(()=>{
     "workflows/game-streams": "Streams de jeu et replays en direct",
     "workflows/packaging-and-publish": "Habillage, couvertures et publication",
     "workflows/podcast": "Découpage de podcasts et d'interviews",
-    "workflows/style-cloner": "Cloneur de style IA et 34+ modèles"
+    "workflows/style-cloner": "Cloneur de style IA et 300+ modèles"
   },
   "ja": {
     "docker": "Docker セルフホスティング",
@@ -432,7 +432,7 @@ const resources=(()=>{
     "workflows/game-streams": "ゲーム配信＆ライブリプレイ",
     "workflows/packaging-and-publish": "パッケージング、カバー生成＆公開",
     "workflows/podcast": "ポッドキャスト＆インタビューの切り抜き",
-    "workflows/style-cloner": "AI Style Cloner ＆ 34種類以上のテンプレート"
+    "workflows/style-cloner": "AI Style Cloner ＆ 300種類以上のテンプレート"
   },
   "ko": {
     "docker": "Docker 셀프 호스팅",
@@ -445,7 +445,7 @@ const resources=(()=>{
     "workflows/game-streams": "게임 스트림 및 라이브 리플레이",
     "workflows/packaging-and-publish": "패키징, 커버 및 게시",
     "workflows/podcast": "팟캐스트 및 인터뷰 클리핑",
-    "workflows/style-cloner": "AI 스타일 클로너 및 34+ 템플릿"
+    "workflows/style-cloner": "AI 스타일 클로너 및 300+ 템플릿"
   },
   "pt": {
     "docker": "Auto-hospedagem com Docker",
@@ -458,7 +458,7 @@ const resources=(()=>{
     "workflows/game-streams": "Streams de Jogos e Replays ao Vivo",
     "workflows/packaging-and-publish": "Empacotamento, Capas e Publicação",
     "workflows/podcast": "Cortes de Podcasts e Entrevistas",
-    "workflows/style-cloner": "AI Style Cloner e 34+ Templates"
+    "workflows/style-cloner": "AI Style Cloner e 300+ Templates"
   },
   "ru": {
     "docker": "Самостоятельный хостинг в Docker",
@@ -471,7 +471,7 @@ const resources=(()=>{
     "workflows/game-streams": "Игровые стримы и мгновенные повторы",
     "workflows/packaging-and-publish": "Упаковка, обложки и публикация",
     "workflows/podcast": "Нарезка подкастов и интервью",
-    "workflows/style-cloner": "AI Style Cloner и 34+ шаблона"
+    "workflows/style-cloner": "AI Style Cloner и 300+ шаблона"
   }
 }
  const lang=Languages.locale
@@ -513,9 +513,9 @@ const how='<section id="how">'+head('Workflow','工作流程','From source to <e
 [t('Choose a destination','选好发布平台'),t('Drop in a file or paste a supported link. Choose a platform and language.','导入文件或粘贴支持的视频链接，选择目标平台和语言。')],
 [t('Pick the highlights','挑出高光片段'),t('Review suggested moments in the transcript and adjust the cut points.','查看 AI 推荐的高光，在转写稿中调整起止点。')],
 [t('Make it yours','定下画面风格'),t('Reframe for vertical, style the captions and choose a cover.','跟随人物重构竖屏画面，选择字幕样式与封面。')],
-[t('Plan the posts','安排发布日历'),t('Batch schedule on supported connected accounts or export each kit for later.','已连接且支持定时的平台可批量排期，其余导出发布包。')]].map(([a,b],i)=>'<div><code>0'+(i+1)+'</code><h3>'+a+'</h3><p>'+b+'</p></div>').join('')+'</div><div class="remix" id="remix"><div>'+'<div class="tag">'+t('New in 1.7.6','1.7.6 新功能').replace('1.7.6',release.version)+'</div>'+h('Edit by <em>sentence.</em>','逐句<em>重剪。</em>')+lead('Pull lines from different drafts in the same project and language. Reorder, audition and save a new cut while keeping the originals.','从同一项目、同一语言的不同草稿选句，重排、试听并另存为新剪辑，保留原稿。')+'<a class="more" href="'+gh+'/releases/tag/v'+release.version+'">'+t('Release notes','版本详情').replace('1.7.6',release.version)+arrow+'</a></div><div class="lines"><b>'+t('Try reordering these sample lines','试试调整示例文稿的句序')+'</b>'+[t('The edit starts with a question.','剪辑从一个问题开始。'),t('What will people remember?','观众最终会记住什么？'),t('Keep that moment.','把那一刻留下来。')].map((l,i)=>'<button data-line><code>0'+(i+1)+'</code>'+l+'<span>↑</span></button>').join('')+'<small>'+t('Move a line to the top or send the first to the end','点选置顶，点首句移至末尾')+'</small></div></div></section>'
+[t('Plan the posts','安排发布日历'),t('Batch schedule on supported connected accounts or export each kit for later.','已连接且支持定时的平台可批量排期，其余导出发布包。')]].map(([a,b],i)=>'<div><code>0'+(i+1)+'</code><h3>'+a+'</h3><p>'+b+'</p></div>').join('')+'</div><div class="remix" id="remix"><div>'+'<div class="tag">'+t('New in 1.7.9','1.7.9 新功能').replace(/1\.\d+\.\d+/g,release.version)+'</div>'+h('Edit by <em>sentence.</em>','逐句<em>重剪。</em>')+lead('Pull lines from different drafts in the same project and language. Reorder, audition and save a new cut while keeping the originals.','从同一项目、同一语言的不同草稿选句，重排、试听并另存为新剪辑，保留原稿。')+'<a class="more" href="'+gh+'/releases/tag/v'+release.version+'">'+t('Release notes','版本详情').replace(/1\.\d+\.\d+/g,release.version)+arrow+'</a></div><div class="lines"><b>'+t('Try reordering these sample lines','试试调整示例文稿的句序')+'</b>'+[t('The edit starts with a question.','剪辑从一个问题开始。'),t('What will people remember?','观众最终会记住什么？'),t('Keep that moment.','把那一刻留下来。')].map((l,i)=>'<button data-line><code>0'+(i+1)+'</code>'+l+'<span>↑</span></button>').join('')+'<small>'+t('Move a line to the top or send the first to the end','点选置顶，点首句移至末尾')+'</small></div></div></section>'
 
-const styles='<section id="styles" class="split"><div>'+head('Style cloner · Beta','风格克隆 · Beta','Borrow a <em>look.</em>','把喜欢的风格，<em>用到下一条。</em>')+lead('Start with a reference clip or a template. Preview the caption treatment on your own video, adjust it, then export a reusable template as a ZIP.','从参考短片或模板出发，把同一套字幕与版式套用到你的新视频上，微调后用 ZIP 保存模板持续复用。')+'<div class="filters">'+['Billboard','Magazine','Letterbox'].map((n,i)=>'<button data-style="'+['depth_billboard','magazine_issue','cinema_letterbox'][i]+'" class="'+(i?'':'on')+'">'+n+'</button>').join('')+'</div><a href="'+home+'features/style-cloner/" class="more">'+t('How style cloning works','了解风格克隆')+arrow+'</a><br><a href="'+home+'templates/" class="more">'+t('Browse 100+ templates','浏览 100+ 套风格')+arrow+'</a></div><div class="looks"><figure><img src="/assets/folio/media/depth_billboard.jpg?v=102" alt=""><figcaption>'+t('Reference look','参考风格')+'</figcaption></figure><span class="looks-arrow" aria-hidden="true">→</span><figure><img src="/assets/folio/media/depth_billboard-still.jpg?v=102" alt=""><figcaption>'+t('Applied to your clip','套用到你的视频')+'</figcaption></figure></div></section>'
+const styles='<section id="styles" class="split"><div>'+head('Style cloner · Beta','风格克隆 · Beta','Borrow a <em>look.</em>','把喜欢的风格，<em>用到下一条。</em>')+lead('Start with a reference clip or a template. Preview the caption treatment on your own video, adjust it, then export a reusable template as a ZIP.','从参考短片或模板出发，把同一套字幕与版式套用到你的新视频上，微调后用 ZIP 保存模板持续复用。')+'<div class="filters">'+['Billboard','Magazine','Letterbox'].map((n,i)=>'<button data-style="'+['depth_billboard','magazine_issue','cinema_letterbox'][i]+'" class="'+(i?'':'on')+'">'+n+'</button>').join('')+'</div><a href="'+home+'features/style-cloner/" class="more">'+t('How style cloning works','了解风格克隆')+arrow+'</a><br><a href="'+home+'templates/" class="more">'+t('Browse 300+ templates','浏览 300+ 套风格')+arrow+'</a></div><div class="looks"><figure><img src="/assets/folio/media/depth_billboard.jpg?v=102" alt=""><figcaption>'+t('Reference look','参考风格')+'</figcaption></figure><span class="looks-arrow" aria-hidden="true">→</span><figure><img src="/assets/folio/media/depth_billboard-still.jpg?v=102" alt=""><figcaption>'+t('Applied to your clip','套用到你的视频')+'</figcaption></figure></div></section>'
 const table=(rows)=>'<table>'+rows.map((r,i)=>'<tr>'+r.map(cell=>i?'<td>'+cell+'</td>':'<th>'+cell+'</th>').join('')+'</tr>').join('')+'</table>'
 const compare='<section id="compare">'+head('The workflow, compared','方式对比','What does <em>one click</em> do?','一次点击，<em>省下哪些步骤？</em>')+'<div class="methods">'+[[t('Manual editing','手动剪辑'),t('Watch, mark in and out, crop each shot, time captions and write posts by hand.','从头看完、标记出入点、逐镜裁剪、对齐字幕，再手写文案。')],[t('Chat + editor','对话助手 + 剪辑软件'),t('Get suggested quotes from a transcript. Move to an editor to reconstruct and export the clips.','先从转写稿中问出金句，再回到剪辑软件定位、剪辑和导出。')],['AutoClip',t('Review AI picks alongside the footage. Export the vertical clips with subtitles, covers and post copy together.','对着画面挑选 AI 推荐的段落，一起导出竖屏成片、字幕、封面和发布文案。')]].map(([a,b])=>'<div><h3>'+a+'</h3><p>'+b+'</p></div>').join('')+'</div>'+table([[t('Setup','配置'),t('Cloud-only editors¹','纯云端工具¹'),'AutoClip'],[t('Processing','处理方式'),t('Upload to a remote workspace','上传到云端工作区'),t('Edit and render locally','本机剪辑和渲染')],[t('Models','模型'),t('Provider’s selection','平台提供'),t('Local models or your API keys','本地模型或自备 API 密钥')],[t('Cost','费用'),t('Plan or usage limits','套餐或额度限制'),t('Free app, optional paid APIs','软件免费，云服务按需付费')],[t('Control','可控性'),t('Depends on the service','取决于服务商'),t('MIT license, CLI & MCP','MIT 开源，支持 CLI 和 MCP')]])+'<aside>'+t('¹ Typical setup. Terms and data policies vary by service.','¹ 仅展示常见模式，各产品的条款及数据政策有所不同。')+'</aside></section>'
 const stats='<section id="numbers">'+head('Speed & cost  /  Separate benchmark','速度与成本  /  实测记录','One interview. <em>Ten shorts.</em>','一场访谈，<em>十条成片。</em>')+'<div class="stats">'+[['103',t('min of footage','分钟原片')],['21',t('candidate clips','段候选片段')],['7.5',t('min for 10 finished clips','分钟产出 10 条')],['CNY 0.09',t('est. text model cost','文字模型费用')]].map(([n,d])=>'<div>'+n+'<small>'+d+'</small></div>').join('')+'</div><aside>'+t('Measured on October 1, 2026 using a Jensen Huang interview, creator captions and qwen-plus on an Apple Silicon Mac. This run targeted Xiaohongshu. Cost excludes cloud transcription, image generation and publishing. Results vary.','2026 年 10 月 1 日单次实测 · 黄仁勋英文访谈转小红书 · Apple Silicon Mac · qwen-plus · 作者字幕。费用不含云端转写、生图和投稿服务，结果因素材与配置而异。')+'</aside><a href="https://www.youtube.com/watch?v=Hrbq66XqtCo" class="more">'+t('Watch the source interview','看原访谈')+arrow+'</a></section>'
@@ -535,7 +535,7 @@ if (root.dataset.staticLanguage === Languages.locale) {
 }
 const faq='<section id="faq" class="split"><div>'+head('FAQ','常见问题','Common questions','开始之前。')+'</div><div>'+questions.map(([q,a,u])=>'<details><summary>'+q+plus+'</summary><p>'+a+(u?' <a href="'+u+'">'+t('Learn more','了解详情')+' ↗</a>':'')+'</p></details>').join('')+'</div></section>'
 const research='<section class="extras">'+[[t('Research  /  01','研究笔记  /  01'),t('What 158 shorts taught us about choosing the moment.','158 条短视频告诉我们，怎样的瞬间值得剪。'),'blog/what-drives-views/'],[t('Game streams','游戏直播'),t('Turn stream replays into highlights.','从整场直播回放中选出高光。'),'features/game-streams/']].map(([n,title,url])=>'<a href="'+home+url+'"><div class="tag">'+n+' ↗</div><h3>'+title+'</h3></a>').join('')+'</section>'
-const bottom='<section id="download"><div class="tag">'+t('AutoClip Desktop  /  v1.7.6','AutoClip 桌面端  /  v1.7.6').replace('1.7.6',release.version)+'</div>'+h('Start with <em>one video.</em>','从一条<em>长视频开始。</em>')+'<div class="downloads">'+[[dmg,'macOS','Apple Silicon · macOS 13+ · '+release.macSize,t('Signed & notarized · brew install --cask autoclip','已签名并公证 · brew install --cask autoclip')],[exe,'Windows','Windows 10 / 11 · x64 · '+release.winSize,t('Unsigned installer','安装包暂未签名')]].map(([url,n,s,z])=>'<div><a class="btn" href="'+url+'">'+down+download+' · '+n+'</a><small>'+s+'<br>'+z+'</small></div>').join('')+'</div>'+(mobile?'<button class="more" data-copy="home">'+t('Copy website link for desktop','复制官网链接，在电脑打开')+'</button>':'')+'</section>'
+const bottom='<section id="download"><div class="tag">'+t('AutoClip Desktop  /  v1.7.9','AutoClip 桌面端  /  v1.7.9').replace(/1\.\d+\.\d+/g,release.version)+'</div>'+h('Start with <em>one video.</em>','从一条<em>长视频开始。</em>')+'<div class="downloads">'+[[dmg,'macOS','Apple Silicon · macOS 13+ · '+release.macSize,t('Signed & notarized · brew install --cask autoclip','已签名并公证 · brew install --cask autoclip')],[exe,'Windows','Windows 10 / 11 · x64 · '+release.winSize,t('Unsigned installer','安装包暂未签名')]].map(([url,n,s,z])=>'<div><a class="btn" href="'+url+'">'+down+download+' · '+n+'</a><small>'+s+'<br>'+z+'</small></div>').join('')+'</div>'+(mobile?'<button class="more" data-copy="home">'+t('Copy website link for desktop','复制官网链接，在电脑打开')+'</button>':'')+'</section>'
 const foot='<footer><div class="cols">'+[
 [t('Product','产品'),[t('How it works','工作流程'),'#how'],[t('Cases','案例库'),home+'cases/'],[t('Benchmarks','实测'),'#numbers'],[t('Templates','模板'),home+'templates/'],[t('Download','下载'),'#download'],[t('Releases','历史版本'),gh+'/releases'],['GitHub Latest',gh+'/releases/latest'],[resources.changes,gh+'/blob/main/docs/CHANGELOG.md'],[t('All alternatives','竞品对比汇总'),home+'alternatives/'],[resources.opus,resources.website('alternatives/opusclip/')],['AutoClip vs Vizard',home+'alternatives/vizard/'],['AutoClip vs Submagic',home+'alternatives/submagic/'],['AutoClip vs Descript',home+'alternatives/descript/'],['AutoClip vs Klap',home+'alternatives/klap/'],['AutoClip vs CapCut',home+'alternatives/capcut/'],['AutoClip vs GetMunch',home+'alternatives/getmunch/']],
 [t('Use cases','场景'),[t('Podcasts','播客'),resources.website('use-cases/podcast/')],[t('Courses','课程'),home+'use-cases/course/'],[t('Game streams','直播'),home+'features/game-streams/'],[t('Style Cloner','风格克隆'),home+'features/style-cloner/'],[t('Auto covers','自动封面'),home+'features/auto-cover/'],[t('Publishing','发布'),home+'features/publish/'],[resources.podcast,home+'guides/podcast-to-shorts/'],[resources.twitch,home+'guides/twitch-vod-to-shorts/'],[t('OBS auto clip','OBS 自动切片'),home+'guides/obs-auto-clip/']],
@@ -591,10 +591,12 @@ function seriesSection(){
  const c=cases[id]
  return '<button data-case="'+id+'"><div class="twin"><img class="moment" src="/assets/folio/media/'+(n?'garfield':'amy')+'.jpg" alt=""><img src="/assets/folio/media/'+c.key+'-cover.jpg" alt="'+c.name+'"><small>'+play+time(c.duration)+'</small></div><span><code>0'+(n+1)+'</code>'+[t('Playing to win','玩游戏，要赢'),t('Playing a part','演角色，要有方法')][n]+'</span></button>'}).join('')+'</div></div></section>'
 }
+let openSampleTemplate=()=>{}
+const sampleStylesList=[['depth_billboard','Billboard'],['podcast_dark','Midnight FM'],['magazine_issue','Magazine'],['streamer_pip','Clutch PiP'],['editorial_serif','Editorial'],['bilingual_focus','Bilingual']]
 function addShelf(){
  const filters=$('#styles .filters')
  filters.insertAdjacentHTML('afterend','<button class="more previewstyle">'+play+t('Preview','预览')+'</button><br>')
- $('.previewstyle').onclick=()=>document.querySelectorAll('#templates [data-template]')[[0,2,1][Array.from(filters.children).findIndex(b=>b.classList.contains('on'))]].click()
+ $('.previewstyle').onclick=()=>openSampleTemplate([0,2,1][Array.from(filters.children).findIndex(b=>b.classList.contains('on'))])
 }
 const archive='<div class="archive"><div class="file"><div class="base"></div>'+""+'<button class="pocket" aria-label="'+t('Spread out all nine photos','摊开全部九张照片')+'"><span class="emboss">AutoClip</span><span class="ridges"></span><span class="ticket"><span>'+t('Publish kit','发布包')+'<b>↗</b></span><i></i><small>AC — 001</small></span></button></div><div class="legend"><span class="fig">01 — 03</span><span>'+t('Pick a portrait to open its kit','选一张照片，打开对应发布包')+'</span>'+arrow+'</div></div>'
 const intro='<div class="hero">'+nav+'<div class="lead"><div class="intro"><a class="issue" href="#remix"><span>'+release.version+'</span>'+t('Remix a clip, sentence by sentence','像改文字一样重剪短片')+' ↗</a><h1>'+t('One video.<br>A whole <em>series.</em>','一条长视频，<br>剪出<em>一组短片。</em>')+'</h1>'+lead('Paste a link or drop in a video, then pick a platform. AutoClip finds the highlights and turns them into shorts with captions, covers and post copy.','贴链接或拖入视频，选好平台。AutoClip 挑出精彩片段，跟随人物取景，配齐字幕、封面和发布文案。')+cta+'</div>'+archive+'</div></div>'
@@ -1147,13 +1149,156 @@ $('#cases').insertAdjacentHTML('beforeend','<div class="case-records"><b>'+resou
  ['AutoClip 1.5.0','autoclip-first-run'],['Jensen × Dwarkesh','jensen-dwarkesh'],['Tim × '+t('Luo Yonghao','罗永浩'),'tim-luoyonghao']
 ].map(([name,key])=>link([name+' ↗',home+'cases/'+key+'/'])).join('')+'</div>')
 
-const stylesList=[['depth_billboard','Billboard'],['podcast_dark','Midnight FM'],['magazine_issue','Magazine'],['streamer_pip','Clutch PiP'],['editorial_serif','Editorial'],['bilingual_focus','Bilingual']]
-$('#styles').insertAdjacentHTML('afterend','<section class="rack" id="templates"><div class="folio"><span>'+t('Template samples','模板试映')+'</span><a href="'+home+'templates/">'+t('All 100+ templates','全部 100+ 套风格')+' ↗</a></div><div class="strip">'+stylesList.map(([k,name],i)=>'<button data-template="'+i+'"><div><img loading="lazy" src="/assets/folio/media/'+k+'.jpg?v=102" alt="">'+play+'</div>'+name+'</button>').join('')+'</div></section>')
+const stylesList=sampleStylesList
+const sgBase=zh?'/templates/':'/en/templates/'
+const sgEsc=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const sgCuratedIds=['depth_billboard','magazine_issue','podcast_dark','highlight_note','editorial_serif','streamer_pip','depth_zen','dialogue_turns','cinema_letterbox','bilingual_focus','clean_pill','blueprint_demo','the_record','after_hours','postmarked','depth_neon_glow','ink_loop','silver_frame','speed_reaction','vinyl_room']
+const sgSeasonalRe=/(christmas|xmas|noel|new[_ -]?year|december|winter|holiday|santa|confetti|carol|eve_in_gold|gilded_eve|mulled_wine|solstice_tree|midnight_chimes|january_leaf|frosted_carol|evergreen_foil|snow_|christmas_|圣诞|新年|跨年|冬日|雪夜|节日)/i
+const sgIsSeasonal=item=>{
+ if(String(item.collection||'').toLowerCase()==='trending')return true
+ const hay=[item.id,item.name?.zh,item.name?.en,item.desc?.zh,item.desc?.en,...(item.tags||[])].join(' ')
+ return sgSeasonalRe.test(hay)
+}
+const sgPills=[
+ {id:'featured',label:t('Featured','精选标杆'),fn:null},
+ {id:'depth',label:t('3D Depth','3D 景深'),fn:item=>(item.tags||[]).includes('depth')||String(item.id||'').startsWith('depth_')},
+ {id:'editorial',label:t('Editorial','杂志摄影'),fn:item=>['european_editorial','modern_luxury','swiss_international','essentials'].includes(item.collection)},
+ {id:'knowledge',label:t('Knowledge','知识表达'),fn:item=>['knowledge','creator_tech','creator_business'].includes(item.collection)||item.category==='knowledge'},
+ {id:'podcast',label:t('Podcast','播客访谈'),fn:item=>['creator_podcast','creator_interview'].includes(item.collection)||['podcast','interview'].includes(item.category)},
+ {id:'gaming',label:t('Gaming','游戏直播'),fn:item=>item.collection==='creator_gaming'||item.category==='gaming'||(item.tags||[]).some(x=>x==='gaming'||x==='streamer')}
+]
+const sgFallback=[
+ {id:'depth_billboard',name:{zh:'穿影巨幕',en:'Depth Titan'},poster_url:'/assets/folio/media/depth_billboard.jpg?v=102',preview_mp4_url:films.depth_billboard,collection:'creator_tech',category:'general',tags:['depth','3d']},
+ {id:'magazine_issue',name:{zh:'封面特刊',en:'Cover Issue'},poster_url:'/assets/folio/media/magazine_issue.jpg?v=102',preview_mp4_url:films.magazine_issue,collection:'european_editorial',category:'general',tags:['editorial']},
+ {id:'podcast_dark',name:{zh:'午夜电台',en:'Midnight FM'},poster_url:'/assets/folio/media/podcast_dark.jpg?v=102',preview_mp4_url:films.podcast_dark,collection:'creator_podcast',category:'podcast',tags:['podcast']},
+ {id:'highlight_note',name:{zh:'荧光划重点',en:'Highlighter'},poster_url:'/assets/folio/media/highlight_note.jpg?v=102',preview_mp4_url:films.highlight_note,collection:'knowledge',category:'knowledge',tags:['knowledge']},
+ {id:'editorial_serif',name:{zh:'画报诗行',en:'Atelier Serif'},poster_url:'/assets/folio/media/editorial_serif.jpg?v=102',preview_mp4_url:films.editorial_serif,collection:'european_editorial',category:'general',tags:['editorial']},
+ {id:'streamer_pip',name:{zh:'画中画战局',en:'Clutch PiP'},poster_url:'/assets/folio/media/streamer_pip.jpg?v=102',preview_mp4_url:films.streamer_pip,collection:'creator_gaming',category:'gaming',tags:['gaming']},
+ {id:'cinema_letterbox',name:{zh:'银幕留白',en:'Cinema 24'},poster_url:'/assets/folio/media/cinema_letterbox.jpg?v=102',preview_mp4_url:films.cinema_letterbox,collection:'documentary_cinema',category:'general',tags:['cinema']},
+ {id:'bilingual_focus',name:{zh:'双语跟读',en:'Bilingual Focus'},poster_url:'/assets/folio/media/bilingual_focus.jpg?v=102',preview_mp4_url:films.bilingual_focus,collection:'knowledge',category:'knowledge',tags:['knowledge']},
+ {id:'editorial_pairing',name:{zh:'手写情书',en:'Script & Serif'},poster_url:'/assets/folio/media/editorial_pairing.jpg?v=102',preview_mp4_url:films.editorial_pairing,collection:'european_editorial',category:'general',tags:['editorial']},
+ {id:'streamer_split',name:{zh:'双屏高能',en:'Dual Arena'},poster_url:'/assets/folio/media/streamer_split.jpg?v=102',preview_mp4_url:films.streamer_split,collection:'creator_gaming',category:'gaming',tags:['gaming']}
+]
+const sgTitleHtml=t('Open-source video styles, growing weekly.','开源视频风格库，持续周更。')
+const sgCtaHtml=t('Browse all styles','浏览全部风格')
+$('#styles').insertAdjacentHTML('afterend',
+ '<section class="sg-gallery" id="templates">'
+ +'<div class="sg-head">'
+ +'<div class="sg-head-copy"><h2 class="sg-title">'+sgTitleHtml+'</h2><p class="sg-sub">'+t('Hover any card to preview live motion. Verified on real footage.','悬停即看真实动效，全套通过普通口播实测。')+'</p></div>'
+ +'<a class="sg-cta" href="'+sgBase+'"><span class="sg-cta-label">'+sgCtaHtml+'</span>'+arrow+'</a>'
+ +'</div>'
+ +'<div class="sg-pills" role="group" aria-label="'+t('Style collections','风格分类')+'">'
+ +sgPills.map((p,i)=>'<button type="button" class="sg-pill" data-sg-pill="'+p.id+'" aria-pressed="'+(i===0?'true':'false')+'">'+p.label+'</button>').join('')
+ +'</div>'
+ +'<div class="sg-viewport"><div class="sg-rows" data-sg-rows></div></div>'
+ +'</section>'
+)
 $('nav a[href="#styles"]').href='#templates'
+let sgCatalog=sgFallback.slice(),sgActive='featured'
+const sgPickItems=pillId=>{
+ const evergreen=sgCatalog.filter(item=>item&&item.poster_url&&!sgIsSeasonal(item))
+ if(pillId==='featured'){
+  const byId=new Map(evergreen.map(x=>[x.id,x]))
+  const picked=sgCuratedIds.map(id=>byId.get(id)).filter(Boolean)
+  const seen=new Set(picked.map(x=>x.id))
+  for(const item of evergreen){if(picked.length>=20)break;if(!seen.has(item.id)){picked.push(item);seen.add(item.id)}}
+  return picked
+ }
+ const def=sgPills.find(p=>p.id===pillId)
+ const matched=def&&def.fn?evergreen.filter(def.fn):evergreen
+ return (matched.length?matched:evergreen).slice(0,20)
+}
+const sgPadRow=(list,minLen=10)=>{
+ if(!list.length)return []
+ const out=[]
+ while(out.length<minLen)for(const item of list){out.push(item);if(out.length>=minLen)break}
+ return out
+}
+const sgCardMarkup=item=>{
+ const label=zh?(item.name?.zh||item.name?.en||item.id):(item.name?.en||item.name?.zh||item.id)
+ const mp4=item.preview_mp4_url||''
+ const webm=item.preview_webm_url||''
+ return '<a class="sg-card" href="'+sgBase+encodeURIComponent(item.id)+'/" data-sg-mp4="'+sgEsc(mp4)+'" data-sg-webm="'+sgEsc(webm)+'">'
+  +'<div class="sg-frame"><img loading="lazy" decoding="async" src="'+sgEsc(item.poster_url)+'" alt="'+sgEsc(label)+'"></div>'
+  +'<span class="sg-name">'+sgEsc(label)+'</span>'
+  +'</a>'
+}
+function sgRender(pillId){
+ sgActive=pillId
+ const container=$('#templates [data-sg-rows]')
+ if(!container)return
+ const items=sgPickItems(pillId)
+ let rowA,rowB
+ if(items.length>=12){
+  rowA=items.filter((_,i)=>i%2===0)
+  rowB=items.filter((_,i)=>i%2===1)
+ }else{
+  rowA=sgPadRow(items,10)
+  const shift=Math.max(1,Math.floor(items.length/2))
+  rowB=sgPadRow(items.slice(shift).concat(items.slice(0,shift)),10)
+ }
+ const buildRow=(list,cls)=>{
+  const cards=list.map(sgCardMarkup).join('')
+  return '<div class="sg-row '+cls+'"><div class="sg-track"><div class="sg-group">'+cards+'</div><div class="sg-group" data-clone="1" aria-hidden="true">'+cards+'</div></div></div>'
+ }
+ container.innerHTML=buildRow(rowA,'sg-row--a')+buildRow(rowB,'sg-row--b')
+}
+function sgStopCard(cardEl){
+ if(!cardEl)return
+ cardEl.classList.remove('is-playing')
+ const v=cardEl.querySelector('video')
+ if(v){v.pause();try{v.currentTime=0}catch{}}
+}
+function sgStartCard(cardEl){
+ if(!cardEl)return
+ const mp4=cardEl.dataset.sgMp4,webm=cardEl.dataset.sgWebm
+ if(!mp4&&!webm)return
+ let v=cardEl.querySelector('video')
+ if(!v){
+  v=document.createElement('video')
+  v.muted=true;v.loop=true;v.playsInline=true;v.preload='none'
+  v.addEventListener('error',()=>{
+   if(webm&&v.dataset.fb!=='1'){v.dataset.fb='1';v.src=webm;v.load();v.play().catch(()=>{})}
+  })
+  v.addEventListener('playing',()=>{cardEl.classList.add('is-playing')})
+  v.src=mp4||webm
+  cardEl.querySelector('.sg-frame')?.append(v)
+ }
+ v.play().then(()=>{cardEl.classList.add('is-playing')}).catch(()=>{})
+}
+const sgSection=$('#templates')
+if(sgSection){
+ sgSection.addEventListener('click',e=>{
+  const pill=e.target.closest('[data-sg-pill]')
+  if(!pill)return
+  sgSection.querySelectorAll('[data-sg-pill]').forEach(b=>b.setAttribute('aria-pressed',b===pill?'true':'false'))
+  sgRender(pill.dataset.sgPill)
+ })
+ sgSection.addEventListener('mouseover',e=>{
+  const cardEl=e.target.closest('.sg-card')
+  if(!cardEl||cardEl.contains(e.relatedTarget))return
+  sgStartCard(cardEl)
+ })
+ sgSection.addEventListener('mouseout',e=>{
+  const cardEl=e.target.closest('.sg-card')
+  if(!cardEl||cardEl.contains(e.relatedTarget))return
+  sgStopCard(cardEl)
+ })
+ sgSection.addEventListener('focusin',e=>{const cardEl=e.target.closest('.sg-card');if(cardEl)sgStartCard(cardEl)})
+ sgSection.addEventListener('focusout',e=>{const cardEl=e.target.closest('.sg-card');if(cardEl)sgStopCard(cardEl)})
+ sgRender('featured')
+ fetch('/data/templates-catalog.json',{credentials:'omit'}).then(r=>r.ok?r.json():null).then(d=>{
+  const list=Array.isArray(d?.templates)?d.templates:[]
+  if(!list.length)return
+  sgCatalog=list
+  sgRender(sgActive)
+ }).catch(()=>{})
+}
 function template(i){
  const [k,name]=stylesList[i]
  openDialog('<div class="samplebook"><div class="redtab">AutoClip &nbsp; / &nbsp; '+t('Templates','模板')+' &nbsp; 0'+(i+1)+'</div><h3>'+name+'</h3><video controls autoplay muted playsinline loop src="'+films[k]+'"></video><div><button aria-label="Previous" data-template="'+((i+5)%6)+'">←</button><a href="'+home+'templates/'+k+'/" target="_blank" rel="noopener">'+name+' ↗</a><button aria-label="Next" data-template="'+((i+1)%6)+'">→</button></div></div>')
 }
+openSampleTemplate=template
 document.addEventListener('click',e=>{const b=e.target.closest('[data-template]');if(b)template(+b.dataset.template)})
 const wall=$('#cases .grid'),filters=$('#cases .filters'),filtersOrder=zh?[18,19,20,11,0,3,4,2,1,6,7,5,9,10,16,17,8]:[2,0,1,4,6,3,5,7,11,9,10,16,17,8]
 let topic=-1,full=false
@@ -1300,7 +1445,7 @@ function entry(title,group,terms,action,img){
 const pages=t('On this page','本页'),showcase=t('Publish kit','发布包'),guide=t('Guides','指南')
 ;[
  ['#how','From source to series','剪辑工作流','workflow import youtube processing link steps 一键 导入 链接'],
- ['#remix','Edit by sentence','逐句重剪','1.7.6 remix transcript cut edit reordering 逐句剪辑 字幕'],
+ ['#remix','Edit by sentence','逐句重剪','1.7.9 remix transcript cut edit reordering 逐句剪辑 字幕'],
  ['#styles','Style Cloner','风格克隆','style look reference cloning 字体 参考'],
  ['#templates','Template gallery','模板广场','presets templates styles captions 模板 风格'],
  ['#download','Download AutoClip','下载 AutoClip','install macOS windows desktop app 下载 安装'],
@@ -1336,7 +1481,7 @@ for(const id of cardOrder){
  const show=c.source?.channel||t('Original vs. short','原片与成片')
  entry(c.name,c.trial?show:showcase+' · '+show,[c.post?.title,c.platform,c.key,id===14?'土豆姐 lauren tan':id===15?'马斯克 elon musk':id===12?'杨紫琼':id===11?'加菲尔德':'',c.source?.channel==='First We Feast'?'hot ones':''].join(' '),id,'/assets/folio/media/'+key+'.jpg')
 }
-Array.from(document.querySelectorAll('[data-template]')).forEach((b,i)=>entry(b.textContent.trim(),t('Template','模板'),'template 样式 模板','template'+i,b.querySelector('img').getAttribute('src')))
+sampleStylesList.forEach(([k,name],i)=>entry(name,t('Template','模板'),'template 样式 模板 '+k,'template'+i,'/assets/folio/media/'+k+'.jpg?v=102'))
 let chosen=0,hits=[],box
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 function select(i){
@@ -1365,7 +1510,7 @@ function activate(i){
  if(typeof a==='number'){dialog.removeAttribute('aria-label');kit(a);return}
  if(a==='settings'){settings();return}
  if(a==='#film'){showLaunchFilm();return}
- if(a.startsWith('template')){dialog.removeAttribute('aria-label');document.querySelector('[data-template="'+a.slice(8)+'"]').click();return}
+ if(a.startsWith('template')){dialog.removeAttribute('aria-label');openSampleTemplate(+a.slice(8));return}
  if(a.startsWith('https')){window.open(a,'_blank','noopener');return}
  dialog.close()
  if(a==='#publish-loop')$('a[href="#publish-loop"]').click()

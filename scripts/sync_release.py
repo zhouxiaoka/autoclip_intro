@@ -263,6 +263,89 @@ def patch_templates(html: str, version: str) -> str:
     return html
 
 
+GROWTH_HISTORICAL_VERSIONS = frozenset({"1.3.2", "1.4.0", "1.5.0", "1.6.4", "1.6.8", "1.7.3", "1.7.6"})
+
+
+def patch_folio_js(text: str, version: str) -> str:
+    text = _sub_count(rf"New in {VERSION}", f"New in {version}", text, 1, "folio.js New in")
+    text = _sub_count(rf"{VERSION} 新功能", f"{version} 新功能", text, 1, "folio.js 新功能")
+    text = _sub_count(
+        rf"AutoClip Desktop  /  v{VERSION}",
+        f"AutoClip Desktop  /  v{version}",
+        text,
+        1,
+        "folio.js Desktop 英文版本",
+    )
+    text = _sub_count(
+        rf"AutoClip 桌面端  /  v{VERSION}",
+        f"AutoClip 桌面端  /  v{version}",
+        text,
+        1,
+        "folio.js Desktop 中文版本",
+    )
+    text = _sub_count(
+        rf"'{VERSION} remix transcript",
+        f"'{version} remix transcript",
+        text,
+        1,
+        "folio.js 搜索词版本",
+    )
+    return text
+
+
+def patch_folio_translations(text: str, version: str) -> str:
+    text = _sub_count(
+        rf"// AutoClip Desktop v{VERSION}",
+        f"// AutoClip Desktop v{version}",
+        text,
+        1,
+        "translations.js 注释版本",
+    )
+    text = _sub_count(
+        rf'"New in {VERSION}":\s*"([^"]*?){VERSION}([^"]*?)"',
+        rf'"New in {version}": "\g<1>{version}\2"',
+        text,
+        10,
+        "translations.js New in 译文",
+    )
+    text = _sub_count(
+        rf'"AutoClip Desktop  /  v{VERSION}":\s*"([^"]*?)v{VERSION}([^"]*?)"',
+        rf'"AutoClip Desktop  /  v{version}": "\g<1>v{version}\2"',
+        text,
+        10,
+        "translations.js AutoClip Desktop 译文",
+    )
+    text = _sub_count(
+        rf'"Release notes":\s*"AutoClip {VERSION}"',
+        f'"Release notes": "AutoClip {version}"',
+        text,
+        1,
+        "translations.js Release notes 译文",
+    )
+    if "v1.7.3+" not in text:
+        fail("translations.js 丢掉了历史公证版本 v1.7.3+，已中止")
+    return text
+
+
+def patch_growth_content(text: str, version: str) -> str:
+    count = 0
+
+    def _replace(match: re.Match) -> str:
+        nonlocal count
+        matched_ver = match.group(1)
+        if matched_ver in GROWTH_HISTORICAL_VERSIONS:
+            return match.group(0)
+        count += 1
+        return f"v{version}"
+
+    updated = re.sub(rf"(?<![\w.])v({VERSION})(?!\+)", _replace, text)
+    if count < 50:
+        fail(f"growth-content.json 当前版本槽位只找到 {count} 处，期望至少 50，已中止")
+    if "v1.7.3+" not in updated or "v1.6.8+" not in updated:
+        fail("growth-content.json 丢掉了历史里程碑 v1.7.3+ 或 v1.6.8+，已中止")
+    return updated
+
+
 def patch_publish(html: str, version: str) -> str:
     for pattern, template in PUBLISH_SLOTS:
         html = _sub_count(pattern, template.format(version=version), html, 1, f"发布教程 {pattern}")
@@ -339,6 +422,21 @@ def render(root: Path, release: dict, requested_tag: str | None = None) -> dict[
     if tpl_page.is_file():
         files["templates/index.html"] = patch_templates(
             tpl_page.read_text(encoding="utf-8"), version
+        )
+    folio_js = root / "assets/folio/folio.js"
+    if folio_js.is_file():
+        files["assets/folio/folio.js"] = patch_folio_js(
+            folio_js.read_text(encoding="utf-8"), version
+        )
+    folio_i18n = root / "assets/folio/translations.js"
+    if folio_i18n.is_file():
+        files["assets/folio/translations.js"] = patch_folio_translations(
+            folio_i18n.read_text(encoding="utf-8"), version
+        )
+    growth_json = root / "data/growth-content.json"
+    if growth_json.is_file():
+        files["data/growth-content.json"] = patch_growth_content(
+            growth_json.read_text(encoding="utf-8"), version
         )
     return files
 

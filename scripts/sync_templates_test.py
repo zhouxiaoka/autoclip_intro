@@ -351,6 +351,29 @@ class SyncTemplatesTests(unittest.TestCase):
         synced_cat = json.loads((site / "data/templates-catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(len(synced_cat["templates"]), target_total)
 
+    def test_catalog_tier_auto_upgrades_across_site(self):
+        self.assertEqual(sync_templates.catalog_tier_label(280), "100+")
+        self.assertEqual(sync_templates.catalog_tier_label(372), "300+")
+        self.assertEqual(sync_templates.catalog_tier_label(500), "500+")
+        self.assertEqual(sync_templates.catalog_tier_label(1000), "1,000+")
+
+        sample = "内置 300+ 套风格，另有 1,100+ 每日剪辑任务与 3,100+ Forks"
+        upgraded = sync_templates.patch_tier_text(sample, 520)
+        self.assertIn("500+ 套风格", upgraded)
+        self.assertIn("1,100+ 每日剪辑任务", upgraded)
+        self.assertIn("3,100+ Forks", upgraded)
+
+        js_sample = (
+            'const a=clamp(y/d.size*100+d.h*6,-2,23);'
+            'Browse 300+ templates; 浏览 300+ 套风格; '
+            '"workflows/style-cloner": "AI Style Cloner y más de 300 plantillas";'
+        )
+        js_up = sync_templates.patch_folio_js_tier(js_sample, 1024)
+        self.assertIn("*100+d.h*6", js_up)
+        self.assertIn("Browse 1,000+ templates", js_up)
+        self.assertIn("浏览 1,000+ 套风格", js_up)
+        self.assertIn("más de 1,000 plantillas", js_up)
+
 
 if __name__ == "__main__":
     unittest.main()
