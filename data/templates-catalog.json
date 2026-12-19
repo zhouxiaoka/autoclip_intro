@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:59:35.592692+00:00",
+  "updated_at": "2026-12-19T06:21:55.634810+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -8519,15 +8519,15 @@
     },
     {
       "id": "mist_letter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "雾中来信",
         "en": "Mist Letter",
         "locales": {}
       },
       "desc": {
-        "zh": "斜行手写题字，片头渐隐，保留全屏画面。适合瀑布游记。",
-        "en": "A handwritten dedication for forest walks. The title fades as the story begins.",
+        "zh": "开场题字淡出后只保留栏目和双语字幕，适合瀑布游记。",
+        "en": "The opening title fades out above the subject for forest walks.",
         "locales": {}
       },
       "tags": [
@@ -8538,14 +8538,14 @@
       ],
       "category": "general",
       "order": 149,
-      "sha256": "0257fe1ee3122527243fdc44c4d5780c20f255e46fae019aad0cfa7d49ac03a3",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.zip",
-      "size_bytes": 367646,
+      "sha256": "f48306750ceec7a89452e08b1d851daba7400d01c7e2bbb002ae0c6684465e9a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mist_letter-1.0.1.zip",
+      "size_bytes": 365058,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/mist_letter-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mist_letter-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mist_letter-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mist_letter-1.0.1.preview.webm",
       "collection": "tokyo_journal",
       "archetype": "open_headline",
       "match_profile": {
@@ -8573,7 +8573,7 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
@@ -8697,15 +8697,15 @@
     },
     {
       "id": "pink_distance",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "远处的粉红",
         "en": "Pink Distance",
         "locales": {}
       },
       "desc": {
-        "zh": "细体片名缓入，片头渐隐，保留全屏画面。适合湿地观察。",
-        "en": "A wide title fading into the frame for wildlife journals. The title fades as the story begins.",
+        "zh": "开场题字淡出后只保留栏目和双语字幕，适合湿地观察。",
+        "en": "The opening title fades out above the subject for wildlife journals.",
         "locales": {}
       },
       "tags": [
@@ -8716,14 +8716,14 @@
       ],
       "category": "general",
       "order": 152,
-      "sha256": "0f532b32509d3f00367ccf4a981413a28e11a727ee69bf06c0ada9bb874f8421",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.zip",
-      "size_bytes": 247186,
+      "sha256": "0af19606cdd20702394820e001670b1126ca3200340f5d680bf41fb6278e0ba4",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pink_distance-1.0.1.zip",
+      "size_bytes": 250446,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pink_distance-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pink_distance-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pink_distance-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pink_distance-1.0.1.preview.webm",
       "collection": "modern_luxury",
       "archetype": "open_headline",
       "match_profile": {
@@ -8751,7 +8751,7 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
@@ -8874,15 +8874,15 @@
     },
     {
       "id": "green_departure",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "绿皮车出发",
         "en": "Green Departure",
         "locales": {}
       },
       "desc": {
-        "zh": "双向错行标题，片头渐隐，保留全屏画面。适合铁路旅行。",
-        "en": "A split headline on opposite margins for train journeys. The title fades as the story begins.",
+        "zh": "开场题字淡出后只保留栏目和双语字幕，适合铁路旅行。",
+        "en": "The opening title fades out above the subject for train journeys.",
         "locales": {}
       },
       "tags": [
@@ -8893,14 +8893,14 @@
       ],
       "category": "general",
       "order": 155,
-      "sha256": "bb63461f7ad2465d15cfdc990c95fec5a42d0781c614390ec81f40a734a7ad72",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.zip",
-      "size_bytes": 337028,
+      "sha256": "fc2a40c1391e9adba9516a302bce19317221c2fca7e8a07ab9a1d3e5e3261e77",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/green_departure-1.0.1.zip",
+      "size_bytes": 338122,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/green_departure-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/green_departure-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/green_departure-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/green_departure-1.0.1.preview.webm",
       "collection": "california_diaries",
       "archetype": "open_headline",
       "match_profile": {
@@ -8928,7 +8928,7 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
@@ -9228,15 +9228,15 @@
     },
     {
       "id": "island_lines",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "离岸航线",
         "en": "Island Lines",
         "locales": {}
       },
       "desc": {
-        "zh": "双行标题轻缓错开，片头渐隐，保留全屏画面。适合海岛航拍。",
-        "en": "Two lines drifting apart for island travel. The title fades as the story begins.",
+        "zh": "开场题字淡出后只保留栏目和双语字幕，适合海岛航拍。",
+        "en": "The opening title fades out above the subject for island travel.",
         "locales": {}
       },
       "tags": [
@@ -9247,14 +9247,14 @@
       ],
       "category": "general",
       "order": 161,
-      "sha256": "fc0eb5ea504ff07ff48075c3ae03093793fa862e9a74f7d5f335b0688139da2b",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.zip",
-      "size_bytes": 283495,
+      "sha256": "327daceeef4a98166a1a3dfee65e7f8ae06deaf50299287f2cb59ead8d1b83b0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/island_lines-1.0.1.zip",
+      "size_bytes": 285474,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/island_lines-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/island_lines-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/island_lines-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/island_lines-1.0.1.preview.webm",
       "collection": "california_diaries",
       "archetype": "open_headline",
       "match_profile": {
@@ -9282,7 +9282,7 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
@@ -11714,15 +11714,15 @@
     },
     {
       "id": "market_postcard",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "市集明信片",
         "en": "Market Postcard",
         "locales": {}
       },
       "desc": {
-        "zh": "斜行手写题字，暖色漏光托住下方题记。适合圣诞市集。",
-        "en": "A handwritten dedication for Christmas market. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合圣诞市集。",
+        "en": "A low signature and light leak leave space for the face for Christmas market.",
         "locales": {}
       },
       "tags": [
@@ -11733,14 +11733,14 @@
       ],
       "category": "general",
       "order": 203,
-      "sha256": "c7f6cb910f41b26ef9f6b00aacf5c2a50787ac93b443d17ecf743708879d78c2",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.zip",
-      "size_bytes": 379884,
+      "sha256": "d5b15c5e79b2eef4e286f038647f41a8578de45ebc34c66907dc3d598c190cfe",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_postcard-1.0.1.zip",
+      "size_bytes": 376518,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/market_postcard-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_postcard-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_postcard-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_postcard-1.0.1.preview.webm",
       "collection": "trending",
       "archetype": "low_dedication",
       "match_profile": {
@@ -11768,20 +11768,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "inside_glass",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "炉边访谈",
         "en": "Inside Glass",
         "locales": {}
       },
       "desc": {
-        "zh": "双行衬线刊头，片名从正中升起，露出主体。适合匠人访谈。",
-        "en": "A two-line editorial headline for maker interviews. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合匠人访谈。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for maker interviews.",
         "locales": {}
       },
       "tags": [
@@ -11792,14 +11792,14 @@
       ],
       "category": "interview",
       "order": 204,
-      "sha256": "6253c8ba5e52f26ccb8ef1268ac73005bf7d72d6440693c932ce7efbda2157cb",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.zip",
-      "size_bytes": 262716,
+      "sha256": "305ed1d6af0c99e414c747cebbe460e16ecd135ca3632227a72a269a4ef869c7",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/inside_glass-1.0.1.zip",
+      "size_bytes": 242071,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/inside_glass-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/inside_glass-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/inside_glass-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/inside_glass-1.0.1.preview.webm",
       "collection": "creator_interview",
       "archetype": "rising_title",
       "match_profile": {
@@ -11828,20 +11828,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "night_launch",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "夜间点火",
         "en": "Night Launch",
         "locales": {}
       },
       "desc": {
-        "zh": "斜切加速入场，细线随字幕节奏切换。适合火箭升空。",
-        "en": "A fast diagonal entrance for rocket launches. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合火箭升空。",
+        "en": "A margin rule frames the title with a timecode above the transcript for rocket launches.",
         "locales": {}
       },
       "tags": [
@@ -11852,14 +11852,14 @@
       ],
       "category": "general",
       "order": 205,
-      "sha256": "6df22ee5bc43914492594764bb30faef66ddef7b467594782de08b8c62e4a5da",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.zip",
-      "size_bytes": 294455,
+      "sha256": "e4d6a0eaebaa73b2cf16d19e1dabf2ea6f408b80201be5fafcca5ec727b47ad9",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/night_launch-1.0.1.zip",
+      "size_bytes": 287121,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/night_launch-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/night_launch-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/night_launch-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/night_launch-1.0.1.preview.webm",
       "collection": "creator_tech",
       "archetype": "margin_title",
       "match_profile": {
@@ -11887,20 +11887,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "yellow_study",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "黄玫瑰习作",
         "en": "Yellow Study",
         "locales": {}
       },
       "desc": {
-        "zh": "细体片名缓入，暖色漏光托住下方题记。适合花卉特写。",
-        "en": "A wide title fading into the frame for flower studies. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合花卉特写。",
+        "en": "A low signature and light leak leave space for the face for flower studies.",
         "locales": {}
       },
       "tags": [
@@ -11911,14 +11911,14 @@
       ],
       "category": "general",
       "order": 206,
-      "sha256": "e07a98d2ccf69f5aa71ca9851755b6b818f8fb00b7bcb476e821d6ef2b34cf23",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.zip",
-      "size_bytes": 213793,
+      "sha256": "dbdd6d4ccaa033444962bc46d1618f69b59c42bf732e69d15488c0ab040eb1ba",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/yellow_study-1.0.1.zip",
+      "size_bytes": 224185,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/yellow_study-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/yellow_study-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/yellow_study-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/yellow_study-1.0.1.preview.webm",
       "collection": "modern_luxury",
       "archetype": "low_dedication",
       "match_profile": {
@@ -11946,20 +11946,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "station_letter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "站台信笺",
         "en": "Station Letter",
         "locales": {}
       },
       "desc": {
-        "zh": "逐字展开的电报，片名从正中升起，露出主体。适合通勤观察。",
-        "en": "A typewriter reveal for commuter stories. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合通勤观察。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for commuter stories.",
         "locales": {}
       },
       "tags": [
@@ -11970,14 +11970,14 @@
       ],
       "category": "general",
       "order": 207,
-      "sha256": "3c664cff8b7438dd857ae7b6676269ef526f2cb34154d87469c702ed6aa141dd",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.zip",
-      "size_bytes": 286180,
+      "sha256": "ef644554333f0a912d42e58630c61badec1bf6a79a744d321ad519a93136a7b5",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/station_letter-1.0.1.zip",
+      "size_bytes": 282890,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/station_letter-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/station_letter-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/station_letter-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/station_letter-1.0.1.preview.webm",
       "collection": "analog_archive",
       "archetype": "rising_title",
       "match_profile": {
@@ -12005,20 +12005,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "village_noel",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "圣诞小镇",
         "en": "Village Noel",
         "locales": {}
       },
       "desc": {
-        "zh": "莓红叠印与奶白斜体，细线随字幕节奏切换。适合圣诞街景。",
-        "en": "A double impression in cranberry and cream for Christmas walks. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合圣诞街景。",
+        "en": "A margin rule frames the title with a timecode above the transcript for Christmas walks.",
         "locales": {}
       },
       "tags": [
@@ -12029,14 +12029,14 @@
       ],
       "category": "general",
       "order": 208,
-      "sha256": "ee90b731afd13ab2f37f7f34276fd8c23e52aa58ee82b5f0bd4bc3d56df988ca",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.zip",
-      "size_bytes": 282272,
+      "sha256": "efda8a88931cd62388fe86ed7bd1f5d4308f75e1df9ef1cae4a86534c507a42f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/village_noel-1.0.1.zip",
+      "size_bytes": 270900,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/village_noel-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/village_noel-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/village_noel-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/village_noel-1.0.1.preview.webm",
       "collection": "trending",
       "archetype": "margin_title",
       "match_profile": {
@@ -12064,20 +12064,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "sugar_slope",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "雪坡骑行",
         "en": "Sugar Slope",
         "locales": {}
       },
       "desc": {
-        "zh": "双向错行标题，暖色漏光托住下方题记。适合冬季运动。",
-        "en": "A split headline on opposite margins for snow cycling. A lower dedication sits inside a warm light leak.",
+        "zh": "错位标题移至上方，避开骑行者与雪面轮廓。",
+        "en": "Staggered type high above a winter ride.",
         "locales": {}
       },
       "tags": [
@@ -12088,14 +12088,14 @@
       ],
       "category": "general",
       "order": 209,
-      "sha256": "0bc50b30491da55720b69df3476dc06e43d493b1e2ed7cd13d512a3cad0a040e",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.zip",
-      "size_bytes": 326778,
+      "sha256": "09a162b63ce67939d8e158cecb0fc6349c822598a510faeec5bad22c9cf2c78d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sugar_slope-1.0.1.zip",
+      "size_bytes": 325298,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/sugar_slope-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sugar_slope-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sugar_slope-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sugar_slope-1.0.1.preview.webm",
       "collection": "california_diaries",
       "archetype": "low_dedication",
       "match_profile": {
@@ -12123,20 +12123,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "espresso_glow",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "浓缩微光",
         "en": "Espresso Glow",
         "locales": {}
       },
       "desc": {
-        "zh": "柔光斜体片名，片名从正中升起，露出主体。适合咖啡萃取。",
-        "en": "A softly lit italic title for coffee science. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合咖啡萃取。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for coffee science.",
         "locales": {}
       },
       "tags": [
@@ -12147,14 +12147,14 @@
       ],
       "category": "general",
       "order": 210,
-      "sha256": "c774805537197b2899ba64f7a710d13f388e33917a8597eca796b11ad32a1c09",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.zip",
-      "size_bytes": 283299,
+      "sha256": "f73c83aeff03609bc8df13aee567d397639a5080565c04e33edbe0880eccdd94",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/espresso_glow-1.0.1.zip",
+      "size_bytes": 280810,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/espresso_glow-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/espresso_glow-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/espresso_glow-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/espresso_glow-1.0.1.preview.webm",
       "collection": "creator_lifestyle",
       "archetype": "rising_title",
       "match_profile": {
@@ -12182,20 +12182,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "bridge_scale",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "桥梁尺度",
         "en": "Bridge Scale",
         "locales": {}
       },
       "desc": {
-        "zh": "序号与纤细标题，细线随字幕节奏切换。适合工程讲解。",
-        "en": "An indexed caption with a running counter for bridge design. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合工程讲解。",
+        "en": "A margin rule frames the title with a timecode above the transcript for bridge design.",
         "locales": {}
       },
       "tags": [
@@ -12206,14 +12206,14 @@
       ],
       "category": "general",
       "order": 211,
-      "sha256": "1c433ca9d5b752bcc59c28c04b8a872171b08833499e23235078f6012eb4cde0",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.zip",
-      "size_bytes": 286020,
+      "sha256": "83afcb82e8bb04ce94faeaa1b882b1a328f8a4b2ba2b099a3bf2ab5a353d4fe2",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bridge_scale-1.0.1.zip",
+      "size_bytes": 287250,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/bridge_scale-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bridge_scale-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bridge_scale-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bridge_scale-1.0.1.preview.webm",
       "collection": "swiss_international",
       "archetype": "margin_title",
       "match_profile": {
@@ -12242,20 +12242,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "holiday_dough",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "圣诞面团",
         "en": "Holiday Dough",
         "locales": {}
       },
       "desc": {
-        "zh": "暖色食谱刊头与细线，暖色漏光托住下方题记。适合节日食谱。",
-        "en": "A warm cookbook title and fine rule for holiday recipes. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合节日食谱。",
+        "en": "A low signature and light leak leave space for the face for holiday recipes.",
         "locales": {}
       },
       "tags": [
@@ -12266,14 +12266,14 @@
       ],
       "category": "general",
       "order": 212,
-      "sha256": "6e50f8368be74984aabf50ded4f6bba746ca7c80228af614b686f5646eedb288",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.zip",
-      "size_bytes": 379320,
+      "sha256": "c706a6eb5d0b5bffe9daf8c3f2a8222dc37190da22d6ed0b3456e956b632a27b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_dough-1.0.1.zip",
+      "size_bytes": 382145,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_dough-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_dough-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_dough-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_dough-1.0.1.preview.webm",
       "collection": "trending",
       "archetype": "low_dedication",
       "match_profile": {
@@ -12301,20 +12301,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "rain_gallery",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "水珠展厅",
         "en": "Rain Gallery",
         "locales": {}
       },
       "desc": {
-        "zh": "展签式落款，片名从正中升起，露出主体。适合光影试验。",
-        "en": "A museum-style hanging label for water studies. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合光影试验。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for water studies.",
         "locales": {}
       },
       "tags": [
@@ -12325,14 +12325,14 @@
       ],
       "category": "general",
       "order": 213,
-      "sha256": "4eff18f8ef0341b35586292122f519cadef503316175a55db8743e4a4d34dd3a",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.zip",
-      "size_bytes": 304551,
+      "sha256": "dd8d61e2bb708d73693edf86b9d16ab4aa3483bb12e75b0415e49d905db4ea84",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rain_gallery-1.0.1.zip",
+      "size_bytes": 293222,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/rain_gallery-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rain_gallery-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rain_gallery-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rain_gallery-1.0.1.preview.webm",
       "collection": "documentary_cinema",
       "archetype": "rising_title",
       "match_profile": {
@@ -12360,20 +12360,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "coal_line",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "蒸汽支线",
         "en": "Coal Line",
         "locales": {}
       },
       "desc": {
-        "zh": "横向滑入的站名，细线随字幕节奏切换。适合铁路纪实。",
-        "en": "Sliding destination type for rail journeys. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合铁路纪实。",
+        "en": "A margin rule frames the title with a timecode above the transcript for rail journeys.",
         "locales": {}
       },
       "tags": [
@@ -12384,14 +12384,14 @@
       ],
       "category": "general",
       "order": 214,
-      "sha256": "9ed62d42965f70e3a3161d6e7a561d4ea82f749d861866a696129fe9c71b2569",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.zip",
-      "size_bytes": 323460,
+      "sha256": "e3cba3d5ee112eb6f7ec9c8e77357b724063ac814e04e2f8127c11a3a9939a74",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coal_line-1.0.1.zip",
+      "size_bytes": 322120,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/coal_line-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coal_line-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coal_line-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coal_line-1.0.1.preview.webm",
       "collection": "analog_archive",
       "archetype": "margin_title",
       "match_profile": {
@@ -12419,20 +12419,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "wing_tide",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "悬停瞬间",
         "en": "Wing Tide",
         "locales": {}
       },
       "desc": {
-        "zh": "双行标题轻缓错开，暖色漏光托住下方题记。适合鸟类特写。",
-        "en": "Two lines drifting apart for bird watching. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合鸟类特写。",
+        "en": "A low signature and light leak leave space for the face for bird watching.",
         "locales": {}
       },
       "tags": [
@@ -12443,14 +12443,14 @@
       ],
       "category": "general",
       "order": 215,
-      "sha256": "82bf43bbc8aff0fae1aab50e2f1e927a0e15ae122068268f84d9c7983e2e8ba5",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.zip",
-      "size_bytes": 295317,
+      "sha256": "f05766cca42a46bdc905b73ae2b9b7d18558d3e1276f9bb898583db25ba7d694",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wing_tide-1.0.1.zip",
+      "size_bytes": 306134,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wing_tide-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wing_tide-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wing_tide-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wing_tide-1.0.1.preview.webm",
       "collection": "documentary_cinema",
       "archetype": "low_dedication",
       "match_profile": {
@@ -12478,20 +12478,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "tarmac_motion",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "地面滑行",
         "en": "Tarmac Motion",
         "locales": {}
       },
       "desc": {
-        "zh": "首拍弹入的粗斜体，片名从正中升起，露出主体。适合滑板教学。",
-        "en": "A quick scale accent on the opening beat for board skills. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合滑板教学。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for board skills.",
         "locales": {}
       },
       "tags": [
@@ -12502,14 +12502,14 @@
       ],
       "category": "general",
       "order": 216,
-      "sha256": "8267d95d9c676a5b611fef2e5d5b38457df7561478a7621f39c6cdf17ae2e6b6",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.zip",
-      "size_bytes": 282974,
+      "sha256": "e164822d3ce32f95bedc9351468f7dca9209617a9b716b1603501d26c89c4484",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tarmac_motion-1.0.1.zip",
+      "size_bytes": 277966,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/tarmac_motion-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tarmac_motion-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tarmac_motion-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tarmac_motion-1.0.1.preview.webm",
       "collection": "california_diaries",
       "archetype": "rising_title",
       "match_profile": {
@@ -12537,20 +12537,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "cafe_exchange",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "咖啡馆问答",
         "en": "Cafe Exchange",
         "locales": {}
       },
       "desc": {
-        "zh": "引语式开题，细线随字幕节奏切换。适合咖啡技巧。",
-        "en": "Opening quotation marks around the subject for barista tips. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合咖啡技巧。",
+        "en": "A margin rule frames the title with a timecode above the transcript for barista tips.",
         "locales": {}
       },
       "tags": [
@@ -12561,14 +12561,14 @@
       ],
       "category": "interview",
       "order": 217,
-      "sha256": "feab79c8a6e373733ddbc757e46795bfffd7301a3a187767c93d4fefecb66fd6",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.zip",
-      "size_bytes": 328092,
+      "sha256": "c8e24d0222c770e35973f34dfd3af1a27c2bf2a43c537d5878b9296da756fd9e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cafe_exchange-1.0.1.zip",
+      "size_bytes": 320743,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/cafe_exchange-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cafe_exchange-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cafe_exchange-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cafe_exchange-1.0.1.preview.webm",
       "collection": "creator_interview",
       "archetype": "margin_title",
       "match_profile": {
@@ -12597,20 +12597,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "field_stroke",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "风车速写",
         "en": "Field Stroke",
         "locales": {}
       },
       "desc": {
-        "zh": "手写刷字与划线，暖色漏光托住下方题记。适合风场观察。",
-        "en": "A brush title with a drawn underline for wind farms. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合风场观察。",
+        "en": "A low signature and light leak leave space for the face for wind farms.",
         "locales": {}
       },
       "tags": [
@@ -12621,14 +12621,14 @@
       ],
       "category": "general",
       "order": 218,
-      "sha256": "a6905ad47543e409669e48f360bed403844ce877de3256b49b89a2f6f83bc060",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.zip",
-      "size_bytes": 312462,
+      "sha256": "3458ee2e6295a8fac83c9d80aae4148855334b675e1788b941b08c872ea0ecc7",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_stroke-1.0.1.zip",
+      "size_bytes": 308933,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/field_stroke-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_stroke-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_stroke-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_stroke-1.0.1.preview.webm",
       "collection": "tokyo_journal",
       "archetype": "low_dedication",
       "match_profile": {
@@ -12656,20 +12656,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "snow_reel",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "雪夜胶片",
         "en": "Snow Reel",
         "locales": {}
       },
       "desc": {
-        "zh": "从中央揭开的影院片名，片名从正中升起，露出主体。适合冬夜影像。",
-        "en": "A marquee title revealed from the center for snow stories. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合冬夜影像。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for snow stories.",
         "locales": {}
       },
       "tags": [
@@ -12680,14 +12680,14 @@
       ],
       "category": "general",
       "order": 219,
-      "sha256": "e050a5cd7054cbe149ac38a56c134908ddeb37e5d9cad026e537e39037d31c54",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.zip",
-      "size_bytes": 296336,
+      "sha256": "90556b37ee77e166dd1c43cbb899f8ed542fc87fb8a98f9fe54bffc44bb845e3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/snow_reel-1.0.1.zip",
+      "size_bytes": 291347,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/snow_reel-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/snow_reel-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/snow_reel-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/snow_reel-1.0.1.preview.webm",
       "collection": "analog_archive",
       "archetype": "rising_title",
       "match_profile": {
@@ -12715,20 +12715,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "valley_air",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "山谷远景",
         "en": "Valley Air",
         "locales": {}
       },
       "desc": {
-        "zh": "上升标题与水平长线，细线随字幕节奏切换。适合城市远眺。",
-        "en": "A rising title with an extended horizon for landscape films. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合城市远眺。",
+        "en": "A margin rule frames the title with a timecode above the transcript for landscape films.",
         "locales": {}
       },
       "tags": [
@@ -12739,14 +12739,14 @@
       ],
       "category": "general",
       "order": 220,
-      "sha256": "0c8c0729d934199b2d52df228e09be62346b2ba121f7c503f3a692d69731425f",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.zip",
-      "size_bytes": 305293,
+      "sha256": "2103719fa3b4b27efabb71a59a714cc9707a6a4f1226553c08428ff633a5627f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/valley_air-1.0.1.zip",
+      "size_bytes": 295810,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/valley_air-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/valley_air-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/valley_air-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/valley_air-1.0.1.preview.webm",
       "collection": "midnight_culture",
       "archetype": "margin_title",
       "match_profile": {
@@ -12774,20 +12774,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "orbital_signal",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "轨道信号",
         "en": "Orbital Signal",
         "locales": {}
       },
       "desc": {
-        "zh": "扫描揭示的实验题目，暖色漏光托住下方题记。适合地球观测。",
-        "en": "A precise scan across the subject line for Earth from orbit. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合地球观测。",
+        "en": "A low signature and light leak leave space for the face for Earth from orbit.",
         "locales": {}
       },
       "tags": [
@@ -12798,14 +12798,14 @@
       ],
       "category": "general",
       "order": 221,
-      "sha256": "ae7e6dd92775a8007e0ca60bc68c38169d3910f4e59975ea1322bf5421d50787",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.zip",
-      "size_bytes": 282603,
+      "sha256": "0d73270eb2f8a3a57e89cfb8829ae137b6d0fbe265562957b87be3bf6306028e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orbital_signal-1.0.1.zip",
+      "size_bytes": 282357,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/orbital_signal-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orbital_signal-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orbital_signal-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orbital_signal-1.0.1.preview.webm",
       "collection": "creator_tech",
       "archetype": "low_dedication",
       "match_profile": {
@@ -12834,20 +12834,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "old_crossing",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "旧桥记忆",
         "en": "Old Crossing",
         "locales": {}
       },
       "desc": {
-        "zh": "首字放大与正体署名，片名从正中升起，露出主体。适合城市建筑。",
-        "en": "A large initial and an upright byline for bridge stories. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合城市建筑。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for bridge stories.",
         "locales": {}
       },
       "tags": [
@@ -12858,14 +12858,14 @@
       ],
       "category": "general",
       "order": 222,
-      "sha256": "b246522def7a9b74376cb11d922b086348aa3f70ecc4474330ba907e28835929",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.zip",
-      "size_bytes": 308041,
+      "sha256": "73d63833f06792b5c17df49453e033414cba3c9bfa81fef6124712679f013eff",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/old_crossing-1.0.1.zip",
+      "size_bytes": 299420,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/old_crossing-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/old_crossing-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/old_crossing-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/old_crossing-1.0.1.preview.webm",
       "collection": "european_editorial",
       "archetype": "rising_title",
       "match_profile": {
@@ -12894,20 +12894,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "honey_light",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "蜜色午后",
         "en": "Honey Light",
         "locales": {}
       },
       "desc": {
-        "zh": "琥珀色漏光与手写标题，细线随字幕节奏切换。适合花间随笔。",
-        "en": "A handwritten title in amber light for nature diaries. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合花间随笔。",
+        "en": "A margin rule frames the title with a timecode above the transcript for nature diaries.",
         "locales": {}
       },
       "tags": [
@@ -12918,14 +12918,14 @@
       ],
       "category": "general",
       "order": 223,
-      "sha256": "fb0764212afe2eac6cd467a00e81c390f597ea4d2a84d6a0a391c70e8e55337c",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.zip",
-      "size_bytes": 290290,
+      "sha256": "9e1b5d122ea6c78fc965a7f421e7d5f5f8ace120bc35d727d51cf75a7a4283b9",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/honey_light-1.0.1.zip",
+      "size_bytes": 288907,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/honey_light-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/honey_light-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/honey_light-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/honey_light-1.0.1.preview.webm",
       "collection": "tokyo_journal",
       "archetype": "margin_title",
       "match_profile": {
@@ -12953,20 +12953,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "current_run",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "水面疾行",
         "en": "Current Run",
         "locales": {}
       },
       "desc": {
-        "zh": "首词的运动残影，暖色漏光托住下方题记。适合快艇航拍。",
-        "en": "An echo trailing the leading word for speedboat shots. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合快艇航拍。",
+        "en": "A low signature and light leak leave space for the face for speedboat shots.",
         "locales": {}
       },
       "tags": [
@@ -12977,14 +12977,14 @@
       ],
       "category": "general",
       "order": 224,
-      "sha256": "45aef4857f8944eaea18914f84d793458ee2ca849b0e9a690665aff01525098b",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.zip",
-      "size_bytes": 312976,
+      "sha256": "b8cdaed6c570ca4c415237a751182d7cc0b7506e29e8a3783162aa4506d8f772",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/current_run-1.0.1.zip",
+      "size_bytes": 315846,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/current_run-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/current_run-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/current_run-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/current_run-1.0.1.preview.webm",
       "collection": "california_diaries",
       "archetype": "low_dedication",
       "match_profile": {
@@ -13012,20 +13012,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "pastry_break",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "手作午歇",
         "en": "Pastry Break",
         "locales": {}
       },
       "desc": {
-        "zh": "错位阴影与圆润手写体，片名从正中升起，露出主体。适合面包塑形。",
-        "en": "Offset shadow on a soft script for bread shaping. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合面包塑形。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for bread shaping.",
         "locales": {}
       },
       "tags": [
@@ -13036,14 +13036,14 @@
       ],
       "category": "general",
       "order": 225,
-      "sha256": "395796a634502330c4e7731d644c06a7c6dcb7a84426798240dd010d16f2d048",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.zip",
-      "size_bytes": 249991,
+      "sha256": "0a1c4e1bdac73220ae1950c5c6fada798a011c37f50319374a82e7cba081bf89",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pastry_break-1.0.1.zip",
+      "size_bytes": 233898,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/pastry_break-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pastry_break-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pastry_break-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pastry_break-1.0.1.preview.webm",
       "collection": "creator_lifestyle",
       "archetype": "rising_title",
       "match_profile": {
@@ -13071,20 +13071,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "wild_lens",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "野外镜头",
         "en": "Wild Lens",
         "locales": {}
       },
       "desc": {
-        "zh": "取景边角与实时时码，细线随字幕节奏切换。适合野生动物。",
-        "en": "A focus window and elapsed time for sea otters. A slim beat marker guides the eye to the next phrase.",
+        "zh": "侧边竖线标定片名，时间与栏目分列在字幕上沿，适合野生动物。",
+        "en": "A margin rule frames the title with a timecode above the transcript for sea otters.",
         "locales": {}
       },
       "tags": [
@@ -13095,14 +13095,14 @@
       ],
       "category": "general",
       "order": 226,
-      "sha256": "24e013347bd495224a24bbd33ff1de2c9b5cc810688f42c50249c00b5eb8cde2",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.zip",
-      "size_bytes": 296977,
+      "sha256": "c046a7e98615200df8fef35c0ff0bf4ee8b0140c7019571ad7df289714f3deda",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wild_lens-1.0.1.zip",
+      "size_bytes": 293364,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/wild_lens-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wild_lens-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wild_lens-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/wild_lens-1.0.1.preview.webm",
       "collection": "documentary_cinema",
       "archetype": "margin_title",
       "match_profile": {
@@ -13130,20 +13130,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "holiday_book",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "节日画册",
         "en": "Holiday Book",
         "locales": {}
       },
       "desc": {
-        "zh": "双线年鉴标题，暖色漏光托住下方题记。适合新年焰火。",
-        "en": "A double-rule almanac heading for holiday recap. A lower dedication sits inside a warm light leak.",
+        "zh": "低位题签与漏光停在下颌以下，双语字幕单独留行，适合新年焰火。",
+        "en": "A low signature and light leak leave space for the face for holiday recap.",
         "locales": {}
       },
       "tags": [
@@ -13154,14 +13154,14 @@
       ],
       "category": "general",
       "order": 227,
-      "sha256": "719316387bafd85b5113614cf6f115560c2ab50d5c7ce09994f6bb12a34c329d",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.zip",
-      "size_bytes": 277540,
+      "sha256": "22f6b37c5216cadeb6ece24c0f4d2389e6007ce8c3f32a67745958eec1d33d02",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_book-1.0.1.zip",
+      "size_bytes": 273966,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/holiday_book-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_book-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_book-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/holiday_book-1.0.1.preview.webm",
       "collection": "trending",
       "archetype": "low_dedication",
       "match_profile": {
@@ -13189,20 +13189,20 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
       "id": "after_train",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "zh": "末班车以后",
         "en": "After Train",
         "locales": {}
       },
       "desc": {
-        "zh": "粗细交替的两段标题，片名从正中升起，露出主体。适合街道延时。",
-        "en": "A headline that swaps weights halfway for city timelapse. The centered hook rises to reveal the subject.",
+        "zh": "标题在上方短距离升起，栏目名与对白沿左侧对齐，适合街道延时。",
+        "en": "A short upward reveal keeps the speaker visible above a left aligned transcript for city timelapse.",
         "locales": {}
       },
       "tags": [
@@ -13213,14 +13213,14 @@
       ],
       "category": "interview",
       "order": 228,
-      "sha256": "285e80dc34e1795cc3c6c1d93d8a9ebb2f985d6359b7d82d0445842a93a8e869",
-      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.zip",
-      "size_bytes": 305654,
+      "sha256": "631b1424b2115faa54401fba90509177a92c738e517c8953e050113cd8ecafdb",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/after_train-1.0.1.zip",
+      "size_bytes": 298362,
       "min_app_version": null,
       "author": "AutoClip",
-      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.poster.webp",
-      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.preview.mp4",
-      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog/after_train-1.0.0.preview.webm",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/after_train-1.0.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/after_train-1.0.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/after_train-1.0.1.preview.webm",
       "collection": "midnight_culture",
       "archetype": "rising_title",
       "match_profile": {
@@ -13248,7 +13248,7 @@
           "douyin",
           "xiaohongshu"
         ],
-        "ordinary_footage_verified": false
+        "ordinary_footage_verified": true
       }
     },
     {
@@ -18105,6 +18105,2788 @@
           "xiaohongshu"
         ],
         "ordinary_footage_verified": false
+      }
+    },
+    {
+      "id": "counting_room",
+      "version": "1.0.0",
+      "name": {
+        "zh": "数值特写",
+        "en": "Counting Room",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "数据与单位分栏，不补造数字。",
+        "en": "The value leads with its own unit column.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "big_number",
+        "wind power"
+      ],
+      "category": "knowledge",
+      "order": 311,
+      "sha256": "a1dc8830c85950be45d47dda724a18a59775f3ea49ef10994a3e038baa30e77f",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/counting_room-1.0.0.zip",
+      "size_bytes": 286838,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/counting_room-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/counting_room-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/counting_room-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "big_number",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "keynote": 0.85,
+          "news_commentary": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "last_word_essay",
+      "version": "1.0.0",
+      "name": {
+        "zh": "引句终章",
+        "en": "Last Word Essay",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "引号随原话出现，末句落款。",
+        "en": "A closing thought framed by quotation marks.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "quote_climax",
+        "field notes"
+      ],
+      "category": "knowledge",
+      "order": 312,
+      "sha256": "42d3a43eab95fe777aa08d7824ffdc8a8869343b6a2ab316eab752b60c8fee26",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_word_essay-1.0.0.zip",
+      "size_bytes": 271487,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_word_essay-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_word_essay-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_word_essay-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "quote_climax",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "calm",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "open_floor",
+      "version": "1.0.0",
+      "name": {
+        "zh": "提问席",
+        "en": "Open Floor",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "问题上悬，回答随对白换行。",
+        "en": "A held question with room for the answer.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "qa_turn",
+        "flight school"
+      ],
+      "category": "knowledge",
+      "order": 313,
+      "sha256": "acb71c1208914b53878130121368059a431da2a31a163a83263284f1a7042c40",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/open_floor-1.0.0.zip",
+      "size_bytes": 300701,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/open_floor-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/open_floor-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/open_floor-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "qa_turn",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "word_specimen",
+      "version": "1.0.0",
+      "name": {
+        "zh": "词义切片",
+        "en": "Word Specimen",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "只提取当句明确标出的重点词。",
+        "en": "A specimen label for the current marked phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "term_focus",
+        "marine life"
+      ],
+      "category": "knowledge",
+      "order": 314,
+      "sha256": "477df570a7525203947fc022795eff3a0d2d402151457ebcf8506424796f1e89",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/word_specimen-1.0.0.zip",
+      "size_bytes": 276239,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/word_specimen-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/word_specimen-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/word_specimen-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "term_focus",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "product_demo": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "punchy",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "signal_margin",
+      "version": "1.0.0",
+      "name": {
+        "zh": "双语旁读",
+        "en": "Signal Margin",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "主讲与译句分轨，注脚随换句落位。",
+        "en": "A reading rail separates the translated line.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "read_along",
+        "workshop"
+      ],
+      "category": "knowledge",
+      "order": 315,
+      "sha256": "cf797a2dbd113eebbdca6ac1ec52fc895002b64c4b32764210b40a40c5df52e0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/signal_margin-1.0.0.zip",
+      "size_bytes": 275819,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/signal_margin-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/signal_margin-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/signal_margin-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "read_along",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "keynote": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "field_minutes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "观察分秒",
+        "en": "Field Minutes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "用当前字幕真实起点定位观察时刻。",
+        "en": "A timestamp follows the active cue.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "timeline",
+        "rail study"
+      ],
+      "category": "knowledge",
+      "order": 316,
+      "sha256": "dd49262bdf78d94beb28d51d62f3be9171135df57ef0c4a89e28957077956f40",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_minutes-1.0.0.zip",
+      "size_bytes": 342162,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_minutes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_minutes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_minutes-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "timeline",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "product_demo": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "punchy",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "mountain_folio",
+      "version": "1.0.0",
+      "name": {
+        "zh": "山影折页",
+        "en": "Mountain Folio",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "象牙纸边与双侧页眉围合航拍长镜头。",
+        "en": "Fine paper margins open onto an aerial landscape.",
+        "locales": {}
+      },
+      "tags": [
+        "european_editorial",
+        "editorial_frame",
+        "from the air"
+      ],
+      "category": "general",
+      "order": 317,
+      "sha256": "6c1d7ed3ee80b5541bc046c3625804e90d2222c4ffa3ef40b6416855c45bb223",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mountain_folio-1.0.0.zip",
+      "size_bytes": 268802,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mountain_folio-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mountain_folio-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/mountain_folio-1.0.0.preview.webm",
+      "collection": "european_editorial",
+      "archetype": "editorial_frame",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "vlog": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "editorial",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "tide_letter",
+      "version": "1.0.0",
+      "name": {
+        "zh": "潮间来信",
+        "en": "Tide Letter",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "半透明手写题字沿水平方向显影。",
+        "en": "A sunlit dedication develops over a coastal shot.",
+        "locales": {}
+      },
+      "tags": [
+        "california_diaries",
+        "signed_postcard",
+        "summer diary"
+      ],
+      "category": "general",
+      "order": 318,
+      "sha256": "136044f4e18c4df217488f0e35eb947be65a05229fa9bdf7ca4d1628909d4323",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tide_letter-1.0.0.zip",
+      "size_bytes": 352916,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tide_letter-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tide_letter-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/tide_letter-1.0.0.preview.webm",
+      "collection": "california_diaries",
+      "archetype": "signed_postcard",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "sunny",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "orchid_proof",
+      "version": "1.0.0",
+      "name": {
+        "zh": "花间校样",
+        "en": "Orchid Proof",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "印相纸暗边与竖排名签保留花朵细节。",
+        "en": "A darkroom edge holds the botanical caption clear of the bloom.",
+        "locales": {}
+      },
+      "tags": [
+        "tokyo_journal",
+        "contact_print",
+        "bloom study"
+      ],
+      "category": "general",
+      "order": 319,
+      "sha256": "835b31ca330fa957f7bea23be251cddbf80e15dd50ba9f39e9cd7a7c602f8b71",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orchid_proof-1.0.0.zip",
+      "size_bytes": 289863,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orchid_proof-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orchid_proof-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/orchid_proof-1.0.0.preview.webm",
+      "collection": "tokyo_journal",
+      "archetype": "contact_print",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "vlog": 0.85,
+          "product_demo": 0.68
+        },
+        "energy": "calm",
+        "tone": "quiet",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "last_platform",
+      "version": "1.0.0",
+      "name": {
+        "zh": "站台夜刊",
+        "en": "Last Platform",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "微弱红色光晕随车站灯光亮起。",
+        "en": "Neon type flickers to life above a night journey.",
+        "locales": {}
+      },
+      "tags": [
+        "midnight_culture",
+        "neon_masthead",
+        "night service"
+      ],
+      "category": "general",
+      "order": 320,
+      "sha256": "62ee298d8eea802190e54033e4207e496ecc5026ef64a9e3fd9927ebf708efc7",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_platform-1.0.0.zip",
+      "size_bytes": 259158,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_platform-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_platform-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/last_platform-1.0.0.preview.webm",
+      "collection": "midnight_culture",
+      "archetype": "neon_masthead",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "nocturnal",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "small_hours_film",
+      "version": "1.0.0",
+      "name": {
+        "zh": "微光放映",
+        "en": "Small Hours Film",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "上下遮幅把镜头时长与片名分开编排。",
+        "en": "A projection shutter opens beneath a narrow title line.",
+        "locales": {}
+      },
+      "tags": [
+        "documentary_cinema",
+        "cinema_letterbox",
+        "screening"
+      ],
+      "category": "general",
+      "order": 321,
+      "sha256": "325100922097e1eece0ab080ac2301cf3de8294657917663abf2ac97b98c0da5",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/small_hours_film-1.0.0.zip",
+      "size_bytes": 251189,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/small_hours_film-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/small_hours_film-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/small_hours_film-1.0.0.preview.webm",
+      "collection": "documentary_cinema",
+      "archetype": "cinema_letterbox",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "vlog": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "cinematic",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "slipstream_press",
+      "version": "1.0.0",
+      "name": {
+        "zh": "跑动版面",
+        "en": "Slipstream Press",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "片名拆成两段沿相反方向错位滑入。",
+        "en": "An offset title moves against the direction of travel.",
+        "locales": {}
+      },
+      "tags": [
+        "swiss_international",
+        "offset_headline",
+        "street study"
+      ],
+      "category": "general",
+      "order": 322,
+      "sha256": "72b0217959856e67ce1d8fde4cb1d37bb4a648a8cefbc3b9811de6545942a849",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slipstream_press-1.0.0.zip",
+      "size_bytes": 310036,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slipstream_press-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slipstream_press-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slipstream_press-1.0.0.preview.webm",
+      "collection": "swiss_international",
+      "archetype": "offset_headline",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "punchy",
+        "tone": "precise",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "porcelain_hours",
+      "version": "1.0.0",
+      "name": {
+        "zh": "瓷白时光",
+        "en": "Porcelain Hours",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "压印式片名与细金线给器物留下呼吸空间。",
+        "en": "An embossed name and a thin gilt edge around a product study.",
+        "locales": {}
+      },
+      "tags": [
+        "modern_luxury",
+        "blind_emboss",
+        "coffee ritual"
+      ],
+      "category": "general",
+      "order": 323,
+      "sha256": "de851d2ba713a0e29deeae853bbe34883ca59e700c9db52a5883aae35e2184fd",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/porcelain_hours-1.0.0.zip",
+      "size_bytes": 240055,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/porcelain_hours-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/porcelain_hours-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/porcelain_hours-1.0.0.preview.webm",
+      "collection": "modern_luxury",
+      "archetype": "blind_emboss",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "product_demo": 0.97,
+          "vlog": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "refined",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "coast_negative",
+      "version": "1.0.0",
+      "name": {
+        "zh": "底片归档",
+        "en": "Coast Negative",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "底片边孔缓移，显影时钟记录真实播放位置。",
+        "en": "Moving sprockets and a running timecode frame an outdoor diary.",
+        "locales": {}
+      },
+      "tags": [
+        "analog_archive",
+        "negative_strip",
+        "field roll"
+      ],
+      "category": "general",
+      "order": 324,
+      "sha256": "ce5f7183d03815a4f4440e7d0ec159d50f720586d269e7ec682bc7deeb760f3c",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coast_negative-1.0.0.zip",
+      "size_bytes": 278961,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coast_negative-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coast_negative-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/coast_negative-1.0.0.preview.webm",
+      "collection": "analog_archive",
+      "archetype": "negative_strip",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "nostalgic",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "river_fold",
+      "version": "1.0.0",
+      "name": {
+        "zh": "折叠河岸",
+        "en": "River Fold",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "窄纸页由下向上翻开，译文与原声分层排布。",
+        "en": "A folded paper edge reveals a translated field note.",
+        "locales": {}
+      },
+      "tags": [
+        "tokyo_journal",
+        "paper_fold",
+        "water journal"
+      ],
+      "category": "general",
+      "order": 325,
+      "sha256": "78688e26df1f4b1981be305bfe20d92880f12272f7d7439d34b5785b63945e8b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/river_fold-1.0.0.zip",
+      "size_bytes": 247865,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/river_fold-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/river_fold-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/river_fold-1.0.0.preview.webm",
+      "collection": "tokyo_journal",
+      "archetype": "paper_fold",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "quiet",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "velvet_program",
+      "version": "1.0.0",
+      "name": {
+        "zh": "绒幕节目单",
+        "en": "Velvet Program",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "弧形天幕与金色双线形成剧场开场。",
+        "en": "A proscenium opens beneath a gilded theatre title.",
+        "locales": {}
+      },
+      "tags": [
+        "european_editorial",
+        "program_bill",
+        "the venue"
+      ],
+      "category": "general",
+      "order": 326,
+      "sha256": "04df7a687fd2db72e22024599473381b8485f044294e704fb2916ba6aebedea2",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/velvet_program-1.0.0.zip",
+      "size_bytes": 317672,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/velvet_program-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/velvet_program-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/velvet_program-1.0.0.preview.webm",
+      "collection": "european_editorial",
+      "archetype": "program_bill",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "vlog": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "editorial",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "poolside_annual",
+      "version": "1.0.0",
+      "name": {
+        "zh": "泳池年刊",
+        "en": "Poolside Annual",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "荧光刊头与掠过水面的细浪线。",
+        "en": "A fluorescent masthead and a single moving ripple.",
+        "locales": {}
+      },
+      "tags": [
+        "california_diaries",
+        "bleed_type",
+        "outdoors"
+      ],
+      "category": "general",
+      "order": 327,
+      "sha256": "0a99cd89b0b4a3e168d5c2e65424d696f647e1ddc96561b2bfb0705466b74399",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/poolside_annual-1.0.0.zip",
+      "size_bytes": 256619,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/poolside_annual-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/poolside_annual-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/poolside_annual-1.0.0.preview.webm",
+      "collection": "california_diaries",
+      "archetype": "bleed_type",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "punchy",
+        "tone": "sunny",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "brass_still",
+      "version": "1.0.0",
+      "name": {
+        "zh": "黄铜静物",
+        "en": "Brass Still",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "椭圆暗角让手工细节位于中央亮区。",
+        "en": "A curved vignette draws attention to a craft detail.",
+        "locales": {}
+      },
+      "tags": [
+        "modern_luxury",
+        "oval_aperture",
+        "handmade"
+      ],
+      "category": "general",
+      "order": 328,
+      "sha256": "fd5d9a86c80b234b83822b805c2a614f6ff8b122eca52618d59c8e66394c403d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/brass_still-1.0.0.zip",
+      "size_bytes": 303417,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/brass_still-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/brass_still-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/brass_still-1.0.0.preview.webm",
+      "collection": "modern_luxury",
+      "archetype": "oval_aperture",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "product_demo": 0.97,
+          "documentary": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "calm",
+        "tone": "refined",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "press_portraits",
+      "version": "1.0.0",
+      "name": {
+        "zh": "印房人物",
+        "en": "Press Portraits",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "来宾署名贴近对白，留出人物手势区。",
+        "en": "A low byline keeps the guest’s gestures visible.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_interview",
+        "byline_portrait",
+        "maker interviews"
+      ],
+      "category": "interview",
+      "order": 329,
+      "sha256": "3ea5064673490c08d33ec8b64fea65ac86b2ec91a11c259b2965414b5ddb2798",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/press_portraits-1.0.0.zip",
+      "size_bytes": 295171,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/press_portraits-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/press_portraits-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/press_portraits-1.0.0.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "byline_portrait",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "calm",
+        "tone": "conversational",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "piano_sidebar",
+      "version": "1.0.0",
+      "name": {
+        "zh": "琴边旁白",
+        "en": "Piano Sidebar",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "乐谱细线与章节标题为音乐谈话分段。",
+        "en": "A quiet stave marks a musical conversation.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "score_notes",
+        "music podcast"
+      ],
+      "category": "podcast",
+      "order": 330,
+      "sha256": "0c58adb23e0355569ada048e616b9faf0e749b920c8e15fa6d1dda3d7db85f1e",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/piano_sidebar-1.0.0.zip",
+      "size_bytes": 267486,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/piano_sidebar-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/piano_sidebar-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/piano_sidebar-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "score_notes",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "talking_head": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "moderate",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "kitchen_answers",
+      "version": "1.0.0",
+      "name": {
+        "zh": "灶边对谈",
+        "en": "Kitchen Answers",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "问句向右落位，回答回到左侧。",
+        "en": "Questions and responses take opposite edges of the transcript.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_interview",
+        "qa_turn",
+        "kitchen talk"
+      ],
+      "category": "interview",
+      "order": 331,
+      "sha256": "76172023f1d3ab68a5b0e2d970b7c2b64993938389d51d2532a251dd16bdbeb3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/kitchen_answers-1.0.0.zip",
+      "size_bytes": 290209,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/kitchen_answers-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/kitchen_answers-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/kitchen_answers-1.0.0.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "qa_turn",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "moderate",
+        "tone": "conversational",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "cutaway_radio",
+      "version": "1.0.0",
+      "name": {
+        "zh": "外景电台",
+        "en": "Cutaway Radio",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "模拟调谐刻度随节目进度行进。",
+        "en": "A tuning needle follows the episode on a field recording.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "cue_dial",
+        "field recording"
+      ],
+      "category": "podcast",
+      "order": 332,
+      "sha256": "4b7db795f06d1fc899fa8548d390fd9e2a311526a580d4fa9eeb8586f0763cc0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cutaway_radio-1.0.0.zip",
+      "size_bytes": 303502,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cutaway_radio-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cutaway_radio-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/cutaway_radio-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "cue_dial",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "first_person_file",
+      "version": "1.0.0",
+      "name": {
+        "zh": "第一人称档案",
+        "en": "First Person File",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖棕档案纸上逐段标出原话起点。",
+        "en": "A paper transcript indexes the start of each recollection.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_interview",
+        "oral_history",
+        "oral history"
+      ],
+      "category": "interview",
+      "order": 333,
+      "sha256": "3ae99918b90babb863bcf452d6b197cd7951282b71cba2346114e212b8ccf708",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_person_file-1.0.0.zip",
+      "size_bytes": 246937,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_person_file-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_person_file-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_person_file-1.0.0.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "oral_history",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "documentary": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "moderate",
+        "tone": "conversational",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "slow_broadcast",
+      "version": "1.0.0",
+      "name": {
+        "zh": "夜航播客",
+        "en": "Slow Broadcast",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "晚间节目片名退场后只留小字署名。",
+        "en": "A late show signature gives way to a small host credit.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "after_hours",
+        "night radio"
+      ],
+      "category": "podcast",
+      "order": 334,
+      "sha256": "e372bdbd9a91347b6ca2c1258b0d3b0423af65f4d43a1545ae13133089eb72d9",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slow_broadcast-1.0.0.zip",
+      "size_bytes": 294967,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slow_broadcast-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slow_broadcast-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/slow_broadcast-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "after_hours",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "talking_head": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "moderate",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "bench_conversation",
+      "version": "1.0.0",
+      "name": {
+        "zh": "工坊访谈",
+        "en": "Bench Conversation",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "折角题签标记手艺人的口述片段。",
+        "en": "A folded corner anchors a workshop interview.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_interview",
+        "transcript_corner",
+        "studio visits"
+      ],
+      "category": "interview",
+      "order": 335,
+      "sha256": "844894d178f2b1f97c321e81e7c1d7eb7a948c2dd2d627c5f11a0928b963e303",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bench_conversation-1.0.0.zip",
+      "size_bytes": 279945,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bench_conversation-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bench_conversation-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/bench_conversation-1.0.0.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "transcript_corner",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "documentary": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "punchy",
+        "tone": "conversational",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "table_reading",
+      "version": "1.0.0",
+      "name": {
+        "zh": "餐桌播客",
+        "en": "Table Reading",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "用当下字幕段序给美食对谈编页。",
+        "en": "Each segment gets a page number in a food conversation.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "cue_index",
+        "food stories"
+      ],
+      "category": "podcast",
+      "order": 336,
+      "sha256": "83a39a5d69a3832b1c51aa3c78352b33f7cd932f359877fa78a018de7efd1cf6",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/table_reading-1.0.0.zip",
+      "size_bytes": 259721,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/table_reading-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/table_reading-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/table_reading-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "cue_index",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "talking_head": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "moderate",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "sidewalk_sessions",
+      "version": "1.0.0",
+      "name": {
+        "zh": "街头访谈",
+        "en": "Sidewalk Sessions",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "追随街拍节奏的斜切开场，发言人靠右。",
+        "en": "A diagonal opening and a right aligned speaker credit.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_interview",
+        "street_prompt",
+        "street voices"
+      ],
+      "category": "interview",
+      "order": 337,
+      "sha256": "1e1c84fc7c9f17f829f134fdd3af7522ccb9284a3c34e9823578ec774bf3deb3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sidewalk_sessions-1.0.0.zip",
+      "size_bytes": 316939,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sidewalk_sessions-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sidewalk_sessions-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/sidewalk_sessions-1.0.0.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "street_prompt",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "vlog": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "punchy",
+        "tone": "conversational",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "field_listener",
+      "version": "1.0.0",
+      "name": {
+        "zh": "旷野耳记",
+        "en": "Field Listener",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "自然声节目按原片时间区间记录对白。",
+        "en": "A field log places each caption in its original time interval.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "listening_log",
+        "outside voices"
+      ],
+      "category": "podcast",
+      "order": 338,
+      "sha256": "a7394d07061388fa1c3e015f499e0d60f7e473882e8c5a8929adebefa9f5f020",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_listener-1.0.0.zip",
+      "size_bytes": 268709,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_listener-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_listener-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/field_listener-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "listening_log",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "house_guest",
+      "version": "1.0.0",
+      "name": {
+        "zh": "来客特写",
+        "en": "House Guest",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "弧形署名栏与人物主题同屏。",
+        "en": "A curved credit line for a guest and their craft.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_interview",
+        "guest_chapter",
+        "at home"
+      ],
+      "category": "interview",
+      "order": 339,
+      "sha256": "a44232441b670a2ed9a2d9330bedb272d17212c12abc0768bcf55e1a1e3b8b45",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/house_guest-1.0.0.zip",
+      "size_bytes": 261168,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/house_guest-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/house_guest-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/house_guest-1.0.0.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "guest_chapter",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "calm",
+        "tone": "conversational",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "spoken_side",
+      "version": "1.0.0",
+      "name": {
+        "zh": "声轨侧记",
+        "en": "Spoken Side",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "句间换轨，两处声道位置轮流点亮。",
+        "en": "Two channel marks alternate with each spoken phrase.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_podcast",
+        "phrase_reel",
+        "sound check"
+      ],
+      "category": "podcast",
+      "order": 340,
+      "sha256": "73138ac83323b2d211a5a02068affd48e63d246335c1ed581211a3473b22a6f3",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/spoken_side-1.0.0.zip",
+      "size_bytes": 304413,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/spoken_side-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/spoken_side-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/spoken_side-1.0.0.preview.webm",
+      "collection": "creator_podcast",
+      "archetype": "phrase_reel",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "full_face",
+        "needs_face": true,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "talking_head": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "punchy",
+        "tone": "intimate",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "barely_there",
+      "version": "1.0.0",
+      "name": {
+        "zh": "只留原声",
+        "en": "Barely There",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "全幅画面仅留双语对白，不显示重复标题。",
+        "en": "Full frame footage with just the spoken lines.",
+        "locales": {}
+      },
+      "tags": [
+        "essentials",
+        "clean_subtitle",
+        "wildlife"
+      ],
+      "category": "general",
+      "order": 341,
+      "sha256": "e0dcc82dc1536661cfd9bbe4464e9928b8de55f603fc4c690e63f73eb0d18117",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/barely_there-1.0.0.zip",
+      "size_bytes": 319301,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/barely_there-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/barely_there-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/barely_there-1.0.0.preview.webm",
+      "collection": "essentials",
+      "archetype": "clean_subtitle",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "calm",
+        "tone": "minimal",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "quiet_indent",
+      "version": "1.0.0",
+      "name": {
+        "zh": "静默缩进",
+        "en": "Quiet Indent",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "左侧悬挂式小标题只出现一次，正文缩进。",
+        "en": "A single hanging title above an indented transcript.",
+        "locales": {}
+      },
+      "tags": [
+        "essentials",
+        "hanging_caption",
+        "nature"
+      ],
+      "category": "general",
+      "order": 342,
+      "sha256": "1167e582b93c6db173485f48a3816289e7d938de9ee2e931cffe80b9d0ab6b86",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/quiet_indent-1.0.0.zip",
+      "size_bytes": 291295,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/quiet_indent-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/quiet_indent-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/quiet_indent-1.0.0.preview.webm",
+      "collection": "essentials",
+      "archetype": "hanging_caption",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "talking_head": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "calm",
+        "tone": "minimal",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "lower_third_note",
+      "version": "1.0.0",
+      "name": {
+        "zh": "下缘小注",
+        "en": "Lower Third Note",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "窄底纸按字幕行数伸缩，保持原片亮度。",
+        "en": "A paper strip grows with the spoken lines.",
+        "locales": {}
+      },
+      "tags": [
+        "essentials",
+        "subtitle_strip",
+        "kitchen"
+      ],
+      "category": "general",
+      "order": 343,
+      "sha256": "bfbeb8e5c69e0a64bcd74f41fb7322c96ae7c112a4620199a7954583974e49c0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/lower_third_note-1.0.0.zip",
+      "size_bytes": 277384,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/lower_third_note-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/lower_third_note-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/lower_third_note-1.0.0.preview.webm",
+      "collection": "essentials",
+      "archetype": "subtitle_strip",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "podcast_solo": 0.85,
+          "product_demo": 0.68
+        },
+        "energy": "calm",
+        "tone": "minimal",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "understory_type",
+      "version": "1.0.0",
+      "name": {
+        "zh": "低声旁注",
+        "en": "Understory Type",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "靠右齐行，句首小字标示片段起点。",
+        "en": "Right aligned captions with a small cue time.",
+        "locales": {}
+      },
+      "tags": [
+        "essentials",
+        "side_caption",
+        "on the trail"
+      ],
+      "category": "general",
+      "order": 344,
+      "sha256": "a244caf6b0efb6ccc1ece6d9f861126d3bbf221bf0590168dee6351012be1a98",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/understory_type-1.0.0.zip",
+      "size_bytes": 291180,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/understory_type-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/understory_type-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/understory_type-1.0.0.preview.webm",
+      "collection": "essentials",
+      "archetype": "side_caption",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "vlog": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "minimal",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "soft_stanza",
+      "version": "1.0.0",
+      "name": {
+        "zh": "分行短诗",
+        "en": "Soft Stanza",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "英文用轻斜体独立分行，译文维持正体。",
+        "en": "A soft italic voice paired with an upright translation.",
+        "locales": {}
+      },
+      "tags": [
+        "essentials",
+        "lyric_caption",
+        "travel"
+      ],
+      "category": "general",
+      "order": 345,
+      "sha256": "191c0b78a0454c681b1d5b45c0966db75a599f641f66209f5a889b5ff8600e03",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/soft_stanza-1.0.0.zip",
+      "size_bytes": 284275,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/soft_stanza-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/soft_stanza-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/soft_stanza-1.0.0.preview.webm",
+      "collection": "essentials",
+      "archetype": "lyric_caption",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "talking_head": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "calm",
+        "tone": "minimal",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "steady_baseline",
+      "version": "1.0.0",
+      "name": {
+        "zh": "固定基线",
+        "en": "Steady Baseline",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "固定译文起点，主句增行时向上生长。",
+        "en": "A steady translation baseline as the main text expands upward.",
+        "locales": {}
+      },
+      "tags": [
+        "essentials",
+        "fixed_baseline",
+        "notebook"
+      ],
+      "category": "general",
+      "order": 346,
+      "sha256": "2facd47b194aa0943d54d62da14a238c93debb7ae51dd75ae75de9971f1f679a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/steady_baseline-1.0.0.zip",
+      "size_bytes": 289060,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/steady_baseline-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/steady_baseline-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/steady_baseline-1.0.0.preview.webm",
+      "collection": "essentials",
+      "archetype": "fixed_baseline",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "keynote": 0.85,
+          "news_commentary": 0.68
+        },
+        "energy": "calm",
+        "tone": "minimal",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "machine_notes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "机台手册",
+        "en": "Machine Notes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "标注当前工序，细刻度随镜头展开。",
+        "en": "A calibrated edge for a close look at a machine.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_tech",
+        "component_callout",
+        "process log"
+      ],
+      "category": "general",
+      "order": 347,
+      "sha256": "0b2e78ed92b23d3523baf5c2ff92592e9c3742c64d4bac2f004ed131a76ab414",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/machine_notes-1.0.0.zip",
+      "size_bytes": 246942,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/machine_notes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/machine_notes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/machine_notes-1.0.0.preview.webm",
+      "collection": "creator_tech",
+      "archetype": "component_callout",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "product_demo": 0.97,
+          "talking_head": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "punchy",
+        "tone": "technical",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "rotor_readout",
+      "version": "1.0.0",
+      "name": {
+        "zh": "能源观察",
+        "en": "Rotor Readout",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "有数据时显示读数，没有数据时显示片段时长。",
+        "en": "A measurement readout falls back to clip duration.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_tech",
+        "metric_ruler",
+        "clean energy"
+      ],
+      "category": "general",
+      "order": 348,
+      "sha256": "d9d35825facba953a8531721bb989bdd6d635f61ff2758455bc0b057a04d7c46",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rotor_readout-1.0.0.zip",
+      "size_bytes": 300240,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rotor_readout-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rotor_readout-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/rotor_readout-1.0.0.preview.webm",
+      "collection": "creator_tech",
+      "archetype": "metric_ruler",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "product_demo": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "technical",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "market_column",
+      "version": "1.0.0",
+      "name": {
+        "zh": "市场晨刊",
+        "en": "Market Column",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "晨刊报头与双道细线分隔话题和新闻正文。",
+        "en": "A morning edition with a double rule separating topic and report.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_business",
+        "news_column",
+        "markets"
+      ],
+      "category": "general",
+      "order": 349,
+      "sha256": "44b69318e031baf10fabedaf614361e0e679d5767279d0fcee39976d377900df",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_column-1.0.0.zip",
+      "size_bytes": 272737,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_column-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_column-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/market_column-1.0.0.preview.webm",
+      "collection": "creator_business",
+      "archetype": "news_column",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "news_commentary": 0.97,
+          "talking_head": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "analytical",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "boardroom_brief",
+      "version": "1.0.0",
+      "name": {
+        "zh": "经营简报",
+        "en": "Boardroom Brief",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "左侧主题与右侧关键数值按需分配宽度。",
+        "en": "A reserved figure column expands only when a number is available.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_business",
+        "executive_brief",
+        "logistics"
+      ],
+      "category": "general",
+      "order": 350,
+      "sha256": "413adfef95e5d7fbd07b88e6f17a59a5bcee8d21fa43408ad633d0f4f85e02b2",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/boardroom_brief-1.0.0.zip",
+      "size_bytes": 257886,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/boardroom_brief-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/boardroom_brief-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/boardroom_brief-1.0.0.preview.webm",
+      "collection": "creator_business",
+      "archetype": "executive_brief",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "keynote": 0.97,
+          "talking_head": 0.85,
+          "news_commentary": 0.68
+        },
+        "energy": "punchy",
+        "tone": "analytical",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "pantry_pages",
+      "version": "1.0.0",
+      "name": {
+        "zh": "厨房边页",
+        "en": "Pantry Pages",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "食谱页脚随步骤更新，动作特写保持明亮。",
+        "en": "A recipe footer tracks each step under a close view.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_lifestyle",
+        "recipe_margin",
+        "at home"
+      ],
+      "category": "general",
+      "order": 351,
+      "sha256": "419027c5107fa62a049320936ae4484b718e163e71525af56f4bafe589d94262",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pantry_pages-1.0.0.zip",
+      "size_bytes": 275027,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pantry_pages-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pantry_pages-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/pantry_pages-1.0.0.preview.webm",
+      "collection": "creator_lifestyle",
+      "archetype": "recipe_margin",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "product_demo": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "casual",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "paddle_diary",
+      "version": "1.0.0",
+      "name": {
+        "zh": "划行日记",
+        "en": "Paddle Diary",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "手写题名与缓慢延伸的路线注记。",
+        "en": "A brush title follows a winding route through the outdoors.",
+        "locales": {}
+      },
+      "tags": [
+        "creator_lifestyle",
+        "route_trace",
+        "on the lake"
+      ],
+      "category": "general",
+      "order": 352,
+      "sha256": "4c179f84a671aa96bb1777e316a7654e7a194e72f8015767858a8a07c7e81448",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/paddle_diary-1.0.0.zip",
+      "size_bytes": 307391,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/paddle_diary-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/paddle_diary-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/paddle_diary-1.0.0.preview.webm",
+      "collection": "creator_lifestyle",
+      "archetype": "route_trace",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "casual",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "december_postmark",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞邮戳",
+        "en": "December Postmark",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "酒红信封与烫金圣诞邮戳压入片头。",
+        "en": "A gilt Christmas postmark settles onto a burgundy envelope.",
+        "locales": {}
+      },
+      "tags": [
+        "trending",
+        "holiday_postmark",
+        "christmas mail"
+      ],
+      "category": "general",
+      "order": 353,
+      "sha256": "8c8c4cb9f1337f48f01b10856514b21588de9139f13f05e400771c3937c7056d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/december_postmark-1.0.0.zip",
+      "size_bytes": 365391,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/december_postmark-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/december_postmark-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/december_postmark-1.0.0.preview.webm",
+      "collection": "trending",
+      "archetype": "holiday_postmark",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "talking_head": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "calm",
+        "tone": "festive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "evergreen_foil",
+      "version": "1.0.0",
+      "name": {
+        "zh": "松枝金箔",
+        "en": "Evergreen Foil",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "冷杉针叶沿边框轻摆，金箔圣诞刊头慢慢点亮。",
+        "en": "Fir branches sway around a gilt Christmas masthead.",
+        "locales": {}
+      },
+      "tags": [
+        "trending",
+        "evergreen_border",
+        "christmas"
+      ],
+      "category": "general",
+      "order": 354,
+      "sha256": "526d2ae10a85811e43dbe74d969b42c3389cb9fc81d5a0364ccb89676dcbb186",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/evergreen_foil-1.0.0.zip",
+      "size_bytes": 306124,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/evergreen_foil-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/evergreen_foil-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/evergreen_foil-1.0.0.preview.webm",
+      "collection": "trending",
+      "archetype": "evergreen_border",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "vlog": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "moderate",
+        "tone": "festive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "frosted_carol",
+      "version": "1.0.0",
+      "name": {
+        "zh": "圣诞初雪",
+        "en": "Frosted Carol",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "边缘细雪在靛蓝夜幕上缓慢下落。",
+        "en": "Fine snow falls at the edges of a Christmas carol.",
+        "locales": {}
+      },
+      "tags": [
+        "trending",
+        "snow_globe",
+        "christmas walk"
+      ],
+      "category": "general",
+      "order": 355,
+      "sha256": "125e1fab8d11cfeb77267fa1301978d8b274ddddc00f8070774f142b4f355ddc",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/frosted_carol-1.0.0.zip",
+      "size_bytes": 321883,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/frosted_carol-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/frosted_carol-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/frosted_carol-1.0.0.preview.webm",
+      "collection": "trending",
+      "archetype": "snow_globe",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "podcast_solo": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "festive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "midnight_chimes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "跨年钟声",
+        "en": "Midnight Chimes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "香槟金表盘围绕跨年题字走向十二点。",
+        "en": "A champagne dial sweeps toward midnight on New Year’s Eve.",
+        "locales": {}
+      },
+      "tags": [
+        "trending",
+        "new_year_dial",
+        "new year’s eve"
+      ],
+      "category": "general",
+      "order": 356,
+      "sha256": "af81e61f50a854e78f8163a610b7d8f14d1cd55b3ea0b25f8000f7af09525799",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/midnight_chimes-1.0.0.zip",
+      "size_bytes": 288869,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/midnight_chimes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/midnight_chimes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/midnight_chimes-1.0.0.preview.webm",
+      "collection": "trending",
+      "archetype": "new_year_dial",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "vlog": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "moderate",
+        "tone": "festive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "first_confetti",
+      "version": "1.0.0",
+      "name": {
+        "zh": "新年礼花",
+        "en": "First Confetti",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "彩箔在两侧翻转落下，亮色题字迎接新年。",
+        "en": "Turning foil catches the light along a New Year headline.",
+        "locales": {}
+      },
+      "tags": [
+        "trending",
+        "confetti_cascade",
+        "new year"
+      ],
+      "category": "general",
+      "order": 357,
+      "sha256": "5cb2e3b18694a65ed8f6148dec392e6fc48ce8e525c498e144dc3c8c1a135471",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_confetti-1.0.0.zip",
+      "size_bytes": 321620,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_confetti-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_confetti-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/first_confetti-1.0.0.preview.webm",
+      "collection": "trending",
+      "archetype": "confetti_cascade",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "vlog": 0.97,
+          "talking_head": 0.85,
+          "podcast_solo": 0.68
+        },
+        "energy": "punchy",
+        "tone": "festive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "january_leaf",
+      "version": "1.0.0",
+      "name": {
+        "zh": "元旦日历",
+        "en": "January Leaf",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "一页薄纸从十二月翻到一月，适合新年寄语。",
+        "en": "A loose calendar leaf turns from December to January for a New Year reflection.",
+        "locales": {}
+      },
+      "tags": [
+        "trending",
+        "calendar_turn",
+        "new year notes"
+      ],
+      "category": "general",
+      "order": 358,
+      "sha256": "b1b63ee1849776e50973f515253ff21ed19a4694b996b7f7f3ce2f4dc729126b",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/january_leaf-1.0.0.zip",
+      "size_bytes": 271775,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/january_leaf-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/january_leaf-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p2/january_leaf-1.0.0.preview.webm",
+      "collection": "trending",
+      "archetype": "calendar_turn",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "documentary": 0.85,
+          "vlog": 0.68
+        },
+        "energy": "calm",
+        "tone": "festive",
+        "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
       }
     }
   ]
