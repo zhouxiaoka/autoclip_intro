@@ -55,6 +55,10 @@ class CommittedRelease(unittest.TestCase):
             self.assertIn(f"/v{version}/{win['name']}", gs)
             self.assertIn(f"v{version} · {mac['size_mb']} MB", gs)
             self.assertIn(f"v{version} · {win['size_mb']} MB", gs)
+        for tpl_rel in ("templates/index.html", "en/templates/index.html"):
+            tpl_html = (ROOT / tpl_rel).read_text(encoding="utf-8")
+            self.assertIn(f'"softwareVersion": "{version}"', tpl_html)
+            self.assertIn(f"AutoClip v{version}", tpl_html)
 
 
 if __name__ == "__main__":

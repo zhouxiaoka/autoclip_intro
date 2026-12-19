@@ -231,6 +231,38 @@ def patch_game_streams(html: str, version: str, assets: dict[str, dict]) -> str:
     return html
 
 
+def patch_templates(html: str, version: str) -> str:
+    html = _sub_count(
+        rf'("softwareVersion": "){VERSION}(")',
+        rf"\g<1>{version}\2",
+        html,
+        1,
+        "模板页 softwareVersion",
+    )
+    html = _sub_count(
+        rf"AutoClip v{VERSION}",
+        f"AutoClip v{version}",
+        html,
+        3,
+        "模板页 AutoClip 版本槽位",
+    )
+    html = _sub_count(
+        rf"桌面端（v{VERSION}）",
+        f"桌面端（v{version}）",
+        html,
+        2,
+        "模板页中文桌面端版本",
+    )
+    html = _sub_count(
+        rf"Desktop \(v{VERSION}\)",
+        f"Desktop (v{version})",
+        html,
+        2,
+        "模板页英文桌面端版本",
+    )
+    return html
+
+
 def patch_publish(html: str, version: str) -> str:
     for pattern, template in PUBLISH_SLOTS:
         html = _sub_count(pattern, template.format(version=version), html, 1, f"发布教程 {pattern}")
@@ -302,6 +334,11 @@ def render(root: Path, release: dict, requested_tag: str | None = None) -> dict[
     if gs_page.is_file():
         files["features/game-streams/index.html"] = patch_game_streams(
             gs_page.read_text(encoding="utf-8"), version, assets
+        )
+    tpl_page = root / "templates/index.html"
+    if tpl_page.is_file():
+        files["templates/index.html"] = patch_templates(
+            tpl_page.read_text(encoding="utf-8"), version
         )
     return files
 

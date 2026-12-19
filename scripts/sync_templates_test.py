@@ -297,6 +297,7 @@ class SyncTemplatesTests(unittest.TestCase):
                 },
                 "tags": ["editorial", "captions"],
                 "category": "general",
+                "collection": "european_editorial",
                 "order": order_val,
                 "sha256": f"{idx:064x}",
                 "download_url": f"https://github.com/zhouxiaoka/autoclip/releases/download/{shard}/{tid}-1.0.0.zip",
@@ -331,15 +332,19 @@ class SyncTemplatesTests(unittest.TestCase):
         self.assertIn(f"/download/templates-catalog-p3/{p3_id}-1.0.0.poster.webp", p3_html)
         self.assertIn(f"/download/templates-catalog-p3/{p3_id}-1.0.0.preview.mp4", p3_html)
 
-        # Verify FALLBACK_TEMPLATES is strictly capped at 48 on both zh & en gallery pages
-        # and starts with the highest-order template (matching renderGrid() first-paint order)
+        # Verify FALLBACK_TEMPLATES is strictly capped at 48 on both zh & en gallery pages,
+        # leads with curated evergreen flagships (depth_billboard first), and sinks seasonal/trending styles
         for idx_rel in ("templates/index.html", "en/templates/index.html"):
             idx_html = (site / idx_rel).read_text(encoding="utf-8")
             fb_match = re.search(r"const FALLBACK_TEMPLATES = (\[.*?\]);", idx_html, re.DOTALL)
             self.assertIsNotNone(fb_match, f"{idx_rel} missing FALLBACK_TEMPLATES")
             fb_list = json.loads(fb_match.group(1))
             self.assertEqual(len(fb_list), 48)
-            self.assertEqual(fb_list[0]["id"], p3_id)
+            self.assertEqual(fb_list[0]["id"], "depth_billboard")
+            self.assertTrue(
+                all(not sync_templates.is_seasonal_template(t) for t in fb_list[:18]),
+                f"{idx_rel} top 18 must be evergreen (no seasonal/trending cards)",
+            )
             self.assertIn(f'"numberOfItems": {target_total + 5}', idx_html)
 
         # Full catalog JSON holds all templates for async LIVE_CATALOG_URL hydration

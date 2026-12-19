@@ -53,6 +53,66 @@ FALLBACK_TEMPLATES_LIMIT = 48
 BUILTIN_IDS = frozenset({"editorial", "street", "news", "cinema", "classic"})
 SAFE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{1,63}$")
 
+# 首屏默认策展标杆（常青旗舰混排：3D 景深 / 杂志 / 播客 / 知识 / 电影 / 游戏 / 极简）
+CURATED_EVERGREEN_IDS: tuple[str, ...] = (
+    "depth_billboard",
+    "magazine_issue",
+    "podcast_dark",
+    "highlight_note",
+    "editorial_serif",
+    "streamer_pip",
+    "depth_zen",
+    "dialogue_turns",
+    "cinema_letterbox",
+    "bilingual_focus",
+    "clean_pill",
+    "blueprint_demo",
+    "the_record",
+    "after_hours",
+    "postmarked",
+    "depth_neon_glow",
+    "ink_loop",
+    "silver_frame",
+)
+CURATED_EVERGREEN_RANK: dict[str, int] = {
+    tid: idx for idx, tid in enumerate(CURATED_EVERGREEN_IDS)
+}
+SEASONAL_KEYWORDS_RE = re.compile(
+    r"(christmas|xmas|noel|new[_ -]?year|december|winter|holiday|santa|confetti|carol|"
+    r"eve_in_gold|gilded_eve|mulled_wine|solstice_tree|midnight_chimes|january_leaf|"
+    r"frosted_carol|evergreen_foil|snow_|christmas_|圣诞|新年|跨年|冬日|雪夜|节日)",
+    re.IGNORECASE,
+)
+
+
+def is_seasonal_template(ct: dict) -> bool:
+    if str(ct.get("collection") or "").lower() == "trending":
+        return True
+    hay = " ".join(
+        [
+            str(ct.get("id") or ""),
+            str((ct.get("name") or {}).get("zh") or ""),
+            str((ct.get("name") or {}).get("en") or ""),
+            str((ct.get("desc") or {}).get("zh") or ""),
+            str((ct.get("desc") or {}).get("en") or ""),
+            " ".join(str(x) for x in (ct.get("tags") or [])),
+        ]
+    )
+    return bool(SEASONAL_KEYWORDS_RE.search(hay))
+
+
+def curated_sort_key(ct: dict) -> tuple[int, int, int, str]:
+    """Curated Evergreen First:
+      tier 0 = 18 curated evergreen flagships in exact showcase order
+      tier 1 = all remaining evergreen (non-seasonal, non-trending) styles by -order
+      tier 2 = trending & seasonal/holiday styles sunk to the tail of the All feed
+    """
+    tid = str(ct.get("id") or "")
+    if tid in CURATED_EVERGREEN_RANK:
+        return (0, CURATED_EVERGREEN_RANK[tid], 0, tid)
+    tier = 2 if is_seasonal_template(ct) else 1
+    return (tier, 0, -int(ct.get("order") or 0), tid)
+
 # 精选合集页面用于兜底补齐被下架模板的匹配规则
 COLLECTION_MATCHERS: dict[str, tuple[set[str], set[str]]] = {
     "templates/hormozi-captions/": (
@@ -692,11 +752,8 @@ def patch_templates_index(html_text: str, catalog: dict, seo_doc: dict) -> str:
     if n2 != 1:
         fail("templates/index.html 缺少 Catalog templates 导航容器，中止更新")
 
-    # 3. 更新 const FALLBACK_TEMPLATES = [...];（仅内联排序最前的 48 套，防止千套级 HTML 体积爆炸）
-    fallback_slice = sorted(
-        cat_list,
-        key=lambda t: (-(int(t.get("order") or 0)), str(t.get("id") or "")),
-    )[:FALLBACK_TEMPLATES_LIMIT]
+    # 3. 更新 const FALLBACK_TEMPLATES = [...];（按常青策展优先排序，仅内联前 48 套防 HTML 体积爆炸）
+    fallback_slice = sorted(cat_list, key=curated_sort_key)[:FALLBACK_TEMPLATES_LIMIT]
     fallback_json = json.dumps(fallback_slice, ensure_ascii=False).replace("</", "<\\/")
     new_html, n3 = re.subn(
         r"const FALLBACK_TEMPLATES = \[.*?\];",
