@@ -42079,6 +42079,1422 @@
           ]
         ]
       }
+    },
+    {
+      "id": "second_look",
+      "source": "catalog",
+      "name": {
+        "zh": "误区重读",
+        "en": "Second Look"
+      },
+      "short_desc": {
+        "zh": "先划去误解，再以衬线大字揭示事实。",
+        "en": "An ink stroke crosses the myth before the correction appears."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "myth_reality",
+        "flight notes"
+      ],
+      "order": 359,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.zip",
+      "size_bytes": 304778,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill",
+        "counting_room"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "误区重读（Second Look / second_look）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「误区重读（second_look）」：先划去误解，再以衬线大字揭示事实。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "误区重读（Second Look）· 知识科普与演示模板",
+        "lede": "先划去误解，再以衬线大字揭示事实。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「误区重读（second_look）」面向知识科普与演示场景（标签：knowledge、myth_reality、flight notes），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：先划去误解，再以衬线大字揭示事实。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（先划去误解，再以衬线大字揭示事实。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template second_look，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「误区重读（second_look）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 second_look？",
+            "在 AutoClip 桌面端风格库搜索「误区重读」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template second_look。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Second Look (second_look) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Second Look (second_look) for AutoClip: An ink stroke crosses the myth before the correction appears.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Second Look — Knowledge & tutorial Video Template",
+        "lede": "An ink stroke crosses the myth before the correction appears.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Second Look (second_look) is built for knowledge & tutorial clips (knowledge, myth_reality, flight notes). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: An ink stroke crosses the myth before the correction appears.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (An ink stroke crosses the myth before the correction appears.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template second_look.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Second Look (second_look) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply second_look in AutoClip Desktop or CLI?",
+            "Pick Second Look directly inside AutoClip Desktop's template gallery, or pass --template second_look when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wake_count",
+      "source": "catalog",
+      "name": {
+        "zh": "数字潮汐",
+        "en": "Wake Count"
+      },
+      "short_desc": {
+        "zh": "数字靠左放大，右侧随镜头切换解释。",
+        "en": "A large figure leads into a changing explanation."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "big_number",
+        "on the water"
+      ],
+      "order": 360,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.zip",
+      "size_bytes": 322275,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "counting_room",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "数字潮汐（Wake Count / wake_count）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「数字潮汐（wake_count）」：数字靠左放大，右侧随镜头切换解释。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "数字潮汐（Wake Count）· 知识科普与演示模板",
+        "lede": "数字靠左放大，右侧随镜头切换解释。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「数字潮汐（wake_count）」面向知识科普与演示场景（标签：knowledge、big_number、on the water），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：数字靠左放大，右侧随镜头切换解释。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（数字靠左放大，右侧随镜头切换解释。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template wake_count，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「数字潮汐（wake_count）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 wake_count？",
+            "在 AutoClip 桌面端风格库搜索「数字潮汐」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template wake_count。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Wake Count (wake_count) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Wake Count (wake_count) for AutoClip: A large figure leads into a changing explanation.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Wake Count — Knowledge & tutorial Video Template",
+        "lede": "A large figure leads into a changing explanation.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Wake Count (wake_count) is built for knowledge & tutorial clips (knowledge, big_number, on the water). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A large figure leads into a changing explanation.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A large figure leads into a changing explanation.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template wake_count.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Wake Count (wake_count) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply wake_count in AutoClip Desktop or CLI?",
+            "Pick Wake Count directly inside AutoClip Desktop's template gallery, or pass --template wake_count when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "summit_notes",
+      "source": "catalog",
+      "name": {
+        "zh": "山脊三记",
+        "en": "Summit Notes"
+      },
+      "short_desc": {
+        "zh": "三条观察分行编号，逐项点亮当前要点。",
+        "en": "Three observations come into focus one at a time."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "three_takeaways",
+        "field guide"
+      ],
+      "order": 361,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.zip",
+      "size_bytes": 275164,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill",
+        "wingspan"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "山脊三记（Summit Notes / summit_notes）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「山脊三记（summit_notes）」：三条观察分行编号，逐项点亮当前要点。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "山脊三记（Summit Notes）· 知识科普与演示模板",
+        "lede": "三条观察分行编号，逐项点亮当前要点。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「山脊三记（summit_notes）」面向知识科普与演示场景（标签：knowledge、three_takeaways、field guide），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：三条观察分行编号，逐项点亮当前要点。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（三条观察分行编号，逐项点亮当前要点。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template summit_notes，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「山脊三记（summit_notes）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 summit_notes？",
+            "在 AutoClip 桌面端风格库搜索「山脊三记」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template summit_notes。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Summit Notes (summit_notes) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Summit Notes (summit_notes) for AutoClip: Three observations come into focus one at a time.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Summit Notes — Knowledge & tutorial Video Template",
+        "lede": "Three observations come into focus one at a time.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Summit Notes (summit_notes) is built for knowledge & tutorial clips (knowledge, three_takeaways, field guide). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: Three observations come into focus one at a time.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (Three observations come into focus one at a time.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template summit_notes.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Summit Notes (summit_notes) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply summit_notes in AutoClip Desktop or CLI?",
+            "Pick Summit Notes directly inside AutoClip Desktop's template gallery, or pass --template summit_notes when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "loom_manual",
+      "source": "catalog",
+      "name": {
+        "zh": "经纬手册",
+        "en": "Loom Manual"
+      },
+      "short_desc": {
+        "zh": "大号步骤与织纹刻线沿工序推进。",
+        "en": "A numbered workshop guide with woven registration lines."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "how_it_works",
+        "by hand"
+      ],
+      "order": 362,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.zip",
+      "size_bytes": 306556,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "practice_score",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "经纬手册（Loom Manual / loom_manual）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「经纬手册（loom_manual）」：大号步骤与织纹刻线沿工序推进。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "经纬手册（Loom Manual）· 知识科普与演示模板",
+        "lede": "大号步骤与织纹刻线沿工序推进。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「经纬手册（loom_manual）」面向知识科普与演示场景（标签：knowledge、how_it_works、by hand），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：大号步骤与织纹刻线沿工序推进。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（大号步骤与织纹刻线沿工序推进。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template loom_manual，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「经纬手册（loom_manual）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 loom_manual？",
+            "在 AutoClip 桌面端风格库搜索「经纬手册」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template loom_manual。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Loom Manual (loom_manual) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Loom Manual (loom_manual) for AutoClip: A numbered workshop guide with woven registration lines.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Loom Manual — Knowledge & tutorial Video Template",
+        "lede": "A numbered workshop guide with woven registration lines.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Loom Manual (loom_manual) is built for knowledge & tutorial clips (knowledge, how_it_works, by hand). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A numbered workshop guide with woven registration lines.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A numbered workshop guide with woven registration lines.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template loom_manual.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Loom Manual (loom_manual) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply loom_manual in AutoClip Desktop or CLI?",
+            "Pick Loom Manual directly inside AutoClip Desktop's template gallery, or pass --template loom_manual when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fold_shift",
+      "source": "catalog",
+      "name": {
+        "zh": "前后翻页",
+        "en": "Fold Shift"
+      },
+      "short_desc": {
+        "zh": "前后状态在画面下沿左右换位。",
+        "en": "A paired baseline shifts focus between two states."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "before_after",
+        "baking notes"
+      ],
+      "order": 363,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.zip",
+      "size_bytes": 255259,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill",
+        "counting_room"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "前后翻页（Fold Shift / fold_shift）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「前后翻页（fold_shift）」：前后状态在画面下沿左右换位。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "前后翻页（Fold Shift）· 知识科普与演示模板",
+        "lede": "前后状态在画面下沿左右换位。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「前后翻页（fold_shift）」面向知识科普与演示场景（标签：knowledge、before_after、baking notes），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：前后状态在画面下沿左右换位。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（前后状态在画面下沿左右换位。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template fold_shift，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「前后翻页（fold_shift）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 fold_shift？",
+            "在 AutoClip 桌面端风格库搜索「前后翻页」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template fold_shift。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Fold Shift (fold_shift) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Fold Shift (fold_shift) for AutoClip: A paired baseline shifts focus between two states.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Fold Shift — Knowledge & tutorial Video Template",
+        "lede": "A paired baseline shifts focus between two states.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Fold Shift (fold_shift) is built for knowledge & tutorial clips (knowledge, before_after, baking notes). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A paired baseline shifts focus between two states.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A paired baseline shifts focus between two states.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template fold_shift.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Fold Shift (fold_shift) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply fold_shift in AutoClip Desktop or CLI?",
+            "Pick Fold Shift directly inside AutoClip Desktop's template gallery, or pass --template fold_shift when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rail_almanac",
+      "source": "catalog",
+      "name": {
+        "zh": "站台纪事",
+        "en": "Rail Almanac"
+      },
+      "short_desc": {
+        "zh": "事件标签与时间点沿票据刻度排开。",
+        "en": "Event labels and timestamps move along a ticket edge."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "timeline",
+        "steam study"
+      ],
+      "order": 364,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.zip",
+      "size_bytes": 282895,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "field_minutes",
+        "blue_hour_log",
+        "highlight_note",
+        "bilingual_focus"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "站台纪事（Rail Almanac / rail_almanac）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「站台纪事（rail_almanac）」：事件标签与时间点沿票据刻度排开。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "站台纪事（Rail Almanac）· 知识科普与演示模板",
+        "lede": "事件标签与时间点沿票据刻度排开。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「站台纪事（rail_almanac）」面向知识科普与演示场景（标签：knowledge、timeline、steam study），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：事件标签与时间点沿票据刻度排开。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（事件标签与时间点沿票据刻度排开。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template rail_almanac，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「站台纪事（rail_almanac）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 rail_almanac？",
+            "在 AutoClip 桌面端风格库搜索「站台纪事」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template rail_almanac。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Rail Almanac (rail_almanac) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Rail Almanac (rail_almanac) for AutoClip: Event labels and timestamps move along a ticket edge.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Rail Almanac — Knowledge & tutorial Video Template",
+        "lede": "Event labels and timestamps move along a ticket edge.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Rail Almanac (rail_almanac) is built for knowledge & tutorial clips (knowledge, timeline, steam study). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: Event labels and timestamps move along a ticket edge.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (Event labels and timestamps move along a ticket edge.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template rail_almanac.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Rail Almanac (rail_almanac) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply rail_almanac in AutoClip Desktop or CLI?",
+            "Pick Rail Almanac directly inside AutoClip Desktop's template gallery, or pass --template rail_almanac when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "answer_echo",
+      "source": "catalog",
+      "name": {
+        "zh": "一问一答",
+        "en": "Answer Echo"
+      },
+      "short_desc": {
+        "zh": "问答字标换位，保留问题作回答的引子。",
+        "en": "The question stays in view as the answer takes its place."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "qa_turn",
+        "animal notes"
+      ],
+      "order": 365,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.zip",
+      "size_bytes": 318214,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "open_floor",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "一问一答（Answer Echo / answer_echo）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「一问一答（answer_echo）」：问答字标换位，保留问题作回答的引子。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "一问一答（Answer Echo）· 知识科普与演示模板",
+        "lede": "问答字标换位，保留问题作回答的引子。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「一问一答（answer_echo）」面向知识科普与演示场景（标签：knowledge、qa_turn、animal notes），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：问答字标换位，保留问题作回答的引子。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（问答字标换位，保留问题作回答的引子。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template answer_echo，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「一问一答（answer_echo）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 answer_echo？",
+            "在 AutoClip 桌面端风格库搜索「一问一答」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template answer_echo。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Answer Echo (answer_echo) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Answer Echo (answer_echo) for AutoClip: The question stays in view as the answer takes its place.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Answer Echo — Knowledge & tutorial Video Template",
+        "lede": "The question stays in view as the answer takes its place.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Answer Echo (answer_echo) is built for knowledge & tutorial clips (knowledge, qa_turn, animal notes). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: The question stays in view as the answer takes its place.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (The question stays in view as the answer takes its place.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template answer_echo.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Answer Echo (answer_echo) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply answer_echo in AutoClip Desktop or CLI?",
+            "Pick Answer Echo directly inside AutoClip Desktop's template gallery, or pass --template answer_echo when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quiet_citation",
+      "source": "catalog",
+      "name": {
+        "zh": "引句余韵",
+        "en": "Quiet Citation"
+      },
+      "short_desc": {
+        "zh": "留白引出尾句，双引号随落点合拢。",
+        "en": "Quotation marks frame the final thought."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "quote_climax",
+        "looking closer"
+      ],
+      "order": 366,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.zip",
+      "size_bytes": 395061,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "last_word_essay",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "引句余韵（Quiet Citation / quiet_citation）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「引句余韵（quiet_citation）」：留白引出尾句，双引号随落点合拢。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "引句余韵（Quiet Citation）· 知识科普与演示模板",
+        "lede": "留白引出尾句，双引号随落点合拢。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「引句余韵（quiet_citation）」面向知识科普与演示场景（标签：knowledge、quote_climax、looking closer），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：留白引出尾句，双引号随落点合拢。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（留白引出尾句，双引号随落点合拢。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template quiet_citation，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「引句余韵（quiet_citation）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 quiet_citation？",
+            "在 AutoClip 桌面端风格库搜索「引句余韵」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template quiet_citation。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Quiet Citation (quiet_citation) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Quiet Citation (quiet_citation) for AutoClip: Quotation marks frame the final thought.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Quiet Citation — Knowledge & tutorial Video Template",
+        "lede": "Quotation marks frame the final thought.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Quiet Citation (quiet_citation) is built for knowledge & tutorial clips (knowledge, quote_climax, looking closer). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: Quotation marks frame the final thought.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (Quotation marks frame the final thought.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template quiet_citation.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Quiet Citation (quiet_citation) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply quiet_citation in AutoClip Desktop or CLI?",
+            "Pick Quiet Citation directly inside AutoClip Desktop's template gallery, or pass --template quiet_citation when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "extraction_notes",
+      "source": "catalog",
+      "name": {
+        "zh": "因果萃取",
+        "en": "Extraction Notes"
+      },
+      "short_desc": {
+        "zh": "用细线连起原因与结果，保留前因。",
+        "en": "A fine line connects each effect to its cause."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "cause_effect",
+        "coffee notes"
+      ],
+      "order": 367,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.zip",
+      "size_bytes": 286589,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill",
+        "counting_room"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "因果萃取（Extraction Notes / extraction_notes）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「因果萃取（extraction_notes）」：用细线连起原因与结果，保留前因。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "因果萃取（Extraction Notes）· 知识科普与演示模板",
+        "lede": "用细线连起原因与结果，保留前因。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「因果萃取（extraction_notes）」面向知识科普与演示场景（标签：knowledge、cause_effect、coffee notes），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：用细线连起原因与结果，保留前因。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（用细线连起原因与结果，保留前因。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template extraction_notes，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「因果萃取（extraction_notes）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 extraction_notes？",
+            "在 AutoClip 桌面端风格库搜索「因果萃取」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template extraction_notes。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Extraction Notes (extraction_notes) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Extraction Notes (extraction_notes) for AutoClip: A fine line connects each effect to its cause.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Extraction Notes — Knowledge & tutorial Video Template",
+        "lede": "A fine line connects each effect to its cause.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Extraction Notes (extraction_notes) is built for knowledge & tutorial clips (knowledge, cause_effect, coffee notes). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A fine line connects each effect to its cause.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A fine line connects each effect to its cause.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template extraction_notes.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Extraction Notes (extraction_notes) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply extraction_notes in AutoClip Desktop or CLI?",
+            "Pick Extraction Notes directly inside AutoClip Desktop's template gallery, or pass --template extraction_notes when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plumage_index",
+      "source": "catalog",
+      "name": {
+        "zh": "分层观察",
+        "en": "Plumage Index"
+      },
+      "short_desc": {
+        "zh": "页脚按层索引，观察重点逐层浮现。",
+        "en": "An illustrated field index tracks the current layer."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "breakdown",
+        "field notes"
+      ],
+      "order": 368,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.zip",
+      "size_bytes": 372140,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "last_word_essay",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "分层观察（Plumage Index / plumage_index）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「分层观察（plumage_index）」：页脚按层索引，观察重点逐层浮现。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "分层观察（Plumage Index）· 知识科普与演示模板",
+        "lede": "页脚按层索引，观察重点逐层浮现。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「分层观察（plumage_index）」面向知识科普与演示场景（标签：knowledge、breakdown、field notes），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：页脚按层索引，观察重点逐层浮现。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（页脚按层索引，观察重点逐层浮现。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template plumage_index，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「分层观察（plumage_index）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 plumage_index？",
+            "在 AutoClip 桌面端风格库搜索「分层观察」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template plumage_index。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Plumage Index (plumage_index) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Plumage Index (plumage_index) for AutoClip: An illustrated field index tracks the current layer.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Plumage Index — Knowledge & tutorial Video Template",
+        "lede": "An illustrated field index tracks the current layer.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Plumage Index (plumage_index) is built for knowledge & tutorial clips (knowledge, breakdown, field notes). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: An illustrated field index tracks the current layer.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (An illustrated field index tracks the current layer.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template plumage_index.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Plumage Index (plumage_index) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply plumage_index in AutoClip Desktop or CLI?",
+            "Pick Plumage Index directly inside AutoClip Desktop's template gallery, or pass --template plumage_index when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blue_hour_log",
+      "source": "catalog",
+      "name": {
+        "zh": "蓝调时码",
+        "en": "Blue Hour Log"
+      },
+      "short_desc": {
+        "zh": "宽银幕黑边容纳连续时码与当前章节。",
+        "en": "A running timecode traces the current chapter in a film gate."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "timeline",
+        "city light"
+      ],
+      "order": 369,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.zip",
+      "size_bytes": 270035,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "field_minutes",
+        "rail_almanac",
+        "highlight_note",
+        "bilingual_focus"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "蓝调时码（Blue Hour Log / blue_hour_log）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「蓝调时码（blue_hour_log）」：宽银幕黑边容纳连续时码与当前章节。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "蓝调时码（Blue Hour Log）· 知识科普与演示模板",
+        "lede": "宽银幕黑边容纳连续时码与当前章节。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「蓝调时码（blue_hour_log）」面向知识科普与演示场景（标签：knowledge、timeline、city light），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：宽银幕黑边容纳连续时码与当前章节。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（宽银幕黑边容纳连续时码与当前章节。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template blue_hour_log，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「蓝调时码（blue_hour_log）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 blue_hour_log？",
+            "在 AutoClip 桌面端风格库搜索「蓝调时码」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template blue_hour_log。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Blue Hour Log (blue_hour_log) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Blue Hour Log (blue_hour_log) for AutoClip: A running timecode traces the current chapter in a film gate.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Blue Hour Log — Knowledge & tutorial Video Template",
+        "lede": "A running timecode traces the current chapter in a film gate.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Blue Hour Log (blue_hour_log) is built for knowledge & tutorial clips (knowledge, timeline, city light). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A running timecode traces the current chapter in a film gate.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A running timecode traces the current chapter in a film gate.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template blue_hour_log.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Blue Hour Log (blue_hour_log) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply blue_hour_log in AutoClip Desktop or CLI?",
+            "Pick Blue Hour Log directly inside AutoClip Desktop's template gallery, or pass --template blue_hour_log when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "practice_score",
+      "source": "catalog",
+      "name": {
+        "zh": "练习谱页",
+        "en": "Practice Score"
+      },
+      "short_desc": {
+        "zh": "谱线跟随步骤计数，当前动作居中。",
+        "en": "A moving score counts the steps in a practice routine."
+      },
+      "version": "1.0.0",
+      "min_app_version": null,
+      "category": "knowledge",
+      "tags": [
+        "knowledge",
+        "how_it_works",
+        "at the piano"
+      ],
+      "order": 370,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.zip",
+      "size_bytes": 258039,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "loom_manual",
+        "highlight_note",
+        "bilingual_focus",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "练习谱页（Practice Score / practice_score）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「练习谱页（practice_score）」：谱线跟随步骤计数，当前动作居中。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "练习谱页（Practice Score）· 知识科普与演示模板",
+        "lede": "谱线跟随步骤计数，当前动作居中。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「练习谱页（practice_score）」面向知识科普与演示场景（标签：knowledge、how_it_works、at the piano），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：谱线跟随步骤计数，当前动作居中。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（谱线跟随步骤计数，当前动作居中。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "在 AutoClip 桌面端模板库点击即可热更新安装，或通过 CLI 参数 --template 直接调用。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template practice_score，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「练习谱页（practice_score）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 practice_score？",
+            "在 AutoClip 桌面端风格库搜索「练习谱页」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template practice_score。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Practice Score (practice_score) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Practice Score (practice_score) for AutoClip: A moving score counts the steps in a practice routine.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Practice Score — Knowledge & tutorial Video Template",
+        "lede": "A moving score counts the steps in a practice routine.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Practice Score (practice_score) is built for knowledge & tutorial clips (knowledge, how_it_works, at the piano). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A moving score counts the steps in a practice routine.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A moving score counts the steps in a practice routine.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Install with one click from AutoClip Desktop's template library or pass --template in CLI.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template practice_score.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Practice Score (practice_score) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply practice_score in AutoClip Desktop or CLI?",
+            "Pick Practice Score directly inside AutoClip Desktop's template gallery, or pass --template practice_score when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
     }
   ]
 }

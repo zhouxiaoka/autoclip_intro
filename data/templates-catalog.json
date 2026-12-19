@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T07:52:06.181672+00:00",
+  "updated_at": "2026-12-19T08:16:38.603885+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -20876,6 +20876,702 @@
         "energy": "calm",
         "tone": "festive",
         "caption_density": "standard",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "second_look",
+      "version": "1.0.0",
+      "name": {
+        "zh": "误区重读",
+        "en": "Second Look",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "先划去误解，再以衬线大字揭示事实。",
+        "en": "An ink stroke crosses the myth before the correction appears.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "myth_reality",
+        "flight notes"
+      ],
+      "category": "knowledge",
+      "order": 359,
+      "sha256": "bb333817b4a8650f5961bc247a1e88236fc3c335a1eeb44fd00aa1686f25ce55",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.zip",
+      "size_bytes": 304778,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/second_look-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "myth_reality",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "documentary": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "wake_count",
+      "version": "1.0.0",
+      "name": {
+        "zh": "数字潮汐",
+        "en": "Wake Count",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "数字靠左放大，右侧随镜头切换解释。",
+        "en": "A large figure leads into a changing explanation.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "big_number",
+        "on the water"
+      ],
+      "category": "knowledge",
+      "order": 360,
+      "sha256": "32d8b3a7a3bc158a51b289da439f67e444792084a73fabf70d7a3de3d2789fbe",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.zip",
+      "size_bytes": 322275,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/wake_count-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "big_number",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "keynote": 0.97,
+          "talking_head": 0.85,
+          "news_commentary": 0.68
+        },
+        "energy": "punchy",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "summit_notes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "山脊三记",
+        "en": "Summit Notes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "三条观察分行编号，逐项点亮当前要点。",
+        "en": "Three observations come into focus one at a time.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "three_takeaways",
+        "field guide"
+      ],
+      "category": "knowledge",
+      "order": 361,
+      "sha256": "ec586769b6f7a2b8c380fa498e92c2c302dfa74f414e2f90af2c4129433b59fd",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.zip",
+      "size_bytes": 275164,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/summit_notes-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "three_takeaways",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "talking_head": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "loom_manual",
+      "version": "1.0.0",
+      "name": {
+        "zh": "经纬手册",
+        "en": "Loom Manual",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "大号步骤与织纹刻线沿工序推进。",
+        "en": "A numbered workshop guide with woven registration lines.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "how_it_works",
+        "by hand"
+      ],
+      "category": "knowledge",
+      "order": 362,
+      "sha256": "29e64265cac4b6a0fee0cb30d1150cda8b632b9d84f44dc8fc3303c433f3aadd",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.zip",
+      "size_bytes": 306556,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/loom_manual-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "how_it_works",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "product_demo": 0.97,
+          "talking_head": 0.85,
+          "documentary": 0.68
+        },
+        "energy": "punchy",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "fold_shift",
+      "version": "1.0.0",
+      "name": {
+        "zh": "前后翻页",
+        "en": "Fold Shift",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "前后状态在画面下沿左右换位。",
+        "en": "A paired baseline shifts focus between two states.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "before_after",
+        "baking notes"
+      ],
+      "category": "knowledge",
+      "order": 363,
+      "sha256": "ab53d656ff1fe7227239497a72f5fe3035652cca6355b0031a958c22a6e51c38",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.zip",
+      "size_bytes": 255259,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/fold_shift-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "before_after",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "product_demo": 0.97,
+          "vlog": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "rail_almanac",
+      "version": "1.0.0",
+      "name": {
+        "zh": "站台纪事",
+        "en": "Rail Almanac",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "事件标签与时间点沿票据刻度排开。",
+        "en": "Event labels and timestamps move along a ticket edge.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "timeline",
+        "steam study"
+      ],
+      "category": "knowledge",
+      "order": 364,
+      "sha256": "d3aba1ad09b010904666900d546b72f0d3774e954178be63c9c7d0399113b132",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.zip",
+      "size_bytes": 282895,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/rail_almanac-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "timeline",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "news_commentary": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "answer_echo",
+      "version": "1.0.0",
+      "name": {
+        "zh": "一问一答",
+        "en": "Answer Echo",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "问答字标换位，保留问题作回答的引子。",
+        "en": "The question stays in view as the answer takes its place.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "qa_turn",
+        "animal notes"
+      ],
+      "category": "knowledge",
+      "order": 365,
+      "sha256": "cca655fcbf7468eaf96758e051b9fd5f171b8cc9bf701b6167430dc98aeb76c0",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.zip",
+      "size_bytes": 318214,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/answer_echo-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "qa_turn",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "talking_head": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "quiet_citation",
+      "version": "1.0.0",
+      "name": {
+        "zh": "引句余韵",
+        "en": "Quiet Citation",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "留白引出尾句，双引号随落点合拢。",
+        "en": "Quotation marks frame the final thought.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "quote_climax",
+        "looking closer"
+      ],
+      "category": "knowledge",
+      "order": 366,
+      "sha256": "d97f2ca8ffb1c5e9be9466df89f0cdf22e479071975627642bcd125956bb7fca",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.zip",
+      "size_bytes": 395061,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/quiet_citation-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "quote_climax",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "podcast_solo": 0.97,
+          "documentary": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "calm",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "extraction_notes",
+      "version": "1.0.0",
+      "name": {
+        "zh": "因果萃取",
+        "en": "Extraction Notes",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "用细线连起原因与结果，保留前因。",
+        "en": "A fine line connects each effect to its cause.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "cause_effect",
+        "coffee notes"
+      ],
+      "category": "knowledge",
+      "order": 367,
+      "sha256": "181c86e792366c2afcf75ad5819bbf22ac8f9a689376638aedb2fd221bc84d2d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.zip",
+      "size_bytes": 286589,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/extraction_notes-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "cause_effect",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "product_demo": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "plumage_index",
+      "version": "1.0.0",
+      "name": {
+        "zh": "分层观察",
+        "en": "Plumage Index",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "页脚按层索引，观察重点逐层浮现。",
+        "en": "An illustrated field index tracks the current layer.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "breakdown",
+        "field notes"
+      ],
+      "category": "knowledge",
+      "order": 368,
+      "sha256": "81835fa2af1e4e3adbb8b3ebb0838fd73b5e3bebdb225fe00064fdfce937e086",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.zip",
+      "size_bytes": 372140,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/plumage_index-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "breakdown",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "product_demo": 0.85,
+          "talking_head": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "blue_hour_log",
+      "version": "1.0.0",
+      "name": {
+        "zh": "蓝调时码",
+        "en": "Blue Hour Log",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "宽银幕黑边容纳连续时码与当前章节。",
+        "en": "A running timecode traces the current chapter in a film gate.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "timeline",
+        "city light"
+      ],
+      "category": "knowledge",
+      "order": 369,
+      "sha256": "ce608cda2bd526b6ed23d94132a6a2fbc6a7808d4d773e59770cfe76497a258d",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.zip",
+      "size_bytes": 270035,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/blue_hour_log-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "timeline",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "documentary": 0.97,
+          "vlog": 0.85,
+          "news_commentary": 0.68
+        },
+        "energy": "moderate",
+        "tone": "explanatory",
+        "caption_density": "heavy",
+        "language_fit": [
+          "en",
+          "bilingual"
+        ],
+        "platforms": [
+          "shorts",
+          "tiktok",
+          "douyin",
+          "xiaohongshu"
+        ],
+        "ordinary_footage_verified": true
+      }
+    },
+    {
+      "id": "practice_score",
+      "version": "1.0.0",
+      "name": {
+        "zh": "练习谱页",
+        "en": "Practice Score",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "谱线跟随步骤计数，当前动作居中。",
+        "en": "A moving score counts the steps in a practice routine.",
+        "locales": {}
+      },
+      "tags": [
+        "knowledge",
+        "how_it_works",
+        "at the piano"
+      ],
+      "category": "knowledge",
+      "order": 370,
+      "sha256": "1907082feeca2ba659a5c01dcf6e054d08e4384446d9d26599a7b3d705ab84bb",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.zip",
+      "size_bytes": 258039,
+      "min_app_version": null,
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/practice_score-1.0.0.preview.webm",
+      "collection": "knowledge",
+      "archetype": "how_it_works",
+      "match_profile": {
+        "aspects": [
+          "portrait"
+        ],
+        "framing": "auto",
+        "needs_face": false,
+        "subject_layer": false,
+        "formats": {
+          "talking_head": 0.97,
+          "product_demo": 0.85,
+          "keynote": 0.68
+        },
+        "energy": "calm",
+        "tone": "explanatory",
+        "caption_density": "heavy",
         "language_fit": [
           "en",
           "bilingual"
