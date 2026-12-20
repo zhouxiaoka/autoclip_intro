@@ -13,7 +13,7 @@ test('all static entry points keep local release data and load Folio before cons
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
     const html = read(file);
     let last = 0;
-    for (const src of ['folio/translations.js?v=20261219-film32', 'folio/folio.js?v=20261219-film32', 'analytics-config.js', 'analytics.js']) {
+    for (const src of ['folio/translations.js?v=20261219-film32', 'folio/folio.js?v=20261219-rotate', 'analytics-config.js', 'analytics.js']) {
       const next = html.indexOf('assets/'+src+'"></script>');
       assert.ok(next > last, file+' '+src);
       last = next;
@@ -58,15 +58,23 @@ test('the four featured stories have posters and videos, including both source e
   assert.match(script, /preload="none" src="\/assets\/folio\/media\/lauren-src\.mp4/);
 });
 
-test('the player, search and static fallbacks all advertise the 32-second launch film', () => {
-  assert.match(script, /data-film.*00:32/);
-  assert.match(script, /filmcredit.*00:32/);
-  assert.match(script, /Watch the launch video · 00:32/);
+test('portrait phones get the 24-second cut, with the 32-second master as the static default', () => {
+  assert.match(script, /data-film-duration.*launchDuration\(\)/);
+  assert.match(script, /small.*textContent=cut\.duration/);
+  assert.match(script, /action==='#film'.*launchDuration\(\)/);
+  assert.match(script, /portraitFilm=.*00:24/);
+  assert.match(script, /masterFilm=.*00:32/);
   assert.ok(!script.includes('00:30') && !catalog.includes('00:30'));
   assert.ok(!script.includes('00:52') && !catalog.includes('00:52'));
   assert.match(script, /data-film.*tourPoster.*poster\.webp.*poster\.jpg/);
-  assert.match(script, /launchfilm.*<video playsinline controls preload="metadata".*poster=.*1080p\.mp4/);
+  assert.match(script, /launchfilm.*<video playsinline controls preload="metadata"/);
   const media = 'assets/video/autoclip-promo-en-';
+  for (const suffix of ['vertical.mp4', 'vertical.jpg']) {
+    const file = media+suffix;
+    assert.ok(script.includes(file+'?v=launch-24'));
+    assert.ok(fs.statSync(path.join(root,file)).size > 1000);
+  }
+  assert.match(read('assets/folio/folio.css'), /\.portraitFilm video\{aspect-ratio:9\/16/);
   assert.ok(fs.statSync(path.join(root,media+'poster.webp')).size > 1000);
   assert.ok(fs.statSync(path.join(root,media+'1080p.mp4')).size <= 18000000);
   for (const file of ['index.html', 'en/index.html', 'es/index.html']) {
@@ -80,4 +88,18 @@ test('the player, search and static fallbacks all advertise the 32-second launch
     assert.match(html, /data-i18n="film.fallback">[^<]*32/);
     assert.doesNotMatch(html, /film\.(?:eyebrow|fallback)['"]:['"][^'"]*(?:30|52|三十)/);
   }
+});
+
+test('rotating the launch film follows matching chapters in both edits', () => {
+  const start = script.indexOf('function launchPosition(');
+  const end = script.indexOf('function showLaunchFilm(', start);
+  const position = vm.runInNewContext(script.slice(start,end)+';launchPosition');
+  for (const [portrait,master] of [[0,9],[1.25,10.5625],[2,0],[5,4],[8.5,11.5],
+      [13,16],[17.5,20.5],[19,25],[22,28],[23,30],[24,32]]) {
+    assert.equal(position(master,true),portrait);
+    assert.equal(position(portrait,false),master);
+  }
+  // Only the master includes the style cloner.
+  assert.equal(position(22,true),19);
+  assert.equal(position(24.9,true),19);
 });

@@ -507,7 +507,11 @@ const link=([name,url])=>'<a href="'+url+'">'+name+'</a>'
 const download=t('Free download','免费下载'), nav='<header id="top">'+logo+'<nav>'+navlinks.map(link).join('')+'</nav><div class="navend"><a class="gh" href="'+gh+'">GitHub ↗</a><button type="button" class="lang" aria-label="'+Languages.label+'" aria-haspopup="dialog" aria-expanded="false">'+globe+'<span dir="ltr">'+Languages.abbr+'</span></button><a class="btn small" href="#download">'+t('Download','下载')+down+'</a><button class="menu" aria-label="Menu">'+svg('<path d="M3 8h18M3 16h18"/>')+'</button></div></header>'
 const cta='<div class="cta"><a class="btn main" href="'+(win?exe:mac?dmg:'#download')+'">'+down+(mac||win?t('Download for ','免费下载 ')+(win?'Windows':'macOS'):download)+'</a><button class="btn outline" data-case="11">'+play+t('See a publish kit','看完整发布包')+'</button></div><div class="note">'+t('Free & open source · Local rendering','免费开源 · 本机渲染')+' <b>·</b> <a href="#download">'+(mac?'Apple Silicon · Windows ↗':win?'Windows x64 · macOS ↗':'macOS & Windows ↗')+'</a></div>'
 const h=(en,cn)=>'<h2>'+t(en,cn)+'</h2>', lead=(en,cn)=>'<p>'+t(en,cn)+'</p>', tag=(en,cn)=>'<div class="tag">'+t(en,cn)+'</div>', head=(en,cn,e,c)=>tag(en,cn)+h(e,c)
-const film='<section id="film"><button data-film aria-haspopup="dialog" class="featureTour"><span class="tourIntro"><small>'+t('AUTOCLIP','AutoClip 宣传片')+' &nbsp; / &nbsp; 00:32</small><span>'+t('See it <em>in action.</em>','看它<em>如何剪辑。</em>')+'</span><b>'+play+t('Watch the launch video','播放宣传片')+'</b></span><picture class="tourPoster"><source srcset="/assets/video/autoclip-promo-en-poster.webp?v=launch-32" type="image/webp"><img src="/assets/video/autoclip-promo-en-poster.jpg?v=launch-32" width="1920" height="1080" loading="lazy" decoding="async" alt=""></picture></button></section>'
+const portraitScreen=matchMedia('(max-width:760px) and (orientation:portrait)')
+const portraitFilm={duration:'00:24',src:'/assets/video/autoclip-promo-en-vertical.mp4?v=launch-24',poster:'/assets/video/autoclip-promo-en-vertical.jpg?v=launch-24'}
+const masterFilm={duration:'00:32',src:'/assets/video/autoclip-promo-en-1080p.mp4?v=launch-32',poster:'/assets/video/autoclip-promo-en-poster.jpg?v=launch-32'}
+const launchDuration=()=>portraitScreen.matches?portraitFilm.duration:masterFilm.duration
+const film='<section id="film"><button data-film aria-haspopup="dialog" class="featureTour"><span class="tourIntro"><small>'+t('AUTOCLIP','AutoClip 宣传片')+' &nbsp; / &nbsp; <span data-film-duration>'+launchDuration()+'</span></small><span>'+t('See it <em>in action.</em>','看它<em>如何剪辑。</em>')+'</span><b>'+play+t('Watch the launch video','播放宣传片')+'</b></span><picture class="tourPoster"><source srcset="/assets/video/autoclip-promo-en-poster.webp?v=launch-32" type="image/webp"><img src="/assets/video/autoclip-promo-en-poster.jpg?v=launch-32" width="1920" height="1080" loading="lazy" decoding="async" alt=""></picture></button></section>'
 const library='<section id="cases">'+head('Selected work','成片案例','The clip <em>collection.</em>','打开一个<em>完整的发布包。</em>')+lead('Open any clip for its video, cover, post and original source.','任选一条，查看视频、封面、发布文案和节目来源。')+'<div class="filters">'+[t('All','全部'),t('Tech & business','科技商业'),t('Creators','创作者'),t('Film & TV','影视娱乐')].map((a,i)=>'<button data-filter="'+(i-1)+'" class="'+(i?'':'on')+'">'+a+'</button>').join('')+'</div><div class="grid">'+[2,0,1,4,6,3,5,7].map(i=>cases[i]).map(c=>'<article data-cat="'+c.cat+'">'+card(cases.indexOf(c))+'<p>'+c.source.channel+'</p></article>').join('')+'</div><aside>'+t('Examples from public programs. No affiliation or endorsement implied.','素材来自公开节目，仅作剪辑示例，与出镜人物无合作或代言关系。')+'</aside><a class="more" href="'+home+'cases/">'+t('Explore all cases','探索完整案例库')+arrow+'</a></section>'
 const how='<section id="how">'+head('Workflow','工作流程','From source to <em>series.</em>','从视频链接，到<em>排期发布。</em>')+'<div class="steps">'+[
 [t('Choose a destination','选好发布平台'),t('Drop in a file or paste a supported link. Choose a platform and language.','导入文件或粘贴支持的视频链接，选择目标平台和语言。')],
@@ -678,16 +682,65 @@ function projection(i){
  short.play().catch(()=>{})
 }
 
+portraitScreen.addEventListener('change',()=>{
+ document.querySelectorAll('[data-film-duration]').forEach(el=>{el.textContent=launchDuration()})
+})
+
+// Corresponding chapters [portrait start, master start, portrait length, master length].
+// The portrait edit opens on the depth shot and omits the style cloner.
+function launchPosition(time,toPortrait){
+ const chapters=[[0,9,2,2.5],[2,0,3,4],[5,4,3.5,5],[8.5,11.5,10.5,10.5],[19,25,3,3],[22,28,2,4]]
+ for(const [portrait,master,pLen,mLen] of chapters){
+  const offset=time-(toPortrait?master:portrait)
+  if(offset>=0&&offset<(toPortrait?mLen:pLen))
+   return toPortrait?portrait+offset*pLen/mLen:master+offset*mLen/pLen
+ }
+ if(toPortrait&&time>=22&&time<25)return 19
+ return toPortrait?24:32
+}
+
 function showLaunchFilm(){
  const title=t('AutoClip launch video','AutoClip 宣传片')
- openDialog('<div class="launchfilm"><div class="filmcredit"><span>'+title+'</span><small>00:32</small></div><video playsinline controls preload="metadata" aria-label="'+title+'" poster="/assets/video/autoclip-promo-en-poster.jpg?v=launch-32" src="/assets/video/autoclip-promo-en-1080p.mp4?v=launch-32"></video><a hidden class="filmfallback" href="/assets/video/autoclip-promo-en-1080p.mp4?v=launch-32" target="_blank" rel="noopener">'+t('Open the launch video (MP4)','打开宣传片（MP4）')+' ↗</a></div>')
+ openDialog('<div class="launchfilm"><div class="filmcredit"><span>'+title+'</span><small></small></div><video playsinline controls preload="metadata" aria-label="'+title+'"></video><a hidden class="filmfallback" target="_blank" rel="noopener">'+t('Open the launch video (MP4)','打开宣传片（MP4）')+' ↗</a></div>')
  dialog.setAttribute('aria-label',title)
- const player=dialog.querySelector('.launchfilm video')
- const close=dialog.querySelector('.close')
- close.setAttribute('aria-label',t('Close video','关闭视频'))
- player.onerror=()=>{player.hidden=true;dialog.querySelector('.filmfallback')?.removeAttribute('hidden')}
- dialog.addEventListener('close',()=>{player.pause();player.removeAttribute('src');player.load()},{once:true})
- player.play().catch(()=>{if(player.isConnected)player.controls=true})
+ const panel=dialog.querySelector('.launchfilm')
+ const player=panel.querySelector('video'),fallback=panel.querySelector('.filmfallback')
+ dialog.querySelector('.close').setAttribute('aria-label',t('Close video','关闭视频'))
+ let portrait, pendingTime
+ function loadCut(next,time,play){
+  portrait=next
+  pendingTime=time
+  const cut=next?portraitFilm:masterFilm
+  panel.classList.toggle('portraitFilm',next)
+  panel.querySelector('small').textContent=cut.duration
+  fallback.href=cut.src
+  fallback.hidden=true
+  player.hidden=false
+  player.poster=cut.poster
+  player.onloadedmetadata=()=>{
+   if(time>0)player.currentTime=time
+   pendingTime=undefined
+  }
+  player.src=cut.src
+  // Keep the first play in the tap handler for mobile browsers.
+  if(play)player.play().catch(()=>{player.controls=true})
+ }
+ function rotate(){
+  if(!dialog.open||!player.isConnected||portrait===portraitScreen.matches)return
+  const next=portraitScreen.matches
+  const time=launchPosition(pendingTime??player.currentTime,next)
+  loadCut(next,time,!player.paused&&!player.ended)
+ }
+ player.onerror=()=>{player.hidden=true;fallback.hidden=false}
+ portraitScreen.addEventListener('change',rotate)
+ dialog.addEventListener('close',()=>{
+  portraitScreen.removeEventListener('change',rotate)
+  player.onerror=player.onloadedmetadata=null
+  player.pause()
+  player.removeAttribute('src')
+  player.load()
+ },{once:true})
+ loadCut(portraitScreen.matches,0,true)
 }
 
 ;
@@ -1455,7 +1508,7 @@ const pages=t('On this page','本页'),showcase=t('Publish kit','发布包'),gui
  ['#numbers','Speed and cost','速度与成本','benchmarks pricing test 费用 实测 价格'],
  ['#compare','Local and cloud models','本地和云端模型','model privacy ollama cost AI 隐私 云模型'],
  ['#faq','Common questions','常见问题','FAQ support issues 帮助'],
- ['#film','Watch the launch video · 00:32','播放 AutoClip 宣传片 · 00:32','tour see it in action demo promo launch film video 产品演示 发布视频'],
+ ['#film','Watch the launch video','播放宣传片','tour see it in action demo promo launch film video 产品演示 发布视频'],
  ['#publish-loop','Export or schedule','导出或安排发布','publish posting 排期 投稿']
 ].forEach(([u,en,cn,words])=>{
  const heading=u==='#film'?t('Watch the launch video','播放宣传片'):document.querySelector(u+' h2')?.textContent.trim()
@@ -1498,8 +1551,9 @@ function results(){
  hits=val?index.filter(r=>tokens.every(k=>r.all.includes(k))).sort((a,b)=>Number(b.title.toLowerCase().includes(val))-Number(a.title.toLowerCase().includes(val))):index.slice(0,5)
  $('.finder-group').textContent=val?(zh?hits.length+' 条结果':hits.length+' '+(hits.length===1?'result':'results')):t('Quick links','常用入口')
  $('.finder-list').innerHTML=hits.map(({title,group,action,img},i)=>{
+ const duration=action==='#film'?' · <span data-film-duration>'+launchDuration()+'</span>':''
  const meta=typeof action==='number'&&cases[action]?.post?cases[action].post.title:group
- return '<button tabindex="-1" role="option" id="finder-'+i+'" data-hit="'+i+'">'+(img?'<img src="'+img+'" alt="">':icons.doc)+'<span><b>'+esc(title)+'</b><small>'+esc(meta)+'</small></span><i>'+(/^https/.test(action)?'↗':'↵')+'</i></button>'
+ return '<button tabindex="-1" role="option" id="finder-'+i+'" data-hit="'+i+'">'+(img?'<img src="'+img+'" alt="">':icons.doc)+'<span><b>'+esc(title)+duration+'</b><small>'+esc(meta)+'</small></span><i>'+(/^https/.test(action)?'↗':'↵')+'</i></button>'
  }).join('')||'<p>'+t('No local results. Try a guest, a feature or the documentation.','未找到本地结果。可搜索嘉宾、功能或查阅在线文档。')+'</p>'
  $('.finder-list').scrollTop=0
  box.removeAttribute('aria-activedescendant');select(0)

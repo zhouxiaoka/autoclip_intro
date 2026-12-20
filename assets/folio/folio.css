@@ -227,6 +227,14 @@ dialog:has(.studybook){width:min(94vw,113dvh,960px);border-radius:14px;overflow-
  .featureTour .tourIntro svg{width:11px}
 }
 
+/* Reserve space for the native controls, title and close target on short phones. */
+.H dialog:has(.portraitFilm){
+ width:min(97vw,calc((96vh - 46px) * .5625));
+ width:min(97vw,calc((96dvh - 46px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .5625));
+}
+.portraitFilm video{aspect-ratio:9/16}
+.launchfilm .filmcredit span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+
 /* mobile */
 /* A print, with one face visible at a time. */
 .H dialog:has(.phoneprint){
