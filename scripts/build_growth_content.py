@@ -187,20 +187,33 @@ def render(path, item, contents, base_lang='zh'):
         f'<div class="f-issue"><span data-copy="eyebrow">{e(c["eyebrow"])}</span></div>'
         f'<h1 data-copy="h1">{e(c["h1"])}</h1>'
     )
-    release_ver = json.loads((ROOT/'data/release.json').read_text())['version']
+    release_doc = json.loads((ROOT/'data/release.json').read_text())
+    release_ver = release_doc['version']
+    entity_same_as = [
+        'https://github.com/zhouxiaoka/autoclip',
+        'https://docs.autoclip.tv/',
+        'https://formulae.brew.sh/cask/autoclip',
+        'https://github.com/zhouxiaoka/autoclip/releases',
+    ]
     graph=[{'@type':'Article','headline':c['h1'],'description':c['lede'],'inLanguage':'zh-CN',
             'datePublished':updated,'dateModified':updated,'url':SITE+path,
-            'author':{'@type':'Organization','name':'AutoClip','url':SITE},
+            'author':{'@type':'Organization','@id':SITE+'#org','name':'AutoClip','url':SITE,'sameAs':entity_same_as},
+            'publisher':{'@type':'Organization','@id':SITE+'#org','name':'AutoClip','url':SITE,'sameAs':entity_same_as},
             'mainEntityOfPage':SITE+path}]
     if item['kind'] in ('alternative', 'guide', 'collection'):
         graph.append({
             '@type': 'SoftwareApplication',
+            '@id': SITE + '#app',
             'name': 'AutoClip',
+            'alternateName': ['AutoClip Desktop', 'zhouxiaoka/autoclip'],
             'applicationCategory': 'MultimediaApplication',
             'operatingSystem': 'macOS 13+ (Apple Silicon), Windows 10/11 (x64)',
             'softwareVersion': release_ver,
             'license': 'https://opensource.org/licenses/MIT',
+            'isAccessibleForFree': True,
             'url': SITE,
+            'sameAs': entity_same_as,
+            'softwareHelp': 'https://docs.autoclip.tv/',
             'downloadUrl': 'https://github.com/zhouxiaoka/autoclip/releases/latest',
             'description': c['lede'],
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},

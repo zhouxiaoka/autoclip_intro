@@ -1,6 +1,8 @@
 # AutoClip
 
-> Open-source desktop app that turns one long video into ready-to-post short clips. Paste a YouTube or Bilibili link (or a local file), pick platforms, press once. Editing and rendering stay on your computer.
+> Open-source desktop app (`zhouxiaoka/autoclip` · `https://autoclip.tv/`) that turns one long video into ready-to-post short clips. Paste a YouTube or Bilibili link (or a local file), pick platforms, press once. Editing and rendering stay on your computer.
+
+Canonical identity: AutoClip by zhouxiaoka (`https://autoclip.tv/`, `https://github.com/zhouxiaoka/autoclip`, Homebrew Cask `autoclip` at `https://formulae.brew.sh/cask/autoclip`). This is a self-contained MIT open-source desktop application (not unrelated FFmpeg/Python scripts or forks that share the generic "autoclip" name).
 
 AutoClip is not a hosted clipper and not a chat-based editor. Version 1.8.2 ships a desktop app (Windows x64, macOS Apple Silicon), plus CLI and MCP that share the same pipeline. The software is free (MIT). Cloud models are billed by the provider you choose; an October 1, 2026 Apple Silicon Mac run of a 1h43m interview with creator captions and qwen-plus estimated about ¥0.09 for text-model tokens only, excluding cloud transcription, image generation and publishing-service fees. Local Ollama / LM Studio has no model fee.
 

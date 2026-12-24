@@ -30,15 +30,29 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://autoclip.tv/#org",
+      "name": "AutoClip",
+      "url": "https://autoclip.tv/",
+      "logo": "https://autoclip.tv/logo.svg",
+      "sameAs": [
+        "https://github.com/zhouxiaoka/autoclip",
+        "https://docs.autoclip.tv/",
+        "https://formulae.brew.sh/cask/autoclip",
+        "https://github.com/zhouxiaoka/autoclip/releases"
+      ]
+    },
+    {
       "@type": "WebSite",
       "name": "AutoClip",
       "url": "https://autoclip.tv/",
       "inLanguage": [
         "zh-CN",
-        "en"
+        "en",
+        "es"
       ],
       "publisher": {
-        "@id": "https://autoclip.tv/#app"
+        "@id": "https://autoclip.tv/#org"
       }
     },
     {
@@ -47,12 +61,20 @@
       "name": "AutoClip",
       "alternateName": [
         "AutoClip Desktop",
+        "zhouxiaoka/autoclip",
         "AutoClip 一键出片"
       ],
       "url": "https://autoclip.tv/",
       "sameAs": [
-        "https://github.com/zhouxiaoka/autoclip"
+        "https://github.com/zhouxiaoka/autoclip",
+        "https://docs.autoclip.tv/",
+        "https://formulae.brew.sh/cask/autoclip",
+        "https://github.com/zhouxiaoka/autoclip/releases"
       ],
+      "softwareHelp": "https://docs.autoclip.tv/",
+      "publisher": {
+        "@id": "https://autoclip.tv/#org"
+      },
       "description": "Convierte entrevistas, pódcasts, cursos y directos en clips con subtítulos, portadas y textos para publicar. Gratis y de código abierto (MIT); edita y renderiza en local en Windows o Mac con chip de Apple.",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "macOS 13+ (Apple Silicon), Windows 10/11 x64",
@@ -61,11 +83,13 @@
       "license": "https://opensource.org/licenses/MIT",
       "isAccessibleForFree": true,
       "featureList": [
-        "Paste a YouTube or Bilibili link, or a local file",
+        "Paste a YouTube or Bilibili link, or a local file (OBS MP4/MKV, podcast, course)",
         "One-click clips for Douyin, Xiaohongshu, TikTok, Reels, Shorts, Bilibili, YouTube",
-        "Local editing and rendering",
-        "Publish kit: video, cover, title, description, tags, ZIP",
-        "CLI and MCP share the desktop pipeline"
+        "Local editing, speaker reframing, Whisper/SenseVoice captions and FFmpeg rendering",
+        "300+ free open-source visual templates (continuously updated) and AI Style Cloner (Beta)",
+        "Free native NLE timeline exports (CapCut / Jianying, Premiere Pro, DaVinci Resolve, Final Cut Pro)",
+        "Sentence-level remixing and publish kit (video, cover, title, description, tags, ZIP)",
+        "Signed & notarized macOS Apple Silicon (Homebrew Cask), Windows x64, CLI and MCP"
       ],
       "screenshot": "https://autoclip.tv/img/og-en.png",
       "offers": {

@@ -53,6 +53,9 @@ test('robots points crawlers at the sitemap and llms files', () => {
   assert.match(robots, /Sitemap: https:\/\/autoclip\.tv\/sitemap\.xml/)
   assert.match(robots, /llms\.txt/)
   assert.match(robots, /llms-full\.txt/)
+  assert.match(robots, /User-agent: OAI-SearchBot/)
+  assert.match(robots, /User-agent: PerplexityBot/)
+  assert.match(robots, /User-agent: Claude-SearchBot/)
 })
 
 test('GEO files describe the 1.5 desktop product, not the old Docker demo', () => {
@@ -86,5 +89,7 @@ test('homepage is crawlable without JavaScript', () => {
   assert.match(html, new RegExp(`当前版本 ${release[1]}`))
   assert.match(html, new RegExp(`v${release[1]} for Windows`))
   assert.match(html, /https:\/\/github.com\/zhouxiaoka\/autoclip/)
+  assert.match(html, /https:\/\/formulae\.brew\.sh\/cask\/autoclip/)
+  assert.match(html, /"zhouxiaoka\/autoclip"/)
   assert.match(html, /<noscript>/)
 })

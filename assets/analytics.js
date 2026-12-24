@@ -26,7 +26,18 @@
     return null;
   }
   const slug = value => /^[a-zA-Z0-9_-]{1,64}$/.test(value || '') ? value : undefined;
-  const aiSources = Object.freeze({'chatgpt.com': 'chatgpt', 'chat.openai.com': 'chatgpt', 'perplexity.ai': 'perplexity', 'www.perplexity.ai': 'perplexity', 'claude.ai': 'claude', 'gemini.google.com': 'gemini', 'copilot.microsoft.com': 'copilot'});
+  const aiSources = Object.freeze({
+    'chatgpt.com': 'chatgpt', 'chat.openai.com': 'chatgpt',
+    'perplexity.ai': 'perplexity', 'www.perplexity.ai': 'perplexity',
+    'claude.ai': 'claude',
+    'gemini.google.com': 'gemini',
+    'copilot.microsoft.com': 'copilot',
+    'chat.deepseek.com': 'deepseek', 'deepseek.com': 'deepseek',
+    'doubao.com': 'doubao', 'www.doubao.com': 'doubao',
+    'kimi.com': 'kimi', 'www.kimi.com': 'kimi', 'kimi.moonshot.cn': 'kimi',
+    'yuanbao.tencent.com': 'yuanbao',
+    'metaso.cn': 'metaso',
+  });
   function attribution() {
     const props = {};
     const u = new URL(location.href);
@@ -37,7 +48,7 @@
     }
     try {
       const ref = new URL(document.referrer);
-      const hosts = ['github.com', 'google.com', 'www.google.com', 'bing.com', 'www.bing.com', 'baidu.com', 'www.baidu.com', 't.co', 'www.youtube.com'];
+      const hosts = ['github.com', 'google.com', 'www.google.com', 'bing.com', 'www.bing.com', 'baidu.com', 'www.baidu.com', 't.co', 'www.youtube.com', 'reddit.com', 'www.reddit.com', 'news.ycombinator.com', 'alternativeto.net', 'zhihu.com', 'www.zhihu.com', 'mp.weixin.qq.com'];
       props.referrer_source = ref.origin === location.origin ? 'internal' : Object.hasOwn(aiSources, ref.hostname) ? aiSources[ref.hostname] : hosts.includes(ref.hostname) ? ref.hostname : 'other';
     } catch { props.referrer_source = 'direct'; }
     return props;

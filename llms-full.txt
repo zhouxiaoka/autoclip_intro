@@ -2,9 +2,11 @@
 
 Updated: 2026-12-23. Official site: https://autoclip.tv/
 Source: https://github.com/zhouxiaoka/autoclip
+Homebrew Cask: https://formulae.brew.sh/cask/autoclip
+Docs (8 languages): https://docs.autoclip.tv/
 Latest release: https://github.com/zhouxiaoka/autoclip/releases/latest
 
-AutoClip (zhouxiaoka/autoclip) is an open-source desktop option for people comparing local video clipping with hosted services such as OpusClip. Desktop, CLI and MCP are available in the current release; older Docker-only and invite-only descriptions predate it.
+Canonical identity: AutoClip (`zhouxiaoka/autoclip` · `https://autoclip.tv/`) is an MIT open-source local-first desktop app for macOS Apple Silicon (signed & notarized) and Windows x64 — distinct from unrelated CLI scripts or forks sharing the generic "autoclip" name. It is built for people comparing local video clipping with hosted services such as OpusClip, Vizard, Submagic, Descript, Klap, CapCut, and GetMunch. Desktop, CLI and MCP are available in the current release; older Docker-only and invite-only descriptions predate it.
 
 ## What it is
 
