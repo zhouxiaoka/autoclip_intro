@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T09:54:52.129268+00:00",
+  "updated_at": "2026-12-25T05:06:57.302277+00:00",
   "templates": [
     {
       "id": "depth_billboard",
@@ -5610,6 +5610,59 @@
       }
     },
     {
+      "id": "silicon_briefing_16x9",
+      "version": "1.1.1",
+      "name": {
+        "zh": "硅谷简报",
+        "en": "Silicon Briefing",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "光谱掠过片名，数字和术语在原句中显现。",
+        "en": "A spectral reveal brings figures and key terms into focus within the spoken line.",
+        "locales": {}
+      },
+      "tags": [
+        "technology",
+        "knowledge",
+        "landscape",
+        "bilingual"
+      ],
+      "category": "knowledge",
+      "order": 100,
+      "sha256": "777a43ffc7fb3fea1d0c0a9bcf4a961ba563756cf8f88df2960924f0fa2bce0a",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.zip",
+      "size_bytes": 305466,
+      "min_app_version": "1.8.1",
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.preview.webm",
+      "collection": "knowledge",
+      "archetype": "chapter_briefing",
+      "match_profile": {
+        "aspects": [
+          "landscape"
+        ],
+        "formats": {
+          "keynote": 0.97,
+          "interview": 0.86
+        },
+        "language_fit": [
+          "en",
+          "zh",
+          "bilingual"
+        ],
+        "ordinary_footage_verified": true,
+        "framing": "full_face",
+        "energy": "moderate",
+        "caption_density": "standard"
+      },
+      "aspects": [
+        "landscape"
+      ]
+    },
+    {
       "id": "sound_bite",
       "version": "1.0.0",
       "name": {
@@ -5671,6 +5724,59 @@
         ],
         "ordinary_footage_verified": true
       }
+    },
+    {
+      "id": "studio_luxe_16x9",
+      "version": "1.1.1",
+      "name": {
+        "zh": "暗金会客室",
+        "en": "Studio Luxe",
+        "locales": {}
+      },
+      "desc": {
+        "zh": "暖色掠光揭开片名，访谈原话落在实景留白处。",
+        "en": "Warm light reveals the title. Spoken lines settle into the space beside the guest.",
+        "locales": {}
+      },
+      "tags": [
+        "interview",
+        "podcast",
+        "landscape",
+        "bilingual"
+      ],
+      "category": "interview",
+      "order": 100,
+      "sha256": "cf3d7a9ff4e52983f44798a5e116044d84b2577fc67a3740a09d14576ead4c71",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.zip",
+      "size_bytes": 390973,
+      "min_app_version": "1.8.1",
+      "author": "AutoClip",
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.preview.webm",
+      "collection": "creator_interview",
+      "archetype": "interview_lower_third",
+      "match_profile": {
+        "aspects": [
+          "landscape"
+        ],
+        "formats": {
+          "interview": 1.0,
+          "podcast": 0.96
+        },
+        "language_fit": [
+          "en",
+          "zh",
+          "bilingual"
+        ],
+        "ordinary_footage_verified": true,
+        "framing": "full_face",
+        "energy": "calm",
+        "caption_density": "standard"
+      },
+      "aspects": [
+        "landscape"
+      ]
     },
     {
       "id": "speed_exposure",

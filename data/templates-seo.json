@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "templates": [
     {
       "id": "editorial",
@@ -11364,6 +11364,125 @@
       "size_bytes": 255739
     },
     {
+      "id": "silicon_briefing_16x9",
+      "source": "catalog",
+      "name": {
+        "zh": "硅谷简报",
+        "en": "Silicon Briefing"
+      },
+      "short_desc": {
+        "zh": "光谱掠过片名，数字和术语在原句中显现。",
+        "en": "A spectral reveal brings figures and key terms into focus within the spoken line."
+      },
+      "version": "1.1.1",
+      "min_app_version": "1.8.1",
+      "category": "knowledge",
+      "tags": [
+        "technology",
+        "knowledge",
+        "landscape",
+        "bilingual"
+      ],
+      "order": 100,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/silicon_briefing_16x9-1.1.1.zip",
+      "size_bytes": 305466,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": false,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Space Grotesk",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "bilingual_focus",
+        "highlight_note",
+        "mode_switch",
+        "clean_pill"
+      ],
+      "use_case_link": "use-cases/course/",
+      "zh": {
+        "seo_title": "硅谷简报（Silicon Briefing / silicon_briefing_16x9）免费知识科普与演示模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源知识科普与演示模板「硅谷简报（silicon_briefing_16x9）」：光谱掠过片名，数字和术语在原句中显现。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "硅谷简报（Silicon Briefing）· 知识科普与演示模板",
+        "lede": "光谱掠过片名，数字和术语在原句中显现。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「硅谷简报（silicon_briefing_16x9）」面向知识科普与演示场景（标签：technology、knowledge、landscape），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：光谱掠过片名，数字和术语在原句中显现。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "干货口播、课程切片、工具评测与科普讲解（光谱掠过片名，数字和术语在原句中显现。）",
+          "需要清晰呈现关键词重点、双语字幕或横屏演示画面的知识内容",
+          "使用本地 Whisper / SenseVoice 字幕并希望批量稳定出片的讲师与创作者"
+        ],
+        "avoid_when": [
+          "纯情绪氛围类旅行慢剪或胶片 Vlog（建议改用 after_hours 或 postmarked）",
+          "需要双路直播画中画的游戏高光剪辑（建议改用 streamer_pip 或 streamer_split）"
+        ],
+        "tuning_tips": [
+          "请确保 AutoClip 桌面端已升级至 v1.8.1 或更高版本后再拉取该模板。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template silicon_briefing_16x9，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「硅谷简报（silicon_briefing_16x9）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 silicon_briefing_16x9？",
+            "在 AutoClip 桌面端风格库搜索「硅谷简报」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template silicon_briefing_16x9。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Silicon Briefing (silicon_briefing_16x9) Free Knowledge & tutorial Video Template | AutoClip",
+        "meta_desc": "Free open-source knowledge & tutorial style Silicon Briefing (silicon_briefing_16x9) for AutoClip: A spectral reveal brings figures and key terms into focus within the spoken line.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Silicon Briefing — Knowledge & tutorial Video Template",
+        "lede": "A spectral reveal brings figures and key terms into focus within the spoken line.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Silicon Briefing (silicon_briefing_16x9) is built for knowledge & tutorial clips (technology, knowledge, landscape). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: A spectral reveal brings figures and key terms into focus within the spoken line.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Tutorials, explainers, courses, and tech breakdowns (A spectral reveal brings figures and key terms into focus within the spoken line.)",
+          "Knowledge clips that rely on readable phrasing, emphasis cues, or uncropped 16:9 visuals",
+          "Educators batch-rendering consistent local clips with Whisper / SenseVoice captions"
+        ],
+        "avoid_when": [
+          "Mood-driven cinema vlogs or quiet travel diaries (try after_hours or postmarked)",
+          "Dual-camera gaming streams that need a floating facecam (try streamer_pip or streamer_split)"
+        ],
+        "tuning_tips": [
+          "Make sure AutoClip Desktop is on v1.8.1 or newer before installing this style.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template silicon_briefing_16x9.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Silicon Briefing (silicon_briefing_16x9) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply silicon_briefing_16x9 in AutoClip Desktop or CLI?",
+            "Pick Silicon Briefing directly inside AutoClip Desktop's template gallery, or pass --template silicon_briefing_16x9 when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
+    },
+    {
       "id": "sound_bite",
       "source": "catalog",
       "name": {
@@ -11479,6 +11598,125 @@
         ]
       },
       "size_bytes": 273417
+    },
+    {
+      "id": "studio_luxe_16x9",
+      "source": "catalog",
+      "name": {
+        "zh": "暗金会客室",
+        "en": "Studio Luxe"
+      },
+      "short_desc": {
+        "zh": "暖色掠光揭开片名，访谈原话落在实景留白处。",
+        "en": "Warm light reveals the title. Spoken lines settle into the space beside the guest."
+      },
+      "version": "1.1.1",
+      "min_app_version": "1.8.1",
+      "category": "interview",
+      "tags": [
+        "interview",
+        "podcast",
+        "landscape",
+        "bilingual"
+      ],
+      "order": 100,
+      "poster_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.poster.webp",
+      "preview_mp4_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.preview.mp4",
+      "preview_webm_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.preview.webm",
+      "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/templates-catalog-p3/studio_luxe_16x9-1.1.1.zip",
+      "size_bytes": 390973,
+      "specs": {
+        "canvas": "1080×1920 · 30fps (9:16)",
+        "motion_runtime": "canvas",
+        "framing": "window",
+        "zoom_mode": "creep",
+        "subject_layer": false,
+        "needs_face": true,
+        "safe_area": "xiaohongshu",
+        "font_px": 34,
+        "paging_mode": "phrase",
+        "bilingual_align": "synced",
+        "hook_top": 220,
+        "sub_top": 1350,
+        "head_zone": [
+          656,
+          1264
+        ],
+        "fonts": [
+          "Instrument Serif",
+          "Noto Sans CJK SC"
+        ],
+        "variables": []
+      },
+      "related": [
+        "interview_card",
+        "editorial",
+        "backchat",
+        "news_desk"
+      ],
+      "use_case_link": "use-cases/podcast/",
+      "zh": {
+        "seo_title": "暗金会客室（Studio Luxe / studio_luxe_16x9）免费人物对谈模板 | AutoClip",
+        "meta_desc": "AutoClip 免费开源人物对谈模板「暗金会客室（studio_luxe_16x9）」：暖色掠光揭开片名，访谈原话落在实景留白处。。支持本机 1080×1920 无水印渲染、CLI 一键调用与原生 NLE 时间轴导出。",
+        "h1": "暗金会客室（Studio Luxe）· 人物对谈模板",
+        "lede": "暖色掠光揭开片名，访谈原话落在实景留白处。。作为 AutoClip 官方热更新开源风格库成员，支持本机 30fps 确定性渲染，零水印、免订阅，并支持导出原生剪映、Premiere Pro、DaVinci Resolve 与 Final Cut Pro 工程。",
+        "design_breakdown": "「暗金会客室（studio_luxe_16x9）」面向人物对谈场景（标签：interview、podcast、landscape），采用 1080×1920 30fps 画幅与居中 16:9 完整横屏窗口（保留主画面与讲者信息不被裁切），核心视觉表现为：暖色掠光揭开片名，访谈原话落在实景留白处。。所有文字排版与动效均在本机以 30fps 确定性渲染，无云端排队与水印。",
+        "best_for": [
+          "播客对谈、人物专访与观点拆解短视频（突出「暗金会客室」版式气质）",
+          "中英双语播客搬运、跨语言知识分享与圆桌讨论片段",
+          "重视信息层次与字幕可读性、希望一键出片并可导出 NLE 精剪的创作者"
+        ],
+        "avoid_when": [
+          "高密度游戏操作或夸张恶搞反转短片（建议改用 streamer_pip 或 meme_setup）",
+          "需要超大跳动字幕主导全屏的快节奏街采（建议改用 yellow_sans_hook 或 red_white_kinetic）"
+        ],
+        "tuning_tips": [
+          "请确保 AutoClip 桌面端已升级至 v1.8.1 或更高版本后再拉取该模板。",
+          "命令行批处理可直接运行 autoclip run <video_or_url> --template studio_luxe_16x9，与桌面端渲染结果完全一致。",
+          "若需在成片上进一步微调断句或镜头切换，可在免费开源版中直接导出原生 NLE 时间轴工程二次精剪。"
+        ],
+        "faq": [
+          [
+            "「暗金会客室（studio_luxe_16x9）」模板收费或带水印吗？",
+            "不收费、无水印。AutoClip 及官方热更新风格库均基于 MIT 开源协议免费提供，渲染全程在你的本机完成。"
+          ],
+          [
+            "如何在桌面端或 CLI 中使用 studio_luxe_16x9？",
+            "在 AutoClip 桌面端风格库搜索「暗金会客室」点击套用即可；使用 CLI 或 Agent 自动化时，只需在命令中添加 --template studio_luxe_16x9。"
+          ]
+        ]
+      },
+      "en": {
+        "seo_title": "Studio Luxe (studio_luxe_16x9) Free Interview & dialogue Video Template | AutoClip",
+        "meta_desc": "Free open-source interview & dialogue style Studio Luxe (studio_luxe_16x9) for AutoClip: Warm light reveals the title. Spoken lines settle into the space beside the guest.. Render locally at 1080×1920 with zero watermarks and native NLE exports.",
+        "h1": "Studio Luxe — Interview & dialogue Video Template",
+        "lede": "Warm light reveals the title. Spoken lines settle into the space beside the guest.. Ships in AutoClip's hot-updatable MIT open-source style library for deterministic 30fps local rendering with zero watermarks and native CapCut, Premiere Pro, DaVinci Resolve, and Final Cut Pro timeline exports.",
+        "design_breakdown": "Studio Luxe (studio_luxe_16x9) is built for interview & dialogue clips (interview, podcast, landscape). It renders at 1080×1920 30fps using a centered 16:9 widescreen window (keeping wide footage and UI uncropped), centered on its signature treatment: Warm light reveals the title. Spoken lines settle into the space beside the guest.. Typography and motion render deterministically at 30fps on your own computer with zero watermarks.",
+        "best_for": [
+          "Podcast episodes, founder interviews, and commentary clips framed with Studio Luxe",
+          "Bilingual clips pairing original speech with synced translated subtitles",
+          "Creators who want clean local renders plus native CapCut, Premiere Pro, or DaVinci exports"
+        ],
+        "avoid_when": [
+          "High-chaos gaming highlights or meme edits (try streamer_pip or meme_setup)",
+          "Ultra-loud street-interview hooks where oversized kinetic words dominate (try yellow_sans_hook)"
+        ],
+        "tuning_tips": [
+          "Make sure AutoClip Desktop is on v1.8.1 or newer before installing this style.",
+          "For repeatable batch runs or AI agent workflows, invoke autoclip run <video_or_url> --template studio_luxe_16x9.",
+          "Need frame-level caption edits after auto-clipping? Export the native CapCut, Premiere Pro, DaVinci Resolve, or Final Cut Pro project directly from AutoClip."
+        ],
+        "faq": [
+          [
+            "Is the Studio Luxe (studio_luxe_16x9) template free and watermark-free?",
+            "Yes. AutoClip and its continuously updated official style library are MIT open-source and render locally on your computer with zero watermarks or minute caps."
+          ],
+          [
+            "How do I apply studio_luxe_16x9 in AutoClip Desktop or CLI?",
+            "Pick Studio Luxe directly inside AutoClip Desktop's template gallery, or pass --template studio_luxe_16x9 when running AutoClip from the CLI or MCP."
+          ]
+        ]
+      }
     },
     {
       "id": "speed_exposure",
