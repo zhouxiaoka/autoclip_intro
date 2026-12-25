@@ -1,31 +1,31 @@
 {
   "source": "github-release",
   "repository": "zhouxiaoka/autoclip",
-  "tag": "v1.8.2",
-  "version": "1.8.2",
+  "tag": "v1.8.3",
+  "version": "1.8.3",
   "draft": false,
   "prerelease": false,
-  "published_at": "2026-12-23T08:06:42Z",
-  "html_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.2",
+  "published_at": "2026-12-25T19:24:55Z",
+  "html_url": "https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3",
   "download_page": "https://github.com/zhouxiaoka/autoclip/releases/latest",
   "assets": {
     "mac": {
-      "name": "AutoClip.Desktop_1.8.2_aarch64.dmg",
-      "bytes": 220889781,
+      "name": "AutoClip.Desktop_1.8.3_aarch64.dmg",
+      "bytes": 221290164,
       "size_mb": 211,
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.2/AutoClip.Desktop_1.8.2_aarch64.dmg"
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.3/AutoClip.Desktop_1.8.3_aarch64.dmg"
     },
     "win": {
-      "name": "AutoClip.Desktop_1.8.2_x64-setup.exe",
-      "bytes": 227791692,
+      "name": "AutoClip.Desktop_1.8.3_x64-setup.exe",
+      "bytes": 227985235,
       "size_mb": 217,
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.2/AutoClip.Desktop_1.8.2_x64-setup.exe"
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.3/AutoClip.Desktop_1.8.3_x64-setup.exe"
     },
     "cli": {
-      "name": "autoclip-1.8.2-cli-mcp.zip",
-      "bytes": 47461016,
-      "size_mb": 45,
-      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.2/autoclip-1.8.2-cli-mcp.zip"
+      "name": "autoclip-1.8.3-cli-mcp.zip",
+      "bytes": 51065686,
+      "size_mb": 49,
+      "url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.8.3/autoclip-1.8.3-cli-mcp.zip"
     }
   }
 }
